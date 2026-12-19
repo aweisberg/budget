@@ -1,0 +1,272 @@
+{
+  "jsonrpc": "2.0",
+  "id": 202,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {
+        "method": "rule.preview",
+        "params": {
+          "ref": {"txn": "tigpovp2d4tmewllob2iu4qdk"},
+          "values": {
+            "field1": "description",
+            "op1": "contains",
+            "value1": "GAGEHIMELERU",
+            "category": "5",
+            "merchant": "Gagehimeleru Market",
+            "note": "The weekly shop"
+          }
+        }
+      },
+      "title": "Rule preview",
+      "subtitle": "A new rule, tested first",
+      "blocks": [
+        {
+          "type": "detail",
+          "groups": [
+            {"items": [{"label": "When", "value": "description contains “GAGEHIMELERU”"}]},
+            {
+              "title": "Sets",
+              "items": [
+                {"label": "Category", "value": "Groceries"},
+                {"label": "Merchant name", "value": "Gagehimeleru Market"},
+                {"label": "Note", "value": "The weekly shop"}
+              ]
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "label": "Matches",
+              "hint": "Transactions the rule's conditions fit, in all accounts and months.",
+              "value": "11"
+            },
+            {
+              "label": "Category changes",
+              "hint": "Transactions that would move to another category, or to none.",
+              "value": {"text": "10", "style": "accent"}
+            },
+            {
+              "label": "Name changes",
+              "hint": "Transactions whose merchant would be shown under another name.",
+              "value": {"text": "10", "style": "accent"}
+            }
+          ]
+        },
+        {"type": "text", "lines": ["1 of the matches keeps what you decided by hand."]},
+        {"type": "text", "lines": [{"text": "The transactions it matches", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {
+              "name": "statement",
+              "title": "Statement text",
+              "role": "title",
+              "priority": 1,
+              "align": "left",
+              "elastic": true
+            },
+            {"name": "amount", "title": "Amount", "role": "value", "priority": 4, "align": "right"},
+            {"name": "category", "title": "Category", "role": "subtitle", "priority": 2, "align": "left"},
+            {"name": "name", "title": "Merchant name", "role": "meta", "priority": 5, "align": "left", "elastic": true},
+            {"name": "date", "title": "Date", "role": "status", "priority": 3, "align": "left"}
+          ],
+          "rows": [
+            {
+              "id": "tperfnee64q26ftuxp4rogk6i",
+              "kind": "data",
+              "cells": [
+                "GAGEHIMELERU AGI CAZOKUBEJ PU",
+                "-$49.18",
+                {"text": "Uncategorized → Groceries", "style": "accent"},
+                {"text": "Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market", "style": "accent"},
+                "Sep 17, 2024"
+              ],
+              "ref": {"txn": "tperfnee64q26ftuxp4rogk6i"}
+            },
+            {
+              "id": "tler7f2kbtxhb6yetag3dappa",
+              "kind": "data",
+              "cells": [
+                "GAGEHIMELERU AGI CAZOKUBEJ PU",
+                "-$49.18",
+                {"text": "Uncategorized → Groceries", "style": "accent"},
+                {"text": "Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market", "style": "accent"},
+                "Sep 10, 2024"
+              ],
+              "ref": {"txn": "tler7f2kbtxhb6yetag3dappa"}
+            },
+            {
+              "id": "ttbnzgycedh3xuc4jdigdgr2y",
+              "kind": "data",
+              "cells": [
+                "GAGEHIMELERU AGI CAZOKUBEJ PU",
+                "-$49.18",
+                {"text": "Uncategorized → Groceries", "style": "accent"},
+                {"text": "Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market", "style": "accent"},
+                "Aug 20, 2024"
+              ],
+              "ref": {"txn": "ttbnzgycedh3xuc4jdigdgr2y"}
+            },
+            {
+              "id": "tfxnsikghiacrgkhsisvx2cnb",
+              "kind": "data",
+              "cells": [
+                "GAGEHIMELERU AGI CAZOKUBEJ PU",
+                "-$49.18",
+                {"text": "Uncategorized → Groceries", "style": "accent"},
+                {"text": "Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market", "style": "accent"},
+                "Aug 13, 2024"
+              ],
+              "ref": {"txn": "tfxnsikghiacrgkhsisvx2cnb"}
+            },
+            {
+              "id": "tigpovp2d4tmewllob2iu4qdk",
+              "kind": "data",
+              "cells": [
+                "GAGEHIMELERU AGI CAZOKUBEJ PU",
+                "-$49.18",
+                {"text": "Groceries", "style": "muted"},
+                {"text": "Gagehimeleru Market", "style": "muted"},
+                "Aug 6, 2024"
+              ],
+              "ref": {"txn": "tigpovp2d4tmewllob2iu4qdk"}
+            },
+            {
+              "id": "tntswn62oo53q6vp6vry3tew2",
+              "kind": "data",
+              "cells": [
+                "GAGEHIMELERU AGI CAZOKUBEJ PU",
+                "-$49.18",
+                {"text": "Uncategorized → Groceries", "style": "accent"},
+                {"text": "Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market", "style": "accent"},
+                "Jul 30, 2024"
+              ],
+              "ref": {"txn": "tntswn62oo53q6vp6vry3tew2"}
+            },
+            {
+              "id": "teithw5u2l7j7ziq3mitpf7nu",
+              "kind": "data",
+              "cells": [
+                "GAGEHIMELERU AGI CAZOKUBEJ PU",
+                "-$49.18",
+                {"text": "Uncategorized → Groceries", "style": "accent"},
+                {"text": "Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market", "style": "accent"},
+                "Jul 16, 2024"
+              ],
+              "ref": {"txn": "teithw5u2l7j7ziq3mitpf7nu"}
+            },
+            {
+              "id": "tfe7chki5gmz4fkwmhposr3la",
+              "kind": "data",
+              "cells": [
+                "GAGEHIMELERU AGI CAZOKUBEJ PU",
+                "-$49.18",
+                {"text": "Uncategorized → Groceries", "style": "accent"},
+                {"text": "Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market", "style": "accent"},
+                "Jun 25, 2024"
+              ],
+              "ref": {"txn": "tfe7chki5gmz4fkwmhposr3la"}
+            },
+            {
+              "id": "ty2crbsno34a5syvkwsvy66yt",
+              "kind": "data",
+              "cells": [
+                "GAGEHIMELERU AGI CAZOKUBEJ PU",
+                "-$49.18",
+                {"text": "Uncategorized → Groceries", "style": "accent"},
+                {"text": "Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market", "style": "accent"},
+                "Jun 25, 2024"
+              ],
+              "ref": {"txn": "ty2crbsno34a5syvkwsvy66yt"}
+            },
+            {
+              "id": "tqijkef6iulzxydoospv4nslq",
+              "kind": "data",
+              "cells": [
+                "GAGEHIMELERU AGI CAZOKUBEJ PU",
+                "-$49.18",
+                {"text": "Uncategorized → Groceries", "style": "accent"},
+                {"text": "Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market", "style": "accent"},
+                "Jun 18, 2024"
+              ],
+              "ref": {"txn": "tqijkef6iulzxydoospv4nslq"}
+            },
+            {
+              "id": "tv2mpc6vxlehnm6e2nlypf6t4",
+              "kind": "data",
+              "cells": [
+                "GAGEHIMELERU AGI CAZOKUBEJ PU",
+                "-$49.18",
+                {"text": "Uncategorized → Groceries", "style": "accent"},
+                {"text": "Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market", "style": "accent"},
+                "Jun 11, 2024"
+              ],
+              "ref": {"txn": "tv2mpc6vxlehnm6e2nlypf6t4"}
+            }
+          ],
+          "select": "row"
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Open",
+          "hint": "Shows the transaction in full: its source, its history and what can be changed.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.transaction", "params": {}}
+        },
+        {
+          "id": "save",
+          "label": "Save rule",
+          "hint": "Saves the rule, which makes the changes listed here.",
+          "role": "primary",
+          "key": "y",
+          "scope": "screen",
+          "call": {
+            "method": "rule.save",
+            "params": {
+              "ref": {"txn": "tigpovp2d4tmewllob2iu4qdk"},
+              "values": {
+                "field1": "description",
+                "op1": "contains",
+                "value1": "GAGEHIMELERU",
+                "category": "5",
+                "merchant": "Gagehimeleru Market",
+                "note": "The weekly shop"
+              }
+            }
+          }
+        },
+        {
+          "id": "edit",
+          "label": "Edit",
+          "hint": "Changes the rule's conditions or what it sets; you see the effect before saving.",
+          "role": "normal",
+          "key": "e",
+          "scope": "screen",
+          "call": {
+            "method": "rule.form",
+            "params": {
+              "ref": {"txn": "tigpovp2d4tmewllob2iu4qdk"},
+              "values": {
+                "field1": "description",
+                "op1": "contains",
+                "value1": "GAGEHIMELERU",
+                "category": "5",
+                "merchant": "Gagehimeleru Market",
+                "note": "The weekly shop"
+              },
+              "nav": "replace"
+            }
+          }
+        }
+      ],
+      "status": "Not saved yet. Saving changes 10 transactions."
+    }
+  }
+}

@@ -1,0 +1,31 @@
+== 390 ==
+div.layer
+ section.sheet.form role="dialog" aria-modal="true" aria-label="Period" tabindex="-1" data-key="0"
+  h2 "Period"
+  p.says "The dates are read for a custom period only."
+  label.field
+   span.label
+    "Period"
+    span.required "required"
+   select data-field="0" aria-required="true"
+    option value="0" "Today — Mar 9, 2026"
+    option value="1" "This week — Mar 9, 2026 – Mar 15, 2026"
+    option value="2" "This month — March 2026"
+    option value="3" "3 months — January 2026 – March 2026"
+    option value="4" "6 months — October 2025 – March 2026"
+    option value="5" "Year to date — Jan 1, 2026 – Mar 9, 2026"
+    option value="6" "This year — 2026"
+    option value="7" selected="selected" "Custom — the two dates below"
+  label.field
+   span.label "First date"
+   input type="date" placeholder="YYYY-MM-DD" value="2024-08-01" data-field="1"
+  label.field
+   span.label "Last date"
+   input type="date" placeholder="YYYY-MM-DD" value="2024-08-31" data-field="2"
+  div.buttons
+   button.primary type="button" data-do="submit" "Show"
+   button type="button" data-do="back" "Cancel"
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

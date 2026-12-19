@@ -1,0 +1,29 @@
+golden: screen.import.claude-asking.wide.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|citi-card-csv-2-early.csv  Accepted · Citi Card                                                                                             |
+|  Claude (opus, high) is looking at 97 transactions.                                                                                        |
+|                                                                                                                                            |
+|  Rows 122   Added 122   Already known 0   Pending replaced 0   Superseded 0                                                                |
+|                                                                                                                                            |
+|  File         citi-card-csv-2-early.csv                                                                                                    |
+|  State        Accepted                                                                                                                     |
+|  Format       citi-card-csv, parser 1                                                                                                      |
+|  Account      Citi Card                                                                                                                    |
+|  Dates        Jun 6, 2024 – Nov 30, 2024                                                                                                   |
+|  Received     Nov 20, 2026, 9:00 AM                                                                                                        |
+|  Rows         122 posted, 0 pending, 0 void                                                                                                |
+|  Archived as  archive/2026-11/03626355fc326428_citi-card-csv-2-early.csv                                                                   |
+|  SHA-256      03626355fc326428                                                                                                             |
+|                                                                                                                                            |
+|  Checks                                                                                                                                    |
+|  Check                                                                                                                Result  Message  Line|
+|  citi.csv                                                                                                             Passed  —        —   |
+|  citi.header                                                                                                          Passed  —        —   |
+|  citi.field-count                                                                                                     Passed  —        —   |
+|  citi.date                                                                                                            Passed  —        —   |
+|  citi.amount                                                                                                          Passed  —        —   |
+|X Stop Claude  w Withdraw  ? help                                                                                                           |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

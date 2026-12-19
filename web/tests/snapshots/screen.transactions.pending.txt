@@ -1,0 +1,338 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Transactions"
+   p.subtitle "March 2026"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:2" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:9" title="Groups uncategorized transactions by merchant, so one rule can settle each group." "Patterns"
+  button.rest type="button" data-do="rest" "More"
+ main
+  section.list
+   div.records
+    div.record.data.opens data-row="trloyxn5h4zbwlpkwwqhcgui2"
+     div.first
+      span.title.s-muted "Orchard"
+      span.value.s-muted "-$6.49"
+     div.second
+      span.subtitle.s-muted "Uncategorized"
+      span.status.s-muted "Mar 30, pending"
+     button.menu type="button" aria-label="Actions for Orchard" data-do="menu:trloyxn5h4zbwlpkwwqhcgui2" "…"
+    div.record.data.opens data-row="tewexsklbt4rhvegzrfzg53ra"
+     div.first
+      span.title "Craftly"
+      span.value "-$18.25"
+     div.second
+      span.subtitle "Uncategorized"
+      span.status "Mar 29"
+     button.menu type="button" aria-label="Actions for Craftly" data-do="menu:tewexsklbt4rhvegzrfzg53ra" "…"
+    div.record.data.opens data-row="tdcp5qp3iti7ivij3ylzuyk6b"
+     div.first
+      span.title "Dellwood Drug"
+      span.value.s-good "$12.40"
+     div.second
+      span.subtitle "Uncategorized"
+      span.status "Mar 28"
+     button.menu type="button" aria-label="Actions for Dellwood Drug" data-do="menu:tdcp5qp3iti7ivij3ylzuyk6b" "…"
+    div.record.data.opens data-row="tms6ci3jnafwu4q7bxh25yhma"
+     div.first
+      span.title "Fenn’s Bakery"
+      span.value "-$24.10"
+     div.second
+      span.subtitle "Uncategorized"
+      span.status "Mar 24"
+     button.menu type="button" aria-label="Actions for Fenn’s Bakery" data-do="menu:tms6ci3jnafwu4q7bxh25yhma" "…"
+    div.record.data.opens data-row="tilungp5kyq6fqeqpdvuyva7c"
+     div.first
+      span.title "Lark, Hollow & Pine"
+      span.value "-$33.00"
+     div.second
+      span.subtitle "Uncategorized"
+      span.status "Mar 23"
+     button.menu type="button" aria-label="Actions for Lark, Hollow & Pine" data-do="menu:tilungp5kyq6fqeqpdvuyva7c" "…"
+    div.record.data.opens data-row="te2dwub2n35gpbaa7bem2yqyg"
+     div.first
+      span.title "Payment"
+      span.value.s-payment "$3,200.00"
+     div.second
+      span.subtitle "Card payment"
+      span.status "Mar 22"
+     button.menu type="button" aria-label="Actions for Payment" data-do="menu:te2dwub2n35gpbaa7bem2yqyg" "…"
+    div.record.data.opens data-row="txi43n42qlajyajufevh542af"
+     div.first
+      span.title "Gold Annual Subscription"
+      span.value "-$50.00"
+     div.second
+      span.subtitle "Uncategorized"
+      span.status "Mar 16"
+     button.menu type="button" aria-label="Actions for Gold Annual Subscription" data-do="menu:txi43n42qlajyajufevh542af" "…"
+    div.foot
+     div.record.total
+      div.first
+       span.title.s-strong "Total"
+       span.value.s-strong "-$119.44"
+    div.record.total
+     div.first
+      span.title.s-payment "Card payments (not counted)"
+      span.value.s-payment "$3,200.00"
+ footer
+  p.status
+   span "7 transactions, newest first"
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "Transactions"
+   p.subtitle "March 2026"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:2" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:9" title="Groups uncategorized transactions by merchant, so one rule can settle each group." "Patterns"
+  button type="button" data-do="action:10" title="Widens the period from this month to the whole year it is in." "By year"
+  button type="button" data-do="action:11" title="Lists each transaction by the text the bank wrote instead of its merchant name." "Show statement text"
+  button type="button" data-do="action:12" title="Chooses the column the list is in the order of, and which way round." "Sort"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       button type="button" data-do="sort:0:0" title="Sorts the list by merchant, A to Z."
+        span.cut "Merchant"
+      th.right scope="col"
+       button type="button" data-do="sort:0:1" title="Sorts the list by amount, largest charge first." "Amount"
+      th scope="col"
+       button type="button" data-do="sort:0:2" title="Sorts the list by kind, spends first." "Kind"
+      th scope="col"
+       button type="button" data-do="sort:0:3" title="Sorts the list by category, A to Z." "Category"
+      th scope="col" aria-sort="descending"
+       button type="button" data-do="sort:0:4" title="Sorts the list by date, oldest first." "Date"
+      th.end
+    tbody
+     tr.data.opens data-row="trloyxn5h4zbwlpkwwqhcgui2"
+      td.elastic.s-muted title="Orchard"
+       span.cut "Orchard"
+      td.right.s-muted "-$6.49"
+      td.s-muted "Spend"
+      td.s-muted "Uncategorized"
+      td.s-muted "Mar 30, pending"
+      td.end
+       button.menu type="button" aria-label="Actions for Orchard" data-do="menu:trloyxn5h4zbwlpkwwqhcgui2" "…"
+     tr.data.opens data-row="tewexsklbt4rhvegzrfzg53ra"
+      td.elastic title="Craftly"
+       span.cut "Craftly"
+      td.right "-$18.25"
+      td "Spend"
+      td "Uncategorized"
+      td "Mar 29"
+      td.end
+       button.menu type="button" aria-label="Actions for Craftly" data-do="menu:tewexsklbt4rhvegzrfzg53ra" "…"
+     tr.data.opens data-row="tdcp5qp3iti7ivij3ylzuyk6b"
+      td.elastic title="Dellwood Drug"
+       span.cut "Dellwood Drug"
+      td.right.s-good "$12.40"
+      td.s-good "Refund"
+      td "Uncategorized"
+      td "Mar 28"
+      td.end
+       button.menu type="button" aria-label="Actions for Dellwood Drug" data-do="menu:tdcp5qp3iti7ivij3ylzuyk6b" "…"
+     tr.data.opens data-row="tms6ci3jnafwu4q7bxh25yhma"
+      td.elastic title="Fenn’s Bakery"
+       span.cut "Fenn’s Bakery"
+      td.right "-$24.10"
+      td "Spend"
+      td "Uncategorized"
+      td "Mar 24"
+      td.end
+       button.menu type="button" aria-label="Actions for Fenn’s Bakery" data-do="menu:tms6ci3jnafwu4q7bxh25yhma" "…"
+     tr.data.opens data-row="tilungp5kyq6fqeqpdvuyva7c"
+      td.elastic title="Lark, Hollow & Pine"
+       span.cut "Lark, Hollow & Pine"
+      td.right "-$33.00"
+      td "Spend"
+      td "Uncategorized"
+      td "Mar 23"
+      td.end
+       button.menu type="button" aria-label="Actions for Lark, Hollow & Pine" data-do="menu:tilungp5kyq6fqeqpdvuyva7c" "…"
+     tr.data.opens data-row="te2dwub2n35gpbaa7bem2yqyg"
+      td.elastic title="Payment"
+       span.cut "Payment"
+      td.right.s-payment "$3,200.00"
+      td.s-payment "Card payment"
+      td "Card payment"
+      td "Mar 22"
+      td.end
+       button.menu type="button" aria-label="Actions for Payment" data-do="menu:te2dwub2n35gpbaa7bem2yqyg" "…"
+     tr.data.opens data-row="txi43n42qlajyajufevh542af"
+      td.elastic title="Gold Annual Subscription"
+       span.cut "Gold Annual Subscription"
+      td.right "-$50.00"
+      td "Spend"
+      td "Uncategorized"
+      td "Mar 16"
+      td.end
+       button.menu type="button" aria-label="Actions for Gold Annual Subscription" data-do="menu:txi43n42qlajyajufevh542af" "…"
+    tfoot
+     tr.total
+      td.elastic.s-strong "Total"
+      td.right.s-strong "-$119.44"
+      td
+      td
+      td
+      td.end
+     tr.total
+      td.elastic.s-payment "Card payments (not counted)"
+      td.right.s-payment "$3,200.00"
+      td
+      td
+      td
+      td.end
+ footer
+  p.status
+   span "7 transactions, newest first"
+== 1280 ==
+div.app
+ header
+  div.titles
+   h1 "Transactions"
+   p.subtitle "March 2026"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:2" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:9" title="Groups uncategorized transactions by merchant, so one rule can settle each group." "Patterns"
+  button type="button" data-do="action:10" title="Widens the period from this month to the whole year it is in." "By year"
+  button type="button" data-do="action:11" title="Lists each transaction by the text the bank wrote instead of its merchant name." "Show statement text"
+  button type="button" data-do="action:12" title="Chooses the column the list is in the order of, and which way round." "Sort"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   table.elastic-2
+    thead
+     tr
+      th.elastic scope="col"
+       button type="button" data-do="sort:0:0" title="Sorts the list by merchant, A to Z."
+        span.cut "Merchant"
+      th.right scope="col"
+       button type="button" data-do="sort:0:1" title="Sorts the list by amount, largest charge first." "Amount"
+      th scope="col"
+       button type="button" data-do="sort:0:2" title="Sorts the list by kind, spends first." "Kind"
+      th scope="col"
+       button type="button" data-do="sort:0:3" title="Sorts the list by category, A to Z." "Category"
+      th scope="col" aria-sort="descending"
+       button type="button" data-do="sort:0:4" title="Sorts the list by date, oldest first." "Date"
+      th scope="col"
+       button type="button" data-do="sort:0:5" title="Sorts the list by account, A to Z." "Account"
+      th.elastic scope="col"
+       button type="button" data-do="sort:0:6" title="Sorts the list by description, A to Z."
+        span.cut "Description"
+      th.end
+    tbody
+     tr.data.opens data-row="trloyxn5h4zbwlpkwwqhcgui2"
+      td.elastic.s-muted title="Orchard"
+       span.cut "Orchard"
+      td.right.s-muted "-$6.49"
+      td.s-muted "Spend"
+      td.s-muted "Uncategorized"
+      td.s-muted "Mar 30, pending"
+      td.s-muted "Robinhood Card"
+      td.elastic.s-muted title="Orchard"
+       span.cut "Orchard"
+      td.end
+       button.menu type="button" aria-label="Actions for Orchard" data-do="menu:trloyxn5h4zbwlpkwwqhcgui2" "…"
+     tr.data.opens data-row="tewexsklbt4rhvegzrfzg53ra"
+      td.elastic title="Craftly"
+       span.cut "Craftly"
+      td.right "-$18.25"
+      td "Spend"
+      td "Uncategorized"
+      td "Mar 29"
+      td "Robinhood Card"
+      td.elastic title="Craftly.com*LUMENBEADS BROOKLYN NY"
+       span.cut "Craftly.com*LUMENBEADS BROOKLYN NY"
+      td.end
+       button.menu type="button" aria-label="Actions for Craftly" data-do="menu:tewexsklbt4rhvegzrfzg53ra" "…"
+     tr.data.opens data-row="tdcp5qp3iti7ivij3ylzuyk6b"
+      td.elastic title="Dellwood Drug"
+       span.cut "Dellwood Drug"
+      td.right.s-good "$12.40"
+      td.s-good "Refund"
+      td "Uncategorized"
+      td "Mar 28"
+      td "Robinhood Card"
+      td.elastic title="DELLWOOD DRUG #3318 BRAMBLETON OH"
+       span.cut "DELLWOOD DRUG #3318 BRAMBLETON OH"
+      td.end
+       button.menu type="button" aria-label="Actions for Dellwood Drug" data-do="menu:tdcp5qp3iti7ivij3ylzuyk6b" "…"
+     tr.data.opens data-row="tms6ci3jnafwu4q7bxh25yhma"
+      td.elastic title="Fenn’s Bakery"
+       span.cut "Fenn’s Bakery"
+      td.right "-$24.10"
+      td "Spend"
+      td "Uncategorized"
+      td "Mar 24"
+      td "Robinhood Card"
+      td.elastic title="FENN’S BAKERY ASHLAND OR"
+       span.cut "FENN’S BAKERY ASHLAND OR"
+      td.end
+       button.menu type="button" aria-label="Actions for Fenn’s Bakery" data-do="menu:tms6ci3jnafwu4q7bxh25yhma" "…"
+     tr.data.opens data-row="tilungp5kyq6fqeqpdvuyva7c"
+      td.elastic title="Lark, Hollow & Pine"
+       span.cut "Lark, Hollow & Pine"
+      td.right "-$33.00"
+      td "Spend"
+      td "Uncategorized"
+      td "Mar 23"
+      td "Robinhood Card"
+      td.elastic title="LARK, HOLLOW & PINE CO \"MAIN\" DOVER DE"
+       span.cut "LARK, HOLLOW & PINE CO \"MAIN\" DOVER DE"
+      td.end
+       button.menu type="button" aria-label="Actions for Lark, Hollow & Pine" data-do="menu:tilungp5kyq6fqeqpdvuyva7c" "…"
+     tr.data.opens data-row="te2dwub2n35gpbaa7bem2yqyg"
+      td.elastic title="Payment"
+       span.cut "Payment"
+      td.right.s-payment "$3,200.00"
+      td.s-payment "Card payment"
+      td "Card payment"
+      td "Mar 22"
+      td "Robinhood Card"
+      td.elastic title="PAYMENT - THANK YOU"
+       span.cut "PAYMENT - THANK YOU"
+      td.end
+       button.menu type="button" aria-label="Actions for Payment" data-do="menu:te2dwub2n35gpbaa7bem2yqyg" "…"
+     tr.data.opens data-row="txi43n42qlajyajufevh542af"
+      td.elastic title="Gold Annual Subscription"
+       span.cut "Gold Annual Subscription"
+      td.right "-$50.00"
+      td "Spend"
+      td "Uncategorized"
+      td "Mar 16"
+      td "Robinhood Card"
+      td.elastic title="GOLD ANNUAL SUBSCRIPTIO"
+       span.cut "GOLD ANNUAL SUBSCRIPTIO"
+      td.end
+       button.menu type="button" aria-label="Actions for Gold Annual Subscription" data-do="menu:txi43n42qlajyajufevh542af" "…"
+    tfoot
+     tr.total
+      td.elastic.s-strong "Total"
+      td.right.s-strong "-$119.44"
+      td
+      td
+      td
+      td
+      td.elastic
+      td.end
+     tr.total
+      td.elastic.s-payment "Card payments (not counted)"
+      td.right.s-payment "$3,200.00"
+      td
+      td
+      td
+      td
+      td.elastic
+      td.end
+ footer
+  p.status
+   span "7 transactions, newest first"

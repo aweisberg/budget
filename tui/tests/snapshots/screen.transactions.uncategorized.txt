@@ -1,0 +1,29 @@
+golden: screen.transactions.uncategorized.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Transactions  August 2024 · Citi Card · Uncategorized                                                                                       |
+|  Merchant                                   Amount  Kind              Category       Date ▼  Account    Description                        |
+|> Okekefi*AN06X8AD1                          -$4.36  Spend             Uncategorized  Aug 30  Citi Card  Okekefi*AN06X8AD1 8985811382 OK nu…|
+|  Kuteb Rote Of Kigakuze Zuvan Hotoren Ro  -$621.77  Spend             Uncategorized  Aug 28  Citi Card  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOR…|
+|  T̶h̶a̶n̶k̶y̶o̶u̶ P̶o̶i̶n̶t̶s̶ R̶e̶d̶e̶e̶m̶e̶d̶ T̶Y̶ O̶R̶7̶6̶3̶0̶6̶6̶5̶2̶3̶   $̶4̶8̶5̶.̶8̶5̶  E̶x̶c̶l̶u̶d̶e̶d̶:̶ P̶o̶i̶n̶t̶s̶  U̶n̶c̶a̶t̶e̶g̶o̶r̶i̶z̶e̶d̶  A̶u̶g̶ 2̶4̶  C̶i̶t̶i̶ C̶a̶r̶d̶  T̶h̶a̶n̶k̶y̶o̶u̶ P̶o̶i̶n̶t̶s̶ R̶e̶d̶e̶e̶m̶e̶d̶ T̶Y̶ O̶R̶7̶6̶3̶0̶…|
+|  Ijofodi* Amavaponut Agi Cazokubej PU       -$4.35  Spend             Uncategorized  Aug 22  Citi Card  Ijofodi* Amavaponut Agi Cazokubej …|
+|  Gagehimeleru Agi Cazokubej Pu ×2          -$98.36  Spend             Uncategorized  Aug 20  Citi Card  GAGEHIMELERU AGI CAZOKUBEJ PU null…|
+|  Zodute Books                              -$22.83  Spend             Uncategorized  Aug 16  Citi Card  ZODUTE *VijUvahErelebo NURILESE TA…|
+|  Gagehimeleru Agi Cazokubej Pu ×2          -$98.36  Spend             Uncategorized  Aug 13  Citi Card  GAGEHIMELERU AGI CAZOKUBEJ PU null…|
+|  Vapubojonum Tevigen Agi Zugij Pu          -$18.42  Spend             Uncategorized  Aug 6   Citi Card  VAPUBOJONUM TEVIGEN AGI ZUGIJ PU   |
+|  Zebumus*Sohafotep Oko Ujoc Zuhi Mu        -$82.05  Spend             Uncategorized  Aug 5   Citi Card  ZEBUMUS*SOHAFOTEP OKO UJOC ZUHI MU…|
+|  Ijofodi* Amavaponut Agi Cazokubej PU       -$1.50  Spend             Uncategorized  Aug 3   Citi Card  Ijofodi* Amavaponut Agi Cazokubej …|
+|  Okekefi*EC8EL88J1                          -$4.36  Spend             Uncategorized  Aug 2   Citi Card  Okekefi*EC8EL88J1 8985811382 OK nu…|
+|  Total                                    -$956.36                                                                                         |
+|  Excluded (not counted)                    $485.85                                                                                         |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|enter Open  p Period  [ Earlier  ] Later  / Search  c Categorize  x Exclude  n Note  s Spread  w What if  + Rule from this  ? help          |
+|11 transactions, newest first                                                                                                               |
++--------------------------------------------------------------------------------------------------------------------------------------------+

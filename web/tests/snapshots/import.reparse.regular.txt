@@ -1,0 +1,14 @@
+== 390 ==
+div.layer
+ section.sheet.form.destructive role="dialog" aria-modal="true" aria-label="Reparse the imported files?" tabindex="-1" data-key="0"
+  h2 "Reparse the imported files?"
+  p.says "Every file that is not withdrawn is read again from the archive with the parsers of this version. What reads differently is added to the history; nothing is deleted."
+  p.says.s-warn "1 of 2 files reads differently. Transactions: 1 would be added, 0 changed, 1 removed."
+  p.says "A snapshot of the database is taken first."
+  div.buttons
+   button.primary.destructive type="button" data-do="submit" "Reparse"
+   button type="button" data-do="back" "Cancel"
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

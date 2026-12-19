@@ -1,0 +1,29 @@
+golden: screen.transaction.what-if.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Etezud'  Mar 12, 2023 · Apple Card · -$90.00                                                                                                |
+|  Merchant  Etezud'                                                                                                                         |
+|  Amount    -$90.00                                                                                                                         |
+|  Kind      Spend, what if                                                                                                                  |
+|  Date      Mar 12, 2023                                                                                                                    |
+|  Status    Posted                                                                                                                          |
+|  Count     1                                                                                                                               |
+|  Account   Apple Card                                                                                                                      |
+|                                                                                                                                            |
+|  Category                                                                                                                                  |
+|  Category    Groceries                                                                                                                     |
+|  Decided by  Rule 4                                                                                                                        |
+|                                                                                                                                            |
+|  Merchant                                                                                                                                  |
+|  Name from       The statement text, cleaned up                                                                                            |
+|  Statement text  Etezud'                                                                                                                   |
+|  Description     ETEZUD #148501 S38 317 KERUZUVU E SUPUNEB O I IRITEC 83480 RO USA                                                         |
+|                                                                                                                                            |
+|  History                                                                                                                                   |
+|  Change                                                                            When                  Cause   File                      |
+|> Added                                                                             Nov 3, 2026, 9:00 AM  Import  apple-card-csv-1-early.csv|
+|                                                                                                                                            |
+|enter Open import  c Categorize  x Exclude  e Rename merchant  n Note  h Hide  s Spread  w What if  + Rule from this  ? help                |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

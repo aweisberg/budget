@@ -1,0 +1,10 @@
+{
+  "jsonrpc": "2.0",
+  "id": 249,
+  "method": "category.save",
+  "params": {
+    "ref": {"category": 5},
+    "values": {"name": "Dining Out", "group": "Living", "kind": "expense", "sort_order": "0"},
+    "client": {"protocol": 1, "kind": "tui", "size": "regular"}
+  }
+}

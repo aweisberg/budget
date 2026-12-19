@@ -1,0 +1,27 @@
+{
+  "jsonrpc": "2.0",
+  "id": 212,
+  "method": "rule.form",
+  "params": {
+    "ref": {"txn": "tigpovp2d4tmewllob2iu4qdk"},
+    "values": {
+      "field1": "description",
+      "op1": "contains",
+      "value1": "GAGEHIMELERU",
+      "field2": "",
+      "op2": "contains",
+      "value2": "",
+      "field3": "",
+      "op3": "contains",
+      "value3": "",
+      "field4": "",
+      "op4": "contains",
+      "value4": "",
+      "category": "5",
+      "merchant": "Gagehimeleru Market",
+      "note": "The weekly shop"
+    },
+    "nav": "replace",
+    "client": {"protocol": 1, "kind": "tui", "size": "regular"}
+  }
+}

@@ -1,0 +1,29 @@
+golden: review.open.nothing-changes.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|What the suggestion changes                                                                                                                 |
+|  Remove 2 rules                                                                                                                            |
+|  Goes: Shopping, named “Edanoc”, when merchant contains “edanoc”                                                                           |
+|  Goes: Groceries, named “Ezageh Hunaza”, when merchant matches “^ezageh\s+hunaza\b”                                                        |
+|  Neither has matched a transaction.                                                                                                        |
+|                                                                                                                                            |
+|  Transactions that change 0   Category changes 0   Name changes 0                                                                          |
+|                                                                                                                                            |
+|  No transaction changes: the rules decide the same as before.                                                                              |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|o Accept or not  ? help                                                                                                                     |
+|Not accepted                                                                                                                                |
++--------------------------------------------------------------------------------------------------------------------------------------------+

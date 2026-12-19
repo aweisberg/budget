@@ -1,0 +1,10 @@
+{
+  "jsonrpc": "2.0",
+  "id": 372,
+  "method": "plan.set",
+  "params": {
+    "month": "2025-03",
+    "values": {"amount": "", "per": "month", "month": "2025-03", "remove": true},
+    "client": {"protocol": 1, "kind": "tui", "size": "regular"}
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {"core_version": "1.0.0", "protocol": [1], "server_time": "2026-03-09T17:04:05Z"}
+}

@@ -1,0 +1,26 @@
+{
+  "jsonrpc": "2.0",
+  "id": 230,
+  "method": "rule.save",
+  "params": {
+    "ref": {"rule": 4},
+    "values": {
+      "field1": "description",
+      "op1": "starts_with",
+      "value1": "AUTOPAY ",
+      "field2": "account",
+      "op2": "equals",
+      "value2": "citi-card",
+      "field3": "",
+      "op3": "contains",
+      "value3": "",
+      "field4": "",
+      "op4": "contains",
+      "value4": "",
+      "category": "20",
+      "merchant": "Citi autopay",
+      "note": ""
+    },
+    "client": {"protocol": 1, "kind": "tui", "size": "regular"}
+  }
+}

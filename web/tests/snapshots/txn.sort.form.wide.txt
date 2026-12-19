@@ -1,0 +1,27 @@
+== 390 ==
+div.layer
+ section.sheet.form role="dialog" aria-modal="true" aria-label="Sort" tabindex="-1" data-key="0"
+  h2 "Sort"
+  p.says "Rows that are equal in the column are newest first."
+  label.field
+   span.label
+    "Sort by"
+    span.required "required"
+   select data-field="0" aria-required="true"
+    option value="0" "Merchant — A to Z"
+    option value="1" "Amount — largest charge first"
+    option value="2" "Kind — spends first"
+    option value="3" selected="selected" "Category — A to Z"
+    option value="4" "Date — newest first"
+    option value="5" "Account — A to Z"
+    option value="6" "Description — A to Z"
+  div.field role="group" aria-label="The other way round"
+   span.label "The other way round"
+   button.switch type="button" role="switch" aria-checked="false" aria-label="The other way round" data-do="toggle:1" data-field="1" "No"
+  div.buttons
+   button.primary type="button" data-do="submit" "Sort"
+   button type="button" data-do="back" "Cancel"
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

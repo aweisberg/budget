@@ -1,0 +1,14 @@
+{
+  "jsonrpc": "2.0",
+  "id": 135,
+  "result": {
+    "nav": "none",
+    "form": {
+      "title": "Import files",
+      "text": ["One or more bank exports. Each file's format decides its account."],
+      "fields": [{"name": "files", "label": "Files", "type": "files", "required": true}],
+      "submit": {"method": "import.upload", "params": {}},
+      "submit_label": "Import"
+    }
+  }
+}

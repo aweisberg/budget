@@ -1,0 +1,5 @@
+{
+  "jsonrpc": "2.0",
+  "id": 190,
+  "error": {"code": -32000, "message": "The category “Reimbursed” is archived. Bring it back to use it."}
+}

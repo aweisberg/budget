@@ -1,0 +1,108 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Spending"
+   p.subtitle "2022"
+  button.step.next type="button" data-do="action:2" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:3" title="Narrows the period from this year to its latest month." "By month"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   div.records
+    div.record.group
+     div.first
+      span.title "Lifestyle"
+      span.value "$17,404.99"
+    div.record.data.opens data-row="c12"
+     div.first
+      span.title "Dining Out"
+      span.value "$17,404.99"
+    div.record.group
+     div.first
+      span.title "Living"
+      span.value "$1,703.46"
+    div.record.data.opens data-row="c5"
+     div.first
+      span.title "Groceries"
+      span.value "$1,699.07"
+    div.record.data.opens data-row="c10"
+     div.first
+      span.title "Subscriptions"
+      span.value "$4.39"
+    div.record.data.opens data-row="uncategorized"
+     div.first
+      span.title.s-warn "Uncategorized"
+      span.value "$9,610.11"
+    div.foot
+     div.record.total
+      div.first
+       span.title "Total"
+       span.value "$28,718.56"
+ footer
+  p.status
+   span "A row opens its transactions of 2022."
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "Spending"
+   p.subtitle "2022"
+  button.step.next type="button" data-do="action:2" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:3" title="Narrows the period from this year to its latest month." "By month"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Category"
+      th.right scope="col" "2022 Jun–Dec"
+      th.right scope="col" "Total"
+      th.right scope="col" "Per month"
+    tbody
+     tr.group
+      td "Lifestyle"
+      td.right "$17,404.99"
+      td.right "$17,404.99"
+      td.right "$2,486.43"
+     tr.data.opens data-row="c12"
+      td "Dining Out"
+      td.right "$17,404.99"
+      td.right "$17,404.99"
+      td.right "$2,486.43"
+     tr.group
+      td "Living"
+      td.right "$1,703.46"
+      td.right "$1,703.46"
+      td.right "$243.35"
+     tr.data.opens data-row="c5"
+      td "Groceries"
+      td.right "$1,699.07"
+      td.right "$1,699.07"
+      td.right "$242.72"
+     tr.data.opens data-row="c10"
+      td "Subscriptions"
+      td.right "$4.39"
+      td.right "$4.39"
+      td.right "$0.63"
+     tr.data.opens data-row="uncategorized"
+      td.s-warn "Uncategorized"
+      td.right "$9,610.11"
+      td.right "$9,610.11"
+      td.right "$1,372.87"
+    tfoot
+     tr.total
+      td "Total"
+      td.right "$28,718.56"
+      td.right "$28,718.56"
+      td.right "$4,102.65"
+ footer
+  p.status
+   span "A row opens its transactions of 2022."
+== 1280 ==
+as at 800

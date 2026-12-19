@@ -1,0 +1,365 @@
+{
+  "jsonrpc": "2.0",
+  "id": 426,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.transactions", "params": {"from": "2025-05-01", "to": "2025-05-31", "sort": "date"}},
+      "title": "Transactions",
+      "subtitle": "May 2025",
+      "blocks": [
+        {
+          "type": "list",
+          "fields": [
+            {
+              "name": "merchant",
+              "title": "Merchant",
+              "role": "title",
+              "priority": 1,
+              "align": "left",
+              "elastic": true,
+              "sort": {
+                "hint": "Sorts the list by merchant, A to Z.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {"from": "2025-05-01", "to": "2025-05-31", "sort": "merchant", "nav": "replace"}
+                }
+              }
+            },
+            {
+              "name": "amount",
+              "title": "Amount",
+              "role": "value",
+              "priority": 2,
+              "align": "right",
+              "sort": {
+                "hint": "Sorts the list by amount, largest charge first.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {"from": "2025-05-01", "to": "2025-05-31", "sort": "amount", "nav": "replace"}
+                }
+              }
+            },
+            {
+              "name": "kind",
+              "title": "Kind",
+              "role": "meta",
+              "priority": 5,
+              "align": "left",
+              "sort": {
+                "hint": "Sorts the list by kind, spends first.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {"from": "2025-05-01", "to": "2025-05-31", "sort": "kind", "nav": "replace"}
+                }
+              }
+            },
+            {
+              "name": "category",
+              "title": "Category",
+              "role": "subtitle",
+              "priority": 3,
+              "align": "left",
+              "sort": {
+                "hint": "Sorts the list by category, A to Z.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {"from": "2025-05-01", "to": "2025-05-31", "sort": "category", "nav": "replace"}
+                }
+              }
+            },
+            {
+              "name": "date",
+              "title": "Date",
+              "role": "status",
+              "priority": 4,
+              "align": "left",
+              "sort": {
+                "hint": "Sorts the list by date, oldest first.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {
+                    "from": "2025-05-01",
+                    "to": "2025-05-31",
+                    "sort": "date",
+                    "reversed": true,
+                    "nav": "replace"
+                  }
+                }
+              },
+              "sorted": "descending"
+            },
+            {
+              "name": "account",
+              "title": "Account",
+              "role": "meta",
+              "priority": 6,
+              "align": "left",
+              "sort": {
+                "hint": "Sorts the list by account, A to Z.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {"from": "2025-05-01", "to": "2025-05-31", "sort": "account", "nav": "replace"}
+                }
+              }
+            },
+            {
+              "name": "description",
+              "title": "Description",
+              "role": "meta",
+              "priority": 7,
+              "align": "left",
+              "elastic": true,
+              "sort": {
+                "hint": "Sorts the list by description, A to Z.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {"from": "2025-05-01", "to": "2025-05-31", "sort": "description", "nav": "replace"}
+                }
+              }
+            }
+          ],
+          "rows": [
+            {
+              "id": "tyv7kflzi5wwok6y4s34r4oz5#2",
+              "kind": "data",
+              "cells": [
+                "Itudinico Muzu",
+                "-$231.92",
+                "Spend, part 2 of 24",
+                "Uncategorized",
+                "May 28, 2 of 24",
+                "BofA Checking",
+                "Itudinico Muzu DES:Payment ID: INDN:ULESA EDIKE LOBEFENA CO ID:7223810589 PPD"
+              ],
+              "ref": {"txn": "tyv7kflzi5wwok6y4s34r4oz5"}
+            },
+            {
+              "id": "t662lwqfymnpzd6aldm6lmzod#10",
+              "kind": "data",
+              "cells": [
+                "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro",
+                "-$51.81",
+                "Spend, part 10 of 12",
+                "Housing",
+                "May 14, 10 of 12",
+                "Citi Card",
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+              ],
+              "ref": {"txn": "t662lwqfymnpzd6aldm6lmzod"}
+            },
+            {
+              "id": "t2lqhpznd3eure3hngdd5zlka",
+              "kind": "data",
+              "cells": [
+                "Racicibonile Oko",
+                "-$28.60",
+                "Spend",
+                "Uncategorized",
+                "May 9",
+                "BofA Checking",
+                "RACICIBONILE OKO DES:DIKOMO VOC ID:458740566306393 INDN:Ulesa Lobefena CO ID:4469643320 WEB"
+              ],
+              "ref": {"txn": "t2lqhpznd3eure3hngdd5zlka"}
+            },
+            {
+              "id": "tvlmlwrsk6kenzonxlpmgd5hi#1",
+              "kind": "data",
+              "cells": [
+                "Abikec-Cutamupep",
+                "-$1,491.91",
+                "Spend, part 1 of 3",
+                "Uncategorized",
+                "May 6, 1 of 3",
+                "BofA Checking",
+                "ABIKEC-CUTAMUPEP DES:ACH PMT ID:2101790418 INDN:LOBEFENA ULESA CO ID:1171460081 PPD"
+              ],
+              "ref": {"txn": "tvlmlwrsk6kenzonxlpmgd5hi"}
+            },
+            {
+              "id": "t4tuoi7cjtxw4dxdd6nzrrkir",
+              "kind": "data",
+              "cells": [
+                "Mirij86",
+                "-$54.74",
+                "Spend",
+                "Uncategorized",
+                "May 5",
+                "BofA Checking",
+                "MIRIJ86 DES:MIRIJ86 ID:6867219986970 INDN:ULESA LOBEFENA CO ID:0001356127 PPD"
+              ],
+              "ref": {"txn": "t4tuoi7cjtxw4dxdd6nzrrkir"}
+            },
+            {
+              "kind": "total",
+              "cells": [
+                {"text": "Total", "style": "strong"},
+                {"text": "-$1,858.98", "style": "strong"},
+                "",
+                "",
+                "",
+                "",
+                ""
+              ]
+            }
+          ],
+          "select": "row",
+          "empty_text": "No transactions in May 2025."
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Open",
+          "hint": "Shows the transaction in full: its source, its history and what can be changed.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.transaction", "params": {}}
+        },
+        {
+          "id": "range",
+          "label": "Period",
+          "hint": "Chooses which month, year or dates this screen is about.",
+          "role": "normal",
+          "key": "p",
+          "scope": "screen",
+          "call": {
+            "method": "txn.range.form",
+            "params": {"screen": {"from": "2025-05-01", "to": "2025-05-31", "sort": "date"}}
+          }
+        },
+        {
+          "id": "previous",
+          "label": "Earlier",
+          "hint": "Goes to the period just before the one shown.",
+          "role": "previous",
+          "key": "[",
+          "scope": "screen",
+          "call": {
+            "method": "screen.transactions",
+            "params": {"from": "2025-04-01", "to": "2025-04-30", "sort": "date", "nav": "replace"}
+          }
+        },
+        {
+          "id": "search",
+          "label": "Search",
+          "hint": "Finds transactions by text, account, category, kind, amount or date.",
+          "role": "normal",
+          "key": "/",
+          "scope": "screen",
+          "call": {
+            "method": "txn.search.form",
+            "params": {"screen": {"from": "2025-05-01", "to": "2025-05-31", "sort": "date", "nav": "replace"}}
+          }
+        },
+        {
+          "id": "categorize",
+          "label": "Categorize",
+          "hint": "Gives the transaction a category you choose, which then wins over the rules.",
+          "role": "normal",
+          "key": "c",
+          "scope": "row",
+          "call": {"method": "txn.categorize.form", "params": {}}
+        },
+        {
+          "id": "exclude",
+          "label": "Exclude",
+          "hint": "Leaves the transaction out of spending and budgets, for a reason you choose.",
+          "role": "normal",
+          "key": "x",
+          "scope": "row",
+          "call": {"method": "txn.exclude.form", "params": {}}
+        },
+        {
+          "id": "note",
+          "label": "Note",
+          "hint": "Writes a note of your own on the transaction, or clears the one it has.",
+          "role": "normal",
+          "key": "n",
+          "scope": "row",
+          "call": {"method": "txn.note.form", "params": {}}
+        },
+        {
+          "id": "spread",
+          "label": "Spread",
+          "hint": "Counts a purchase in equal monthly parts instead of all in the month it was bought.",
+          "role": "normal",
+          "key": "s",
+          "scope": "row",
+          "call": {"method": "txn.spread.form", "params": {}}
+        },
+        {
+          "id": "what_if",
+          "label": "What if",
+          "hint": "Marks the transaction to see totals as if it were not spent; again to unmark.",
+          "role": "normal",
+          "key": "w",
+          "scope": "row",
+          "call": {"method": "txn.whatif", "params": {}}
+        },
+        {
+          "id": "rule",
+          "label": "Rule from this",
+          "hint": "Starts a rule from this transaction's text; you see its effect before saving.",
+          "role": "normal",
+          "key": "+",
+          "scope": "row",
+          "call": {"method": "rule.form", "params": {}}
+        },
+        {
+          "id": "patterns",
+          "label": "Patterns",
+          "hint": "Groups uncategorized transactions by merchant, so one rule can settle each group.",
+          "role": "normal",
+          "key": "P",
+          "scope": "screen",
+          "call": {"method": "screen.patterns", "params": {}}
+        },
+        {
+          "id": "by_year",
+          "label": "By year",
+          "hint": "Widens the period from this month to the whole year it is in.",
+          "role": "normal",
+          "key": "y",
+          "scope": "screen",
+          "call": {
+            "method": "screen.transactions",
+            "params": {"from": "2025-01-01", "to": "2025-12-31", "sort": "date", "nav": "replace"}
+          }
+        },
+        {
+          "id": "merchant_text",
+          "label": "Show statement text",
+          "hint": "Lists each transaction by the text the bank wrote instead of its merchant name.",
+          "role": "normal",
+          "key": "v",
+          "scope": "screen",
+          "call": {
+            "method": "screen.transactions",
+            "params": {
+              "from": "2025-05-01",
+              "to": "2025-05-31",
+              "sort": "date",
+              "statement_text": true,
+              "nav": "replace"
+            }
+          }
+        },
+        {
+          "id": "sort",
+          "label": "Sort",
+          "hint": "Chooses the column the list is in the order of, and which way round.",
+          "role": "normal",
+          "key": "o",
+          "scope": "screen",
+          "call": {
+            "method": "txn.sort.form",
+            "params": {"screen": {"from": "2025-05-01", "to": "2025-05-31", "sort": "date"}}
+          }
+        }
+      ],
+      "status": "5 transactions, newest first"
+    }
+  }
+}

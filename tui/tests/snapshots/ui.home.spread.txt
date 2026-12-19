@@ -1,0 +1,29 @@
+golden: ui.home.spread.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Budget  May 2025                                                                                                                            |
+|  Discretionary left $927,906.08 (of $929,713.25)   Budgeted $1,035.00   Spent $51.81   Left $2,243.19                                      |
+|  Uncategorized $1,807.17 (4 transactions)                                                                                                  |
+|                                                                                                                                            |
+|  Discretionary by the end of August 2025: at most $1,641,121.48, likely $1,440,457.03.                                                     |
+|  To give the uncategorized a category, open Uncategorized or Patterns.                                                                     |
+|                                                                                                                                            |
+|  Budgets, the most overspent first                                                                                                         |
+|  Category                                                                                                         Spent   Budget       Left|
+|> Film Club                                                                                                        $0.00   $20.00     $20.00|
+|  Subscriptions                                                                                                    $0.00   $15.00     $75.00|
+|  Housing                                                                                                         $51.81  $700.00    $648.19|
+|  Groceries                                                                                                        $0.00  $300.00  $1,500.00|
+|                                                                                                                                            |
+|  Accounts                                                                                                                                  |
+|  Account                                            Transactions  Dates                       Last import            Files                 |
+|  BofA Checking                                               136  Jun 11, 2024 – May 9, 2025  Nov 16, 2026, 9:00 AM                        |
+|  Citi Card                                                   106  Jun 6, 2024 – Nov 30, 2024  Nov 20, 2026, 9:00 AM                        |
+|  Robinhood Card                                                0  No transactions             —                                            |
+|  Apple Card                                                  386  Jun 7, 2022 – Jan 3, 2025   Nov 17, 2026, 9:00 AM  1 file needs attention|
+|  Citi Card 2                                                   0  No transactions             —                                            |
+|                                                                                                                                            |
+|u Import files  b Budget  t All transactions  p Period  [ Earlier  s Spending  z Uncategorized  / Search  enter Open  a Look ahead  ? help  |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

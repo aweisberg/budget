@@ -1,0 +1,205 @@
+== 390 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Transactions"
+   p.subtitle "May 2025"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:3" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:10" title="Groups uncategorized transactions by merchant, so one rule can settle each group." "Patterns"
+  button.rest type="button" data-do="rest" "More"
+ main
+  section.list
+   div.records
+    div.record.data.opens data-row="t2lqhpznd3eure3hngdd5zlka"
+     div.first
+      span.title "Racicibonile Oko"
+      span.value "-$28.60"
+     div.second
+      span.subtitle "Uncategorized"
+      span.status "May 9"
+     button.menu type="button" aria-label="Actions for Racicibonile Oko" data-do="menu:t2lqhpznd3eure3hngdd5zlka" "…"
+    div.record.data.opens data-row="tvlmlwrsk6kenzonxlpmgd5hi"
+     div.first
+      span.title "Abikec-Cutamupep"
+      span.value "-$4,475.75"
+     div.second
+      span.subtitle "Uncategorized"
+      span.status "May 6"
+     button.menu type="button" aria-label="Actions for Abikec-Cutamupep" data-do="menu:tvlmlwrsk6kenzonxlpmgd5hi" "…"
+    div.record.data.opens data-row="t4tuoi7cjtxw4dxdd6nzrrkir"
+     div.first
+      span.title "Mirij86"
+      span.value "-$54.74"
+     div.second
+      span.subtitle "Uncategorized"
+      span.status "May 5"
+     button.menu type="button" aria-label="Actions for Mirij86" data-do="menu:t4tuoi7cjtxw4dxdd6nzrrkir" "…"
+    div.foot
+     div.record.total
+      div.first
+       span.title.s-strong "Total"
+       span.value.s-strong "-$4,559.09"
+ footer
+  p.status
+   span "3 transactions, newest first"
+== 800 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Transactions"
+   p.subtitle "May 2025"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:3" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:10" title="Groups uncategorized transactions by merchant, so one rule can settle each group." "Patterns"
+  button type="button" data-do="action:11" title="Widens the period from this month to the whole year it is in." "By year"
+  button type="button" data-do="action:12" title="Lists each transaction by the text the bank wrote instead of its merchant name." "Show statement text"
+  button type="button" data-do="action:13" title="Chooses the column the list is in the order of, and which way round." "Sort"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       button type="button" data-do="sort:0:0" title="Sorts the list by merchant, A to Z."
+        span.cut "Merchant"
+      th.right scope="col"
+       button type="button" data-do="sort:0:1" title="Sorts the list by amount, largest charge first." "Amount"
+      th scope="col"
+       button type="button" data-do="sort:0:2" title="Sorts the list by kind, spends first." "Kind"
+      th scope="col"
+       button type="button" data-do="sort:0:3" title="Sorts the list by category, A to Z." "Category"
+      th scope="col" aria-sort="descending"
+       button type="button" data-do="sort:0:4" title="Sorts the list by date, oldest first." "Date"
+      th.end
+    tbody
+     tr.data.opens data-row="t2lqhpznd3eure3hngdd5zlka"
+      td.elastic title="Racicibonile Oko"
+       span.cut "Racicibonile Oko"
+      td.right "-$28.60"
+      td "Spend"
+      td "Uncategorized"
+      td "May 9"
+      td.end
+       button.menu type="button" aria-label="Actions for Racicibonile Oko" data-do="menu:t2lqhpznd3eure3hngdd5zlka" "…"
+     tr.data.opens data-row="tvlmlwrsk6kenzonxlpmgd5hi"
+      td.elastic title="Abikec-Cutamupep"
+       span.cut "Abikec-Cutamupep"
+      td.right "-$4,475.75"
+      td "Spend"
+      td "Uncategorized"
+      td "May 6"
+      td.end
+       button.menu type="button" aria-label="Actions for Abikec-Cutamupep" data-do="menu:tvlmlwrsk6kenzonxlpmgd5hi" "…"
+     tr.data.opens data-row="t4tuoi7cjtxw4dxdd6nzrrkir"
+      td.elastic title="Mirij86"
+       span.cut "Mirij86"
+      td.right "-$54.74"
+      td "Spend"
+      td "Uncategorized"
+      td "May 5"
+      td.end
+       button.menu type="button" aria-label="Actions for Mirij86" data-do="menu:t4tuoi7cjtxw4dxdd6nzrrkir" "…"
+    tfoot
+     tr.total
+      td.elastic.s-strong "Total"
+      td.right.s-strong "-$4,559.09"
+      td
+      td
+      td
+      td.end
+ footer
+  p.status
+   span "3 transactions, newest first"
+== 1280 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Transactions"
+   p.subtitle "May 2025"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:3" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:10" title="Groups uncategorized transactions by merchant, so one rule can settle each group." "Patterns"
+  button type="button" data-do="action:11" title="Widens the period from this month to the whole year it is in." "By year"
+  button type="button" data-do="action:12" title="Lists each transaction by the text the bank wrote instead of its merchant name." "Show statement text"
+  button type="button" data-do="action:13" title="Chooses the column the list is in the order of, and which way round." "Sort"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   table.elastic-2
+    thead
+     tr
+      th.elastic scope="col"
+       button type="button" data-do="sort:0:0" title="Sorts the list by merchant, A to Z."
+        span.cut "Merchant"
+      th.right scope="col"
+       button type="button" data-do="sort:0:1" title="Sorts the list by amount, largest charge first." "Amount"
+      th scope="col"
+       button type="button" data-do="sort:0:2" title="Sorts the list by kind, spends first." "Kind"
+      th scope="col"
+       button type="button" data-do="sort:0:3" title="Sorts the list by category, A to Z." "Category"
+      th scope="col" aria-sort="descending"
+       button type="button" data-do="sort:0:4" title="Sorts the list by date, oldest first." "Date"
+      th scope="col"
+       button type="button" data-do="sort:0:5" title="Sorts the list by account, A to Z." "Account"
+      th.elastic scope="col"
+       button type="button" data-do="sort:0:6" title="Sorts the list by description, A to Z."
+        span.cut "Description"
+      th.end
+    tbody
+     tr.data.opens data-row="t2lqhpznd3eure3hngdd5zlka"
+      td.elastic title="Racicibonile Oko"
+       span.cut "Racicibonile Oko"
+      td.right "-$28.60"
+      td "Spend"
+      td "Uncategorized"
+      td "May 9"
+      td "BofA Checking"
+      td.elastic title="RACICIBONILE OKO DES:DIKOMO VOC ID:458740566306393 INDN:Ulesa Lobefena CO ID:4469643320 WEB"
+       span.cut "RACICIBONILE OKO DES:DIKOMO VOC ID:458740566306393 INDN:Ulesa Lobefena CO ID:4469643320 WEB"
+      td.end
+       button.menu type="button" aria-label="Actions for Racicibonile Oko" data-do="menu:t2lqhpznd3eure3hngdd5zlka" "…"
+     tr.data.opens data-row="tvlmlwrsk6kenzonxlpmgd5hi"
+      td.elastic title="Abikec-Cutamupep"
+       span.cut "Abikec-Cutamupep"
+      td.right "-$4,475.75"
+      td "Spend"
+      td "Uncategorized"
+      td "May 6"
+      td "BofA Checking"
+      td.elastic title="ABIKEC-CUTAMUPEP DES:ACH PMT ID:2101790418 INDN:LOBEFENA ULESA CO ID:1171460081 PPD"
+       span.cut "ABIKEC-CUTAMUPEP DES:ACH PMT ID:2101790418 INDN:LOBEFENA ULESA CO ID:1171460081 PPD"
+      td.end
+       button.menu type="button" aria-label="Actions for Abikec-Cutamupep" data-do="menu:tvlmlwrsk6kenzonxlpmgd5hi" "…"
+     tr.data.opens data-row="t4tuoi7cjtxw4dxdd6nzrrkir"
+      td.elastic title="Mirij86"
+       span.cut "Mirij86"
+      td.right "-$54.74"
+      td "Spend"
+      td "Uncategorized"
+      td "May 5"
+      td "BofA Checking"
+      td.elastic title="MIRIJ86 DES:MIRIJ86 ID:6867219986970 INDN:ULESA LOBEFENA CO ID:0001356127 PPD"
+       span.cut "MIRIJ86 DES:MIRIJ86 ID:6867219986970 INDN:ULESA LOBEFENA CO ID:0001356127 PPD"
+      td.end
+       button.menu type="button" aria-label="Actions for Mirij86" data-do="menu:t4tuoi7cjtxw4dxdd6nzrrkir" "…"
+    tfoot
+     tr.total
+      td.elastic.s-strong "Total"
+      td.right.s-strong "-$4,559.09"
+      td
+      td
+      td
+      td
+      td.elastic
+      td.end
+ footer
+  p.status
+   span "3 transactions, newest first"

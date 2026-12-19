@@ -1,0 +1,29 @@
+golden: config.apply.errors.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Apply a file  budget-config-wrong.yaml                                                                                                      |
+|  This file cannot be applied as it is.                                                                                                     |
+|  11 things are wrong with it:                                                                                                              |
+|                                                                                                                                            |
+|  colour: There is no key “colour” here. The keys are version, categories, rules, plan, budgets, decisions.                                 |
+|  version: This core reads version 1 of this file, and the file says version 2.                                                             |
+|  categories[1].name: Two categories are named “Groceries”. Names must differ by more than capitals.                                        |
+|  categories[1].kind: A category's kind is expense, transfer or excluded.                                                                   |
+|  rules[0].conditions[0].op: There is no operator “resembles”. The field description takes contains, equals, starts_with, ends_with, regex. |
+|  rules[0].category: The file has no category “Dining Out”. Every category that is referred to is listed under categories.                  |
+|  rules[1].enabled: This is true or false.                                                                                                  |
+|  rules[1].conditions: A rule needs at least one condition.                                                                                 |
+|  plan[0].total: A total cannot be less than zero.                                                                                          |
+|  budgets[0].start: A month is written as a year and a month in quotes, such as "2026-03".                                                  |
+|  budgets[1].category: Only an expense category can have a budget, and “Account Transfers” is not one.                                      |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|? help                                                                                                                                      |
+|Nothing was applied. Correct the file and apply it again.                                                                                   |
++--------------------------------------------------------------------------------------------------------------------------------------------+

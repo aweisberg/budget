@@ -1,0 +1,29 @@
+golden: screen.transactions.year.wide.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Transactions  2023                                                                                                                          |
+|  Merchant                          Amount  Kind   Category       Date ▼  Account     Description                                           |
+|> Hosipafob 486                    -$52.78  Spend  Groceries      Dec 31  Apple Card  HOSIPAFOB 486 791 AGAKO CI ORAGOVALUGU 37328 DI USA   |
+|  Hosipafob 25647                  -$33.41  Spend  Groceries      Dec 29  Apple Card  HOSIPAFOB 25647 IGOJ OZIR B-82 KAJOM RORA 5K TUVUGIZE…|
+|  Fivop Ezihabe Ofahiseb           -$66.08  Spend  Uncategorized  Dec 27  Apple Card  FIVOP EZIHABE OFAHISEB3 TURITIVU INUH ZUVAN GEFURIH11…|
+|  Ukejo Evadejab                   -$38.77  Spend  Dining Out     Dec 23  Apple Card  UKEJO.JAK/ABAG JIF UKEJO RICA GUN 020-618-1678 90980 …|
+|  Daily Cash Adjustment             -$9.49  Spend  Uncategorized  Dec 23  Apple Card  DAILY CASH ADJUSTMENT                                 |
+|  Total                        -$25,891.77                                                                                                  |
+|  Card payments (not counted)   $37,649.50                                                                                                  |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|enter Open  p Period  [ Earlier  ] Later  / Search  c Categorize  x Exclude  n Note  s Spread  w What if  + Rule from this  ? help          |
+|175 transactions, newest first                                                                                                              |
++--------------------------------------------------------------------------------------------------------------------------------------------+

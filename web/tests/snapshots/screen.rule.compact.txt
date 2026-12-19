@@ -1,0 +1,285 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Rule 8"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Changes the rule's conditions or what it sets; you see the effect before saving." "Edit"
+  button type="button" data-do="action:2" title="Switches the rule off without deleting it, or on again." "Enable or disable"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.detail
+   dl
+    div.item
+     dt "When"
+     dd "description starts with “AUTOPAY ”"
+    div.item
+     dt "and"
+     dd "account equals “citi-card”"
+   h2 "Sets"
+   dl
+    div.item
+     dt "Category"
+     dd "Account Transfers"
+    div.item
+     dt "Merchant name"
+     dd "Citi autopay"
+   h2 "Now"
+   dl
+    div.item
+     dt "State"
+     dd "Enabled"
+    div.item
+     dt "Position"
+     dd "8 of 12"
+    div.item
+     dt "Decides"
+     dd "No transactions"
+    div.item
+     dt "Names"
+     dd "5 transactions"
+    div.item
+     dt "Added"
+     dd "Nov 1, 2026, 7:00 AM"
+  section.text
+   p.s-strong "Transactions it decides now"
+  section.list
+   div.records
+    div.record.data.opens data-row="txzfs4csvgh7at2l23iyikopr"
+     div.first
+      span.title "Citi autopay"
+      span.value.s-good "$306.40"
+     div.second
+      span.subtitle.s-muted "Card payment"
+      span.status "Nov 13, 2024"
+    div.record.data.opens data-row="tjcchrymhoikrchz65s5s4z5a"
+     div.first
+      span.title "Citi autopay"
+      span.value.s-good "$291.12"
+     div.second
+      span.subtitle.s-muted "Card payment"
+      span.status "Oct 13, 2024"
+    div.record.data.opens data-row="tvbkeph3j2yb3gqh3zd4nmaxq"
+     div.first
+      span.title "Citi autopay"
+      span.value.s-good "$328.45"
+     div.second
+      span.subtitle.s-muted "Card payment"
+      span.status "Aug 13, 2024"
+    div.record.data.opens data-row="tlpljifbu5j4bxxujgsurddpn"
+     div.first
+      span.title "Citi autopay"
+      span.value.s-good "$9,409.46"
+     div.second
+      span.subtitle.s-muted "Card payment"
+      span.status "Jul 16, 2024"
+    div.record.data.opens data-row="tpvt2czrnqw4n2pbwz5p5hfas"
+     div.first
+      span.title "Citi autopay"
+      span.value.s-good "$400.47"
+     div.second
+      span.subtitle.s-muted "Card payment"
+      span.status "Jun 15, 2024"
+ footer
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "Rule 8"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Changes the rule's conditions or what it sets; you see the effect before saving." "Edit"
+  button type="button" data-do="action:2" title="Switches the rule off without deleting it, or on again." "Enable or disable"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.detail
+   dl
+    div.item
+     dt "When"
+     dd "description starts with “AUTOPAY ”"
+    div.item
+     dt "and"
+     dd "account equals “citi-card”"
+   h2 "Sets"
+   dl
+    div.item
+     dt "Category"
+     dd "Account Transfers"
+    div.item
+     dt "Merchant name"
+     dd "Citi autopay"
+   h2 "Now"
+   dl
+    div.item
+     dt "State"
+     dd "Enabled"
+    div.item
+     dt "Position"
+     dd "8 of 12"
+    div.item
+     dt "Decides"
+     dd "No transactions"
+    div.item
+     dt "Names"
+     dd "5 transactions"
+    div.item
+     dt "Added"
+     dd "Nov 1, 2026, 7:00 AM"
+  section.text
+   p.s-strong "Transactions it decides now"
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Merchant"
+      th.right scope="col" "Amount"
+      th scope="col" "Category"
+      th scope="col" "Date"
+      th scope="col" "The rule gives"
+    tbody
+     tr.data.opens data-row="txzfs4csvgh7at2l23iyikopr"
+      td.elastic title="Citi autopay"
+       span.cut "Citi autopay"
+      td.right.s-good "$306.40"
+      td.s-muted "Card payment"
+      td "Nov 13, 2024"
+      td "Name"
+     tr.data.opens data-row="tjcchrymhoikrchz65s5s4z5a"
+      td.elastic title="Citi autopay"
+       span.cut "Citi autopay"
+      td.right.s-good "$291.12"
+      td.s-muted "Card payment"
+      td "Oct 13, 2024"
+      td "Name"
+     tr.data.opens data-row="tvbkeph3j2yb3gqh3zd4nmaxq"
+      td.elastic title="Citi autopay"
+       span.cut "Citi autopay"
+      td.right.s-good "$328.45"
+      td.s-muted "Card payment"
+      td "Aug 13, 2024"
+      td "Name"
+     tr.data.opens data-row="tlpljifbu5j4bxxujgsurddpn"
+      td.elastic title="Citi autopay"
+       span.cut "Citi autopay"
+      td.right.s-good "$9,409.46"
+      td.s-muted "Card payment"
+      td "Jul 16, 2024"
+      td "Name"
+     tr.data.opens data-row="tpvt2czrnqw4n2pbwz5p5hfas"
+      td.elastic title="Citi autopay"
+       span.cut "Citi autopay"
+      td.right.s-good "$400.47"
+      td.s-muted "Card payment"
+      td "Jun 15, 2024"
+      td "Name"
+ footer
+== 1280 ==
+div.app
+ header
+  div.titles
+   h1 "Rule 8"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Changes the rule's conditions or what it sets; you see the effect before saving." "Edit"
+  button type="button" data-do="action:2" title="Switches the rule off without deleting it, or on again." "Enable or disable"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.detail
+   dl
+    div.item
+     dt "When"
+     dd "description starts with “AUTOPAY ”"
+    div.item
+     dt "and"
+     dd "account equals “citi-card”"
+   h2 "Sets"
+   dl
+    div.item
+     dt "Category"
+     dd "Account Transfers"
+    div.item
+     dt "Merchant name"
+     dd "Citi autopay"
+   h2 "Now"
+   dl
+    div.item
+     dt "State"
+     dd "Enabled"
+    div.item
+     dt "Position"
+     dd "8 of 12"
+    div.item
+     dt "Decides"
+     dd "No transactions"
+    div.item
+     dt "Names"
+     dd "5 transactions"
+    div.item
+     dt "Added"
+     dd "Nov 1, 2026, 7:00 AM"
+  section.text
+   p.s-strong "Transactions it decides now"
+  section.list
+   table.elastic-2
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Merchant"
+      th.right scope="col" "Amount"
+      th scope="col" "Category"
+      th scope="col" "Date"
+      th scope="col" "The rule gives"
+      th scope="col" "Account"
+      th.elastic scope="col"
+       span.cut "Statement text"
+    tbody
+     tr.data.opens data-row="txzfs4csvgh7at2l23iyikopr"
+      td.elastic title="Citi autopay"
+       span.cut "Citi autopay"
+      td.right.s-good "$306.40"
+      td.s-muted "Card payment"
+      td "Nov 13, 2024"
+      td "Name"
+      td "Citi Card"
+      td.elastic title="AUTOPAY 549142659333872RAUTOPAY AUTO-PMT"
+       span.cut "AUTOPAY 549142659333872RAUTOPAY AUTO-PMT"
+     tr.data.opens data-row="tjcchrymhoikrchz65s5s4z5a"
+      td.elastic title="Citi autopay"
+       span.cut "Citi autopay"
+      td.right.s-good "$291.12"
+      td.s-muted "Card payment"
+      td "Oct 13, 2024"
+      td "Name"
+      td "Citi Card"
+      td.elastic title="AUTOPAY 549142659333872RAUTOPAY AUTO-PMT"
+       span.cut "AUTOPAY 549142659333872RAUTOPAY AUTO-PMT"
+     tr.data.opens data-row="tvbkeph3j2yb3gqh3zd4nmaxq"
+      td.elastic title="Citi autopay"
+       span.cut "Citi autopay"
+      td.right.s-good "$328.45"
+      td.s-muted "Card payment"
+      td "Aug 13, 2024"
+      td "Name"
+      td "Citi Card"
+      td.elastic title="AUTOPAY 549142659333872RAUTOPAY AUTO-PMT"
+       span.cut "AUTOPAY 549142659333872RAUTOPAY AUTO-PMT"
+     tr.data.opens data-row="tlpljifbu5j4bxxujgsurddpn"
+      td.elastic title="Citi autopay"
+       span.cut "Citi autopay"
+      td.right.s-good "$9,409.46"
+      td.s-muted "Card payment"
+      td "Jul 16, 2024"
+      td "Name"
+      td "Citi Card"
+      td.elastic title="AUTOPAY 549142659333872RAUTOPAY AUTO-PMT"
+       span.cut "AUTOPAY 549142659333872RAUTOPAY AUTO-PMT"
+     tr.data.opens data-row="tpvt2czrnqw4n2pbwz5p5hfas"
+      td.elastic title="Citi autopay"
+       span.cut "Citi autopay"
+      td.right.s-good "$400.47"
+      td.s-muted "Card payment"
+      td "Jun 15, 2024"
+      td "Name"
+      td "Citi Card"
+      td.elastic title="AUTOPAY 549142659333872RAUTOPAY AUTO-PMT"
+       span.cut "AUTOPAY 549142659333872RAUTOPAY AUTO-PMT"
+ footer

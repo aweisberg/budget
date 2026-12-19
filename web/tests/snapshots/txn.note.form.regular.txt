@@ -1,0 +1,16 @@
+== 390 ==
+div.layer
+ section.sheet.form role="dialog" aria-modal="true" aria-label="Note" tabindex="-1" data-key="0"
+  h2 "Note"
+  p.says.s-strong "Gagehimeleru Market · Aug 6, 2024 · -$49.18 ×2"
+  p.says "Leave it blank to clear the note."
+  label.field
+   span.label "Note"
+   input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" value="The weekly shop" data-field="0"
+  div.buttons
+   button.primary type="button" data-do="submit" "Save"
+   button type="button" data-do="back" "Cancel"
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

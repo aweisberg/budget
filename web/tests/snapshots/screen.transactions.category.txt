@@ -1,0 +1,199 @@
+== 390 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Transactions"
+   p.subtitle "August 2024 · Citi Card · Groceries"
+  button.step.next type="button" data-do="action:3" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:4" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:11" title="Groups uncategorized transactions by merchant, so one rule can settle each group." "Patterns"
+  button.rest type="button" data-do="rest" "More"
+ main
+  section.list
+   div.records
+    div.record.data.opens data-row="tiriwin5vkr22ojg4olup7htv"
+     div.first
+      span.title.s-struck "Gu Unolifif.jak Agi Cazokubej Pu ✎"
+      span.value.s-struck "-$99.43"
+     div.second
+      span.subtitle.s-struck "Groceries"
+      span.status.s-struck "Aug 23"
+     button.menu type="button" aria-label="Actions for Gu Unolifif.jak Agi Cazokubej Pu ✎" data-do="menu:tiriwin5vkr22ojg4olup7htv" "…"
+    div.record.data.opens data-row="tigpovp2d4tmewllob2iu4qdk"
+     div.first
+      span.title "Gagehimeleru Market ×1 of 2 ✎"
+      span.value "-$49.18"
+     div.second
+      span.subtitle "Groceries"
+      span.status "Aug 6"
+     button.menu type="button" aria-label="Actions for Gagehimeleru Market ×1 of 2 ✎" data-do="menu:tigpovp2d4tmewllob2iu4qdk" "…"
+    div.foot
+     div.record.total
+      div.first
+       span.title.s-strong "Total"
+       span.value.s-strong "-$49.18"
+    div.record.total
+     div.first
+      span.title.s-excluded "Excluded (not counted)"
+      span.value.s-excluded "-$99.43"
+ footer
+  p.status
+   span "2 transactions, newest first"
+== 800 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Transactions"
+   p.subtitle "August 2024 · Citi Card · Groceries"
+  button.step.next type="button" data-do="action:3" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:4" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:11" title="Groups uncategorized transactions by merchant, so one rule can settle each group." "Patterns"
+  button type="button" data-do="action:12" title="Widens the period from this month to the whole year it is in." "By year"
+  button type="button" data-do="action:13" title="Lists each transaction by the text the bank wrote instead of its merchant name." "Show statement text"
+  button type="button" data-do="action:14" title="Chooses the column the list is in the order of, and which way round." "Sort"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       button type="button" data-do="sort:0:0" title="Sorts the list by merchant, A to Z."
+        span.cut "Merchant"
+      th.right scope="col"
+       button type="button" data-do="sort:0:1" title="Sorts the list by amount, largest charge first." "Amount"
+      th scope="col"
+       button type="button" data-do="sort:0:2" title="Sorts the list by kind, spends first." "Kind"
+      th scope="col"
+       button type="button" data-do="sort:0:3" title="Sorts the list by category, A to Z." "Category"
+      th scope="col" aria-sort="descending"
+       button type="button" data-do="sort:0:4" title="Sorts the list by date, oldest first." "Date"
+      th.end
+    tbody
+     tr.data.opens data-row="tiriwin5vkr22ojg4olup7htv"
+      td.elastic.s-struck title="Gu Unolifif.jak Agi Cazokubej Pu ✎"
+       span.cut "Gu Unolifif.jak Agi Cazokubej Pu ✎"
+      td.right.s-struck "-$99.43"
+      td.s-struck "Excluded: Reimbursed"
+      td.s-struck "Groceries"
+      td.s-struck "Aug 23"
+      td.end
+       button.menu type="button" aria-label="Actions for Gu Unolifif.jak Agi Cazokubej Pu ✎" data-do="menu:tiriwin5vkr22ojg4olup7htv" "…"
+     tr.data.opens data-row="tigpovp2d4tmewllob2iu4qdk"
+      td.elastic title="Gagehimeleru Market ×1 of 2 ✎"
+       span.cut "Gagehimeleru Market ×1 of 2 ✎"
+      td.right "-$49.18"
+      td "Spend"
+      td "Groceries"
+      td "Aug 6"
+      td.end
+       button.menu type="button" aria-label="Actions for Gagehimeleru Market ×1 of 2 ✎" data-do="menu:tigpovp2d4tmewllob2iu4qdk" "…"
+    tfoot
+     tr.total
+      td.elastic.s-strong "Total"
+      td.right.s-strong "-$49.18"
+      td
+      td
+      td
+      td.end
+     tr.total
+      td.elastic.s-excluded "Excluded (not counted)"
+      td.right.s-excluded "-$99.43"
+      td
+      td
+      td
+      td.end
+ footer
+  p.status
+   span "2 transactions, newest first"
+== 1280 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Transactions"
+   p.subtitle "August 2024 · Citi Card · Groceries"
+  button.step.next type="button" data-do="action:3" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:4" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:11" title="Groups uncategorized transactions by merchant, so one rule can settle each group." "Patterns"
+  button type="button" data-do="action:12" title="Widens the period from this month to the whole year it is in." "By year"
+  button type="button" data-do="action:13" title="Lists each transaction by the text the bank wrote instead of its merchant name." "Show statement text"
+  button type="button" data-do="action:14" title="Chooses the column the list is in the order of, and which way round." "Sort"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   table.elastic-2
+    thead
+     tr
+      th.elastic scope="col"
+       button type="button" data-do="sort:0:0" title="Sorts the list by merchant, A to Z."
+        span.cut "Merchant"
+      th.right scope="col"
+       button type="button" data-do="sort:0:1" title="Sorts the list by amount, largest charge first." "Amount"
+      th scope="col"
+       button type="button" data-do="sort:0:2" title="Sorts the list by kind, spends first." "Kind"
+      th scope="col"
+       button type="button" data-do="sort:0:3" title="Sorts the list by category, A to Z." "Category"
+      th scope="col" aria-sort="descending"
+       button type="button" data-do="sort:0:4" title="Sorts the list by date, oldest first." "Date"
+      th scope="col"
+       button type="button" data-do="sort:0:5" title="Sorts the list by account, A to Z." "Account"
+      th.elastic scope="col"
+       button type="button" data-do="sort:0:6" title="Sorts the list by description, A to Z."
+        span.cut "Description"
+      th.end
+    tbody
+     tr.data.opens data-row="tiriwin5vkr22ojg4olup7htv"
+      td.elastic.s-struck title="Gu Unolifif.jak Agi Cazokubej Pu ✎"
+       span.cut "Gu Unolifif.jak Agi Cazokubej Pu ✎"
+      td.right.s-struck "-$99.43"
+      td.s-struck "Excluded: Reimbursed"
+      td.s-struck "Groceries"
+      td.s-struck "Aug 23"
+      td.s-struck "Citi Card"
+      td.elastic.s-struck title="GU UNOLIFIF.JAK AGI CAZOKUBEJ PU null XXXXXXXXXXXX9476"
+       span.cut "GU UNOLIFIF.JAK AGI CAZOKUBEJ PU null XXXXXXXXXXXX9476"
+      td.end
+       button.menu type="button" aria-label="Actions for Gu Unolifif.jak Agi Cazokubej Pu ✎" data-do="menu:tiriwin5vkr22ojg4olup7htv" "…"
+     tr.data.opens data-row="tigpovp2d4tmewllob2iu4qdk"
+      td.elastic title="Gagehimeleru Market ×1 of 2 ✎"
+       span.cut "Gagehimeleru Market ×1 of 2 ✎"
+      td.right "-$49.18"
+      td "Spend"
+      td "Groceries"
+      td "Aug 6"
+      td "Citi Card"
+      td.elastic title="GAGEHIMELERU AGI CAZOKUBEJ PU null XXXXXXXXXXXX7723"
+       span.cut "GAGEHIMELERU AGI CAZOKUBEJ PU null XXXXXXXXXXXX7723"
+      td.end
+       button.menu type="button" aria-label="Actions for Gagehimeleru Market ×1 of 2 ✎" data-do="menu:tigpovp2d4tmewllob2iu4qdk" "…"
+    tfoot
+     tr.total
+      td.elastic.s-strong "Total"
+      td.right.s-strong "-$49.18"
+      td
+      td
+      td
+      td
+      td.elastic
+      td.end
+     tr.total
+      td.elastic.s-excluded "Excluded (not counted)"
+      td.right.s-excluded "-$99.43"
+      td
+      td
+      td
+      td
+      td.elastic
+      td.end
+ footer
+  p.status
+   span "2 transactions, newest first"

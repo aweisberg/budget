@@ -1,0 +1,29 @@
+golden: screen.rule.wide.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Rule 8                                                                                                                                      |
+|  When  description starts with “AUTOPAY ”                                                                                                  |
+|  and   account equals “citi-card”                                                                                                          |
+|                                                                                                                                            |
+|  Sets                                                                                                                                      |
+|  Category       Account Transfers                                                                                                          |
+|  Merchant name  Citi autopay                                                                                                               |
+|                                                                                                                                            |
+|  Now                                                                                                                                       |
+|  State     Enabled                                                                                                                         |
+|  Position  8 of 12                                                                                                                         |
+|  Decides   No transactions                                                                                                                 |
+|  Names     5 transactions                                                                                                                  |
+|  Added     Nov 1, 2026, 7:00 AM                                                                                                            |
+|                                                                                                                                            |
+|  Transactions it decides now                                                                                                               |
+|  Merchant                           Amount  Category      Date          The rule gives  Account    Statement text                          |
+|> Citi autopay                      $306.40  Card payment  Nov 13, 2024  Name            Citi Card  AUTOPAY 549142659333872RAUTOPAY AUTO-PMT|
+|  Citi autopay                      $291.12  Card payment  Oct 13, 2024  Name            Citi Card  AUTOPAY 549142659333872RAUTOPAY AUTO-PMT|
+|  Citi autopay                      $328.45  Card payment  Aug 13, 2024  Name            Citi Card  AUTOPAY 549142659333872RAUTOPAY AUTO-PMT|
+|  Citi autopay                    $9,409.46  Card payment  Jul 16, 2024  Name            Citi Card  AUTOPAY 549142659333872RAUTOPAY AUTO-PMT|
+|  Citi autopay                      $400.47  Card payment  Jun 15, 2024  Name            Citi Card  AUTOPAY 549142659333872RAUTOPAY AUTO-PMT|
+|enter Open  e Edit  o Enable or disable  ? help                                                                                             |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

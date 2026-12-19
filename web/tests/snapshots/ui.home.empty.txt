@@ -1,0 +1,218 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Budget"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:0" title="Reads bank exports you choose and adds their transactions." "Import files"
+  button type="button" data-do="action:1" title="Shows each category's budget for a month: what it may spend, has spent and has left." "Budget"
+  button type="button" data-do="action:2" title="Lists every transaction of the period shown, over all accounts." "All transactions"
+  button.rest type="button" data-do="rest" "More"
+ main
+  section.text
+   p.s-strong "Nothing is imported yet."
+   p "Choose Import files and pick your bank exports, or run budget import with the files."
+  section.list
+   div.records
+    div.record.data.opens data-row="bofa-checking"
+     div.first
+      span.title "BofA Checking"
+      span.value "0"
+     div.second
+      span.subtitle
+      span.status.s-muted "No transactions"
+    div.record.data.opens data-row="citi-card"
+     div.first
+      span.title "Citi Card"
+      span.value "0"
+     div.second
+      span.subtitle
+      span.status.s-muted "No transactions"
+    div.record.data.opens data-row="robinhood-card"
+     div.first
+      span.title "Robinhood Card"
+      span.value "0"
+     div.second
+      span.subtitle
+      span.status.s-muted "No transactions"
+    div.record.data.opens data-row="apple-card"
+     div.first
+      span.title "Apple Card"
+      span.value "0"
+     div.second
+      span.subtitle
+      span.status.s-muted "No transactions"
+    div.record.data.opens data-row="citi-card-2"
+     div.first
+      span.title "Citi Card 2"
+      span.value "0"
+     div.second
+      span.subtitle
+      span.status.s-muted "No transactions"
+  section.stats
+   dl.tiles
+    div.tile title="Every transaction imported, in all accounts and all months."
+     dt "Transactions"
+     dd "0"
+    div.tile title="Transactions of any month that count as spending and wait for a category."
+     dt "Uncategorized"
+     dd "0"
+    div.tile title="Every file given to an import, whatever state it is in now."
+     dt "Files"
+     dd "0"
+    div.tile title="Imported files that failed their checks, were not recognized, or wait for an account."
+     dt "Files needing attention"
+     dd "0"
+ footer
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "Budget"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:0" title="Reads bank exports you choose and adds their transactions." "Import files"
+  button type="button" data-do="action:1" title="Shows each category's budget for a month: what it may spend, has spent and has left." "Budget"
+  button type="button" data-do="action:2" title="Lists every transaction of the period shown, over all accounts." "All transactions"
+  button type="button" data-do="action:3" title="Compares what each category spent, month beside month or year beside year." "Spending"
+  button type="button" data-do="action:4" title="Lists the transactions of the period that have no category yet." "Uncategorized"
+  button type="button" data-do="action:6" title="Shows what the next twelve months leave to spend if the budgets hold." "Look ahead"
+  button.rest type="button" data-do="rest" "More"
+ main
+  section.text
+   p.s-strong "Nothing is imported yet."
+   p "Choose Import files and pick your bank exports, or run budget import with the files."
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Account"
+      th.right scope="col" "Transactions"
+      th scope="col" "Dates"
+      th scope="col" "Last import"
+      th scope="col" "Files"
+    tbody
+     tr.data.opens data-row="bofa-checking"
+      td "BofA Checking"
+      td.right "0"
+      td.s-muted "No transactions"
+      td.s-muted "—"
+      td
+     tr.data.opens data-row="citi-card"
+      td "Citi Card"
+      td.right "0"
+      td.s-muted "No transactions"
+      td.s-muted "—"
+      td
+     tr.data.opens data-row="robinhood-card"
+      td "Robinhood Card"
+      td.right "0"
+      td.s-muted "No transactions"
+      td.s-muted "—"
+      td
+     tr.data.opens data-row="apple-card"
+      td "Apple Card"
+      td.right "0"
+      td.s-muted "No transactions"
+      td.s-muted "—"
+      td
+     tr.data.opens data-row="citi-card-2"
+      td "Citi Card 2"
+      td.right "0"
+      td.s-muted "No transactions"
+      td.s-muted "—"
+      td
+  section.stats
+   dl.tiles
+    div.tile title="Every transaction imported, in all accounts and all months."
+     dt "Transactions"
+     dd "0"
+    div.tile title="Transactions of any month that count as spending and wait for a category."
+     dt "Uncategorized"
+     dd "0"
+    div.tile title="Every file given to an import, whatever state it is in now."
+     dt "Files"
+     dd "0"
+    div.tile title="Imported files that failed their checks, were not recognized, or wait for an account."
+     dt "Files needing attention"
+     dd "0"
+ footer
+== 1280 ==
+div.app
+ header
+  div.titles
+   h1 "Budget"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:0" title="Reads bank exports you choose and adds their transactions." "Import files"
+  button type="button" data-do="action:1" title="Shows each category's budget for a month: what it may spend, has spent and has left." "Budget"
+  button type="button" data-do="action:2" title="Lists every transaction of the period shown, over all accounts." "All transactions"
+  button type="button" data-do="action:3" title="Compares what each category spent, month beside month or year beside year." "Spending"
+  button type="button" data-do="action:4" title="Lists the transactions of the period that have no category yet." "Uncategorized"
+  button type="button" data-do="action:6" title="Shows what the next twelve months leave to spend if the budgets hold." "Look ahead"
+  button type="button" data-do="action:7" title="Lists the purchases counted in monthly parts that still have months to come." "Spread purchases"
+  button type="button" data-do="action:8" title="Lists every file that was imported, and what was read from each." "Imports"
+  button type="button" data-do="action:9" title="Lists the rules that give transactions their category and merchant name." "Rules"
+  button type="button" data-do="action:10" title="Groups uncategorized transactions by merchant, so one rule can settle each group." "Patterns"
+  button type="button" data-do="action:11" title="Lists the categories, to add one, rename it, change its kind or retire it." "Categories"
+  button type="button" data-do="action:12" title="Lists the accounts: how many transactions each has, and when it last imported." "Accounts"
+  button type="button" data-do="action:13" title="Saves rules, categories, budgets and decisions to a settings file; changes nothing." "Export"
+  button type="button" data-do="action:14" title="Loads settings from a file Export saved; shows what would change before it does." "Apply a file"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-strong "Nothing is imported yet."
+   p "Choose Import files and pick your bank exports, or run budget import with the files."
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Account"
+      th.right scope="col" "Transactions"
+      th scope="col" "Dates"
+      th scope="col" "Last import"
+      th scope="col" "Files"
+    tbody
+     tr.data.opens data-row="bofa-checking"
+      td "BofA Checking"
+      td.right "0"
+      td.s-muted "No transactions"
+      td.s-muted "—"
+      td
+     tr.data.opens data-row="citi-card"
+      td "Citi Card"
+      td.right "0"
+      td.s-muted "No transactions"
+      td.s-muted "—"
+      td
+     tr.data.opens data-row="robinhood-card"
+      td "Robinhood Card"
+      td.right "0"
+      td.s-muted "No transactions"
+      td.s-muted "—"
+      td
+     tr.data.opens data-row="apple-card"
+      td "Apple Card"
+      td.right "0"
+      td.s-muted "No transactions"
+      td.s-muted "—"
+      td
+     tr.data.opens data-row="citi-card-2"
+      td "Citi Card 2"
+      td.right "0"
+      td.s-muted "No transactions"
+      td.s-muted "—"
+      td
+  section.stats
+   dl.tiles
+    div.tile title="Every transaction imported, in all accounts and all months."
+     dt "Transactions"
+     dd "0"
+    div.tile title="Transactions of any month that count as spending and wait for a category."
+     dt "Uncategorized"
+     dd "0"
+    div.tile title="Every file given to an import, whatever state it is in now."
+     dt "Files"
+     dd "0"
+    div.tile title="Imported files that failed their checks, were not recognized, or wait for an account."
+     dt "Files needing attention"
+     dd "0"
+ footer

@@ -1,0 +1,29 @@
+golden: screen.transaction.removed.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Ukejo Iso.  Jun 7, 2024 · BofA Checking · $5,015.50                                                                                         |
+|  This transaction was removed: no accepted file holds it any more.                                                                         |
+|  It takes no decisions while it is out of the ledger. Those made before apply again if it comes back.                                      |
+|                                                                                                                                            |
+|  Merchant  Ukejo Iso.                                                                                                                      |
+|  Amount    $5,015.50                                                                                                                       |
+|  Kind      Money in                                                                                                                        |
+|  Date      Jun 7, 2024                                                                                                                     |
+|  Status    Removed                                                                                                                         |
+|  Count     1                                                                                                                               |
+|  Account   BofA Checking                                                                                                                   |
+|                                                                                                                                            |
+|  Merchant                                                                                                                                  |
+|  Statement text  UKEJO ISO.                                                                                                                |
+|  Description     UKEJO ISO. DES:UCOMUCI ID:145969 INDN:Ulesa B Lobefena CO ID:6079009704 PPD                                               |
+|                                                                                                                                            |
+|  History                                                                                                                                   |
+|  Change                                                                    When                   Cause       File                         |
+|> Added                                                                     Nov 2, 2026, 9:00 AM   Import      bofa-checking-csv-1-early.csv|
+|  Removed                                                                   Nov 25, 2026, 9:00 AM  Withdrawal  bofa-checking-csv-1-early.csv|
+|                                                                                                                                            |
+|  Source rows                                                                                                                               |
+|enter Open import  ? help                                                                                                                   |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

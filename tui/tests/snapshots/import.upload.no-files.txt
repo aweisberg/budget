@@ -1,0 +1,29 @@
+golden: import.upload.no-files.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ Import files                                                 │                                      |
+|                                      │                                                              │                                      |
+|                                      │ One or more bank exports. Each file's format decides its     │                                      |
+|                                      │ account.                                                     │                                      |
+|                                      │                                                              │                                      |
+|                                      │ > Files     Tab completes                                    │                                      |
+|                                      │          Paths with spaces between them, a folder, or a      │                                      |
+|                                      │          pattern such as ~/Downloads/*.csv.                  │                                      |
+|                                      │          Choose at least one file to import.                 │                                      |
+|                                      │                                                              │                                      |
+|                                      │  Import   Enter submits, Esc cancels.                        │                                      |
+|                                      └──────────────────────────────────────────────────────────────┘                                      |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|? help                                                                                                                                      |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

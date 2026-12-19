@@ -1,0 +1,29 @@
+golden: proposal.open.once.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|I-Atera Ro Jogopov Ro  Oct 3, 2024 · Citi Card · -$68.85                                                                                    |
+|  Merchant  I-Atera Ro Jogopov Ro                                                                                                           |
+|  Amount    -$68.85                                                                                                                         |
+|  Kind      Spend                                                                                                                           |
+|  Date      Oct 3, 2024                                                                                                                     |
+|  Status    Posted                                                                                                                          |
+|  Count     1                                                                                                                               |
+|  Account   Citi Card                                                                                                                       |
+|                                                                                                                                            |
+|  Category                                                                                                                                  |
+|  Category    Uncategorized                                                                                                                 |
+|  Decided by  Nothing: no rule gives it a category                                                                                          |
+|                                                                                                                                            |
+|  Merchant                                                                                                                                  |
+|  Name from    The statement text, cleaned up                                                                                               |
+|  Description  I-ATERA RO JOGOPOV RO                                                                                                        |
+|                                                                                                                                            |
+|  History                                                                                                                                   |
+|  Change                                                                  When                   Cause             File                     |
+|> Added                                                                   Nov 20, 2026, 9:00 AM  Account assigned  citi-card-csv-2-early.csv|
+|                                                                                                                                            |
+|  Source rows                                                                                                                               |
+|enter Open import  c Categorize  x Exclude  e Rename merchant  n Note  h Hide  s Spread  w What if  + Rule from this  ? help                |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

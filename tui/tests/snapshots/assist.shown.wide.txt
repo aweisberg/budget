@@ -1,0 +1,29 @@
+golden: assist.shown.wide.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|What Claude would be sent                                                                                                                   |
+|  Asking Claude from the patterns screen would send exactly this now, about 100 transactions without a category, the newest: 253 more wait. |
+|  Looking at it sends nothing.                                                                                                              |
+|                                                                                                                                            |
+|  System prompt                                                                                                                             |
+|  You help one person keep the transactions of their personal budgeting app categorised, with rules that stay few and simple.               |
+|                                                                                                                                            |
+|  The app gives every bank and card transaction a category, so that spending can be set against a budget. Most categories come from rules   |
+|  that test the statement text. After an import the app sends you the transactions that no rule gave a category, together with the          |
+|  categories and the rules as they are now. You answer with suggestions: rules to add, rules to put in place of an existing rule, and       |
+|  transactions to categorise once; and with questions, where you cannot tell. Nothing you answer is applied by itself. The person sees each |
+|  suggestion with your reason and with a count of what it would change, and accepts or declines it; they answer your questions, and the app |
+|  brings you the answers.                                                                                                                   |
+|                                                                                                                                            |
+|  # How rules work                                                                                                                          |
+|                                                                                                                                            |
+|  - The rules are tested in the order listed, and the first match wins: a transaction gets the category of the first enabled rule whose     |
+|  conditions all match it. So the order matters only where two rules can match the same transaction.                                        |
+|  - A rule sets a category, a merchant name, or both. A rule without a category only names the merchant, and never keeps a later rule from  |
+|  giving the category.                                                                                                                      |
+|  - A condition tests one field with one operator:                                                                                          |
+|  - `description` is the statement text as the bank wrote it. Its operators are `contains`, `equals`, `starts_with`, `ends_with` and        |
+|? help                                                                                                                                      |
+|100 transactions without a category, the newest: 253 more wait                                                                              |
++--------------------------------------------------------------------------------------------------------------------------------------------+

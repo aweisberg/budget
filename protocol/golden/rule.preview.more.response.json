@@ -1,0 +1,258 @@
+{
+  "jsonrpc": "2.0",
+  "id": 338,
+  "result": {
+    "nav": "none",
+    "rows": {
+      "rows": [
+        {
+          "id": "t6a2vrnsg6myvfyvhzhcljjet",
+          "kind": "data",
+          "cells": [
+            "Rofudacaf",
+            "-$61.67",
+            {"text": "Uncategorized → Groceries", "style": "accent"},
+            {"text": "Rofudacaf", "style": "muted"},
+            "Feb 14, 2024"
+          ],
+          "ref": {"txn": "t6a2vrnsg6myvfyvhzhcljjet"}
+        },
+        {
+          "id": "tmstowz34opqmjqfeuh7logbo",
+          "kind": "data",
+          "cells": [
+            "Ajibetojot Orihome",
+            "-$20.47",
+            {"text": "Uncategorized → Groceries", "style": "accent"},
+            {"text": "Ajibetojot Orihome", "style": "muted"},
+            "Feb 9, 2024"
+          ],
+          "ref": {"txn": "tmstowz34opqmjqfeuh7logbo"}
+        },
+        {
+          "id": "tan53vvqbzfpsdowq2q5wk7em",
+          "kind": "data",
+          "cells": [
+            "Ukejo Evadejab",
+            "-$6.67",
+            {"text": "Dining Out → Groceries", "style": "accent"},
+            {"text": "Ukejo Evadejab", "style": "muted"},
+            "Feb 8, 2024"
+          ],
+          "ref": {"txn": "tan53vvqbzfpsdowq2q5wk7em"}
+        },
+        {
+          "id": "tyfdsanw6xoaig4l5k3jq4myf",
+          "kind": "data",
+          "cells": [
+            "Ajibetojot Orihome",
+            "-$20.47",
+            {"text": "Uncategorized → Groceries", "style": "accent"},
+            {"text": "Ajibetojot Orihome", "style": "muted"},
+            "Feb 8, 2024"
+          ],
+          "ref": {"txn": "tyfdsanw6xoaig4l5k3jq4myf"}
+        },
+        {
+          "id": "t3a4qkoys6pjoy76gt5mj3wyj",
+          "kind": "data",
+          "cells": [
+            "Ajibetojot Orihome",
+            "-$70.84",
+            {"text": "Uncategorized → Groceries", "style": "accent"},
+            {"text": "Ajibetojot Orihome", "style": "muted"},
+            "Feb 7, 2024"
+          ],
+          "ref": {"txn": "t3a4qkoys6pjoy76gt5mj3wyj"}
+        },
+        {
+          "id": "tlidyooygxxthkxott6kvx3sy",
+          "kind": "data",
+          "cells": [
+            "Ajibetojot Orihome",
+            "-$67.30",
+            {"text": "Uncategorized → Groceries", "style": "accent"},
+            {"text": "Ajibetojot Orihome", "style": "muted"},
+            "Feb 5, 2024"
+          ],
+          "ref": {"txn": "tlidyooygxxthkxott6kvx3sy"}
+        },
+        {
+          "id": "ti4n74z4jbgav2ngskha7xe5c",
+          "kind": "data",
+          "cells": [
+            "Zonifolo",
+            "-$29.33",
+            {"text": "Uncategorized → Groceries", "style": "accent"},
+            {"text": "Zonifolo", "style": "muted"},
+            "Feb 5, 2024"
+          ],
+          "ref": {"txn": "ti4n74z4jbgav2ngskha7xe5c"}
+        },
+        {
+          "id": "tgfgmy2w42jutwrwll2lvayk6",
+          "kind": "data",
+          "cells": [
+            "Zonifolo",
+            "-$60.35",
+            {"text": "Uncategorized → Groceries", "style": "accent"},
+            {"text": "Zonifolo", "style": "muted"},
+            "Feb 4, 2024"
+          ],
+          "ref": {"txn": "tgfgmy2w42jutwrwll2lvayk6"}
+        },
+        {
+          "id": "thbdbx7j2mracvlr7dkn723y2",
+          "kind": "data",
+          "cells": [
+            "Ukejo Evadejab",
+            "-$75.34",
+            {"text": "Dining Out → Groceries", "style": "accent"},
+            {"text": "Ukejo Evadejab", "style": "muted"},
+            "Jan 29, 2024"
+          ],
+          "ref": {"txn": "thbdbx7j2mracvlr7dkn723y2"}
+        },
+        {
+          "id": "tvw3desx6mvrgie4lwdfkmj7j",
+          "kind": "data",
+          "cells": [
+            "Ukejo Evadejab",
+            "-$8.24",
+            {"text": "Subscriptions → Groceries", "style": "accent"},
+            {"text": "Ukejo Evadejab", "style": "muted"},
+            "Jan 29, 2024"
+          ],
+          "ref": {"txn": "tvw3desx6mvrgie4lwdfkmj7j"}
+        },
+        {
+          "id": "tyb7d332gz2yaxxu7hwpv4kel",
+          "kind": "data",
+          "cells": [
+            "Faditim 3792",
+            "-$23.14",
+            {"text": "Groceries", "style": "muted"},
+            {"text": "Faditim 3792", "style": "muted"},
+            "Jan 26, 2024"
+          ],
+          "ref": {"txn": "tyb7d332gz2yaxxu7hwpv4kel"}
+        },
+        {
+          "id": "tfsq6hfimgwzetdgy6ki774gs",
+          "kind": "data",
+          "cells": [
+            "Ukejo Evadejab",
+            "-$4.39",
+            {"text": "Dining Out → Groceries", "style": "accent"},
+            {"text": "Ukejo Evadejab", "style": "muted"},
+            "Jan 18, 2024"
+          ],
+          "ref": {"txn": "tfsq6hfimgwzetdgy6ki774gs"}
+        },
+        {
+          "id": "tfli7572j575mtu7tlgfcshdd",
+          "kind": "data",
+          "cells": [
+            "Ugudejof Mek Ab Kizilu",
+            "-$83.94",
+            {"text": "Groceries", "style": "muted"},
+            {"text": "Ugudejof Mek Ab Kizilu", "style": "muted"},
+            "Jan 17, 2024"
+          ],
+          "ref": {"txn": "tfli7572j575mtu7tlgfcshdd"}
+        },
+        {
+          "id": "tlg33ojajapiqjgon2kgkyrg4",
+          "kind": "data",
+          "cells": [
+            "Fivop Ezihabe Ofahiseb",
+            "-$23.16",
+            {"text": "Uncategorized → Groceries", "style": "accent"},
+            {"text": "Fivop Ezihabe Ofahiseb", "style": "muted"},
+            "Jan 13, 2024"
+          ],
+          "ref": {"txn": "tlg33ojajapiqjgon2kgkyrg4"}
+        },
+        {
+          "id": "tl55tb3amvbtab7k2lhfezqto",
+          "kind": "data",
+          "cells": [
+            "Ugudejof Mek Ab Kizilu",
+            "-$83.94",
+            {"text": "Groceries", "style": "muted"},
+            {"text": "Ugudejof Mek Ab Kizilu", "style": "muted"},
+            "Jan 10, 2024"
+          ],
+          "ref": {"txn": "tl55tb3amvbtab7k2lhfezqto"}
+        },
+        {
+          "id": "tn53n3jd7ya7p5ty3crrbiegn",
+          "kind": "data",
+          "cells": [
+            "Ukejo Evadejab",
+            "-$19.04",
+            {"text": "Dining Out → Groceries", "style": "accent"},
+            {"text": "Ukejo Evadejab", "style": "muted"},
+            "Jan 8, 2024"
+          ],
+          "ref": {"txn": "tn53n3jd7ya7p5ty3crrbiegn"}
+        },
+        {
+          "id": "ts4cva4sgj7p5rer6h44uvmkl",
+          "kind": "data",
+          "cells": [
+            "Abe Ehos Evive",
+            "-$58.52",
+            {"text": "Uncategorized → Groceries", "style": "accent"},
+            {"text": "Abe Ehos Evive", "style": "muted"},
+            "Jan 7, 2024"
+          ],
+          "ref": {"txn": "ts4cva4sgj7p5rer6h44uvmkl"}
+        },
+        {
+          "id": "tdn7xxnsikb2fw335yhpk2tzh",
+          "kind": "data",
+          "cells": [
+            "Abe Ehos Evive",
+            "-$249.05",
+            {"text": "Uncategorized → Groceries", "style": "accent"},
+            {"text": "Abe Ehos Evive", "style": "muted"},
+            "Jan 7, 2024"
+          ],
+          "ref": {"txn": "tdn7xxnsikb2fw335yhpk2tzh"}
+        },
+        {
+          "id": "t6w5myxio32fc3cktfrdytgq4",
+          "kind": "data",
+          "cells": [
+            "Abe Ehos Evive",
+            "-$684.29",
+            {"text": "Uncategorized → Groceries", "style": "accent"},
+            {"text": "Abe Ehos Evive", "style": "muted"},
+            "Jan 7, 2024"
+          ],
+          "ref": {"txn": "t6w5myxio32fc3cktfrdytgq4"}
+        },
+        {
+          "id": "t6ek57sbh5bvnphceu3fjxsx6",
+          "kind": "data",
+          "cells": [
+            "Ehos Evive",
+            "-$687.16",
+            {"text": "Uncategorized → Groceries", "style": "accent"},
+            {"text": "Ehos Evive", "style": "muted"},
+            "Jan 7, 2024"
+          ],
+          "ref": {"txn": "t6ek57sbh5bvnphceu3fjxsx6"}
+        }
+      ],
+      "more": {
+        "method": "rule.preview.more",
+        "params": {
+          "values": {"field1": "description", "op1": "ends_with", "value1": "USA", "category": "5"},
+          "after": 40
+        }
+      }
+    }
+  }
+}

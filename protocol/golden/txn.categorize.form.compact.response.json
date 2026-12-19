@@ -1,0 +1,45 @@
+{
+  "jsonrpc": "2.0",
+  "id": 118,
+  "result": {
+    "nav": "none",
+    "form": {
+      "title": "Categorize",
+      "text": [{"text": "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro · Aug 28, 2024 · -$621.77", "style": "strong"}],
+      "fields": [
+        {
+          "name": "category",
+          "label": "Category",
+          "type": "choice",
+          "value": "1",
+          "options": [
+            {"value": "1", "label": "Housing", "hint": "Living"},
+            {"value": "12", "label": "Dining Out", "hint": "Lifestyle"},
+            {"value": "13", "label": "Entertainment", "hint": "Lifestyle"},
+            {"value": "14", "label": "Travel", "hint": "Lifestyle"},
+            {"value": "15", "label": "Shopping", "hint": "Lifestyle"},
+            {"value": "16", "label": "Clothing", "hint": "Lifestyle"},
+            {"value": "17", "label": "Electronics and Software", "hint": "Lifestyle"},
+            {"value": "18", "label": "Gifts and Donations", "hint": "Lifestyle"},
+            {"value": "19", "label": "Miscellaneous", "hint": "Lifestyle"},
+            {"value": "2", "label": "Property Taxes", "hint": "Living"},
+            {"value": "3", "label": "Insurance", "hint": "Living"},
+            {"value": "4", "label": "Utilities", "hint": "Living"},
+            {"value": "5", "label": "Groceries", "hint": "Living"},
+            {"value": "6", "label": "Health", "hint": "Living"},
+            {"value": "7", "label": "Home Care", "hint": "Living"},
+            {"value": "8", "label": "Home Services", "hint": "Living"},
+            {"value": "9", "label": "Car", "hint": "Living"},
+            {"value": "10", "label": "Subscriptions", "hint": "Living"},
+            {"value": "11", "label": "Taxes", "hint": "Living"},
+            {"value": "20", "label": "Account Transfers", "hint": "Transfers"},
+            {"value": "", "label": "No decision (leave it to the rules)", "hint": "no rule gives it a category"}
+          ],
+          "required": false
+        }
+      ],
+      "submit": {"method": "txn.categorize", "params": {"ref": {"txn": "tipsbjc7l3pkjabnzrii3cvw4"}}},
+      "submit_label": "Categorize"
+    }
+  }
+}

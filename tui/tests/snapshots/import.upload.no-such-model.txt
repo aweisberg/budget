@@ -1,0 +1,29 @@
+golden: import.upload.no-such-model.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ Import files                                                 │                                      |
+|                                      │                                                              │                                      |
+|                                      │ One or more bank exports. Each file's format decides its     │                                      |
+|                                      │ account.                                                     │                                      |
+|                                      │ Claude is asked about what the import leaves without a       │                                      |
+|                                      │ category, with what is chosen here. Where that is more       │                                      |
+|                                      │ transactions than the most, it is asked about the newest.    │                                      |
+|                                      │                                                              │                                      |
+|                                      │   Files                   Tab completes                      │                                      |
+|                                      │                         Paths with spaces between them, a    │                                      |
+|                                      │                         folder, or a pattern such as         │                                      |
+|                                      │                         ~/Downloads/*.csv.                   │                                      |
+|                                      │ > Model                    ← → changes, type narrows         │                                      |
+|                                      │                         opus                                 │                                      |
+|                                      │                         sonnet                               │                                      |
+|                                      │                         haiku                                │                                      |
+|                                      │                         fable                                │                                      |
+|                                      │                         Choose one of the models listed.     │                                      |
+|                                      │   Effort                low                                  │                                      |
+|                                      │                         Choose one of the efforts listed.    │                                      |
+|                                      │   Time limit (seconds)  600                                  │                                      |
+|? help                                │   Transactions at most  100                                  │                                      |
+|                                      └──────────────────────────────────────────────────────────────┘                                      |
++--------------------------------------------------------------------------------------------------------------------------------------------+

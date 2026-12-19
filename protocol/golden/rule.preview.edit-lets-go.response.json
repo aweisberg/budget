@@ -1,0 +1,190 @@
+{
+  "jsonrpc": "2.0",
+  "id": 217,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {
+        "method": "rule.preview",
+        "params": {
+          "ref": {"rule": 5},
+          "values": {
+            "field1": "merchant",
+            "op1": "ends_with",
+            "value1": " AUTOPAY",
+            "field2": "account",
+            "op2": "equals",
+            "value2": "bofa-checking",
+            "field3": "description",
+            "op3": "contains",
+            "value3": "ID:4",
+            "category": "20"
+          }
+        }
+      },
+      "title": "Rule preview",
+      "subtitle": "Rule 7, as edited",
+      "blocks": [
+        {
+          "type": "detail",
+          "groups": [
+            {
+              "items": [
+                {"label": "When", "value": "merchant ends with “ AUTOPAY”"},
+                {"label": "and", "value": "account equals “bofa-checking”"},
+                {"label": "and", "value": "description contains “ID:4”"}
+              ]
+            },
+            {
+              "title": "Sets",
+              "items": [
+                {"label": "Category", "value": "Account Transfers"},
+                {"label": "Merchant name", "value": {"text": "Left as it is", "style": "muted"}}
+              ]
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "label": "Matches",
+              "hint": "Transactions the rule's conditions fit, in all accounts and months.",
+              "value": "2"
+            },
+            {
+              "label": "Category changes",
+              "hint": "Transactions that would move to another category, or to none.",
+              "value": {"text": "0", "style": "muted"}
+            },
+            {
+              "label": "Name changes",
+              "hint": "Transactions whose merchant would be shown under another name.",
+              "value": {"text": "0", "style": "muted"}
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "lines": [
+            "1 of the matches is a card payment and stays one: no rule gives a payment a category.",
+            {
+              "text": "4 transactions that the rule decides now would no longer match, and change too.",
+              "style": "warn"
+            }
+          ]
+        },
+        {"type": "text", "lines": [{"text": "The transactions it matches", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {
+              "name": "statement",
+              "title": "Statement text",
+              "role": "title",
+              "priority": 1,
+              "align": "left",
+              "elastic": true
+            },
+            {"name": "amount", "title": "Amount", "role": "value", "priority": 4, "align": "right"},
+            {"name": "category", "title": "Category", "role": "subtitle", "priority": 2, "align": "left"},
+            {"name": "name", "title": "Merchant name", "role": "meta", "priority": 5, "align": "left", "elastic": true},
+            {"name": "date", "title": "Date", "role": "status", "priority": 3, "align": "left"}
+          ],
+          "rows": [
+            {
+              "id": "tamrfptmx6v2sqtq3vleawsrx",
+              "kind": "data",
+              "cells": [
+                "NOBA AUTOPAY",
+                "-$65.77",
+                {"text": "Account Transfers", "style": "muted"},
+                {"text": "Noba Autopay", "style": "muted"},
+                "Jan 13, 2025"
+              ],
+              "ref": {"txn": "tamrfptmx6v2sqtq3vleawsrx"}
+            },
+            {
+              "id": "tahdfoagv5tubi6oqww7xi5uz",
+              "kind": "data",
+              "cells": [
+                "NOBA AUTOPAY",
+                "-$291.12",
+                {"text": "Card payment: Citi Card", "style": "muted"},
+                {"text": "Noba Autopay", "style": "muted"},
+                "Oct 14, 2024"
+              ],
+              "ref": {"txn": "tahdfoagv5tubi6oqww7xi5uz"}
+            }
+          ],
+          "select": "row"
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Open",
+          "hint": "Shows the transaction in full: its source, its history and what can be changed.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.transaction", "params": {}}
+        },
+        {
+          "id": "save",
+          "label": "Save rule",
+          "hint": "Saves the rule, which makes the changes listed here.",
+          "role": "primary",
+          "key": "y",
+          "scope": "screen",
+          "call": {
+            "method": "rule.save",
+            "params": {
+              "ref": {"rule": 5},
+              "values": {
+                "field1": "merchant",
+                "op1": "ends_with",
+                "value1": " AUTOPAY",
+                "field2": "account",
+                "op2": "equals",
+                "value2": "bofa-checking",
+                "field3": "description",
+                "op3": "contains",
+                "value3": "ID:4",
+                "category": "20"
+              }
+            }
+          }
+        },
+        {
+          "id": "edit",
+          "label": "Edit",
+          "hint": "Changes the rule's conditions or what it sets; you see the effect before saving.",
+          "role": "normal",
+          "key": "e",
+          "scope": "screen",
+          "call": {
+            "method": "rule.form",
+            "params": {
+              "ref": {"rule": 5},
+              "values": {
+                "field1": "merchant",
+                "op1": "ends_with",
+                "value1": " AUTOPAY",
+                "field2": "account",
+                "op2": "equals",
+                "value2": "bofa-checking",
+                "field3": "description",
+                "op3": "contains",
+                "value3": "ID:4",
+                "category": "20"
+              },
+              "nav": "replace"
+            }
+          }
+        }
+      ],
+      "status": "Not saved yet. Saving changes 4 transactions."
+    }
+  }
+}

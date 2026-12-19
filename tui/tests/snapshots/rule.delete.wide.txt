@@ -1,0 +1,29 @@
+golden: rule.delete.wide.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ Delete rule 8?                                               │                                      |
+|                                      │                                                              │                                      |
+|                                      │ description starts with “AUTOPAY ” and account equals        │                                      |
+|                                      │ “citi-card”                                                  │                                      |
+|                                      │ Sets: Account Transfers, named “Citi autopay”                │                                      |
+|                                      │ Now it decides the category of no transactions and names 5   │                                      |
+|                                      │ transactions. They go back to what the other rules say.      │                                      |
+|                                      │ A deleted rule is gone. Disabling it stops it just the same  │                                      |
+|                                      │ and can be undone.                                           │                                      |
+|                                      │                                                              │                                      |
+|                                      │  Delete   Enter confirms, Esc cancels.                       │                                      |
+|                                      └──────────────────────────────────────────────────────────────┘                                      |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|? help                                                                                                                                      |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

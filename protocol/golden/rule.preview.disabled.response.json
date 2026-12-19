@@ -1,0 +1,397 @@
+{
+  "jsonrpc": "2.0",
+  "id": 218,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {
+        "method": "rule.preview",
+        "params": {
+          "ref": {"rule": 12},
+          "values": {
+            "field1": "description",
+            "op1": "contains",
+            "value1": "zuvan",
+            "category": "1",
+            "note": "Too broad"
+          }
+        }
+      },
+      "title": "Rule preview",
+      "subtitle": "Rule 12, as edited",
+      "blocks": [
+        {
+          "type": "detail",
+          "groups": [
+            {"items": [{"label": "When", "value": "description contains “zuvan”"}]},
+            {
+              "title": "Sets",
+              "items": [
+                {"label": "Category", "value": "Housing"},
+                {"label": "Merchant name", "value": {"text": "Left as it is", "style": "muted"}},
+                {"label": "Note", "value": "Too broad"}
+              ]
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "label": "Matches",
+              "hint": "Transactions the rule's conditions fit, in all accounts and months.",
+              "value": "77"
+            },
+            {
+              "label": "Category changes",
+              "hint": "Transactions that would move to another category, or to none.",
+              "value": {"text": "0", "style": "muted"}
+            },
+            {
+              "label": "Name changes",
+              "hint": "Transactions whose merchant would be shown under another name.",
+              "value": {"text": "0", "style": "muted"}
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "lines": [
+            {"text": "This rule is disabled: it changes nothing until it is enabled.", "style": "warn"},
+            "1 of the matches keeps what you decided by hand."
+          ]
+        },
+        {"type": "text", "lines": [{"text": "The transactions it matches", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {
+              "name": "statement",
+              "title": "Statement text",
+              "role": "title",
+              "priority": 1,
+              "align": "left",
+              "elastic": true
+            },
+            {"name": "amount", "title": "Amount", "role": "value", "priority": 4, "align": "right"},
+            {"name": "category", "title": "Category", "role": "subtitle", "priority": 2, "align": "left"},
+            {"name": "name", "title": "Merchant name", "role": "meta", "priority": 5, "align": "left", "elastic": true},
+            {"name": "date", "title": "Date", "role": "status", "priority": 3, "align": "left"}
+          ],
+          "rows": [
+            {
+              "id": "tvala5ia5xrzx7agolwsq3ajv",
+              "kind": "data",
+              "cells": [
+                "Ajibetojot Orihome",
+                "-$41.89",
+                {"text": "Uncategorized", "style": "muted"},
+                {"text": "Ajibetojot Orihome", "style": "muted"},
+                "Nov 23, 2024"
+              ],
+              "ref": {"txn": "tvala5ia5xrzx7agolwsq3ajv"}
+            },
+            {
+              "id": "teg4dn7wtokvzpm6ik7sywdbe",
+              "kind": "data",
+              "cells": [
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO",
+                "-$621.77",
+                {"text": "Uncategorized", "style": "muted"},
+                {"text": "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro", "style": "muted"},
+                "Nov 20, 2024"
+              ],
+              "ref": {"txn": "teg4dn7wtokvzpm6ik7sywdbe"}
+            },
+            {
+              "id": "thgb2iorwfbvumxmiacl2epqd",
+              "kind": "data",
+              "cells": [
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO",
+                "-$621.77",
+                {"text": "Uncategorized", "style": "muted"},
+                {"text": "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro", "style": "muted"},
+                "Nov 6, 2024"
+              ],
+              "ref": {"txn": "thgb2iorwfbvumxmiacl2epqd"}
+            },
+            {
+              "id": "te5auixlkqvpagycs3yuhgv3f",
+              "kind": "data",
+              "cells": [
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO",
+                "-$621.77",
+                {"text": "Uncategorized", "style": "muted"},
+                {"text": "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro", "style": "muted"},
+                "Oct 23, 2024"
+              ],
+              "ref": {"txn": "te5auixlkqvpagycs3yuhgv3f"}
+            },
+            {
+              "id": "t7s43d6d7bk7icj6hvde4btil",
+              "kind": "data",
+              "cells": [
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO",
+                "-$621.77",
+                {"text": "Uncategorized", "style": "muted"},
+                {"text": "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro", "style": "muted"},
+                "Oct 9, 2024"
+              ],
+              "ref": {"txn": "t7s43d6d7bk7icj6hvde4btil"}
+            },
+            {
+              "id": "tetpe4mimwflkkn6a2yxvgeex",
+              "kind": "data",
+              "cells": [
+                "FIVOP ARECA INAFEGEF - ZUVAN GEFURIH RO",
+                "-$80.89",
+                {"text": "Uncategorized", "style": "muted"},
+                {"text": "Fivop Areca Inafegef - Zuvan Gefurih Ro", "style": "muted"},
+                "Oct 8, 2024"
+              ],
+              "ref": {"txn": "tetpe4mimwflkkn6a2yxvgeex"}
+            },
+            {
+              "id": "tbczelaorweyxb725osd5tfxl",
+              "kind": "data",
+              "cells": [
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO",
+                "-$621.77",
+                {"text": "Uncategorized", "style": "muted"},
+                {"text": "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro", "style": "muted"},
+                "Sep 11, 2024"
+              ],
+              "ref": {"txn": "tbczelaorweyxb725osd5tfxl"}
+            },
+            {
+              "id": "tipsbjc7l3pkjabnzrii3cvw4",
+              "kind": "data",
+              "cells": [
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO",
+                "-$621.77",
+                {"text": "Uncategorized", "style": "muted"},
+                {"text": "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro", "style": "muted"},
+                "Aug 28, 2024"
+              ],
+              "ref": {"txn": "tipsbjc7l3pkjabnzrii3cvw4"}
+            },
+            {
+              "id": "t662lwqfymnpzd6aldm6lmzod",
+              "kind": "data",
+              "cells": [
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO",
+                "-$621.77",
+                {"text": "Housing", "style": "muted"},
+                {"text": "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro", "style": "muted"},
+                "Aug 14, 2024"
+              ],
+              "ref": {"txn": "t662lwqfymnpzd6aldm6lmzod"}
+            },
+            {
+              "id": "tdgmjsi4ybvjeepm2rqoq7g7r",
+              "kind": "data",
+              "cells": [
+                "Ajibetojot Orihome",
+                "-$55.26",
+                {"text": "Uncategorized", "style": "muted"},
+                {"text": "Ajibetojot Orihome", "style": "muted"},
+                "Aug 2, 2024"
+              ],
+              "ref": {"txn": "tdgmjsi4ybvjeepm2rqoq7g7r"}
+            },
+            {
+              "id": "trauwwf6r7nm5tuagmigw36rh",
+              "kind": "data",
+              "cells": [
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO",
+                "-$621.77",
+                {"text": "Uncategorized", "style": "muted"},
+                {"text": "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro", "style": "muted"},
+                "Jul 31, 2024"
+              ],
+              "ref": {"txn": "trauwwf6r7nm5tuagmigw36rh"}
+            },
+            {
+              "id": "t5enrnuzi65dlytrn5vppwg7q",
+              "kind": "data",
+              "cells": [
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO",
+                "-$621.77",
+                {"text": "Uncategorized", "style": "muted"},
+                {"text": "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro", "style": "muted"},
+                "Jul 17, 2024"
+              ],
+              "ref": {"txn": "t5enrnuzi65dlytrn5vppwg7q"}
+            },
+            {
+              "id": "tphtl7h2of5j555wpc6znytza",
+              "kind": "data",
+              "cells": [
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO",
+                "-$621.77",
+                {"text": "Uncategorized", "style": "muted"},
+                {"text": "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro", "style": "muted"},
+                "Jul 3, 2024"
+              ],
+              "ref": {"txn": "tphtl7h2of5j555wpc6znytza"}
+            },
+            {
+              "id": "tkdz46loh5bzuthdkvn2cjlbp",
+              "kind": "data",
+              "cells": [
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO",
+                "-$621.77",
+                {"text": "Uncategorized", "style": "muted"},
+                {"text": "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro", "style": "muted"},
+                "Jun 19, 2024"
+              ],
+              "ref": {"txn": "tkdz46loh5bzuthdkvn2cjlbp"}
+            },
+            {
+              "id": "tx3a3pt6aunldhrkikujeckdr",
+              "kind": "data",
+              "cells": [
+                "Fivop Ezihabe Ofahiseb",
+                "-$58.28",
+                {"text": "Uncategorized", "style": "muted"},
+                {"text": "Fivop Ezihabe Ofahiseb", "style": "muted"},
+                "Mar 28, 2024"
+              ],
+              "ref": {"txn": "tx3a3pt6aunldhrkikujeckdr"}
+            },
+            {
+              "id": "tmstowz34opqmjqfeuh7logbo",
+              "kind": "data",
+              "cells": [
+                "Ajibetojot Orihome",
+                "-$20.47",
+                {"text": "Uncategorized", "style": "muted"},
+                {"text": "Ajibetojot Orihome", "style": "muted"},
+                "Feb 9, 2024"
+              ],
+              "ref": {"txn": "tmstowz34opqmjqfeuh7logbo"}
+            },
+            {
+              "id": "tyfdsanw6xoaig4l5k3jq4myf",
+              "kind": "data",
+              "cells": [
+                "Ajibetojot Orihome",
+                "-$20.47",
+                {"text": "Uncategorized", "style": "muted"},
+                {"text": "Ajibetojot Orihome", "style": "muted"},
+                "Feb 8, 2024"
+              ],
+              "ref": {"txn": "tyfdsanw6xoaig4l5k3jq4myf"}
+            },
+            {
+              "id": "t3a4qkoys6pjoy76gt5mj3wyj",
+              "kind": "data",
+              "cells": [
+                "Ajibetojot Orihome",
+                "-$70.84",
+                {"text": "Uncategorized", "style": "muted"},
+                {"text": "Ajibetojot Orihome", "style": "muted"},
+                "Feb 7, 2024"
+              ],
+              "ref": {"txn": "t3a4qkoys6pjoy76gt5mj3wyj"}
+            },
+            {
+              "id": "tlidyooygxxthkxott6kvx3sy",
+              "kind": "data",
+              "cells": [
+                "Ajibetojot Orihome",
+                "-$67.30",
+                {"text": "Uncategorized", "style": "muted"},
+                {"text": "Ajibetojot Orihome", "style": "muted"},
+                "Feb 5, 2024"
+              ],
+              "ref": {"txn": "tlidyooygxxthkxott6kvx3sy"}
+            },
+            {
+              "id": "tlg33ojajapiqjgon2kgkyrg4",
+              "kind": "data",
+              "cells": [
+                "Fivop Ezihabe Ofahiseb",
+                "-$23.16",
+                {"text": "Uncategorized", "style": "muted"},
+                {"text": "Fivop Ezihabe Ofahiseb", "style": "muted"},
+                "Jan 13, 2024"
+              ],
+              "ref": {"txn": "tlg33ojajapiqjgon2kgkyrg4"}
+            }
+          ],
+          "select": "row",
+          "more": {
+            "method": "rule.preview.more",
+            "params": {
+              "ref": {"rule": 12},
+              "values": {
+                "field1": "description",
+                "op1": "contains",
+                "value1": "zuvan",
+                "category": "1",
+                "note": "Too broad"
+              },
+              "after": 20
+            }
+          }
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Open",
+          "hint": "Shows the transaction in full: its source, its history and what can be changed.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.transaction", "params": {}}
+        },
+        {
+          "id": "save",
+          "label": "Save rule",
+          "hint": "Saves the rule, which makes the changes listed here.",
+          "role": "primary",
+          "key": "y",
+          "scope": "screen",
+          "call": {
+            "method": "rule.save",
+            "params": {
+              "ref": {"rule": 12},
+              "values": {
+                "field1": "description",
+                "op1": "contains",
+                "value1": "zuvan",
+                "category": "1",
+                "note": "Too broad"
+              }
+            }
+          }
+        },
+        {
+          "id": "edit",
+          "label": "Edit",
+          "hint": "Changes the rule's conditions or what it sets; you see the effect before saving.",
+          "role": "normal",
+          "key": "e",
+          "scope": "screen",
+          "call": {
+            "method": "rule.form",
+            "params": {
+              "ref": {"rule": 12},
+              "values": {
+                "field1": "description",
+                "op1": "contains",
+                "value1": "zuvan",
+                "category": "1",
+                "note": "Too broad"
+              },
+              "nav": "replace"
+            }
+          }
+        }
+      ],
+      "status": "Not saved yet. Saving changes no transactions."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+== 390 ==
+div.layer
+ section.sheet.form role="dialog" aria-modal="true" aria-label="Exclude" tabindex="-1" data-key="0"
+  h2 "Exclude"
+  p.says.s-strong "Gold Annual Subscription · Mar 16, 2026 · -$50.00"
+  p.says.s-warn "There is no excluded category to give as the reason. Add one on the categories screen, of kind excluded, then exclude this transaction."
+  div.field role="group" aria-label="Reason"
+   span.label
+    "Reason"
+    span.required "required"
+   p.empty "There is nothing to choose from."
+  label.field
+   span.label "Note"
+   input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" data-field="1"
+  div.buttons
+   button.primary type="button" data-do="submit" "Exclude"
+   button type="button" data-do="back" "Cancel"
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

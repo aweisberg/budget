@@ -1,0 +1,46 @@
+== 390 ==
+div.layer
+ section.sheet.form.destructive role="dialog" aria-modal="true" aria-label="Categorize" tabindex="-1" data-key="0"
+  h2 "Categorize"
+  p.says "Corner Bakery -$12.50"
+  label.field
+   span.label "Note"
+   input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" data-field="0"
+  label.field
+   span.label
+    "Category"
+    span.required "required"
+   select data-field="1" aria-required="true"
+    option value="0" selected="selected" "Food — most likely"
+    option value="1" "Fun"
+  div.field role="group" aria-label="Apply to similar"
+   span.label
+    "Apply to similar"
+    span.required "required"
+   button.switch type="button" role="switch" aria-checked="true" aria-label="Apply to similar" data-do="toggle:2" data-field="2" aria-required="true" "Yes"
+  label.field
+   span.label
+    "Amount"
+    span.required "required"
+   input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" value="12.50" inputmode="decimal" data-field="3" aria-required="true"
+  label.field
+   span.label
+    "Month"
+    span.required "required"
+   input type="month" placeholder="YYYY-MM" value="2026-03" data-field="4" aria-required="true"
+  label.field.invalid
+   span.label
+    "Date"
+    span.required "required"
+   input type="date" placeholder="YYYY-MM-DD" value="2026-02-30" data-field="5" aria-invalid="true" aria-required="true"
+   span.error "Not a date."
+  label.field
+   span.label "File"
+   input type="file" data-field="6"
+  div.buttons
+   button.primary.destructive type="button" data-do="submit" "Save"
+   button type="button" data-do="back" "Cancel"
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

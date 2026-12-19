@@ -1,0 +1,431 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Suggested by Claude"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:2" title="Writes the accepted suggestions as rules and categories, once you confirm." "Apply"
+  button.destructive type="button" data-do="action:4" title="Throws the suggestions away once you confirm; nothing of them is written." "Dismiss"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-muted "Of the 97 transactions Claude was asked about, the suggested rules would decide 20, 3 are categorised once and 74 have no suggestion."
+   p.s-muted "Those 74 stay without a category; the patterns screen can ask about them again."
+   p.s-muted "Nothing is written until you apply; a line you do not accept is dropped then."
+  section.text
+   p.s-strong "Rules"
+  section.list
+   div.records
+    div.record.data.opens data-row="1"
+     div.first
+      span.title "Housing, named “Kuteb Rote”"
+     div.second
+      span.subtitle "description contains “KUTEB ROTE”"
+      span.status "Accepted"
+     button.menu type="button" aria-label="Actions for Housing, named “Kuteb Rote”" data-do="menu:1" "…"
+    div.record.data.opens data-row="2"
+     div.first
+      span.title "Groceries"
+     div.second
+      span.subtitle "description contains “GAGEHIMELERU”"
+      span.status "Accepted"
+     button.menu type="button" aria-label="Actions for Groceries" data-do="menu:2" "…"
+    div.record.data.opens data-row="3"
+     div.first
+      span.title "Subscriptions"
+     div.second
+      span.subtitle "description contains “RICA SUNAGASEV MONTHLY”"
+      span.status "Accepted"
+     button.menu type="button" aria-label="Actions for Subscriptions" data-do="menu:3" "…"
+    div.record.data.opens data-row="4"
+     div.first
+      span.title "named “Safojekiles”"
+     div.second
+      span.subtitle "description contains “SAFOJEKILES”"
+      span.status.s-good "Saved"
+     button.menu type="button" aria-label="Actions for named “Safojekiles”" data-do="menu:4" "…"
+    div.record.data.opens data-row="5"
+     div.first
+      span.title "Car"
+     div.second
+      span.subtitle "description starts with “Okekefi*#”"
+      span.status.s-bad "Refused"
+     button.menu type="button" aria-label="Actions for Car" data-do="menu:5" "…"
+    div.record.data.opens data-row="6"
+     div.first
+      span.title "Pets"
+     div.second
+      span.subtitle "description contains “ZODUTE”"
+      span.status.s-bad "Refused"
+     button.menu type="button" aria-label="Actions for Pets" data-do="menu:6" "…"
+  section.text
+   p.s-strong "Categorised once"
+  section.list
+   div.records
+    div.record.data.opens data-row="7"
+     div.first
+      span.title "ROZE & LIBO DIKOMO AGI CAZOKUBEJ PU"
+      span.value "-$530.03"
+     div.second
+      span.subtitle "Shopping"
+      span.status "Accepted"
+     button.menu type="button" aria-label="Actions for ROZE & LIBO DIKOMO AGI CAZOKUBEJ PU" data-do="menu:7" "…"
+    div.record.data.opens data-row="8"
+     div.first
+      span.title "I-ATERA RO JOGOPOV RO"
+      span.value "-$68.85"
+     div.second
+      span.subtitle "Travel"
+      span.status "Accepted"
+     button.menu type="button" aria-label="Actions for I-ATERA RO JOGOPOV RO" data-do="menu:8" "…"
+    div.record.data.opens data-row="9"
+     div.first
+      span.title "ZERESOCA AL 7597858995 PU"
+      span.value "-$908.52"
+     div.second
+      span.subtitle "Home Care"
+      span.status.s-good "Has a category"
+     button.menu type="button" aria-label="Actions for ZERESOCA AL 7597858995 PU" data-do="menu:9" "…"
+    div.record.data.opens data-row="10"
+     div.first
+      span.title.s-muted "—"
+      span.value.s-muted "—"
+     div.second
+      span.subtitle "Travel"
+      span.status.s-bad "Refused"
+     button.menu type="button" aria-label="Actions for —" data-do="menu:10" "…"
+  section.text
+   p.s-strong "Claude's notes"
+   p "I could not tell what Vapubojonum is."
+   p "A category for pets seems to be missing."
+ footer
+  p.status
+   span "5 to apply, 1 saved, 1 has a category, 3 refused"
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "Suggested by Claude"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:2" title="Writes the accepted suggestions as rules and categories, once you confirm." "Apply"
+  button.destructive type="button" data-do="action:4" title="Throws the suggestions away once you confirm; nothing of them is written." "Dismiss"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-muted "Of the 97 transactions Claude was asked about, the suggested rules would decide 20, 3 are categorised once and 74 have no suggestion."
+   p.s-muted "Those 74 stay without a category; the patterns screen can ask about them again."
+   p.s-muted "Nothing is written until you apply; a line you do not accept is dropped then."
+  section.text
+   p.s-strong "Rules"
+  section.list
+   table.elastic-2
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Sets"
+      th scope="col" "State"
+      th.elastic scope="col"
+       span.cut "When"
+      th scope="col" "As"
+      th.right scope="col" "Of those asked"
+      th.end
+    tbody
+     tr.data.opens data-row="1"
+      td.elastic title="Housing, named “Kuteb Rote”"
+       span.cut "Housing, named “Kuteb Rote”"
+      td "Accepted"
+      td.elastic title="description contains “KUTEB ROTE”"
+       span.cut "description contains “KUTEB ROTE”"
+      td "New, tested last"
+      td.right "10"
+      td.end
+       button.menu type="button" aria-label="Actions for Housing, named “Kuteb Rote”" data-do="menu:1" "…"
+     tr.data.opens data-row="2"
+      td.elastic title="Groceries"
+       span.cut "Groceries"
+      td "Accepted"
+      td.elastic title="description contains “GAGEHIMELERU”"
+       span.cut "description contains “GAGEHIMELERU”"
+      td "New, before rule 11"
+      td.right "10"
+      td.end
+       button.menu type="button" aria-label="Actions for Groceries" data-do="menu:2" "…"
+     tr.data.opens data-row="3"
+      td.elastic title="Subscriptions"
+       span.cut "Subscriptions"
+      td "Accepted"
+      td.elastic title="description contains “RICA SUNAGASEV MONTHLY”"
+       span.cut "description contains “RICA SUNAGASEV MONTHLY”"
+      td "In place of rule 2"
+      td.right "0"
+      td.end
+       button.menu type="button" aria-label="Actions for Subscriptions" data-do="menu:3" "…"
+     tr.data.opens data-row="4"
+      td.elastic title="named “Safojekiles”"
+       span.cut "named “Safojekiles”"
+      td.s-good "Saved"
+      td.elastic title="description contains “SAFOJEKILES”"
+       span.cut "description contains “SAFOJEKILES”"
+      td "In place of rule 3"
+      td.right.s-muted "—"
+      td.end
+       button.menu type="button" aria-label="Actions for named “Safojekiles”" data-do="menu:4" "…"
+     tr.data.opens data-row="5"
+      td.elastic title="Car"
+       span.cut "Car"
+      td.s-bad "Refused"
+      td.elastic title="description starts with “Okekefi*#”"
+       span.cut "description starts with “Okekefi*#”"
+      td.s-muted "—"
+      td.right.s-muted "—"
+      td.end
+       button.menu type="button" aria-label="Actions for Car" data-do="menu:5" "…"
+     tr.data.opens data-row="6"
+      td.elastic title="Pets"
+       span.cut "Pets"
+      td.s-bad "Refused"
+      td.elastic title="description contains “ZODUTE”"
+       span.cut "description contains “ZODUTE”"
+      td.s-muted "—"
+      td.right.s-muted "—"
+      td.end
+       button.menu type="button" aria-label="Actions for Pets" data-do="menu:6" "…"
+  section.text
+   p.s-strong "Categorised once"
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Transaction"
+      th scope="col" "State"
+      th scope="col" "Category"
+      th.right scope="col" "Amount"
+      th scope="col" "Date"
+      th.end
+    tbody
+     tr.data.opens data-row="7"
+      td.elastic title="ROZE & LIBO DIKOMO AGI CAZOKUBEJ PU"
+       span.cut "ROZE & LIBO DIKOMO AGI CAZOKUBEJ PU"
+      td "Accepted"
+      td "Shopping"
+      td.right "-$530.03"
+      td "Nov 5, 2024"
+      td.end
+       button.menu type="button" aria-label="Actions for ROZE & LIBO DIKOMO AGI CAZOKUBEJ PU" data-do="menu:7" "…"
+     tr.data.opens data-row="8"
+      td.elastic title="I-ATERA RO JOGOPOV RO"
+       span.cut "I-ATERA RO JOGOPOV RO"
+      td "Accepted"
+      td "Travel"
+      td.right "-$68.85"
+      td "Oct 3, 2024"
+      td.end
+       button.menu type="button" aria-label="Actions for I-ATERA RO JOGOPOV RO" data-do="menu:8" "…"
+     tr.data.opens data-row="9"
+      td.elastic title="ZERESOCA AL 7597858995 PU"
+       span.cut "ZERESOCA AL 7597858995 PU"
+      td.s-good "Has a category"
+      td "Home Care"
+      td.right "-$908.52"
+      td "Oct 6, 2024"
+      td.end
+       button.menu type="button" aria-label="Actions for ZERESOCA AL 7597858995 PU" data-do="menu:9" "…"
+     tr.data.opens data-row="10"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-bad "Refused"
+      td "Travel"
+      td.right.s-muted "—"
+      td.s-muted "—"
+      td.end
+       button.menu type="button" aria-label="Actions for —" data-do="menu:10" "…"
+  section.text
+   p.s-strong "Claude's notes"
+   p "I could not tell what Vapubojonum is."
+   p "A category for pets seems to be missing."
+ footer
+  p.status
+   span "5 to apply, 1 saved, 1 has a category, 3 refused"
+== 1280 ==
+div.app
+ header
+  div.titles
+   h1 "Suggested by Claude"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:2" title="Writes the accepted suggestions as rules and categories, once you confirm." "Apply"
+  button.destructive type="button" data-do="action:4" title="Throws the suggestions away once you confirm; nothing of them is written." "Dismiss"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-muted "Of the 97 transactions Claude was asked about, the suggested rules would decide 20, 3 are categorised once and 74 have no suggestion."
+   p.s-muted "Those 74 stay without a category; the patterns screen can ask about them again."
+   p.s-muted "Nothing is written until you apply; a line you do not accept is dropped then."
+  section.text
+   p.s-strong "Rules"
+  section.list
+   table.elastic-3
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Sets"
+      th scope="col" "State"
+      th.elastic scope="col"
+       span.cut "When"
+      th scope="col" "As"
+      th.right scope="col" "Of those asked"
+      th scope="col" "Others"
+      th.elastic scope="col"
+       span.cut "Why"
+      th.end
+    tbody
+     tr.data.opens data-row="1"
+      td.elastic title="Housing, named “Kuteb Rote”"
+       span.cut "Housing, named “Kuteb Rote”"
+      td "Accepted"
+      td.elastic title="description contains “KUTEB ROTE”"
+       span.cut "description contains “KUTEB ROTE”"
+      td "New, tested last"
+      td.right "10"
+      td.s-warn "1 would change"
+      td.elastic title="Paid every two weeks, as rent is."
+       span.cut "Paid every two weeks, as rent is."
+      td.end
+       button.menu type="button" aria-label="Actions for Housing, named “Kuteb Rote”" data-do="menu:1" "…"
+     tr.data.opens data-row="2"
+      td.elastic title="Groceries"
+       span.cut "Groceries"
+      td "Accepted"
+      td.elastic title="description contains “GAGEHIMELERU”"
+       span.cut "description contains “GAGEHIMELERU”"
+      td "New, before rule 11"
+      td.right "10"
+      td.s-muted "—"
+      td.elastic title="A grocer, bought from most weeks."
+       span.cut "A grocer, bought from most weeks."
+      td.end
+       button.menu type="button" aria-label="Actions for Groceries" data-do="menu:2" "…"
+     tr.data.opens data-row="3"
+      td.elastic title="Subscriptions"
+       span.cut "Subscriptions"
+      td "Accepted"
+      td.elastic title="description contains “RICA SUNAGASEV MONTHLY”"
+       span.cut "description contains “RICA SUNAGASEV MONTHLY”"
+      td "In place of rule 2"
+      td.right "0"
+      td.s-warn "2 would change"
+      td.elastic title="The monthly plan only."
+       span.cut "The monthly plan only."
+      td.end
+       button.menu type="button" aria-label="Actions for Subscriptions" data-do="menu:3" "…"
+     tr.data.opens data-row="4"
+      td.elastic title="named “Safojekiles”"
+       span.cut "named “Safojekiles”"
+      td.s-good "Saved"
+      td.elastic title="description contains “SAFOJEKILES”"
+       span.cut "description contains “SAFOJEKILES”"
+      td "In place of rule 3"
+      td.right.s-muted "—"
+      td.s-muted "—"
+      td.elastic title="As it is."
+       span.cut "As it is."
+      td.end
+       button.menu type="button" aria-label="Actions for named “Safojekiles”" data-do="menu:4" "…"
+     tr.data.opens data-row="5"
+      td.elastic title="Car"
+       span.cut "Car"
+      td.s-bad "Refused"
+      td.elastic title="description starts with “Okekefi*#”"
+       span.cut "description starts with “Okekefi*#”"
+      td.s-muted "—"
+      td.right.s-muted "—"
+      td.s-muted "—"
+      td.elastic.s-bad title="A condition cannot hold #: it stands for digits that were masked, and matches nothing."
+       span.cut "A condition cannot hold #: it stands for digits that were masked, and matches nothing."
+      td.end
+       button.menu type="button" aria-label="Actions for Car" data-do="menu:5" "…"
+     tr.data.opens data-row="6"
+      td.elastic title="Pets"
+       span.cut "Pets"
+      td.s-bad "Refused"
+      td.elastic title="description contains “ZODUTE”"
+       span.cut "description contains “ZODUTE”"
+      td.s-muted "—"
+      td.right.s-muted "—"
+      td.s-muted "—"
+      td.elastic.s-bad title="“Pets” is not a category that can be given."
+       span.cut "“Pets” is not a category that can be given."
+      td.end
+       button.menu type="button" aria-label="Actions for Pets" data-do="menu:6" "…"
+  section.text
+   p.s-strong "Categorised once"
+  section.list
+   table.elastic-2
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Transaction"
+      th scope="col" "State"
+      th scope="col" "Category"
+      th.right scope="col" "Amount"
+      th scope="col" "Date"
+      th scope="col" "Account"
+      th.elastic scope="col"
+       span.cut "Why"
+      th.end
+    tbody
+     tr.data.opens data-row="7"
+      td.elastic title="ROZE & LIBO DIKOMO AGI CAZOKUBEJ PU"
+       span.cut "ROZE & LIBO DIKOMO AGI CAZOKUBEJ PU"
+      td "Accepted"
+      td "Shopping"
+      td.right "-$530.03"
+      td "Nov 5, 2024"
+      td "Citi Card"
+      td.elastic title="A single large purchase."
+       span.cut "A single large purchase."
+      td.end
+       button.menu type="button" aria-label="Actions for ROZE & LIBO DIKOMO AGI CAZOKUBEJ PU" data-do="menu:7" "…"
+     tr.data.opens data-row="8"
+      td.elastic title="I-ATERA RO JOGOPOV RO"
+       span.cut "I-ATERA RO JOGOPOV RO"
+      td "Accepted"
+      td "Travel"
+      td.right "-$68.85"
+      td "Oct 3, 2024"
+      td "Citi Card"
+      td.elastic title="A fare, by its amount."
+       span.cut "A fare, by its amount."
+      td.end
+       button.menu type="button" aria-label="Actions for I-ATERA RO JOGOPOV RO" data-do="menu:8" "…"
+     tr.data.opens data-row="9"
+      td.elastic title="ZERESOCA AL 7597858995 PU"
+       span.cut "ZERESOCA AL 7597858995 PU"
+      td.s-good "Has a category"
+      td "Home Care"
+      td.right "-$908.52"
+      td "Oct 6, 2024"
+      td "Citi Card"
+      td.elastic title="A repair."
+       span.cut "A repair."
+      td.end
+       button.menu type="button" aria-label="Actions for ZERESOCA AL 7597858995 PU" data-do="menu:9" "…"
+     tr.data.opens data-row="10"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-bad "Refused"
+      td "Travel"
+      td.right.s-muted "—"
+      td.s-muted "—"
+      td.s-muted "—"
+      td.elastic.s-bad title="There is no transaction 999: those asked about are numbered from 1 to 97."
+       span.cut "There is no transaction 999: those asked about are numbered from 1 to 97."
+      td.end
+       button.menu type="button" aria-label="Actions for —" data-do="menu:10" "…"
+  section.text
+   p.s-strong "Claude's notes"
+   p "I could not tell what Vapubojonum is."
+   p "A category for pets seems to be missing."
+ footer
+  p.status
+   span "5 to apply, 1 saved, 1 has a category, 3 refused"

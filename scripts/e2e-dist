@@ -1,0 +1,40 @@
+#!/usr/bin/env bash
+# Copyright 2026 Ariel Weisberg
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
+# The test of the distribution and of the scripts that install it (docs/design/09-build-deploy.md §5).
+# Usage: scripts/e2e-dist [--keep]
+#
+# Makes a PKI folder with scripts/pki, checks that scripts/build-dist refuses a missing folder, a missing file
+# and a server certificate that is ending or has expired, builds the distribution, starts it with no JDK in its
+# environment, imports a sample of each format into it over mutual TLS and reads the transactions and the
+# spending screen. Then scripts/install-core and scripts/uninstall-core: once with --no-launchctl, and then an
+# install, two upgrades, an upgrade to a core that does not start, the way back from it, and the uninstall,
+# each of which starts and stops the installed core through launchctl.
+#
+# The real launchctl is never run. The scripts are given scripts/lib/fake_launchctl.py in $BUDGET_LAUNCHCTL,
+# which starts the agent's program as launchd would, stops it, and says whether it runs.
+# Prints one summary line and exits 0, or says which step failed and exits 1.
+#
+# Everything lives in one temporary folder outside the repo, removed after a run that passes; --keep leaves it
+# then too and prints its path. A step that fails leaves the folder, says where it is, and prints the end of
+# each core's log in it. The run ends by checking that nothing changed in ~/Budget, ~/budget-secrets, or where
+# the scripts write by default in ~/Library and ~/.local (names and modification times; no file is read), nor
+# in the working tree. scripts/check does not run this: it builds, starts processes and takes longer.
+set -u
+
+root=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd -P)
+. "$root/scripts/lib/python.sh"
+require_python || exit 2
+PYTHONDONTWRITEBYTECODE=1 exec "$PYTHON" "$root/scripts/lib/e2e_dist.py" "$@"

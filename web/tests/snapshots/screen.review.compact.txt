@@ -1,0 +1,287 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Claude's review of the rules"
+ nav.actions aria-label="Actions"
+  button.destructive type="button" data-do="action:2" title="Throws the review away once you confirm; no rule is changed." "Dismiss"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-muted "Claude read 12 rules against 628 transactions, all there are. Nothing changes until you accept a suggestion and apply. What a suggestion would change is counted over every transaction, not only those."
+  section.list
+   div.records
+    div.record.data.opens data-row="1"
+     div.first
+      span.title "Merge 2 rules into one"
+     div.second
+      span.subtitle "Both are transfers; one rule can say so."
+      span.status.s-muted "Not accepted"
+     button.menu type="button" aria-label="Actions for Merge 2 rules into one" data-do="menu:1" "…"
+    div.record.data.opens data-row="2"
+     div.first
+      span.title "Replace 1 rule with 1"
+     div.second
+      span.subtitle "Ukejo sells food to cook, not meals."
+      span.status.s-warn "Not accepted, changes categories"
+     button.menu type="button" aria-label="Actions for Replace 1 rule with 1" data-do="menu:2" "…"
+    div.record.data.opens data-row="3"
+     div.first
+      span.title "Remove 2 rules"
+     div.second
+      span.subtitle "Neither has matched a transaction."
+      span.status.s-muted "Not accepted"
+     button.menu type="button" aria-label="Actions for Remove 2 rules" data-do="menu:3" "…"
+    div.record.data.opens data-row="4"
+     div.first
+      span.title "Add 1 rule"
+     div.second
+      span.subtitle "Paid every two weeks, as rent is, and no rule names it."
+      span.status.s-warn "Not accepted, changes categories"
+     button.menu type="button" aria-label="Actions for Add 1 rule" data-do="menu:4" "…"
+    div.record.data.opens data-row="5"
+     div.first
+      span.title "Remove 1 rule"
+     div.second
+      span.subtitle.s-bad "A rule it names is gone or was changed since Claude was asked."
+      span.status.s-bad "No longer fits"
+     button.menu type="button" aria-label="Actions for Remove 1 rule" data-do="menu:5" "…"
+    div.record.data.opens data-row="6"
+     div.first
+      span.title "Remove 1 rule"
+     div.second
+      span.subtitle.s-bad "There is no rule 99: the rules are numbered from 1 to 12."
+      span.status.s-bad "Refused"
+     button.menu type="button" aria-label="Actions for Remove 1 rule" data-do="menu:6" "…"
+    div.record.data.opens data-row="7"
+     div.first
+      span.title "Add 1 rule"
+     div.second
+      span.subtitle.s-bad "“Pets” is not a category that can be given."
+      span.status.s-bad "Refused"
+     button.menu type="button" aria-label="Actions for Add 1 rule" data-do="menu:7" "…"
+  section.text
+   p.s-strong "Claude's notes"
+   p "The long rule for groceries is right as it is."
+   p "I could not tell what Vapubojonum is."
+ footer
+  p.status
+   span "0 accepted of 7, 2 refused, 1 no longer fits"
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "Claude's review of the rules"
+ nav.actions aria-label="Actions"
+  button.destructive type="button" data-do="action:2" title="Throws the review away once you confirm; no rule is changed." "Dismiss"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-muted "Claude read 12 rules against 628 transactions, all there are. Nothing changes until you accept a suggestion and apply. What a suggestion would change is counted over every transaction, not only those."
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th scope="col" "Suggestion"
+      th scope="col" "State"
+      th.elastic scope="col"
+       span.cut "Why"
+      th.right scope="col" "Category changes"
+      th.right scope="col" "Name changes"
+      th.end
+    tbody
+     tr.data.opens data-row="1"
+      td "Merge 2 rules into one"
+      td.s-muted "Not accepted"
+      td.elastic title="Both are transfers; one rule can say so."
+       span.cut "Both are transfers; one rule can say so."
+      td.right.s-muted "0"
+      td.right.s-accent "23"
+      td.end
+       button.menu type="button" aria-label="Actions for Merge 2 rules into one" data-do="menu:1" "…"
+     tr.data.opens data-row="2"
+      td "Replace 1 rule with 1"
+      td.s-warn "Not accepted, changes categories"
+      td.elastic title="Ukejo sells food to cook, not meals."
+       span.cut "Ukejo sells food to cook, not meals."
+      td.right.s-warn "111"
+      td.right.s-muted "0"
+      td.end
+       button.menu type="button" aria-label="Actions for Replace 1 rule with 1" data-do="menu:2" "…"
+     tr.data.opens data-row="3"
+      td "Remove 2 rules"
+      td.s-muted "Not accepted"
+      td.elastic title="Neither has matched a transaction."
+       span.cut "Neither has matched a transaction."
+      td.right.s-muted "0"
+      td.right.s-muted "0"
+      td.end
+       button.menu type="button" aria-label="Actions for Remove 2 rules" data-do="menu:3" "…"
+     tr.data.opens data-row="4"
+      td "Add 1 rule"
+      td.s-warn "Not accepted, changes categories"
+      td.elastic title="Paid every two weeks, as rent is, and no rule names it."
+       span.cut "Paid every two weeks, as rent is, and no rule names it."
+      td.right.s-warn "10"
+      td.right.s-accent "11"
+      td.end
+       button.menu type="button" aria-label="Actions for Add 1 rule" data-do="menu:4" "…"
+     tr.data.opens data-row="5"
+      td "Remove 1 rule"
+      td.s-bad "No longer fits"
+      td.elastic.s-bad title="A rule it names is gone or was changed since Claude was asked."
+       span.cut "A rule it names is gone or was changed since Claude was asked."
+      td.right.s-muted "—"
+      td.right.s-muted "—"
+      td.end
+       button.menu type="button" aria-label="Actions for Remove 1 rule" data-do="menu:5" "…"
+     tr.data.opens data-row="6"
+      td "Remove 1 rule"
+      td.s-bad "Refused"
+      td.elastic.s-bad title="There is no rule 99: the rules are numbered from 1 to 12."
+       span.cut "There is no rule 99: the rules are numbered from 1 to 12."
+      td.right.s-muted "—"
+      td.right.s-muted "—"
+      td.end
+       button.menu type="button" aria-label="Actions for Remove 1 rule" data-do="menu:6" "…"
+     tr.data.opens data-row="7"
+      td "Add 1 rule"
+      td.s-bad "Refused"
+      td.elastic.s-bad title="“Pets” is not a category that can be given."
+       span.cut "“Pets” is not a category that can be given."
+      td.right.s-muted "—"
+      td.right.s-muted "—"
+      td.end
+       button.menu type="button" aria-label="Actions for Add 1 rule" data-do="menu:7" "…"
+  section.text
+   p.s-strong "Claude's notes"
+   p "The long rule for groceries is right as it is."
+   p "I could not tell what Vapubojonum is."
+ footer
+  p.status
+   span "0 accepted of 7, 2 refused, 1 no longer fits"
+== 1280 ==
+div.app
+ header
+  div.titles
+   h1 "Claude's review of the rules"
+ nav.actions aria-label="Actions"
+  button.destructive type="button" data-do="action:2" title="Throws the review away once you confirm; no rule is changed." "Dismiss"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-muted "Claude read 12 rules against 628 transactions, all there are. Nothing changes until you accept a suggestion and apply. What a suggestion would change is counted over every transaction, not only those."
+  section.list
+   table.elastic-3
+    thead
+     tr
+      th scope="col" "Suggestion"
+      th scope="col" "State"
+      th.elastic scope="col"
+       span.cut "Why"
+      th.right scope="col" "Category changes"
+      th.right scope="col" "Name changes"
+      th.elastic scope="col"
+       span.cut "Goes"
+      th.elastic scope="col"
+       span.cut "Comes"
+      th.end
+    tbody
+     tr.data.opens data-row="1"
+      td "Merge 2 rules into one"
+      td.s-muted "Not accepted"
+      td.elastic title="Both are transfers; one rule can say so."
+       span.cut "Both are transfers; one rule can say so."
+      td.right.s-muted "0"
+      td.right.s-accent "23"
+      td.elastic title="Account Transfers, when merchant matches “^(payment|ach deposit)”; Account Transfers, named “Ukejo Payroll”, when merchant equals “UKEJO ISO.”"
+       span.cut "Account Transfers, when merchant matches “^(payment|ach deposit)”; Account Transfers, named “Ukejo Payroll”, when merchant equals “UKEJO ISO.”"
+      td.elastic title="Account Transfers, when merchant matches “^(payment|ach deposit|ukejo iso\\.)”"
+       span.cut "Account Transfers, when merchant matches “^(payment|ach deposit|ukejo iso\\.)”"
+      td.end
+       button.menu type="button" aria-label="Actions for Merge 2 rules into one" data-do="menu:1" "…"
+     tr.data.opens data-row="2"
+      td "Replace 1 rule with 1"
+      td.s-warn "Not accepted, changes categories"
+      td.elastic title="Ukejo sells food to cook, not meals."
+       span.cut "Ukejo sells food to cook, not meals."
+      td.right.s-warn "111"
+      td.right.s-muted "0"
+      td.elastic title="Dining Out, when merchant starts with “Ukejo”"
+       span.cut "Dining Out, when merchant starts with “Ukejo”"
+      td.elastic title="Groceries, when merchant starts with “Ukejo”"
+       span.cut "Groceries, when merchant starts with “Ukejo”"
+      td.end
+       button.menu type="button" aria-label="Actions for Replace 1 rule with 1" data-do="menu:2" "…"
+     tr.data.opens data-row="3"
+      td "Remove 2 rules"
+      td.s-muted "Not accepted"
+      td.elastic title="Neither has matched a transaction."
+       span.cut "Neither has matched a transaction."
+      td.right.s-muted "0"
+      td.right.s-muted "0"
+      td.elastic title="Shopping, named “Edanoc”, when merchant contains “edanoc”; Groceries, named “Ezageh Hunaza”, when merchant matches “^ezageh\\s+hunaza\\b”"
+       span.cut "Shopping, named “Edanoc”, when merchant contains “edanoc”; Groceries, named “Ezageh Hunaza”, when merchant matches “^ezageh\\s+hunaza\\b”"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.end
+       button.menu type="button" aria-label="Actions for Remove 2 rules" data-do="menu:3" "…"
+     tr.data.opens data-row="4"
+      td "Add 1 rule"
+      td.s-warn "Not accepted, changes categories"
+      td.elastic title="Paid every two weeks, as rent is, and no rule names it."
+       span.cut "Paid every two weeks, as rent is, and no rule names it."
+      td.right.s-warn "10"
+      td.right.s-accent "11"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.elastic title="Housing, named “Kuteb Rote”, when description contains “KUTEB ROTE”"
+       span.cut "Housing, named “Kuteb Rote”, when description contains “KUTEB ROTE”"
+      td.end
+       button.menu type="button" aria-label="Actions for Add 1 rule" data-do="menu:4" "…"
+     tr.data.opens data-row="5"
+      td "Remove 1 rule"
+      td.s-bad "No longer fits"
+      td.elastic.s-bad title="A rule it names is gone or was changed since Claude was asked."
+       span.cut "A rule it names is gone or was changed since Claude was asked."
+      td.right.s-muted "—"
+      td.right.s-muted "—"
+      td.elastic title="Housing, when description contains “zuv” (disabled)"
+       span.cut "Housing, when description contains “zuv” (disabled)"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.end
+       button.menu type="button" aria-label="Actions for Remove 1 rule" data-do="menu:5" "…"
+     tr.data.opens data-row="6"
+      td "Remove 1 rule"
+      td.s-bad "Refused"
+      td.elastic.s-bad title="There is no rule 99: the rules are numbered from 1 to 12."
+       span.cut "There is no rule 99: the rules are numbered from 1 to 12."
+      td.right.s-muted "—"
+      td.right.s-muted "—"
+      td.elastic title="1 rule, by a number"
+       span.cut "1 rule, by a number"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.end
+       button.menu type="button" aria-label="Actions for Remove 1 rule" data-do="menu:6" "…"
+     tr.data.opens data-row="7"
+      td "Add 1 rule"
+      td.s-bad "Refused"
+      td.elastic.s-bad title="“Pets” is not a category that can be given."
+       span.cut "“Pets” is not a category that can be given."
+      td.right.s-muted "—"
+      td.right.s-muted "—"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.elastic title="Pets, when description contains “ZODUTE”"
+       span.cut "Pets, when description contains “ZODUTE”"
+      td.end
+       button.menu type="button" aria-label="Actions for Add 1 rule" data-do="menu:7" "…"
+  section.text
+   p.s-strong "Claude's notes"
+   p "The long rule for groceries is right as it is."
+   p "I could not tell what Vapubojonum is."
+ footer
+  p.status
+   span "0 accepted of 7, 2 refused, 1 no longer fits"

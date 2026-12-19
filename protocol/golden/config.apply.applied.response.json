@@ -1,0 +1,8 @@
+{
+  "jsonrpc": "2.0",
+  "id": 308,
+  "result": {
+    "nav": "pop",
+    "message": {"level": "info", "text": "Applied 7 changes; 3 transactions changed. A snapshot was taken first."}
+  }
+}

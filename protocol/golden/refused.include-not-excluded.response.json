@@ -1,0 +1,5 @@
+{
+  "jsonrpc": "2.0",
+  "id": 192,
+  "error": {"code": -32000, "message": "This transaction is not excluded, so there is nothing to undo."}
+}

@@ -1,0 +1,11 @@
+Date,Time,Cardholder,Amount,Points,Balance,Status,Type,Merchant,Description
+2026-05-05,"9:00 AM","Riley Sample",12.00,36,,Pending,Purchase,"Corner Deli",
+2026-05-04,"6:20 PM","Riley Sample",42.75,128,159.08,Posted,Purchase,Fenn’s Bakery,"FENN’S BAKERY ASHLAND OR"
+2026-05-04,"1:30 AM","Jordan Quinn Sample",9.99,30,116.33,Posted,Purchase,Streamly,"STREAMLY.COM 800-555-0100 CA"
+2026-05-03,"11:45 AM","Jordan Quinn Sample",-500.00,0,106.34,Posted,Payment,Payment,"PAYMENT - THANK YOU"
+2026-05-03,"2:10 AM","Riley Sample",18.25,55,606.34,Posted,Purchase,Craftly,"Craftly.com*LUMENBEADS BROOKLYN NY"
+2026-05-02,"2:55 PM","Jordan Quinn Sample",7.80,23,588.09,Posted,Purchase,"Willow Kettle","WILLOW KETTLE CAFE BRAMBLETON OH"
+2026-05-02,"12:15 AM","Riley Sample",31.10,93,580.29,Posted,Purchase,Orchard,"ORCHARD MARKET DOVER DE"
+2026-05-01,"7:40 PM","Jordan Quinn Sample",-25.00,-75,549.19,Posted,Refund,"Refund: Dellwood Drug","DELLWOOD DRUG #3318 BRAMBLETON OH"
+2026-05-01,"8:05 AM","Riley Sample",64.20,193,574.19,Posted,Purchase,"Lark, Hollow & Pine","LARK, HOLLOW & PINE DOVER DE"
+2026-05-01,"1:30 AM","Jordan Quinn Sample",9.99,30,509.99,Posted,Purchase,Streamly,"STREAMLY.COM 800-555-0100 CA"

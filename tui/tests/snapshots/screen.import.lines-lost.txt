@@ -1,0 +1,29 @@
+golden: screen.import.lines-lost.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|citi-lost.csv  Failed · Citi Card                                                                                                           |
+|  Rows 0   Added —   Already known —   Pending replaced —   Superseded —                                                                    |
+|                                                                                                                                            |
+|  File         citi-lost.csv                                                                                                                |
+|  State        Failed                                                                                                                       |
+|  Format       citi-card-csv, parser 1                                                                                                      |
+|  Account      Citi Card                                                                                                                    |
+|  Dates        —                                                                                                                            |
+|  Received     Nov 3, 2026, 9:00 AM                                                                                                         |
+|  Rows         0 posted, 0 pending, 0 void                                                                                                  |
+|  Archived as  archive/2026-11/42999a28b1c0d322_citi-lost.csv                                                                               |
+|  SHA-256      42999a28b1c0d322                                                                                                             |
+|                                                                                                                                            |
+|  The lines that the checks name cannot be shown: the archived file could not be read.                                                      |
+|                                                                                                                                            |
+|  Checks                                                                                                                                    |
+|  Check                                                                                       Result  Message                         Line  |
+|  citi.date                                                                                   Failed  date is not a valid MM/DD/YYYY  Line 2|
+|  citi.csv                                                                                    Passed  —                               —     |
+|  citi.header                                                                                 Passed  —                               —     |
+|  citi.field-count                                                                            Passed  —                               —     |
+|  citi.amount                                                                                 Passed  —                               —     |
+|? help                                                                                                                                      |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

@@ -1,0 +1,19 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Apply a file"
+   p.subtitle "budget-config.yaml"
+ nav.actions aria-label="Actions"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-strong "This file changes nothing."
+   p "The categories, rules, totals and budgets are as it says, and so is every decision it lists."
+ footer
+  p.status
+   span "Nothing to apply."
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

@@ -1,0 +1,2 @@
+# Repo-relative paths of test certificates or keys that may be committed. One per line.
+# Empty on purpose: tests generate what they need in temporary folders.

@@ -1,0 +1,380 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Gagehimeleru Market"
+   p.subtitle "Aug 6, 2024 · Citi Card · -$49.18"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:1" title="Gives the transaction a category you choose, which then wins over the rules." "Categorize"
+  button type="button" data-do="action:2" title="Leaves the transaction out of spending and budgets, for a reason you choose." "Exclude"
+  button type="button" data-do="action:3" title="Names the merchant yourself for this transaction; blank returns to the rules' name." "Rename merchant"
+  button.rest type="button" data-do="rest" "More"
+ main
+  section.detail
+   dl
+    div.item
+     dt "Merchant"
+     dd "Gagehimeleru Market"
+    div.item
+     dt "Amount"
+     dd "-$49.18"
+    div.item
+     dt "Kind"
+     dd "Spend"
+    div.item
+     dt "Date"
+     dd "Aug 6, 2024"
+    div.item
+     dt "Status"
+     dd "Posted"
+    div.item
+     dt "Count"
+     dd "2"
+    div.item
+     dt "Hidden"
+     dd.s-warn "1 of 2 copies: they are left out of every list and total"
+    div.item
+     dt "Account"
+     dd "Citi Card"
+    div.item
+     dt "Note"
+     dd "The weekly shop"
+   h2 "Category"
+   dl
+    div.item
+     dt "Category"
+     dd "Groceries"
+    div.item
+     dt "Decided by"
+     dd "Your decision"
+    div.item
+     dt "The rules say"
+     dd.s-muted "Uncategorized"
+   h2 "Merchant"
+   dl
+    div.item
+     dt "Name from"
+     dd "Your name for it"
+    div.item
+     dt "Statement text"
+     dd "GAGEHIMELERU AGI CAZOKUBEJ PU"
+    div.item
+     dt "Description"
+     dd "GAGEHIMELERU AGI CAZOKUBEJ PU null XXXXXXXXXXXX7723"
+  section.text
+   p.s-strong "Decisions"
+  section.list
+   div.records
+    div.record.data
+     div.first
+      span.title "Category: Groceries"
+     div.second
+      span.status "Nov 26, 2026, 10:00 AM"
+    div.record.data
+     div.first
+      span.title "Merchant: Gagehimeleru Market"
+     div.second
+      span.status "Nov 26, 2026, 10:01 AM"
+    div.record.data
+     div.first
+      span.title "Note: The weekly shop"
+     div.second
+      span.status "Nov 26, 2026, 10:02 AM"
+    div.record.data
+     div.first
+      span.title "Hidden: 1 copy"
+     div.second
+      span.status "Nov 26, 2026, 10:03 AM"
+  section.text
+   p.s-strong "History"
+  section.list
+   div.records
+    div.record.data.opens data-row="v1"
+     div.first
+      span.title "Added"
+     div.second
+      span.subtitle "Account assigned"
+      span.status "Nov 20, 2026, 9:00 AM"
+  section.text
+   p.s-strong "Source rows"
+  section.list
+   div.records
+    div.record.data.opens data-row="s1"
+     div.first
+      span.title "citi-card-csv-2-early.csv"
+      span.value "Line 59"
+     div.second
+      span.status "Nov 20, 2026, 9:00 AM"
+    div.record.data.opens data-row="s2"
+     div.first
+      span.title "citi-card-csv-2-early.csv"
+      span.value "Line 60"
+     div.second
+      span.status "Nov 20, 2026, 9:00 AM"
+ footer
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "Gagehimeleru Market"
+   p.subtitle "Aug 6, 2024 · Citi Card · -$49.18"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:1" title="Gives the transaction a category you choose, which then wins over the rules." "Categorize"
+  button type="button" data-do="action:2" title="Leaves the transaction out of spending and budgets, for a reason you choose." "Exclude"
+  button type="button" data-do="action:3" title="Names the merchant yourself for this transaction; blank returns to the rules' name." "Rename merchant"
+  button type="button" data-do="action:4" title="Writes a note of your own on the transaction, or clears the one it has." "Note"
+  button type="button" data-do="action:5" title="Chooses how many copies of this transaction are hidden; nothing is deleted." "Hide copies"
+  button type="button" data-do="action:6" title="Counts a purchase in equal monthly parts instead of all in the month it was bought." "Spread"
+  button.rest type="button" data-do="rest" "More"
+ main
+  section.detail
+   dl
+    div.item
+     dt "Merchant"
+     dd "Gagehimeleru Market"
+    div.item
+     dt "Amount"
+     dd "-$49.18"
+    div.item
+     dt "Kind"
+     dd "Spend"
+    div.item
+     dt "Date"
+     dd "Aug 6, 2024"
+    div.item
+     dt "Status"
+     dd "Posted"
+    div.item
+     dt "Count"
+     dd "2"
+    div.item
+     dt "Hidden"
+     dd.s-warn "1 of 2 copies: they are left out of every list and total"
+    div.item
+     dt "Account"
+     dd "Citi Card"
+    div.item
+     dt "Note"
+     dd "The weekly shop"
+   h2 "Category"
+   dl
+    div.item
+     dt "Category"
+     dd "Groceries"
+    div.item
+     dt "Decided by"
+     dd "Your decision"
+    div.item
+     dt "The rules say"
+     dd.s-muted "Uncategorized"
+   h2 "Merchant"
+   dl
+    div.item
+     dt "Name from"
+     dd "Your name for it"
+    div.item
+     dt "Statement text"
+     dd "GAGEHIMELERU AGI CAZOKUBEJ PU"
+    div.item
+     dt "Description"
+     dd "GAGEHIMELERU AGI CAZOKUBEJ PU null XXXXXXXXXXXX7723"
+  section.text
+   p.s-strong "Decisions"
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Decision"
+      th scope="col" "When"
+    tbody
+     tr.data
+      td.elastic title="Category: Groceries"
+       span.cut "Category: Groceries"
+      td "Nov 26, 2026, 10:00 AM"
+     tr.data
+      td.elastic title="Merchant: Gagehimeleru Market"
+       span.cut "Merchant: Gagehimeleru Market"
+      td "Nov 26, 2026, 10:01 AM"
+     tr.data
+      td.elastic title="Note: The weekly shop"
+       span.cut "Note: The weekly shop"
+      td "Nov 26, 2026, 10:02 AM"
+     tr.data
+      td.elastic title="Hidden: 1 copy"
+       span.cut "Hidden: 1 copy"
+      td "Nov 26, 2026, 10:03 AM"
+  section.text
+   p.s-strong "History"
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th scope="col" "Change"
+      th scope="col" "When"
+      th scope="col" "Cause"
+      th.elastic scope="col"
+       span.cut "File"
+    tbody
+     tr.data.opens data-row="v1"
+      td "Added"
+      td "Nov 20, 2026, 9:00 AM"
+      td "Account assigned"
+      td.elastic title="citi-card-csv-2-early.csv"
+       span.cut "citi-card-csv-2-early.csv"
+  section.text
+   p.s-strong "Source rows"
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "File"
+      th.right scope="col" "Line"
+      th scope="col" "Received"
+    tbody
+     tr.data.opens data-row="s1"
+      td.elastic title="citi-card-csv-2-early.csv"
+       span.cut "citi-card-csv-2-early.csv"
+      td.right "Line 59"
+      td "Nov 20, 2026, 9:00 AM"
+     tr.data.opens data-row="s2"
+      td.elastic title="citi-card-csv-2-early.csv"
+       span.cut "citi-card-csv-2-early.csv"
+      td.right "Line 60"
+      td "Nov 20, 2026, 9:00 AM"
+ footer
+== 1280 ==
+div.app
+ header
+  div.titles
+   h1 "Gagehimeleru Market"
+   p.subtitle "Aug 6, 2024 · Citi Card · -$49.18"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:1" title="Gives the transaction a category you choose, which then wins over the rules." "Categorize"
+  button type="button" data-do="action:2" title="Leaves the transaction out of spending and budgets, for a reason you choose." "Exclude"
+  button type="button" data-do="action:3" title="Names the merchant yourself for this transaction; blank returns to the rules' name." "Rename merchant"
+  button type="button" data-do="action:4" title="Writes a note of your own on the transaction, or clears the one it has." "Note"
+  button type="button" data-do="action:5" title="Chooses how many copies of this transaction are hidden; nothing is deleted." "Hide copies"
+  button type="button" data-do="action:6" title="Counts a purchase in equal monthly parts instead of all in the month it was bought." "Spread"
+  button type="button" data-do="action:7" title="Marks the transaction to see totals as if it were not spent; again to unmark." "What if"
+  button type="button" data-do="action:8" title="Starts a rule from this transaction's text; you see its effect before saving." "Rule from this"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.detail
+   dl
+    div.item
+     dt "Merchant"
+     dd "Gagehimeleru Market"
+    div.item
+     dt "Amount"
+     dd "-$49.18"
+    div.item
+     dt "Kind"
+     dd "Spend"
+    div.item
+     dt "Date"
+     dd "Aug 6, 2024"
+    div.item
+     dt "Status"
+     dd "Posted"
+    div.item
+     dt "Count"
+     dd "2"
+    div.item
+     dt "Hidden"
+     dd.s-warn "1 of 2 copies: they are left out of every list and total"
+    div.item
+     dt "Account"
+     dd "Citi Card"
+    div.item
+     dt "Note"
+     dd "The weekly shop"
+   h2 "Category"
+   dl
+    div.item
+     dt "Category"
+     dd "Groceries"
+    div.item
+     dt "Decided by"
+     dd "Your decision"
+    div.item
+     dt "The rules say"
+     dd.s-muted "Uncategorized"
+   h2 "Merchant"
+   dl
+    div.item
+     dt "Name from"
+     dd "Your name for it"
+    div.item
+     dt "Statement text"
+     dd "GAGEHIMELERU AGI CAZOKUBEJ PU"
+    div.item
+     dt "Description"
+     dd "GAGEHIMELERU AGI CAZOKUBEJ PU null XXXXXXXXXXXX7723"
+  section.text
+   p.s-strong "Decisions"
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Decision"
+      th scope="col" "When"
+    tbody
+     tr.data
+      td.elastic title="Category: Groceries"
+       span.cut "Category: Groceries"
+      td "Nov 26, 2026, 10:00 AM"
+     tr.data
+      td.elastic title="Merchant: Gagehimeleru Market"
+       span.cut "Merchant: Gagehimeleru Market"
+      td "Nov 26, 2026, 10:01 AM"
+     tr.data
+      td.elastic title="Note: The weekly shop"
+       span.cut "Note: The weekly shop"
+      td "Nov 26, 2026, 10:02 AM"
+     tr.data
+      td.elastic title="Hidden: 1 copy"
+       span.cut "Hidden: 1 copy"
+      td "Nov 26, 2026, 10:03 AM"
+  section.text
+   p.s-strong "History"
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th scope="col" "Change"
+      th scope="col" "When"
+      th scope="col" "Cause"
+      th.elastic scope="col"
+       span.cut "File"
+    tbody
+     tr.data.opens data-row="v1"
+      td "Added"
+      td "Nov 20, 2026, 9:00 AM"
+      td "Account assigned"
+      td.elastic title="citi-card-csv-2-early.csv"
+       span.cut "citi-card-csv-2-early.csv"
+  section.text
+   p.s-strong "Source rows"
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "File"
+      th.right scope="col" "Line"
+      th scope="col" "Received"
+    tbody
+     tr.data.opens data-row="s1"
+      td.elastic title="citi-card-csv-2-early.csv"
+       span.cut "citi-card-csv-2-early.csv"
+      td.right "Line 59"
+      td "Nov 20, 2026, 9:00 AM"
+     tr.data.opens data-row="s2"
+      td.elastic title="citi-card-csv-2-early.csv"
+       span.cut "citi-card-csv-2-early.csv"
+      td.right "Line 60"
+      td "Nov 20, 2026, 9:00 AM"
+ footer

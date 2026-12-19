@@ -1,0 +1,307 @@
+== 390 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:4" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Budget"
+   p.subtitle "August 2022"
+  button.step.next type="button" data-do="action:5" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:0" title="Reads bank exports you choose and adds their transactions." "Import files"
+  button type="button" data-do="action:1" title="Shows each category's budget for a month: what it may spend, has spent and has left." "Budget"
+  button type="button" data-do="action:2" title="Lists every transaction of the period shown, over all accounts." "All transactions"
+  button.rest type="button" data-do="rest" "More"
+ main
+  section.stats
+   dl.tiles
+    div.tile title="Spends less refunds in the period shown, with or without a category."
+     dt "Spending"
+     dd "$1,768.17"
+    div.tile title="What was spent in the period shown without a category."
+     dt "Uncategorized"
+     dd.s-warn "$1,589.98"
+     dd.note "16 transactions"
+  section.text
+   p.s-muted "To give the uncategorized a category, open Uncategorized or Patterns."
+  section.text
+   p.s-strong "Spending by category"
+  section.list
+   div.records
+    div.record.data.opens data-row="c5"
+     div.first
+      span.title "Groceries"
+      span.value "$108.84"
+    div.record.data.opens data-row="c12"
+     div.first
+      span.title "Dining Out"
+      span.value "$69.35"
+  section.text
+   p "No budget is set for August 2022. To set one, open Budget and choose New budget."
+  section.text
+   p.s-strong "Accounts"
+  section.list
+   div.records
+    div.record.data.opens data-row="bofa-checking"
+     div.first
+      span.title "BofA Checking"
+      span.value "136"
+     div.second
+      span.subtitle
+      span.status "Jun 11, 2024 – May 9, 2025"
+    div.record.data.opens data-row="citi-card"
+     div.first
+      span.title "Citi Card"
+      span.value "106"
+     div.second
+      span.subtitle
+      span.status "Jun 6, 2024 – Nov 30, 2024"
+    div.record.data.opens data-row="robinhood-card"
+     div.first
+      span.title "Robinhood Card"
+      span.value "0"
+     div.second
+      span.subtitle
+      span.status.s-muted "No transactions"
+    div.record.data.opens data-row="apple-card"
+     div.first
+      span.title "Apple Card"
+      span.value "386"
+     div.second
+      span.subtitle.s-warn "1 file needs attention"
+      span.status "Jun 7, 2022 – Jan 3, 2025"
+    div.record.data.opens data-row="citi-card-2"
+     div.first
+      span.title "Citi Card 2"
+      span.value "0"
+     div.second
+      span.subtitle
+      span.status.s-muted "No transactions"
+  section.stats
+   dl.tiles
+    div.tile title="Every transaction imported, in all accounts and all months."
+     dt "Transactions"
+     dd "628"
+    div.tile title="Transactions of any month that count as spending and wait for a category."
+     dt "Uncategorized, all months"
+     dd.s-warn "354"
+    div.tile title="Every file given to an import, whatever state it is in now."
+     dt "Files"
+     dd "8"
+    div.tile title="Imported files that failed their checks, were not recognized, or wait for an account."
+     dt "Files needing attention"
+     dd.s-warn "3"
+ footer
+== 800 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:4" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Budget"
+   p.subtitle "August 2022"
+  button.step.next type="button" data-do="action:5" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:0" title="Reads bank exports you choose and adds their transactions." "Import files"
+  button type="button" data-do="action:1" title="Shows each category's budget for a month: what it may spend, has spent and has left." "Budget"
+  button type="button" data-do="action:2" title="Lists every transaction of the period shown, over all accounts." "All transactions"
+  button type="button" data-do="action:3" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:6" title="Compares what each category spent, month beside month or year beside year." "Spending"
+  button type="button" data-do="action:7" title="Lists the transactions of the period that have no category yet." "Uncategorized"
+  button.rest type="button" data-do="rest" "More"
+ main
+  section.stats
+   dl.tiles
+    div.tile title="Spends less refunds in the period shown, with or without a category."
+     dt "Spending"
+     dd "$1,768.17"
+    div.tile title="What was spent in the period shown without a category."
+     dt "Uncategorized"
+     dd.s-warn "$1,589.98"
+     dd.note "16 transactions"
+  section.text
+   p.s-muted "To give the uncategorized a category, open Uncategorized or Patterns."
+  section.text
+   p.s-strong "Spending by category"
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Category"
+      th.right scope="col" "Spent"
+    tbody
+     tr.data.opens data-row="c5"
+      td "Groceries"
+      td.right "$108.84"
+     tr.data.opens data-row="c12"
+      td "Dining Out"
+      td.right "$69.35"
+  section.text
+   p "No budget is set for August 2022. To set one, open Budget and choose New budget."
+  section.text
+   p.s-strong "Accounts"
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Account"
+      th.right scope="col" "Transactions"
+      th scope="col" "Dates"
+      th scope="col" "Last import"
+      th scope="col" "Files"
+    tbody
+     tr.data.opens data-row="bofa-checking"
+      td "BofA Checking"
+      td.right "136"
+      td "Jun 11, 2024 – May 9, 2025"
+      td "Nov 16, 2026, 9:00 AM"
+      td
+     tr.data.opens data-row="citi-card"
+      td "Citi Card"
+      td.right "106"
+      td "Jun 6, 2024 – Nov 30, 2024"
+      td "Nov 20, 2026, 9:00 AM"
+      td
+     tr.data.opens data-row="robinhood-card"
+      td "Robinhood Card"
+      td.right "0"
+      td.s-muted "No transactions"
+      td.s-muted "—"
+      td
+     tr.data.opens data-row="apple-card"
+      td "Apple Card"
+      td.right "386"
+      td "Jun 7, 2022 – Jan 3, 2025"
+      td "Nov 17, 2026, 9:00 AM"
+      td.s-warn "1 file needs attention"
+     tr.data.opens data-row="citi-card-2"
+      td "Citi Card 2"
+      td.right "0"
+      td.s-muted "No transactions"
+      td.s-muted "—"
+      td
+  section.stats
+   dl.tiles
+    div.tile title="Every transaction imported, in all accounts and all months."
+     dt "Transactions"
+     dd "628"
+    div.tile title="Transactions of any month that count as spending and wait for a category."
+     dt "Uncategorized, all months"
+     dd.s-warn "354"
+    div.tile title="Every file given to an import, whatever state it is in now."
+     dt "Files"
+     dd "8"
+    div.tile title="Imported files that failed their checks, were not recognized, or wait for an account."
+     dt "Files needing attention"
+     dd.s-warn "3"
+ footer
+== 1280 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:4" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Budget"
+   p.subtitle "August 2022"
+  button.step.next type="button" data-do="action:5" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:0" title="Reads bank exports you choose and adds their transactions." "Import files"
+  button type="button" data-do="action:1" title="Shows each category's budget for a month: what it may spend, has spent and has left." "Budget"
+  button type="button" data-do="action:2" title="Lists every transaction of the period shown, over all accounts." "All transactions"
+  button type="button" data-do="action:3" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:6" title="Compares what each category spent, month beside month or year beside year." "Spending"
+  button type="button" data-do="action:7" title="Lists the transactions of the period that have no category yet." "Uncategorized"
+  button type="button" data-do="action:8" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:10" title="Shows what the next twelve months leave to spend if the budgets hold." "Look ahead"
+  button type="button" data-do="action:11" title="Lists the purchases counted in monthly parts that still have months to come." "Spread purchases"
+  button type="button" data-do="action:12" title="Lists every file that was imported, and what was read from each." "Imports"
+  button type="button" data-do="action:13" title="Lists the rules that give transactions their category and merchant name." "Rules"
+  button type="button" data-do="action:14" title="Groups uncategorized transactions by merchant, so one rule can settle each group." "Patterns"
+  button type="button" data-do="action:15" title="Lists the categories, to add one, rename it, change its kind or retire it." "Categories"
+  button type="button" data-do="action:16" title="Lists the accounts: how many transactions each has, and when it last imported." "Accounts"
+  button type="button" data-do="action:17" title="Saves rules, categories, budgets and decisions to a settings file; changes nothing." "Export"
+  button type="button" data-do="action:18" title="Loads settings from a file Export saved; shows what would change before it does." "Apply a file"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.stats
+   dl.tiles
+    div.tile title="Spends less refunds in the period shown, with or without a category."
+     dt "Spending"
+     dd "$1,768.17"
+    div.tile title="What was spent in the period shown without a category."
+     dt "Uncategorized"
+     dd.s-warn "$1,589.98"
+     dd.note "16 transactions"
+  section.text
+   p.s-muted "To give the uncategorized a category, open Uncategorized or Patterns."
+  section.text
+   p.s-strong "Spending by category"
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Category"
+      th.right scope="col" "Spent"
+    tbody
+     tr.data.opens data-row="c5"
+      td "Groceries"
+      td.right "$108.84"
+     tr.data.opens data-row="c12"
+      td "Dining Out"
+      td.right "$69.35"
+  section.text
+   p "No budget is set for August 2022. To set one, open Budget and choose New budget."
+  section.text
+   p.s-strong "Accounts"
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Account"
+      th.right scope="col" "Transactions"
+      th scope="col" "Dates"
+      th scope="col" "Last import"
+      th scope="col" "Files"
+    tbody
+     tr.data.opens data-row="bofa-checking"
+      td "BofA Checking"
+      td.right "136"
+      td "Jun 11, 2024 – May 9, 2025"
+      td "Nov 16, 2026, 9:00 AM"
+      td
+     tr.data.opens data-row="citi-card"
+      td "Citi Card"
+      td.right "106"
+      td "Jun 6, 2024 – Nov 30, 2024"
+      td "Nov 20, 2026, 9:00 AM"
+      td
+     tr.data.opens data-row="robinhood-card"
+      td "Robinhood Card"
+      td.right "0"
+      td.s-muted "No transactions"
+      td.s-muted "—"
+      td
+     tr.data.opens data-row="apple-card"
+      td "Apple Card"
+      td.right "386"
+      td "Jun 7, 2022 – Jan 3, 2025"
+      td "Nov 17, 2026, 9:00 AM"
+      td.s-warn "1 file needs attention"
+     tr.data.opens data-row="citi-card-2"
+      td "Citi Card 2"
+      td.right "0"
+      td.s-muted "No transactions"
+      td.s-muted "—"
+      td
+  section.stats
+   dl.tiles
+    div.tile title="Every transaction imported, in all accounts and all months."
+     dt "Transactions"
+     dd "628"
+    div.tile title="Transactions of any month that count as spending and wait for a category."
+     dt "Uncategorized, all months"
+     dd.s-warn "354"
+    div.tile title="Every file given to an import, whatever state it is in now."
+     dt "Files"
+     dd "8"
+    div.tile title="Imported files that failed their checks, were not recognized, or wait for an account."
+     dt "Files needing attention"
+     dd.s-warn "3"
+ footer

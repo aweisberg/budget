@@ -1,0 +1,151 @@
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "demo.screen", "params": {"month": "2026-03"}},
+      "title": "March 2026",
+      "subtitle": "All accounts",
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {"label": "Budgeted", "hint": "An invented figure of what a month allows.", "value": "$600.00"},
+            {
+              "label": "Spent",
+              "hint": "An invented figure with a meter beside it.",
+              "value": {"text": "73%", "style": "warn", "meter": 0.73},
+              "note": "$438.00"
+            },
+            {
+              "label": "Remaining",
+              "hint": "An invented figure in the style of a good one.",
+              "value": {"text": "$162.00", "style": "good"}
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "fields": [
+            {"name": "month", "title": "Month", "role": "title", "priority": 1, "align": "left"},
+            {"name": "spent", "title": "Spent", "role": "value", "priority": 2, "align": "right"}
+          ],
+          "rows": [
+            {"kind": "data", "cells": ["January 2026", "$412.50"]},
+            {"kind": "data", "cells": ["February 2026", "$512.67"]},
+            {"kind": "data", "cells": ["March 2026", "$612.84"]}
+          ],
+          "select": "none"
+        },
+        {
+          "type": "list",
+          "fields": [
+            {"name": "merchant", "title": "Merchant", "role": "title", "priority": 1, "align": "left", "elastic": true},
+            {"name": "amount", "title": "Amount", "role": "value", "priority": 2, "align": "right"},
+            {"name": "category", "title": "Category", "role": "subtitle", "priority": 3, "align": "left"},
+            {"name": "date", "title": "Date", "role": "status", "priority": 4, "align": "left"},
+            {"name": "account", "title": "Account", "role": "meta", "priority": 5, "align": "left"},
+            {"name": "count", "title": "Count", "role": "meta", "priority": 6, "align": "right"}
+          ],
+          "rows": [
+            {"kind": "group", "cells": ["Mar 9, 2026", "", "", "", "", ""]},
+            {
+              "id": "t1",
+              "kind": "data",
+              "cells": [
+                "Corner Bakery",
+                {"text": "-$12.50", "style": "bad"},
+                {"text": "Uncategorized", "style": "muted"},
+                "Mar 9",
+                "Card",
+                "×2"
+              ],
+              "ref": {"txn": "t1"}
+            },
+            {
+              "id": "t2",
+              "kind": "data",
+              "cells": ["Paycheck", "$2,500.00", "Money in", "Mar 9", "Checking", ""],
+              "ref": {"txn": "t2"}
+            },
+            {"kind": "total", "cells": ["Total", "$2,475.00", "", "", "", ""]}
+          ],
+          "select": "multi",
+          "empty_text": "No transactions this month."
+        },
+        {
+          "type": "detail",
+          "groups": [
+            {"items": [{"label": "Account", "value": "Card"}]},
+            {
+              "title": "Sources",
+              "items": [
+                {"label": "File", "value": "card-2026-03.csv"},
+                {"label": "Status", "value": {"text": "posted", "style": "accent"}}
+              ]
+            }
+          ]
+        },
+        {"type": "text", "lines": ["Two rows need a category.", {"text": "Imported Mar 9.", "style": "strong"}]}
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Open",
+          "hint": "Shows the transaction in full.",
+          "role": "primary",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.transaction", "params": {}}
+        },
+        {
+          "id": "categorize",
+          "label": "Categorize",
+          "hint": "Gives the transaction a category you choose.",
+          "role": "normal",
+          "key": "c",
+          "scope": "row",
+          "call": {"method": "txn.categorize.form", "params": {}}
+        },
+        {
+          "id": "categorize_all",
+          "label": "Categorize all",
+          "hint": "Gives every chosen transaction one category.",
+          "role": "normal",
+          "key": "a",
+          "scope": "selection",
+          "call": {"method": "txn.categorize.form", "params": {}}
+        },
+        {
+          "id": "hide",
+          "label": "Hide",
+          "hint": "Takes the transaction out of every list and total.",
+          "role": "destructive",
+          "key": "x",
+          "scope": "row",
+          "call": {"method": "txn.hide", "params": {}}
+        },
+        {
+          "id": "previous",
+          "label": "Previous month",
+          "hint": "Goes to February.",
+          "role": "previous",
+          "key": "[",
+          "scope": "screen",
+          "call": {"method": "demo.screen", "params": {"month": "2026-02"}}
+        },
+        {
+          "id": "next",
+          "label": "Next month",
+          "hint": "Goes to April.",
+          "role": "next",
+          "key": "]",
+          "scope": "screen",
+          "call": {"method": "demo.screen", "params": {"month": "2026-04"}}
+        }
+      ],
+      "status": "2 uncategorized"
+    }
+  }
+}

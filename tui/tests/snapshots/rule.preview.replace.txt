@@ -1,0 +1,29 @@
+golden: rule.preview.replace.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Rule preview  A new rule, tested first                                                                                                      |
+|  When  description contains “GAGEHIMELERU”                                                                                                 |
+|                                                                                                                                            |
+|  Sets                                                                                                                                      |
+|  Category       Groceries                                                                                                                  |
+|  Merchant name  Gagehimeleru Market                                                                                                        |
+|  Note           The weekly shop                                                                                                            |
+|                                                                                                                                            |
+|  Matches 11   Category changes 10   Name changes 10                                                                                        |
+|                                                                                                                                            |
+|  1 of the matches keeps what you decided by hand.                                                                                          |
+|                                                                                                                                            |
+|  The transactions it matches                                                                                                               |
+|  Statement text                        Amount  Category                   Merchant name                                        Date        |
+|> GAGEHIMELERU AGI CAZOKUBEJ PU        -$49.18  Uncategorized → Groceries  Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market  Sep 17, 2024|
+|  GAGEHIMELERU AGI CAZOKUBEJ PU        -$49.18  Uncategorized → Groceries  Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market  Sep 10, 2024|
+|  GAGEHIMELERU AGI CAZOKUBEJ PU        -$49.18  Uncategorized → Groceries  Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market  Aug 20, 2024|
+|  GAGEHIMELERU AGI CAZOKUBEJ PU        -$49.18  Uncategorized → Groceries  Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market  Aug 13, 2024|
+|  GAGEHIMELERU AGI CAZOKUBEJ PU        -$49.18  Groceries                  Gagehimeleru Market                                  Aug 6, 2024 |
+|  GAGEHIMELERU AGI CAZOKUBEJ PU        -$49.18  Uncategorized → Groceries  Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market  Jul 30, 2024|
+|  GAGEHIMELERU AGI CAZOKUBEJ PU        -$49.18  Uncategorized → Groceries  Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market  Jul 16, 2024|
+|  GAGEHIMELERU AGI CAZOKUBEJ PU        -$49.18  Uncategorized → Groceries  Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market  Jun 25, 2024|
+|enter Open  y Save rule  e Edit  ? help                                                                                                     |
+|Not saved yet. Saving changes 10 transactions.                                                                                              |
++--------------------------------------------------------------------------------------------------------------------------------------------+

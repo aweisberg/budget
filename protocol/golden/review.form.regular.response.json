@@ -1,0 +1,62 @@
+{
+  "jsonrpc": "2.0",
+  "id": 515,
+  "result": {
+    "nav": "none",
+    "form": {
+      "title": "Review the rules with Claude",
+      "text": [
+        "Claude reads all 12 rules against the posted transactions of a period, and suggests rules to remove, to merge and to put right.",
+        {
+          "text": "The rules, and of each transaction its date, amount, account and masked text, are sent to Claude: of more than 3,000 transactions the newest. Nothing changes until you accept a suggestion and apply.",
+          "style": "muted"
+        }
+      ],
+      "fields": [
+        {
+          "name": "months",
+          "label": "Transactions",
+          "type": "choice",
+          "value": "12",
+          "options": [
+            {"value": "3", "label": "The last 3 months"},
+            {"value": "6", "label": "The last 6 months"},
+            {"value": "12", "label": "The last 12 months"},
+            {"value": "all", "label": "Everything", "hint": "every transaction there is"}
+          ],
+          "required": false
+        },
+        {
+          "name": "model",
+          "label": "Model",
+          "type": "choice",
+          "value": "opus",
+          "options": [
+            {"value": "opus", "label": "opus"},
+            {"value": "sonnet", "label": "sonnet"},
+            {"value": "haiku", "label": "haiku"},
+            {"value": "fable", "label": "fable"}
+          ],
+          "required": false
+        },
+        {
+          "name": "effort",
+          "label": "Effort",
+          "type": "choice",
+          "value": "high",
+          "options": [
+            {"value": "low", "label": "low"},
+            {"value": "medium", "label": "medium"},
+            {"value": "high", "label": "high"},
+            {"value": "xhigh", "label": "xhigh"},
+            {"value": "max", "label": "max"}
+          ],
+          "required": false
+        },
+        {"name": "timeout_seconds", "label": "Time limit (seconds)", "type": "text", "value": "600", "required": false}
+      ],
+      "submit": {"method": "review.ask", "params": {}},
+      "submit_label": "Review"
+    }
+  }
+}

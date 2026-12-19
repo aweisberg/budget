@@ -1,0 +1,25 @@
+{
+  "jsonrpc": "2.0",
+  "id": 214,
+  "method": "rule.preview",
+  "params": {
+    "values": {
+      "field1": "description",
+      "op1": "ends_with",
+      "value1": "USA",
+      "field2": "",
+      "op2": "contains",
+      "value2": "",
+      "field3": "",
+      "op3": "contains",
+      "value3": "",
+      "field4": "",
+      "op4": "contains",
+      "value4": "",
+      "category": "5",
+      "merchant": "",
+      "note": ""
+    },
+    "client": {"protocol": 1, "kind": "tui", "size": "regular"}
+  }
+}

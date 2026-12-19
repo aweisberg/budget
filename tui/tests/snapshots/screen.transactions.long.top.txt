@@ -1,0 +1,29 @@
+golden: screen.transactions.wide.response.json with its rows three times over, keys: none
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Transactions  August 2024 · Citi Card                                                                                                       |
+|  Merchant                                                                    Amount  Kind                  Category       Date ▼  Account  |
+|> Okekefi*AN06X8AD1                                                           -$4.36  Spend                 Uncategorized  Aug 30  Citi Card|
+|  Kuteb Rote Of Kigakuze Zuvan Hotoren Ro                                   -$621.77  Spend                 Uncategorized  Aug 28  Citi Card|
+|  T̶h̶a̶n̶k̶y̶o̶u̶ P̶o̶i̶n̶t̶s̶ R̶e̶d̶e̶e̶m̶e̶d̶ T̶Y̶ O̶R̶7̶6̶3̶0̶6̶6̶5̶2̶3̶                                    $̶4̶8̶5̶.̶8̶5̶  E̶x̶c̶l̶u̶d̶e̶d̶:̶ P̶o̶i̶n̶t̶s̶      U̶n̶c̶a̶t̶e̶g̶o̶r̶i̶z̶e̶d̶  A̶u̶g̶ 2̶4̶  C̶i̶t̶i̶ C̶a̶r̶d̶|
+|  G̶u̶ U̶n̶o̶l̶i̶f̶i̶f̶.̶j̶a̶k̶ A̶g̶i̶ C̶a̶z̶o̶k̶u̶b̶e̶j̶ P̶u̶ ✎̶                                         -̶$̶9̶9̶.̶4̶3̶  E̶x̶c̶l̶u̶d̶e̶d̶:̶ R̶e̶i̶m̶b̶u̶r̶s̶e̶d̶  G̶r̶o̶c̶e̶r̶i̶e̶s̶      A̶u̶g̶ 2̶3̶  C̶i̶t̶i̶ C̶a̶r̶d̶|
+|  Ijofodi* Amavaponut Agi Cazokubej PU                                        -$4.35  Spend                 Uncategorized  Aug 22  Citi Card|
+|  Gagehimeleru Agi Cazokubej Pu ×2                                           -$98.36  Spend                 Uncategorized  Aug 20  Citi Card|
+|  Zodute Books                                                               -$22.83  Spend                 Uncategorized  Aug 16  Citi Card|
+|  Kuteb Rote Of Kigakuze Zuvan Hotoren Ro                                   -$621.77  Spend                 Housing        Aug 14  Citi Card|
+|  Citi autopay                                                               $328.45  Card payment          Card payment   Aug 13  Citi Card|
+|  Gagehimeleru Agi Cazokubej Pu ×2                                           -$98.36  Spend                 Uncategorized  Aug 13  Citi Card|
+|  Vapubojonum Tevigen Agi Zugij Pu                                           -$18.42  Spend                 Uncategorized  Aug 6   Citi Card|
+|  Gagehimeleru Market ×1 of 2 ✎                                              -$49.18  Spend                 Groceries      Aug 6   Citi Card|
+|  Zebumus*Sohafotep Oko Ujoc Zuhi Mu                                         -$82.05  Spend                 Uncategorized  Aug 5   Citi Card|
+|  Ijofodi* Amavaponut Agi Cazokubej PU                                        -$1.50  Spend                 Uncategorized  Aug 3   Citi Card|
+|  Okekefi*EC8EL88J1                                                           -$4.36  Spend                 Uncategorized  Aug 2   Citi Card|
+|  Okekefi*AN06X8AD1                                                           -$4.36  Spend                 Uncategorized  Aug 30  Citi Card|
+|  Kuteb Rote Of Kigakuze Zuvan Hotoren Ro                                   -$621.77  Spend                 Uncategorized  Aug 28  Citi Card|
+|  Total                                                                   -$1,627.31                                                        |
+|  Card payments (not counted)                                                $328.45                                                        |
+|  Excluded (not counted)                                                     $386.42                                                        |
+|enter Open  p Period  [ Earlier  ] Later  / Search  c Categorize  x Exclude  n Note  s Spread  w What if  + Rule from this  ? help          |
+|15 transactions, newest first                                                                                                               |
++--------------------------------------------------------------------------------------------------------------------------------------------+

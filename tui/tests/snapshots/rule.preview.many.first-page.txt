@@ -1,0 +1,13 @@
+golden: rule.preview.many.response.json, keys: 
+
+140 x 8
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Rule preview  A new rule, tested first                                                                                                      |
+|  When  description ends with “USA”                                                                                                         |
+|                                                                                                                                            |
+|  Sets                                                                                                                                      |
+|  Category       Groceries                                                                                                                  |
+|  Merchant name  Left as it is                                                                                                              |
+|enter Open  y Save rule  e Edit  ? help                                                                                                     |
+|20 loaded so far · Not saved yet. Saving changes 242 transactions.                                                                          |
++--------------------------------------------------------------------------------------------------------------------------------------------+

@@ -1,0 +1,10 @@
+{
+  "jsonrpc": "2.0",
+  "id": 401,
+  "method": "budget.range.form",
+  "params": {
+    "month": "2023-03",
+    "values": {"range": "custom", "from": "2023-01-01", "to": "2023-03-31"},
+    "client": {"protocol": 1, "kind": "tui", "size": "regular"}
+  }
+}

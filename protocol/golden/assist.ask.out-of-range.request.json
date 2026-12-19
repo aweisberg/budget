@@ -1,0 +1,9 @@
+{
+  "jsonrpc": "2.0",
+  "id": 576,
+  "method": "assist.ask",
+  "params": {
+    "values": {"timeout_seconds": "0", "max_transactions": "1001"},
+    "client": {"protocol": 1, "kind": "tui", "size": "regular"}
+  }
+}

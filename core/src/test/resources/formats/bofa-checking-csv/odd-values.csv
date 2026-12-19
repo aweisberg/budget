@@ -1,0 +1,11 @@
+Description,,Summary Amt.
+Beginning balance as of 03/01/2026,,"1.00"
+Total credits,,"1,234.56"
+Total debits,,"0.00"
+Ending balance as of 03/31/2026,,"1,235.56"
+
+Date,Description,Amount,Running Bal.
+03/01/2026,Beginning balance as of 03/01/2026,,"1.00"
+03/02/2026,"SMITH, JONES & CO DES:PAYROLL ID:42 INDN:Jordan Q Sample CO ID:5500660077 PPD","1,234.56","1,235.56"
+03/03/2026," Spaced  ""quoted"" text ","0.00","1,235.56"
+03/04/2026,"ADJUSTMENT","-0.00","1,235.56"

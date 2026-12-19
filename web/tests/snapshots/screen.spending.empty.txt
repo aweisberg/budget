@@ -1,0 +1,19 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Spending"
+   p.subtitle "October 2025 – March 2026"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:2" title="Widens the period from this month to the whole year it is in." "By year"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-strong "Nothing is imported yet."
+   p "The report fills in once there are transactions."
+ footer
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

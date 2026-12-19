@@ -1,0 +1,29 @@
+golden: proposal.open.question.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ Answer Claude's question                                     │                                      |
+|                                      │                                                              │                                      |
+|                                      │ Is this a membership, or a single visit?                     │                                      |
+|                                      │ Nov 20, 2024  -$621.77  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN │                                      |
+|                                      │ RO                                                           │                                      |
+|                                      │ An answer in words waits until you ask again. It is sent to  │                                      |
+|                                      │ Claude as you write it, numbers included.                    │                                      |
+|                                      │                                                              │                                      |
+|                                      │ > Category     ← → changes, type narrows                     │                                      |
+|                                      │             (none: answer in words)                          │                                      |
+|                                      │             Dining Out  Lifestyle                            │                                      |
+|                                      │             Entertainment  Lifestyle                         │                                      |
+|                                      │             Travel  Lifestyle                                │                                      |
+|                                      │             Shopping  Lifestyle                              │                                      |
+|                                      │             Electronics and Software  Lifestyle              │                                      |
+|                                      │             Gifts and Donations  Lifestyle                   │                                      |
+|                                      │             Miscellaneous  Lifestyle                         │                                      |
+|                                      │             Housing  Living                                  │                                      |
+|                                      │   As        This transaction, once  with a category          │                                      |
+|                                      │   Answer    A gym, 2 visits a week.                          │                                      |
+|                                      │                                                              │                                      |
+|? help                                │  Answer   Enter submits, Esc cancels.                        │                                      |
+|                                      └──────────────────────────────────────────────────────────────┘                                      |
++--------------------------------------------------------------------------------------------------------------------------------------------+

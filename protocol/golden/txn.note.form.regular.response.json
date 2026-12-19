@@ -1,0 +1,17 @@
+{
+  "jsonrpc": "2.0",
+  "id": 128,
+  "result": {
+    "nav": "none",
+    "form": {
+      "title": "Note",
+      "text": [
+        {"text": "Gagehimeleru Market · Aug 6, 2024 · -$49.18 ×2", "style": "strong"},
+        "Leave it blank to clear the note."
+      ],
+      "fields": [{"name": "note", "label": "Note", "type": "text", "value": "The weekly shop", "required": false}],
+      "submit": {"method": "txn.note", "params": {"ref": {"txn": "tigpovp2d4tmewllob2iu4qdk"}}},
+      "submit_label": "Save"
+    }
+  }
+}

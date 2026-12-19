@@ -1,0 +1,243 @@
+== 390 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Transactions"
+   p.subtitle "August 2024 · Card payments"
+  button.step.next type="button" data-do="action:3" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:4" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:11" title="Groups uncategorized transactions by merchant, so one rule can settle each group." "Patterns"
+  button.rest type="button" data-do="rest" "More"
+ main
+  section.list
+   div.records
+    div.record.data.opens data-row="tvbkeph3j2yb3gqh3zd4nmaxq"
+     div.first
+      span.title "Citi autopay"
+      span.value.s-payment "$328.45"
+     div.second
+      span.subtitle "Card payment"
+      span.status "Aug 13"
+     button.menu type="button" aria-label="Actions for Citi autopay" data-do="menu:tvbkeph3j2yb3gqh3zd4nmaxq" "…"
+    div.record.data.opens data-row="tkwkyjnmsfosxisiba4ghthnl"
+     div.first
+      span.title "Noba Autopay"
+      span.value.s-payment "-$328.45"
+     div.second
+      span.subtitle "Card payment: Citi Card"
+      span.status "Aug 13"
+     button.menu type="button" aria-label="Actions for Noba Autopay" data-do="menu:tkwkyjnmsfosxisiba4ghthnl" "…"
+    div.record.data.opens data-row="tsjfxdxvd5237mmfz373sej6z"
+     div.first
+      span.title "Sehiderol Ujonah"
+      span.value.s-payment "-$50.90"
+     div.second
+      span.subtitle "Card payment: Apple Card"
+      span.status "Aug 5"
+     button.menu type="button" aria-label="Actions for Sehiderol Ujonah" data-do="menu:tsjfxdxvd5237mmfz373sej6z" "…"
+    div.record.data.opens data-row="ti5axpvtiu2yyhwi5dhwqjleh"
+     div.first
+      span.title "Ach Deposit Internet Transfer From Account Ending In 3414"
+      span.value.s-payment "$50.90"
+     div.second
+      span.subtitle "Card payment"
+      span.status "Aug 3"
+     button.menu type="button" aria-label="Actions for Ach Deposit Internet Transfer From Account Ending In 3414" data-do="menu:ti5axpvtiu2yyhwi5dhwqjleh" "…"
+    div.foot
+     div.record.total
+      div.first
+       span.title.s-strong "Total"
+       span.value.s-strong "$379.35"
+  section.text
+   p.s-muted "Each payment is listed on both of its sides, the card that was paid and the account that paid it, each on its own date. It is summed once: what the card was paid."
+ footer
+  p.status
+   span "4 transactions, newest first"
+== 800 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Transactions"
+   p.subtitle "August 2024 · Card payments"
+  button.step.next type="button" data-do="action:3" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:4" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:11" title="Groups uncategorized transactions by merchant, so one rule can settle each group." "Patterns"
+  button type="button" data-do="action:12" title="Widens the period from this month to the whole year it is in." "By year"
+  button type="button" data-do="action:13" title="Lists each transaction by the text the bank wrote instead of its merchant name." "Show statement text"
+  button type="button" data-do="action:14" title="Chooses the column the list is in the order of, and which way round." "Sort"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       button type="button" data-do="sort:0:0" title="Sorts the list by merchant, A to Z."
+        span.cut "Merchant"
+      th.right scope="col"
+       button type="button" data-do="sort:0:1" title="Sorts the list by amount, largest charge first." "Amount"
+      th scope="col"
+       button type="button" data-do="sort:0:2" title="Sorts the list by kind, spends first." "Kind"
+      th scope="col"
+       button type="button" data-do="sort:0:3" title="Sorts the list by category, A to Z." "Category"
+      th scope="col" aria-sort="descending"
+       button type="button" data-do="sort:0:4" title="Sorts the list by date, oldest first." "Date"
+      th.end
+    tbody
+     tr.data.opens data-row="tvbkeph3j2yb3gqh3zd4nmaxq"
+      td.elastic title="Citi autopay"
+       span.cut "Citi autopay"
+      td.right.s-payment "$328.45"
+      td.s-payment "Card payment"
+      td "Card payment"
+      td "Aug 13"
+      td.end
+       button.menu type="button" aria-label="Actions for Citi autopay" data-do="menu:tvbkeph3j2yb3gqh3zd4nmaxq" "…"
+     tr.data.opens data-row="tkwkyjnmsfosxisiba4ghthnl"
+      td.elastic title="Noba Autopay"
+       span.cut "Noba Autopay"
+      td.right.s-payment "-$328.45"
+      td.s-payment "Card payment"
+      td "Card payment: Citi Card"
+      td "Aug 13"
+      td.end
+       button.menu type="button" aria-label="Actions for Noba Autopay" data-do="menu:tkwkyjnmsfosxisiba4ghthnl" "…"
+     tr.data.opens data-row="tsjfxdxvd5237mmfz373sej6z"
+      td.elastic title="Sehiderol Ujonah"
+       span.cut "Sehiderol Ujonah"
+      td.right.s-payment "-$50.90"
+      td.s-payment "Card payment"
+      td "Card payment: Apple Card"
+      td "Aug 5"
+      td.end
+       button.menu type="button" aria-label="Actions for Sehiderol Ujonah" data-do="menu:tsjfxdxvd5237mmfz373sej6z" "…"
+     tr.data.opens data-row="ti5axpvtiu2yyhwi5dhwqjleh"
+      td.elastic title="Ach Deposit Internet Transfer From Account Ending In 3414"
+       span.cut "Ach Deposit Internet Transfer From Account Ending In 3414"
+      td.right.s-payment "$50.90"
+      td.s-payment "Card payment"
+      td "Card payment"
+      td "Aug 3"
+      td.end
+       button.menu type="button" aria-label="Actions for Ach Deposit Internet Transfer From Account Ending In 3414" data-do="menu:ti5axpvtiu2yyhwi5dhwqjleh" "…"
+    tfoot
+     tr.total
+      td.elastic.s-strong "Total"
+      td.right.s-strong "$379.35"
+      td
+      td
+      td
+      td.end
+  section.text
+   p.s-muted "Each payment is listed on both of its sides, the card that was paid and the account that paid it, each on its own date. It is summed once: what the card was paid."
+ footer
+  p.status
+   span "4 transactions, newest first"
+== 1280 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Transactions"
+   p.subtitle "August 2024 · Card payments"
+  button.step.next type="button" data-do="action:3" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:4" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:11" title="Groups uncategorized transactions by merchant, so one rule can settle each group." "Patterns"
+  button type="button" data-do="action:12" title="Widens the period from this month to the whole year it is in." "By year"
+  button type="button" data-do="action:13" title="Lists each transaction by the text the bank wrote instead of its merchant name." "Show statement text"
+  button type="button" data-do="action:14" title="Chooses the column the list is in the order of, and which way round." "Sort"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   table.elastic-2
+    thead
+     tr
+      th.elastic scope="col"
+       button type="button" data-do="sort:0:0" title="Sorts the list by merchant, A to Z."
+        span.cut "Merchant"
+      th.right scope="col"
+       button type="button" data-do="sort:0:1" title="Sorts the list by amount, largest charge first." "Amount"
+      th scope="col"
+       button type="button" data-do="sort:0:2" title="Sorts the list by kind, spends first." "Kind"
+      th scope="col"
+       button type="button" data-do="sort:0:3" title="Sorts the list by category, A to Z." "Category"
+      th scope="col" aria-sort="descending"
+       button type="button" data-do="sort:0:4" title="Sorts the list by date, oldest first." "Date"
+      th scope="col"
+       button type="button" data-do="sort:0:5" title="Sorts the list by account, A to Z." "Account"
+      th.elastic scope="col"
+       button type="button" data-do="sort:0:6" title="Sorts the list by description, A to Z."
+        span.cut "Description"
+      th.end
+    tbody
+     tr.data.opens data-row="tvbkeph3j2yb3gqh3zd4nmaxq"
+      td.elastic title="Citi autopay"
+       span.cut "Citi autopay"
+      td.right.s-payment "$328.45"
+      td.s-payment "Card payment"
+      td "Card payment"
+      td "Aug 13"
+      td "Citi Card"
+      td.elastic title="AUTOPAY 549142659333872RAUTOPAY AUTO-PMT"
+       span.cut "AUTOPAY 549142659333872RAUTOPAY AUTO-PMT"
+      td.end
+       button.menu type="button" aria-label="Actions for Citi autopay" data-do="menu:tvbkeph3j2yb3gqh3zd4nmaxq" "…"
+     tr.data.opens data-row="tkwkyjnmsfosxisiba4ghthnl"
+      td.elastic title="Noba Autopay"
+       span.cut "Noba Autopay"
+      td.right.s-payment "-$328.45"
+      td.s-payment "Card payment"
+      td "Card payment: Citi Card"
+      td "Aug 13"
+      td "BofA Checking"
+      td.elastic title="NOBA AUTOPAY DES:PAYMENT ID:620043619627920 INDN:ULESA B LOBEFENA CO ID:BISUBINODO WEB"
+       span.cut "NOBA AUTOPAY DES:PAYMENT ID:620043619627920 INDN:ULESA B LOBEFENA CO ID:BISUBINODO WEB"
+      td.end
+       button.menu type="button" aria-label="Actions for Noba Autopay" data-do="menu:tkwkyjnmsfosxisiba4ghthnl" "…"
+     tr.data.opens data-row="tsjfxdxvd5237mmfz373sej6z"
+      td.elastic title="Sehiderol Ujonah"
+       span.cut "Sehiderol Ujonah"
+      td.right.s-payment "-$50.90"
+      td.s-payment "Card payment"
+      td "Card payment: Apple Card"
+      td "Aug 5"
+      td "BofA Checking"
+      td.elastic title="SEHIDEROL UJONAH DES:PAYMENT ID:283792892 INDN:Ulesa Lobefena CO ID:2224579102 WEB"
+       span.cut "SEHIDEROL UJONAH DES:PAYMENT ID:283792892 INDN:Ulesa Lobefena CO ID:2224579102 WEB"
+      td.end
+       button.menu type="button" aria-label="Actions for Sehiderol Ujonah" data-do="menu:tsjfxdxvd5237mmfz373sej6z" "…"
+     tr.data.opens data-row="ti5axpvtiu2yyhwi5dhwqjleh"
+      td.elastic title="Ach Deposit Internet Transfer From Account Ending In 3414"
+       span.cut "Ach Deposit Internet Transfer From Account Ending In 3414"
+      td.right.s-payment "$50.90"
+      td.s-payment "Card payment"
+      td "Card payment"
+      td "Aug 3"
+      td "Apple Card"
+      td.elastic title="ACH DEPOSIT INTERNET TRANSFER FROM ACCOUNT ENDING IN 3414"
+       span.cut "ACH DEPOSIT INTERNET TRANSFER FROM ACCOUNT ENDING IN 3414"
+      td.end
+       button.menu type="button" aria-label="Actions for Ach Deposit Internet Transfer From Account Ending In 3414" data-do="menu:ti5axpvtiu2yyhwi5dhwqjleh" "…"
+    tfoot
+     tr.total
+      td.elastic.s-strong "Total"
+      td.right.s-strong "$379.35"
+      td
+      td
+      td
+      td
+      td.elastic
+      td.end
+  section.text
+   p.s-muted "Each payment is listed on both of its sides, the card that was paid and the account that paid it, each on its own date. It is summed once: what the card was paid."
+ footer
+  p.status
+   span "4 transactions, newest first"

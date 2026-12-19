@@ -1,0 +1,96 @@
+{
+  "jsonrpc": "2.0",
+  "id": 451,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.proposal", "params": {}},
+      "title": "Suggested by Claude",
+      "blocks": [
+        {
+          "type": "text",
+          "lines": [
+            {
+              "text": "Of the 97 transactions Claude was asked about, 1 is categorised once and 96 have no suggestion.",
+              "style": "muted"
+            },
+            {
+              "text": "Those 96 stay without a category; the patterns screen can ask about them again.",
+              "style": "muted"
+            },
+            {"text": "Nothing is written until you apply; a line you do not accept is dropped then.", "style": "muted"}
+          ]
+        },
+        {"type": "text", "lines": [{"text": "Rules", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {"name": "sets", "title": "Sets", "role": "title", "priority": 1, "align": "left", "elastic": true},
+            {"name": "state", "title": "State", "role": "status", "priority": 2, "align": "left"},
+            {"name": "when", "title": "When", "role": "subtitle", "priority": 3, "align": "left", "elastic": true},
+            {"name": "place", "title": "As", "role": "meta", "priority": 4, "align": "left"},
+            {"name": "decides", "title": "Of those asked", "role": "meta", "priority": 5, "align": "right"},
+            {"name": "others", "title": "Others", "role": "meta", "priority": 6, "align": "left"},
+            {"name": "why", "title": "Why", "role": "meta", "priority": 7, "align": "left", "elastic": true}
+          ],
+          "rows": [
+            {
+              "id": "1",
+              "kind": "data",
+              "cells": [
+                "Clothing",
+                {"text": "Cannot be applied", "style": "bad"},
+                "description contains “ZODUTE”",
+                "New, tested last",
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"},
+                {"text": "The category “Clothing” is archived. Bring it back to use it in a rule.", "style": "bad"}
+              ],
+              "ref": {"line": 1}
+            }
+          ],
+          "select": "row"
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Open",
+          "hint": "Opens what the row is about: the suggested rule, the transaction, or the question.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "proposal.open", "params": {}}
+        },
+        {
+          "id": "accept",
+          "label": "Accept or not",
+          "hint": "Switches this suggestion between accepted and not; only accepted ones are applied.",
+          "role": "normal",
+          "key": "o",
+          "scope": "row",
+          "call": {"method": "proposal.toggle", "params": {}}
+        },
+        {
+          "id": "apply",
+          "label": "Apply",
+          "hint": "Writes the accepted suggestions as rules and categories, once you confirm.",
+          "role": "primary",
+          "key": "y",
+          "scope": "screen",
+          "call": {"method": "proposal.apply", "params": {}}
+        },
+        {
+          "id": "dismiss",
+          "label": "Dismiss",
+          "hint": "Throws the suggestions away once you confirm; nothing of them is written.",
+          "role": "destructive",
+          "key": "D",
+          "scope": "screen",
+          "call": {"method": "proposal.dismiss", "params": {}}
+        }
+      ],
+      "status": "1 to apply"
+    }
+  }
+}

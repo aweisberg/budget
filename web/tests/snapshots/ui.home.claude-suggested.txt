@@ -1,0 +1,388 @@
+== 390 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:5" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Budget"
+   p.subtitle "May 2025"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:1" title="Reads bank exports you choose and adds their transactions." "Import files"
+  button type="button" data-do="action:0" title="Opens what Claude suggested for uncategorized transactions, to accept or refuse." "Claude's suggestions"
+  button type="button" data-do="action:2" title="Shows each category's budget for a month: what it may spend, has spent and has left." "Budget"
+  button.rest type="button" data-do="rest" "More"
+ main
+  section.text
+   p.s-strong "Claude's suggestions wait."
+  section.stats
+   dl.tiles
+    div.tile title="What can still be spent outside the budgets before the month's total is reached."
+     dt "Discretionary left"
+     dd "$920,027.09"
+     dd.note "of $924,586.18"
+    div.tile title="What the categories' budgets allow in the period shown, added up."
+     dt "Budgeted"
+     dd "$1,035.00"
+    div.tile title="Spends less refunds in the categories that have a budget."
+     dt "Spent"
+     dd "$0.00"
+    div.tile title="What the budgets still allow: budgeted and rolled over, less what was spent."
+     dt "Left"
+     dd "$2,295.00"
+    div.tile title="What was spent in the period shown without a category."
+     dt "Uncategorized"
+     dd.s-warn "$4,559.09"
+     dd.note "3 transactions"
+  section.text
+   p "Discretionary by the end of August 2025: at most $1,636,922.09, likely $1,432,082.96."
+   p.s-muted "To give the uncategorized a category, open Uncategorized or Patterns, or choose Ask Claude for suggestions."
+  section.text
+   p.s-strong "Budgets, the most overspent first"
+  section.list
+   div.records
+    div.record.data.opens data-row="c23"
+     div.first
+      span.title "Film Club"
+      span.value "$20.00"
+     div.second
+      span.status.s-muted "$0.00"
+    div.record.data.opens data-row="c10"
+     div.first
+      span.title "Subscriptions"
+      span.value "$75.00"
+     div.second
+      span.status.s-muted "$0.00"
+    div.record.data.opens data-row="c1"
+     div.first
+      span.title "Housing"
+      span.value "$700.00"
+     div.second
+      span.status.s-muted "$0.00"
+    div.record.data.opens data-row="c5"
+     div.first
+      span.title "Groceries"
+      span.value "$1,500.00"
+     div.second
+      span.status.s-muted "$0.00"
+  section.text
+   p.s-strong "Accounts"
+  section.list
+   div.records
+    div.record.data.opens data-row="bofa-checking"
+     div.first
+      span.title "BofA Checking"
+      span.value "136"
+     div.second
+      span.subtitle
+      span.status "Jun 11, 2024 – May 9, 2025"
+    div.record.data.opens data-row="citi-card"
+     div.first
+      span.title "Citi Card"
+      span.value "106"
+     div.second
+      span.subtitle
+      span.status "Jun 6, 2024 – Nov 30, 2024"
+    div.record.data.opens data-row="robinhood-card"
+     div.first
+      span.title "Robinhood Card"
+      span.value "0"
+     div.second
+      span.subtitle
+      span.status.s-muted "No transactions"
+    div.record.data.opens data-row="apple-card"
+     div.first
+      span.title "Apple Card"
+      span.value "386"
+     div.second
+      span.subtitle.s-warn "1 file needs attention"
+      span.status "Jun 7, 2022 – Jan 3, 2025"
+    div.record.data.opens data-row="citi-card-2"
+     div.first
+      span.title "Citi Card 2"
+      span.value "0"
+     div.second
+      span.subtitle
+      span.status.s-muted "No transactions"
+  section.stats
+   dl.tiles
+    div.tile title="Every transaction imported, in all accounts and all months."
+     dt "Transactions"
+     dd "628"
+    div.tile title="Transactions of any month that count as spending and wait for a category."
+     dt "Uncategorized, all months"
+     dd.s-warn "353"
+    div.tile title="Every file given to an import, whatever state it is in now."
+     dt "Files"
+     dd "8"
+    div.tile title="Imported files that failed their checks, were not recognized, or wait for an account."
+     dt "Files needing attention"
+     dd.s-warn "3"
+ footer
+== 800 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:5" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Budget"
+   p.subtitle "May 2025"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:1" title="Reads bank exports you choose and adds their transactions." "Import files"
+  button type="button" data-do="action:0" title="Opens what Claude suggested for uncategorized transactions, to accept or refuse." "Claude's suggestions"
+  button type="button" data-do="action:2" title="Shows each category's budget for a month: what it may spend, has spent and has left." "Budget"
+  button type="button" data-do="action:3" title="Lists every transaction of the period shown, over all accounts." "All transactions"
+  button type="button" data-do="action:4" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:6" title="Compares what each category spent, month beside month or year beside year." "Spending"
+  button.rest type="button" data-do="rest" "More"
+ main
+  section.text
+   p.s-strong "Claude's suggestions wait."
+  section.stats
+   dl.tiles
+    div.tile title="What can still be spent outside the budgets before the month's total is reached."
+     dt "Discretionary left"
+     dd "$920,027.09"
+     dd.note "of $924,586.18"
+    div.tile title="What the categories' budgets allow in the period shown, added up."
+     dt "Budgeted"
+     dd "$1,035.00"
+    div.tile title="Spends less refunds in the categories that have a budget."
+     dt "Spent"
+     dd "$0.00"
+    div.tile title="What the budgets still allow: budgeted and rolled over, less what was spent."
+     dt "Left"
+     dd "$2,295.00"
+    div.tile title="What was spent in the period shown without a category."
+     dt "Uncategorized"
+     dd.s-warn "$4,559.09"
+     dd.note "3 transactions"
+  section.text
+   p "Discretionary by the end of August 2025: at most $1,636,922.09, likely $1,432,082.96."
+   p.s-muted "To give the uncategorized a category, open Uncategorized or Patterns, or choose Ask Claude for suggestions."
+  section.text
+   p.s-strong "Budgets, the most overspent first"
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Category"
+      th.right scope="col" "Spent"
+      th.right scope="col" "Budget"
+      th.right scope="col" "Left"
+    tbody
+     tr.data.opens data-row="c23"
+      td "Film Club"
+      td.right.s-muted "$0.00"
+      td.right "$20.00"
+      td.right "$20.00"
+     tr.data.opens data-row="c10"
+      td "Subscriptions"
+      td.right.s-muted "$0.00"
+      td.right "$15.00"
+      td.right "$75.00"
+     tr.data.opens data-row="c1"
+      td "Housing"
+      td.right.s-muted "$0.00"
+      td.right "$700.00"
+      td.right "$700.00"
+     tr.data.opens data-row="c5"
+      td "Groceries"
+      td.right.s-muted "$0.00"
+      td.right "$300.00"
+      td.right "$1,500.00"
+  section.text
+   p.s-strong "Accounts"
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Account"
+      th.right scope="col" "Transactions"
+      th scope="col" "Dates"
+      th scope="col" "Last import"
+      th scope="col" "Files"
+    tbody
+     tr.data.opens data-row="bofa-checking"
+      td "BofA Checking"
+      td.right "136"
+      td "Jun 11, 2024 – May 9, 2025"
+      td "Nov 16, 2026, 9:00 AM"
+      td
+     tr.data.opens data-row="citi-card"
+      td "Citi Card"
+      td.right "106"
+      td "Jun 6, 2024 – Nov 30, 2024"
+      td "Nov 20, 2026, 9:00 AM"
+      td
+     tr.data.opens data-row="robinhood-card"
+      td "Robinhood Card"
+      td.right "0"
+      td.s-muted "No transactions"
+      td.s-muted "—"
+      td
+     tr.data.opens data-row="apple-card"
+      td "Apple Card"
+      td.right "386"
+      td "Jun 7, 2022 – Jan 3, 2025"
+      td "Nov 17, 2026, 9:00 AM"
+      td.s-warn "1 file needs attention"
+     tr.data.opens data-row="citi-card-2"
+      td "Citi Card 2"
+      td.right "0"
+      td.s-muted "No transactions"
+      td.s-muted "—"
+      td
+  section.stats
+   dl.tiles
+    div.tile title="Every transaction imported, in all accounts and all months."
+     dt "Transactions"
+     dd "628"
+    div.tile title="Transactions of any month that count as spending and wait for a category."
+     dt "Uncategorized, all months"
+     dd.s-warn "353"
+    div.tile title="Every file given to an import, whatever state it is in now."
+     dt "Files"
+     dd "8"
+    div.tile title="Imported files that failed their checks, were not recognized, or wait for an account."
+     dt "Files needing attention"
+     dd.s-warn "3"
+ footer
+== 1280 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:5" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Budget"
+   p.subtitle "May 2025"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:1" title="Reads bank exports you choose and adds their transactions." "Import files"
+  button type="button" data-do="action:0" title="Opens what Claude suggested for uncategorized transactions, to accept or refuse." "Claude's suggestions"
+  button type="button" data-do="action:2" title="Shows each category's budget for a month: what it may spend, has spent and has left." "Budget"
+  button type="button" data-do="action:3" title="Lists every transaction of the period shown, over all accounts." "All transactions"
+  button type="button" data-do="action:4" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:6" title="Compares what each category spent, month beside month or year beside year." "Spending"
+  button type="button" data-do="action:7" title="Lists the transactions of the period that have no category yet." "Uncategorized"
+  button type="button" data-do="action:8" title="Sends the uncategorized transactions to Claude; what it suggests waits for you." "Ask Claude"
+  button type="button" data-do="action:9" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:11" title="Shows what the next twelve months leave to spend if the budgets hold." "Look ahead"
+  button type="button" data-do="action:12" title="Lists the purchases counted in monthly parts that still have months to come." "Spread purchases"
+  button type="button" data-do="action:13" title="Lists every file that was imported, and what was read from each." "Imports"
+  button type="button" data-do="action:14" title="Lists the rules that give transactions their category and merchant name." "Rules"
+  button type="button" data-do="action:15" title="Asks Claude which rules to merge, correct or remove; nothing changes until you apply." "Review with Claude"
+  button type="button" data-do="action:16" title="Groups uncategorized transactions by merchant, so one rule can settle each group." "Patterns"
+  button type="button" data-do="action:17" title="Lists the categories, to add one, rename it, change its kind or retire it." "Categories"
+  button type="button" data-do="action:18" title="Lists the accounts: how many transactions each has, and when it last imported." "Accounts"
+  button type="button" data-do="action:19" title="Saves rules, categories, budgets and decisions to a settings file; changes nothing." "Export"
+  button type="button" data-do="action:20" title="Loads settings from a file Export saved; shows what would change before it does." "Apply a file"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-strong "Claude's suggestions wait."
+  section.stats
+   dl.tiles
+    div.tile title="What can still be spent outside the budgets before the month's total is reached."
+     dt "Discretionary left"
+     dd "$920,027.09"
+     dd.note "of $924,586.18"
+    div.tile title="What the categories' budgets allow in the period shown, added up."
+     dt "Budgeted"
+     dd "$1,035.00"
+    div.tile title="Spends less refunds in the categories that have a budget."
+     dt "Spent"
+     dd "$0.00"
+    div.tile title="What the budgets still allow: budgeted and rolled over, less what was spent."
+     dt "Left"
+     dd "$2,295.00"
+    div.tile title="What was spent in the period shown without a category."
+     dt "Uncategorized"
+     dd.s-warn "$4,559.09"
+     dd.note "3 transactions"
+  section.text
+   p "Discretionary by the end of August 2025: at most $1,636,922.09, likely $1,432,082.96."
+   p.s-muted "To give the uncategorized a category, open Uncategorized or Patterns, or choose Ask Claude for suggestions."
+  section.text
+   p.s-strong "Budgets, the most overspent first"
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Category"
+      th.right scope="col" "Spent"
+      th.right scope="col" "Budget"
+      th.right scope="col" "Left"
+    tbody
+     tr.data.opens data-row="c23"
+      td "Film Club"
+      td.right.s-muted "$0.00"
+      td.right "$20.00"
+      td.right "$20.00"
+     tr.data.opens data-row="c10"
+      td "Subscriptions"
+      td.right.s-muted "$0.00"
+      td.right "$15.00"
+      td.right "$75.00"
+     tr.data.opens data-row="c1"
+      td "Housing"
+      td.right.s-muted "$0.00"
+      td.right "$700.00"
+      td.right "$700.00"
+     tr.data.opens data-row="c5"
+      td "Groceries"
+      td.right.s-muted "$0.00"
+      td.right "$300.00"
+      td.right "$1,500.00"
+  section.text
+   p.s-strong "Accounts"
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Account"
+      th.right scope="col" "Transactions"
+      th scope="col" "Dates"
+      th scope="col" "Last import"
+      th scope="col" "Files"
+    tbody
+     tr.data.opens data-row="bofa-checking"
+      td "BofA Checking"
+      td.right "136"
+      td "Jun 11, 2024 – May 9, 2025"
+      td "Nov 16, 2026, 9:00 AM"
+      td
+     tr.data.opens data-row="citi-card"
+      td "Citi Card"
+      td.right "106"
+      td "Jun 6, 2024 – Nov 30, 2024"
+      td "Nov 20, 2026, 9:00 AM"
+      td
+     tr.data.opens data-row="robinhood-card"
+      td "Robinhood Card"
+      td.right "0"
+      td.s-muted "No transactions"
+      td.s-muted "—"
+      td
+     tr.data.opens data-row="apple-card"
+      td "Apple Card"
+      td.right "386"
+      td "Jun 7, 2022 – Jan 3, 2025"
+      td "Nov 17, 2026, 9:00 AM"
+      td.s-warn "1 file needs attention"
+     tr.data.opens data-row="citi-card-2"
+      td "Citi Card 2"
+      td.right "0"
+      td.s-muted "No transactions"
+      td.s-muted "—"
+      td
+  section.stats
+   dl.tiles
+    div.tile title="Every transaction imported, in all accounts and all months."
+     dt "Transactions"
+     dd "628"
+    div.tile title="Transactions of any month that count as spending and wait for a category."
+     dt "Uncategorized, all months"
+     dd.s-warn "353"
+    div.tile title="Every file given to an import, whatever state it is in now."
+     dt "Files"
+     dd "8"
+    div.tile title="Imported files that failed their checks, were not recognized, or wait for an account."
+     dt "Files needing attention"
+     dd.s-warn "3"
+ footer

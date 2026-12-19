@@ -1,0 +1,47 @@
+#!/usr/bin/env bash
+# Copyright 2026 Ariel Weisberg
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
+# Installs the core as a launchd agent of yours, or upgrades it (docs/design/09-build-deploy.md §5).
+# Usage: scripts/install-core [--prefix <folder>] [--home <folder>] [--agents-dir <folder>] [--no-launchctl]
+#                             [--allow-uncommitted] [--claude <program> | --no-claude]
+#
+# Copies dist/budget-core, which scripts/build-dist made, to the program folder (--prefix, default
+# ~/Library/Application Support/BudgetCore, mode 0700): into a new folder beside it, which is then swapped in.
+# Then it removes dist/budget-core, which holds the server's key: every install starts from a new build.
+# Makes the home (--home, default ~/Budget, mode 0700) with logs/ and a starter core.yaml where they are
+# missing; a core.yaml, a database and everything else already there are left as they are. Writes
+# local.budget.core.plist into --agents-dir (default ~/Library/LaunchAgents): the core starts at login, is
+# started again when it stops, gets 40 seconds to stop, and its output goes to <home>/logs/core.log. Then it
+# loads the agent with launchctl bootstrap, waits until the core accepts a TLS connection, and says where it
+# listens.
+#
+# Run again, it upgrades: it stops the core (launchctl bootout), swaps the program folder, keeping the one it
+# replaces beside it as BudgetCore.previous until the next upgrade, and starts the core. If the new one does not
+# start, it says how to put the previous one back.
+#
+# Claude: a starter core.yaml gets the assistant entry for the claude on the PATH, or for --claude <program>,
+# and none with --no-claude or when there is no such program. A core.yaml already there is never changed: the
+# line to add is printed instead.
+#
+# It refuses a distribution built from uncommitted changes unless --allow-uncommitted is given, and a program
+# folder or a home inside a git working tree. --no-launchctl does everything but run launchctl, and prints the
+# commands it would have run. $BUDGET_DIST_DIR, when set, is used in place of dist/, and $BUDGET_LAUNCHCTL is
+# run in place of launchctl: scripts/e2e-dist names a stand-in there.
+set -u
+
+root=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd -P)
+. "$root/scripts/lib/python.sh"
+require_python || exit 2
+PYTHONDONTWRITEBYTECODE=1 exec "$PYTHON" "$root/scripts/lib/install_core.py" "$@"

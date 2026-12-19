@@ -1,0 +1,29 @@
+golden: rule.save.archived-category.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ change.                                                      │                                      |
+|                                      │                                                              │                                      |
+|                                      │   Condition 1    description  the statement's text           │                                      |
+|                                      │   Operator 1     starts with                                 │                                      |
+|                                      │   Value 1        AUTOPAY                                     │                                      |
+|                                      │   Condition 2    (none)                                      │                                      |
+|                                      │   Operator 2     contains                                    │                                      |
+|                                      │   Value 2                                                    │                                      |
+|                                      │   Condition 3    (none)                                      │                                      |
+|                                      │   Operator 3     contains                                    │                                      |
+|                                      │   Value 3                                                    │                                      |
+|                                      │   Condition 4    (none)                                      │                                      |
+|                                      │   Operator 4     contains                                    │                                      |
+|                                      │   Value 4                                                    │                                      |
+|                                      │ > Category          ← → changes, type narrows                │                                      |
+|                                      │                  (leave the category as it is)               │                                      |
+|                                      │                  Reimbursed  Excluded                        │                                      |
+|                                      │                  Points  Excluded                            │                                      |
+|                                      │                  Dining Out  Lifestyle                       │                                      |
+|                                      │                  Entertainment  Lifestyle                    │                                      |
+|                                      │                  The category “Film Club” is archived. Bring │                                      |
+|? help                                │                  it back to use it in a rule.                │                                      |
+|                                      └──────────────────────────────────────────────────────────────┘                                      |
++--------------------------------------------------------------------------------------------------------------------------------------------+

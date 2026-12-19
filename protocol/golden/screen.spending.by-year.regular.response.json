@@ -1,0 +1,193 @@
+{
+  "jsonrpc": "2.0",
+  "id": 351,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.spending", "params": {"by": "year", "year": 2025}},
+      "title": "Spending",
+      "subtitle": "2022 – 2025",
+      "blocks": [
+        {
+          "type": "list",
+          "fields": [
+            {"name": "category", "title": "Category", "role": "title", "priority": 1, "align": "left"},
+            {"name": "y2022", "title": "2022 Jun–Dec", "role": "meta", "priority": 7, "align": "right"},
+            {"name": "y2023", "title": "2023", "role": "meta", "priority": 6, "align": "right"},
+            {"name": "y2024", "title": "2024", "role": "meta", "priority": 5, "align": "right"},
+            {"name": "y2025", "title": "2025 Jan–May", "role": "value", "priority": 2, "align": "right"},
+            {"name": "total", "title": "Total", "role": "meta", "priority": 3, "align": "right"},
+            {"name": "per_month", "title": "Per month", "role": "meta", "priority": 4, "align": "right"}
+          ],
+          "rows": [
+            {
+              "kind": "group",
+              "cells": ["Lifestyle", "$17,404.99", "$2,303.96", "$149.12", "$195,543.01", "$215,401.08", "$5,983.36"]
+            },
+            {
+              "id": "c12",
+              "kind": "data",
+              "cells": ["Dining Out", "$17,404.99", "$2,303.96", "$149.12", "$195,543.01", "$215,401.08", "$5,983.36"],
+              "ref": {"category": 12, "from": "2025-01-01", "to": "2025-12-31"}
+            },
+            {
+              "kind": "group",
+              "cells": [
+                "Living",
+                "$1,703.46",
+                "$2,157.52",
+                "$1,297.38",
+                {"text": "$0.00", "style": "muted"},
+                "$5,158.36",
+                "$143.29"
+              ]
+            },
+            {
+              "id": "c1",
+              "kind": "data",
+              "cells": [
+                "Housing",
+                {"text": "$0.00", "style": "muted"},
+                {"text": "$0.00", "style": "muted"},
+                "$621.77",
+                {"text": "$0.00", "style": "muted"},
+                "$621.77",
+                "$17.27"
+              ],
+              "ref": {"category": 1, "from": "2025-01-01", "to": "2025-12-31"}
+            },
+            {
+              "id": "c5",
+              "kind": "data",
+              "cells": [
+                "Groceries",
+                "$1,699.07",
+                "$2,157.52",
+                "$667.37",
+                {"text": "$0.00", "style": "muted"},
+                "$4,523.96",
+                "$125.67"
+              ],
+              "ref": {"category": 5, "from": "2025-01-01", "to": "2025-12-31"}
+            },
+            {
+              "id": "c10",
+              "kind": "data",
+              "cells": [
+                "Subscriptions",
+                "$4.39",
+                {"text": "$0.00", "style": "muted"},
+                "$8.24",
+                {"text": "$0.00", "style": "muted"},
+                "$12.63",
+                "$0.35"
+              ],
+              "ref": {"category": 10, "from": "2025-01-01", "to": "2025-12-31"}
+            },
+            {
+              "id": "uncategorized",
+              "kind": "data",
+              "cells": [
+                {"text": "Uncategorized", "style": "warn"},
+                "$9,610.11",
+                "$21,430.29",
+                "$252,411.49",
+                "$82,134.90",
+                "$365,586.79",
+                "$10,155.19"
+              ],
+              "ref": {"uncategorized": true, "from": "2025-01-01", "to": "2025-12-31"}
+            },
+            {
+              "kind": "total",
+              "cells": ["Total", "$28,718.56", "$25,891.77", "$253,857.99", "$277,677.91", "$586,146.23", "$16,281.84"]
+            }
+          ],
+          "select": "row"
+        },
+        {
+          "type": "list",
+          "fields": [
+            {"name": "category", "title": "Category", "role": "title", "priority": 1, "align": "left"},
+            {"name": "y2022", "title": "2022 Jun–Dec", "role": "meta", "priority": 7, "align": "right"},
+            {"name": "y2023", "title": "2023", "role": "meta", "priority": 6, "align": "right"},
+            {"name": "y2024", "title": "2024", "role": "meta", "priority": 5, "align": "right"},
+            {"name": "y2025", "title": "2025 Jan–May", "role": "value", "priority": 2, "align": "right"},
+            {"name": "total", "title": "Total", "role": "meta", "priority": 3, "align": "right"},
+            {"name": "per_month", "title": "Per month", "role": "meta", "priority": 4, "align": "right"}
+          ],
+          "rows": [
+            {
+              "id": "transfer",
+              "kind": "data",
+              "cells": [
+                {"text": "Transfers (not counted)", "style": "muted"},
+                {"text": "$0.00", "style": "muted"},
+                {"text": "$0.00", "style": "muted"},
+                {"text": "$55,956.93", "style": "muted"},
+                {"text": "$63,561.03", "style": "muted"},
+                {"text": "$119,517.96", "style": "muted"},
+                {"text": "$3,319.94", "style": "muted"}
+              ],
+              "ref": {"from": "2025-01-01", "to": "2025-12-31"}
+            },
+            {
+              "id": "excluded",
+              "kind": "data",
+              "cells": [
+                {"text": "Excluded (not counted)", "style": "muted"},
+                {"text": "$0.00", "style": "muted"},
+                {"text": "$0.00", "style": "muted"},
+                {"text": "$386.42", "style": "muted"},
+                {"text": "$0.00", "style": "muted"},
+                {"text": "$386.42", "style": "muted"},
+                {"text": "$10.73", "style": "muted"}
+              ],
+              "ref": {"from": "2025-01-01", "to": "2025-12-31"}
+            }
+          ],
+          "select": "row"
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Transactions",
+          "hint": "Lists the transactions that make up this row's figures.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.transactions", "params": {}}
+        },
+        {
+          "id": "range",
+          "label": "Period",
+          "hint": "Chooses which month, year or dates this screen is about.",
+          "role": "normal",
+          "key": "p",
+          "scope": "screen",
+          "call": {"method": "spending.range.form", "params": {"from": "2025-01-01", "to": "2025-12-31"}}
+        },
+        {
+          "id": "previous",
+          "label": "Earlier",
+          "hint": "Goes to the period just before the one shown.",
+          "role": "previous",
+          "key": "[",
+          "scope": "screen",
+          "call": {"method": "screen.spending", "params": {"by": "year", "year": 2024, "nav": "replace"}}
+        },
+        {
+          "id": "by_month",
+          "label": "By month",
+          "hint": "Narrows the period from this year to its latest month.",
+          "role": "normal",
+          "key": "y",
+          "scope": "screen",
+          "call": {"method": "screen.spending", "params": {"month": "2025-05", "nav": "replace"}}
+        }
+      ],
+      "status": "A row opens its transactions of 2025."
+    }
+  }
+}

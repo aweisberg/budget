@@ -1,0 +1,29 @@
+golden: screen.import.withdrawn.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|bofa-checking-csv-1-early.csv  Withdrawn · BofA Checking                                                                                    |
+|  Rows 137   Added 137   Already known 0   Pending replaced 0   Superseded 0                                                                |
+|                                                                                                                                            |
+|  File         bofa-checking-csv-1-early.csv                                                                                                |
+|  State        Withdrawn                                                                                                                    |
+|  Format       bofa-checking-csv, parser 1                                                                                                  |
+|  Account      BofA Checking                                                                                                                |
+|  Dates        Dec 12, 2023 – Dec 2, 2024                                                                                                   |
+|  Received     Nov 2, 2026, 9:00 AM                                                                                                         |
+|  Rows         137 posted, 0 pending, 0 void                                                                                                |
+|  Archived as  archive/2026-11/112b0f82a1955cb7_bofa-checking-csv-1-early.csv                                                               |
+|  SHA-256      112b0f82a1955cb7                                                                                                             |
+|                                                                                                                                            |
+|  Checks                                                                                                                                    |
+|  Check                                                                                                                Result  Message  Line|
+|  bofa.csv                                                                                                             Passed  —        —   |
+|  bofa.preamble                                                                                                        Passed  —        —   |
+|  bofa.header                                                                                                          Passed  —        —   |
+|  bofa.field-count                                                                                                     Passed  —        —   |
+|  bofa.date                                                                                                            Passed  —        —   |
+|  bofa.amount                                                                                                          Passed  —        —   |
+|  bofa.text                                                                                                            Passed  —        —   |
+|? help                                                                                                                                      |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

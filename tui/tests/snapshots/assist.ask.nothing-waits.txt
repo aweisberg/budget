@@ -1,0 +1,29 @@
+golden: assist.ask.nothing-waits.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ Ask Claude?                                                  │                                      |
+|                                      │                                                              │                                      |
+|                                      │ Asks Claude about the transactions without a category, in    │                                      |
+|                                      │ every account: 353 now, the newest first, as many as         │                                      |
+|                                      │ Transactions at most says.                                   │                                      |
+|                                      │                                                              │                                      |
+|                                      │ > Model                    ← → changes, type narrows         │                                      |
+|                                      │                         opus                                 │                                      |
+|                                      │                         sonnet                               │                                      |
+|                                      │                         haiku                                │                                      |
+|                                      │                         fable                                │                                      |
+|                                      │   Effort                high                                 │                                      |
+|                                      │   Time limit (seconds)  600                                  │                                      |
+|                                      │   Transactions at most  100                                  │                                      |
+|                                      │                                                              │                                      |
+|                                      │  Ask   Enter submits, Esc cancels.                           │                                      |
+|                                      └──────────────────────────────────────────────────────────────┘                                      |
+|                                                                                                                                            |
+|? help                                                                                                                                      |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

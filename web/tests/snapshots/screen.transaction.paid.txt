@@ -1,0 +1,296 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Noba Autopay"
+   p.subtitle "Aug 13, 2024 · BofA Checking · -$328.45"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:1" title="Gives the transaction a category you choose, which then wins over the rules." "Categorize"
+  button type="button" data-do="action:2" title="Leaves the transaction out of spending and budgets, for a reason you choose." "Exclude"
+  button type="button" data-do="action:3" title="Names the merchant yourself for this transaction; blank returns to the rules' name." "Rename merchant"
+  button.rest type="button" data-do="rest" "More"
+ main
+  section.detail
+   dl
+    div.item
+     dt "Merchant"
+     dd "Noba Autopay"
+    div.item
+     dt "Amount"
+     dd.s-payment "-$328.45"
+    div.item
+     dt "Kind"
+     dd.s-payment "Card payment"
+    div.item
+     dt "Date"
+     dd "Aug 13, 2024"
+    div.item
+     dt "Status"
+     dd "Posted"
+    div.item
+     dt "Count"
+     dd "1"
+    div.item
+     dt "Account"
+     dd "BofA Checking"
+   h2 "Category"
+   dl
+    div.item
+     dt "Category"
+     dd.s-muted "Card payment: Citi Card"
+    div.item
+     dt "Pays"
+     dd "Citi Card"
+    div.item
+     dt "Other side"
+     dd "Citi autopay · Aug 13, 2024 · Citi Card"
+    div.item
+     dt "Decided by"
+     dd "The card's statement: this is the other side of a payment it shows"
+   h2 "Merchant"
+   dl
+    div.item
+     dt "Name from"
+     dd "The statement text, cleaned up"
+    div.item
+     dt "Statement text"
+     dd "NOBA AUTOPAY"
+    div.item
+     dt "Description"
+     dd "NOBA AUTOPAY DES:PAYMENT ID:620043619627920 INDN:ULESA B LOBEFENA CO ID:BISUBINODO WEB"
+  section.text
+   p.s-strong "History"
+  section.list
+   div.records
+    div.record.data.opens data-row="v1"
+     div.first
+      span.title "Added"
+     div.second
+      span.subtitle "Import"
+      span.status "Nov 2, 2026, 9:00 AM"
+  section.text
+   p.s-strong "Source rows"
+  section.list
+   div.records
+    div.record.data.opens data-row="s1"
+     div.first
+      span.title "bofa-checking-csv-1-early.csv"
+      span.value "Line 101"
+     div.second
+      span.status "Nov 2, 2026, 9:00 AM"
+    div.record.data.opens data-row="s2"
+     div.first
+      span.title "bofa-checking-csv-1-late.csv"
+      span.value "Line 33"
+     div.second
+      span.status "Nov 16, 2026, 9:00 AM"
+ footer
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "Noba Autopay"
+   p.subtitle "Aug 13, 2024 · BofA Checking · -$328.45"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:1" title="Gives the transaction a category you choose, which then wins over the rules." "Categorize"
+  button type="button" data-do="action:2" title="Leaves the transaction out of spending and budgets, for a reason you choose." "Exclude"
+  button type="button" data-do="action:3" title="Names the merchant yourself for this transaction; blank returns to the rules' name." "Rename merchant"
+  button type="button" data-do="action:4" title="Writes a note of your own on the transaction, or clears the one it has." "Note"
+  button type="button" data-do="action:5" title="Takes the transaction out of every list and total; nothing is deleted." "Hide"
+  button type="button" data-do="action:6" title="Counts a purchase in equal monthly parts instead of all in the month it was bought." "Spread"
+  button.rest type="button" data-do="rest" "More"
+ main
+  section.detail
+   dl
+    div.item
+     dt "Merchant"
+     dd "Noba Autopay"
+    div.item
+     dt "Amount"
+     dd.s-payment "-$328.45"
+    div.item
+     dt "Kind"
+     dd.s-payment "Card payment"
+    div.item
+     dt "Date"
+     dd "Aug 13, 2024"
+    div.item
+     dt "Status"
+     dd "Posted"
+    div.item
+     dt "Count"
+     dd "1"
+    div.item
+     dt "Account"
+     dd "BofA Checking"
+   h2 "Category"
+   dl
+    div.item
+     dt "Category"
+     dd.s-muted "Card payment: Citi Card"
+    div.item
+     dt "Pays"
+     dd "Citi Card"
+    div.item
+     dt "Other side"
+     dd "Citi autopay · Aug 13, 2024 · Citi Card"
+    div.item
+     dt "Decided by"
+     dd "The card's statement: this is the other side of a payment it shows"
+   h2 "Merchant"
+   dl
+    div.item
+     dt "Name from"
+     dd "The statement text, cleaned up"
+    div.item
+     dt "Statement text"
+     dd "NOBA AUTOPAY"
+    div.item
+     dt "Description"
+     dd "NOBA AUTOPAY DES:PAYMENT ID:620043619627920 INDN:ULESA B LOBEFENA CO ID:BISUBINODO WEB"
+  section.text
+   p.s-strong "History"
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th scope="col" "Change"
+      th scope="col" "When"
+      th scope="col" "Cause"
+      th.elastic scope="col"
+       span.cut "File"
+    tbody
+     tr.data.opens data-row="v1"
+      td "Added"
+      td "Nov 2, 2026, 9:00 AM"
+      td "Import"
+      td.elastic title="bofa-checking-csv-1-early.csv"
+       span.cut "bofa-checking-csv-1-early.csv"
+  section.text
+   p.s-strong "Source rows"
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "File"
+      th.right scope="col" "Line"
+      th scope="col" "Received"
+    tbody
+     tr.data.opens data-row="s1"
+      td.elastic title="bofa-checking-csv-1-early.csv"
+       span.cut "bofa-checking-csv-1-early.csv"
+      td.right "Line 101"
+      td "Nov 2, 2026, 9:00 AM"
+     tr.data.opens data-row="s2"
+      td.elastic title="bofa-checking-csv-1-late.csv"
+       span.cut "bofa-checking-csv-1-late.csv"
+      td.right "Line 33"
+      td "Nov 16, 2026, 9:00 AM"
+ footer
+== 1280 ==
+div.app
+ header
+  div.titles
+   h1 "Noba Autopay"
+   p.subtitle "Aug 13, 2024 · BofA Checking · -$328.45"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:1" title="Gives the transaction a category you choose, which then wins over the rules." "Categorize"
+  button type="button" data-do="action:2" title="Leaves the transaction out of spending and budgets, for a reason you choose." "Exclude"
+  button type="button" data-do="action:3" title="Names the merchant yourself for this transaction; blank returns to the rules' name." "Rename merchant"
+  button type="button" data-do="action:4" title="Writes a note of your own on the transaction, or clears the one it has." "Note"
+  button type="button" data-do="action:5" title="Takes the transaction out of every list and total; nothing is deleted." "Hide"
+  button type="button" data-do="action:6" title="Counts a purchase in equal monthly parts instead of all in the month it was bought." "Spread"
+  button type="button" data-do="action:7" title="Marks the transaction to see totals as if it were not spent; again to unmark." "What if"
+  button type="button" data-do="action:8" title="Starts a rule from this transaction's text; you see its effect before saving." "Rule from this"
+  button type="button" data-do="action:9" title="Opens the other half of this card payment, in the account at its other end." "Open other side"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.detail
+   dl
+    div.item
+     dt "Merchant"
+     dd "Noba Autopay"
+    div.item
+     dt "Amount"
+     dd.s-payment "-$328.45"
+    div.item
+     dt "Kind"
+     dd.s-payment "Card payment"
+    div.item
+     dt "Date"
+     dd "Aug 13, 2024"
+    div.item
+     dt "Status"
+     dd "Posted"
+    div.item
+     dt "Count"
+     dd "1"
+    div.item
+     dt "Account"
+     dd "BofA Checking"
+   h2 "Category"
+   dl
+    div.item
+     dt "Category"
+     dd.s-muted "Card payment: Citi Card"
+    div.item
+     dt "Pays"
+     dd "Citi Card"
+    div.item
+     dt "Other side"
+     dd "Citi autopay · Aug 13, 2024 · Citi Card"
+    div.item
+     dt "Decided by"
+     dd "The card's statement: this is the other side of a payment it shows"
+   h2 "Merchant"
+   dl
+    div.item
+     dt "Name from"
+     dd "The statement text, cleaned up"
+    div.item
+     dt "Statement text"
+     dd "NOBA AUTOPAY"
+    div.item
+     dt "Description"
+     dd "NOBA AUTOPAY DES:PAYMENT ID:620043619627920 INDN:ULESA B LOBEFENA CO ID:BISUBINODO WEB"
+  section.text
+   p.s-strong "History"
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th scope="col" "Change"
+      th scope="col" "When"
+      th scope="col" "Cause"
+      th.elastic scope="col"
+       span.cut "File"
+    tbody
+     tr.data.opens data-row="v1"
+      td "Added"
+      td "Nov 2, 2026, 9:00 AM"
+      td "Import"
+      td.elastic title="bofa-checking-csv-1-early.csv"
+       span.cut "bofa-checking-csv-1-early.csv"
+  section.text
+   p.s-strong "Source rows"
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "File"
+      th.right scope="col" "Line"
+      th scope="col" "Received"
+    tbody
+     tr.data.opens data-row="s1"
+      td.elastic title="bofa-checking-csv-1-early.csv"
+       span.cut "bofa-checking-csv-1-early.csv"
+      td.right "Line 101"
+      td "Nov 2, 2026, 9:00 AM"
+     tr.data.opens data-row="s2"
+      td.elastic title="bofa-checking-csv-1-late.csv"
+       span.cut "bofa-checking-csv-1-late.csv"
+      td.right "Line 33"
+      td "Nov 16, 2026, 9:00 AM"
+ footer

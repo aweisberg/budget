@@ -1,0 +1,29 @@
+golden: plan.set.until-nothing-follows.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ Total                                                        │                                      |
+|                                      │                                                              │                                      |
+|                                      │ Now $240,000.00 a month since January 2025.                  │                                      |
+|                                      │ The total is what may be spent in a month, over all          │                                      |
+|                                      │ accounts. What the budgets do not take of it is              │                                      |
+|                                      │ discretionary, and what a month leaves of that rolls over to │                                      |
+|                                      │ the next.                                                    │                                      |
+|                                      │ The amount holds from From month on and replaces any change  │                                      |
+|                                      │ that started later. Earlier months keep the total they had.  │                                      |
+|                                      │ Until month is its last month; later ones stay as they were. │                                      |
+|                                      │ Remove the total that starts in the month given, and the one │                                      |
+|                                      │ before it runs on.                                           │                                      |
+|                                      │                                                              │                                      |
+|                                      │   Amount            1000  0.00                               │                                      |
+|                                      │   For each          Month                                    │                                      |
+|                                      │   From month        2024-10  YYYY-MM                         │                                      |
+|                                      │ > Until month       2024-11   YYYY-MM                        │                                      |
+|                                      │                     2024-12, the month after, has no total   │                                      |
+|                                      │                     to go back to. Set the total from        │                                      |
+|                                      │                     2024-12 first.                           │                                      |
+|                                      │   Remove the total  no  space changes                        │                                      |
+|? help                                │                                                              │                                      |
+|                                      └──────────────────────────────────────────────────────────────┘                                      |
++--------------------------------------------------------------------------------------------------------------------------------------------+

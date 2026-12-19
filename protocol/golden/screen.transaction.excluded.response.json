@@ -1,0 +1,189 @@
+{
+  "jsonrpc": "2.0",
+  "id": 154,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.transaction", "params": {"ref": {"txn": "tiriwin5vkr22ojg4olup7htv"}}},
+      "title": "Gu Unolifif.jak Agi Cazokubej Pu",
+      "subtitle": "Aug 23, 2024 · Citi Card · -$99.43",
+      "blocks": [
+        {
+          "type": "detail",
+          "groups": [
+            {
+              "items": [
+                {"label": "Merchant", "value": "Gu Unolifif.jak Agi Cazokubej Pu"},
+                {"label": "Amount", "value": {"text": "-$99.43", "style": "excluded"}},
+                {"label": "Kind", "value": {"text": "Excluded: Reimbursed", "style": "excluded"}},
+                {"label": "Date", "value": "Aug 23, 2024"},
+                {"label": "Status", "value": "Posted"},
+                {"label": "Count", "value": "1"},
+                {"label": "Account", "value": "Citi Card"},
+                {"label": "Note", "value": "Dana paid half back"}
+              ]
+            },
+            {
+              "title": "Category",
+              "items": [
+                {"label": "Category", "value": "Groceries"},
+                {"label": "Excluded", "value": "Yes: left out of spending and budgets. Reason: Reimbursed"},
+                {"label": "Excluded by", "value": "Your decision"},
+                {"label": "Decided by", "value": "Your decision"},
+                {"label": "The rules say", "value": {"text": "Uncategorized", "style": "muted"}}
+              ]
+            },
+            {
+              "title": "Merchant",
+              "items": [
+                {"label": "Name from", "value": "The statement text, cleaned up"},
+                {"label": "Statement text", "value": "GU UNOLIFIF.JAK AGI CAZOKUBEJ PU"},
+                {"label": "Description", "value": "GU UNOLIFIF.JAK AGI CAZOKUBEJ PU null XXXXXXXXXXXX9476"}
+              ]
+            }
+          ]
+        },
+        {"type": "text", "lines": [{"text": "Decisions", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {"name": "decision", "title": "Decision", "role": "title", "priority": 1, "align": "left", "elastic": true},
+            {"name": "when", "title": "When", "role": "status", "priority": 2, "align": "left"}
+          ],
+          "rows": [
+            {
+              "id": "d1",
+              "kind": "data",
+              "cells": [
+                "Category: Groceries; Excluded: Reimbursed; Note: Dana paid half back",
+                "Nov 26, 2026, 10:06 AM"
+              ]
+            }
+          ],
+          "select": "none"
+        },
+        {"type": "text", "lines": [{"text": "History", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {"name": "change", "title": "Change", "role": "title", "priority": 1, "align": "left"},
+            {"name": "when", "title": "When", "role": "status", "priority": 2, "align": "left"},
+            {"name": "cause", "title": "Cause", "role": "subtitle", "priority": 3, "align": "left"},
+            {"name": "file", "title": "File", "role": "meta", "priority": 4, "align": "left", "elastic": true}
+          ],
+          "rows": [
+            {
+              "id": "v1",
+              "kind": "data",
+              "cells": ["Added", "Nov 20, 2026, 9:00 AM", "Account assigned", "citi-card-csv-2-early.csv"],
+              "ref": {"file": 5}
+            }
+          ],
+          "select": "row"
+        },
+        {"type": "text", "lines": [{"text": "Source rows", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {"name": "file", "title": "File", "role": "title", "priority": 1, "align": "left", "elastic": true},
+            {"name": "line", "title": "Line", "role": "value", "priority": 2, "align": "right"},
+            {"name": "received", "title": "Received", "role": "status", "priority": 3, "align": "left"}
+          ],
+          "rows": [
+            {
+              "id": "s1",
+              "kind": "data",
+              "cells": ["citi-card-csv-2-early.csv", "Line 49", "Nov 20, 2026, 9:00 AM"],
+              "ref": {"file": 5}
+            }
+          ],
+          "select": "row",
+          "empty_text": "No source rows."
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Open import",
+          "hint": "Shows the imported file: what was read from it, its checks and its state.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.import", "params": {}}
+        },
+        {
+          "id": "categorize",
+          "label": "Categorize",
+          "hint": "Gives the transaction a category you choose, which then wins over the rules.",
+          "role": "primary",
+          "key": "c",
+          "scope": "screen",
+          "call": {"method": "txn.categorize.form", "params": {"ref": {"txn": "tiriwin5vkr22ojg4olup7htv"}}}
+        },
+        {
+          "id": "include",
+          "label": "Include again",
+          "hint": "Undoes your exclusion, so the transaction counts again as the rules decide.",
+          "role": "normal",
+          "key": "x",
+          "scope": "screen",
+          "call": {"method": "txn.exclude", "params": {"ref": {"txn": "tiriwin5vkr22ojg4olup7htv"}, "include": true}}
+        },
+        {
+          "id": "merchant",
+          "label": "Rename merchant",
+          "hint": "Names the merchant yourself for this transaction; blank returns to the rules' name.",
+          "role": "normal",
+          "key": "e",
+          "scope": "screen",
+          "call": {"method": "txn.merchant.form", "params": {"ref": {"txn": "tiriwin5vkr22ojg4olup7htv"}}}
+        },
+        {
+          "id": "note",
+          "label": "Note",
+          "hint": "Writes a note of your own on the transaction, or clears the one it has.",
+          "role": "normal",
+          "key": "n",
+          "scope": "screen",
+          "call": {"method": "txn.note.form", "params": {"ref": {"txn": "tiriwin5vkr22ojg4olup7htv"}}}
+        },
+        {
+          "id": "hide",
+          "label": "Hide",
+          "hint": "Takes the transaction out of every list and total; nothing is deleted.",
+          "role": "normal",
+          "key": "h",
+          "scope": "screen",
+          "call": {"method": "txn.hide.form", "params": {"ref": {"txn": "tiriwin5vkr22ojg4olup7htv"}}}
+        },
+        {
+          "id": "spread",
+          "label": "Spread",
+          "hint": "Counts a purchase in equal monthly parts instead of all in the month it was bought.",
+          "role": "normal",
+          "key": "s",
+          "scope": "screen",
+          "call": {"method": "txn.spread.form", "params": {"ref": {"txn": "tiriwin5vkr22ojg4olup7htv"}}}
+        },
+        {
+          "id": "what_if",
+          "label": "What if",
+          "hint": "Marks the transaction to see totals as if it were not spent; again to unmark.",
+          "role": "normal",
+          "key": "w",
+          "scope": "screen",
+          "call": {"method": "txn.whatif", "params": {"ref": {"txn": "tiriwin5vkr22ojg4olup7htv"}}}
+        },
+        {
+          "id": "rule",
+          "label": "Rule from this",
+          "hint": "Starts a rule from this transaction's text; you see its effect before saving.",
+          "role": "normal",
+          "key": "+",
+          "scope": "screen",
+          "call": {"method": "rule.form", "params": {"ref": {"txn": "tiriwin5vkr22ojg4olup7htv"}}}
+        }
+      ]
+    }
+  }
+}

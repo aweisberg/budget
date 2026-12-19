@@ -1,0 +1,49 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Rule 12 “Too broad”"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Changes the rule's conditions or what it sets; you see the effect before saving." "Edit"
+  button type="button" data-do="action:2" title="Switches the rule off without deleting it, or on again." "Enable or disable"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.detail
+   dl
+    div.item
+     dt "When"
+     dd "description contains “zuv”"
+   h2 "Sets"
+   dl
+    div.item
+     dt "Category"
+     dd "Housing"
+    div.item
+     dt "Merchant name"
+     dd.s-muted "Left as it is"
+    div.item
+     dt "Note"
+     dd "Too broad"
+   h2 "Now"
+   dl
+    div.item
+     dt "State"
+     dd.s-warn "Disabled: it is not tested"
+    div.item
+     dt "Position"
+     dd "12 of 12"
+    div.item
+     dt "Decides"
+     dd "No transactions"
+    div.item
+     dt "Added"
+     dd "Nov 1, 2026, 7:00 AM"
+  section.text
+   p.s-strong "Transactions it decides now"
+  section.list
+   p.empty "None: the rule is disabled."
+ footer
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

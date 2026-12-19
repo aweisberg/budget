@@ -1,0 +1,144 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Budget"
+   p.subtitle "March 2026"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:3" title="Gives a category without a budget an amount to spend each month or year." "New budget"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:4" title="Sets what may be spent in a month in all; what budgets leave of it is discretionary." "Set total"
+  button.rest type="button" data-do="rest" "More"
+ main
+  section.stats
+   dl.tiles
+    div.tile title="What the categories' budgets allow in the period shown, added up."
+     dt "Budgeted"
+     dd "$0.00"
+    div.tile title="Spends less refunds in the categories that have a budget."
+     dt "Spent"
+     dd "$0.00"
+    div.tile title="What the budgets still allow: budgeted and rolled over, less what was spent."
+     dt "Left"
+     dd.s-muted "$0.00"
+    div.tile title="What was spent in the period shown without a category."
+     dt "Uncategorized"
+     dd.s-warn "$868.95"
+     dd.note "5 transactions"
+    div.tile title="Spends less refunds in the categories without a budget this month."
+     dt "Unbudgeted"
+     dd "-$45.00"
+  section.text
+   p "March 2026 has no total. Choose Set total to say what may be spent in a month: what the budgets do not take of it is discretionary."
+  section.text
+   p.s-strong "No budget is set for March 2026."
+   p "Choose New budget, or Set budget on a category that has spending."
+  section.text
+   p.s-strong "Not budgeted"
+  section.list
+   div.records
+    div.record.data.opens data-row="c7"
+     div.first
+      span.title "Home Care"
+      span.value "-$45.00"
+     button.menu type="button" aria-label="Actions for Home Care" data-do="menu:c7" "…"
+    div.record.data.opens data-row="uncategorized"
+     div.first
+      span.title.s-warn "Uncategorized"
+      span.value "$868.95"
+     button.menu type="button" aria-label="Actions for Uncategorized" data-do="menu:uncategorized" "…"
+  section.list
+   div.records
+    div.record.data.opens data-row="transfer"
+     div.first
+      span.title.s-muted "Transfers (not counted)"
+      span.value.s-muted "-$1,000.00"
+     button.menu type="button" aria-label="Actions for Transfers (not counted)" data-do="menu:transfer" "…"
+    div.record.data.opens data-row="excluded"
+     div.first
+      span.title.s-muted "Excluded (not counted)"
+      span.value.s-muted "-$21.50"
+     button.menu type="button" aria-label="Actions for Excluded (not counted)" data-do="menu:excluded" "…"
+ footer
+  p.status
+   span "No budgets"
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "Budget"
+   p.subtitle "March 2026"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:3" title="Gives a category without a budget an amount to spend each month or year." "New budget"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:4" title="Sets what may be spent in a month in all; what budgets leave of it is discretionary." "Set total"
+  button type="button" data-do="action:5" title="Shows what the next twelve months leave to spend if the budgets hold." "Look ahead"
+  button type="button" data-do="action:6" title="Lists the purchases counted in monthly parts that still have months to come." "Spread purchases"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.stats
+   dl.tiles
+    div.tile title="What the categories' budgets allow in the period shown, added up."
+     dt "Budgeted"
+     dd "$0.00"
+    div.tile title="Spends less refunds in the categories that have a budget."
+     dt "Spent"
+     dd "$0.00"
+    div.tile title="What the budgets still allow: budgeted and rolled over, less what was spent."
+     dt "Left"
+     dd.s-muted "$0.00"
+    div.tile title="What was spent in the period shown without a category."
+     dt "Uncategorized"
+     dd.s-warn "$868.95"
+     dd.note "5 transactions"
+    div.tile title="Spends less refunds in the categories without a budget this month."
+     dt "Unbudgeted"
+     dd "-$45.00"
+  section.text
+   p "March 2026 has no total. Choose Set total to say what may be spent in a month: what the budgets do not take of it is discretionary."
+  section.text
+   p.s-strong "No budget is set for March 2026."
+   p "Choose New budget, or Set budget on a category that has spending."
+  section.text
+   p.s-strong "Not budgeted"
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Category"
+      th.right scope="col" "Spent"
+      th.end
+    tbody
+     tr.data.opens data-row="c7"
+      td "Home Care"
+      td.right "-$45.00"
+      td.end
+       button.menu type="button" aria-label="Actions for Home Care" data-do="menu:c7" "…"
+     tr.data.opens data-row="uncategorized"
+      td.s-warn "Uncategorized"
+      td.right "$868.95"
+      td.end
+       button.menu type="button" aria-label="Actions for Uncategorized" data-do="menu:uncategorized" "…"
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Category"
+      th.right scope="col" "This month"
+      th.end
+    tbody
+     tr.data.opens data-row="transfer"
+      td.s-muted "Transfers (not counted)"
+      td.right.s-muted "-$1,000.00"
+      td.end
+       button.menu type="button" aria-label="Actions for Transfers (not counted)" data-do="menu:transfer" "…"
+     tr.data.opens data-row="excluded"
+      td.s-muted "Excluded (not counted)"
+      td.right.s-muted "-$21.50"
+      td.end
+       button.menu type="button" aria-label="Actions for Excluded (not counted)" data-do="menu:excluded" "…"
+ footer
+  p.status
+   span "No budgets"
+== 1280 ==
+as at 800

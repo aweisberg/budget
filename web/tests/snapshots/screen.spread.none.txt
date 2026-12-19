@@ -1,0 +1,16 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Spread purchases"
+   p.subtitle "from May 2025"
+ nav.actions aria-label="Actions"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   p.empty "No purchase has a part in May 2025 or after it. To spread one over months, open it or select it in a list of transactions and choose Spread."
+ footer
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

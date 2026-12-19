@@ -1,0 +1,29 @@
+golden: proposal.apply.questions.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ Apply Claude's suggestions?                                  │                                      |
+|                                      │                                                              │                                      |
+|                                      │ Writes 1 new rule, 1 transaction given a category.           │                                      |
+|                                      │ 1 of these rules also changes transactions Claude was not    │                                      |
+|                                      │ asked about. Opening a rule shows which.                     │                                      |
+|                                      │ Each is an ordinary edit: a rule can be changed or deleted   │                                      |
+|                                      │ afterwards, and a category set again.                        │                                      |
+|                                      │ 2 questions stay open, and the suggestions with them, unless │                                      |
+|                                      │ what is written gives the transactions a category.           │                                      |
+|                                      │                                                              │                                      |
+|                                      │  Apply   Enter confirms, Esc cancels.                        │                                      |
+|                                      └──────────────────────────────────────────────────────────────┘                                      |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|? help                                                                                                                                      |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

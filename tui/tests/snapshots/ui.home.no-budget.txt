@@ -1,0 +1,29 @@
+golden: ui.home.no-budget.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Budget  August 2022                                                                                                                         |
+|  Spending $1,768.17   Uncategorized $1,589.98 (16 transactions)                                                                            |
+|                                                                                                                                            |
+|  To give the uncategorized a category, open Uncategorized or Patterns.                                                                     |
+|                                                                                                                                            |
+|  Spending by category                                                                                                                      |
+|  Category                                                                                                                             Spent|
+|> Groceries                                                                                                                          $108.84|
+|  Dining Out                                                                                                                          $69.35|
+|                                                                                                                                            |
+|  No budget is set for August 2022. To set one, open Budget and choose New budget.                                                          |
+|                                                                                                                                            |
+|  Accounts                                                                                                                                  |
+|  Account                                            Transactions  Dates                       Last import            Files                 |
+|  BofA Checking                                               136  Jun 11, 2024 – May 9, 2025  Nov 16, 2026, 9:00 AM                        |
+|  Citi Card                                                   106  Jun 6, 2024 – Nov 30, 2024  Nov 20, 2026, 9:00 AM                        |
+|  Robinhood Card                                                0  No transactions             —                                            |
+|  Apple Card                                                  386  Jun 7, 2022 – Jan 3, 2025   Nov 17, 2026, 9:00 AM  1 file needs attention|
+|  Citi Card 2                                                   0  No transactions             —                                            |
+|                                                                                                                                            |
+|  Transactions 628   Uncategorized, all months 354   Files 8   Files needing attention 3                                                    |
+|                                                                                                                                            |
+|u Import files  b Budget  t All transactions  p Period  [ Earlier  ] Later  s Spending  z Uncategorized  / Search  enter Open  ? help       |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

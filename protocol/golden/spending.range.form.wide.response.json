@@ -1,0 +1,37 @@
+{
+  "jsonrpc": "2.0",
+  "id": 382,
+  "result": {
+    "nav": "none",
+    "form": {
+      "title": "Period",
+      "text": ["The dates are read for a custom period only."],
+      "fields": [
+        {
+          "name": "range",
+          "label": "Period",
+          "type": "choice",
+          "value": "custom",
+          "options": [
+            {"value": "day", "label": "Today", "hint": "Mar 9, 2026"},
+            {"value": "week", "label": "This week", "hint": "Mar 9, 2026 – Mar 15, 2026"},
+            {"value": "month", "label": "This month", "hint": "March 2026"},
+            {"value": "three_months", "label": "3 months", "hint": "January 2026 – March 2026"},
+            {"value": "six_months", "label": "6 months", "hint": "October 2025 – March 2026"},
+            {"value": "year_to_date", "label": "Year to date", "hint": "Jan 1, 2026 – Mar 9, 2026"},
+            {"value": "year", "label": "This year", "hint": "2026"},
+            {"value": "custom", "label": "Custom", "hint": "the two dates below"}
+          ],
+          "required": true
+        },
+        {"name": "from", "label": "First date", "type": "date", "value": "2024-08-12", "required": false},
+        {"name": "to", "label": "Last date", "type": "date", "value": "2024-08-18", "required": false}
+      ],
+      "submit": {
+        "method": "spending.range.form",
+        "params": {"from": "2024-08-12", "to": "2024-08-18", "nav": "replace"}
+      },
+      "submit_label": "Show"
+    }
+  }
+}

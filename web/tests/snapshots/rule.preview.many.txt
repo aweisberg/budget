@@ -1,0 +1,402 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Rule preview"
+   p.subtitle "A new rule, tested first"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:1" title="Saves the rule, which makes the changes listed here." "Save rule"
+  button type="button" data-do="action:2" title="Changes the rule's conditions or what it sets; you see the effect before saving." "Edit"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.detail
+   dl
+    div.item
+     dt "When"
+     dd "description ends with “USA”"
+   h2 "Sets"
+   dl
+    div.item
+     dt "Category"
+     dd "Groceries"
+    div.item
+     dt "Merchant name"
+     dd.s-muted "Left as it is"
+  section.stats
+   dl.tiles
+    div.tile title="Transactions the rule's conditions fit, in all accounts and months."
+     dt "Matches"
+     dd "327"
+    div.tile title="Transactions that would move to another category, or to none."
+     dt "Category changes"
+     dd.s-accent "242"
+    div.tile title="Transactions whose merchant would be shown under another name."
+     dt "Name changes"
+     dd.s-muted "0"
+  section.text
+   p.s-strong "The transactions it matches"
+  section.list
+   div.records
+    div.record.data.opens data-row="tvala5ia5xrzx7agolwsq3ajv"
+     div.first
+      span.title "Ajibetojot Orihome"
+      span.value "-$41.89"
+     div.second
+      span.subtitle.s-accent "Uncategorized → Groceries"
+      span.status "Nov 23, 2024"
+    div.record.data.opens data-row="tdgmjsi4ybvjeepm2rqoq7g7r"
+     div.first
+      span.title "Ajibetojot Orihome"
+      span.value "-$55.26"
+     div.second
+      span.subtitle.s-accent "Uncategorized → Groceries"
+      span.status "Aug 2, 2024"
+    div.record.data.opens data-row="twdjjuurolhf5ayey7p5zps2d"
+     div.first
+      span.title "Ijofodi* Amavaponut"
+      span.value "-$50.90"
+     div.second
+      span.subtitle.s-accent "Uncategorized → Groceries"
+      span.status "Jun 8, 2024"
+    div.record.data.opens data-row="ti4dba23sbyetdr4ig2tx6cie"
+     div.first
+      span.title "Eri*ukim Kubogubuje Fu"
+      span.value "-$52.62"
+     div.second
+      span.subtitle.s-accent "Uncategorized → Groceries"
+      span.status "Apr 18, 2024"
+    div.record.data.opens data-row="tbermz3rl6l7j73lf3cfkt6gw"
+     div.first
+      span.title "Ukejo Evadejab"
+      span.value "-$8.24"
+     div.second
+      span.subtitle.s-accent "Dining Out → Groceries"
+      span.status "Mar 30, 2024"
+    div.record.data.opens data-row="tx3a3pt6aunldhrkikujeckdr"
+     div.first
+      span.title "Fivop Ezihabe Ofahiseb"
+      span.value "-$58.28"
+     div.second
+      span.subtitle.s-accent "Uncategorized → Groceries"
+      span.status "Mar 28, 2024"
+    div.record.data.opens data-row="tlyktmyxauvevhttnsbdltlzn"
+     div.first
+      span.title "Faditim 3792"
+      span.value "-$81.52"
+     div.second
+      span.subtitle.s-muted "Groceries"
+      span.status "Mar 27, 2024"
+    div.record.data.opens data-row="tzlctegueg3hdxeduseuxr37g"
+     div.first
+      span.title "Ukejo Evadejab"
+      span.value "-$18.42"
+     div.second
+      span.subtitle.s-accent "Dining Out → Groceries"
+      span.status "Mar 25, 2024"
+    div.record.data.opens data-row="txsz7b4h3k5jbpydfrtgy5wub"
+     div.first
+      span.title "Isig Umujivimop Ifucog"
+      span.value "-$5.54"
+     div.second
+      span.subtitle.s-accent "Uncategorized → Groceries"
+      span.status "Mar 23, 2024"
+    div.record.data.opens data-row="tkoygjo7tmtf2bkjizrwqs2y2"
+     div.first
+      span.title "Ukejo Evadejab"
+      span.value "-$4.39"
+     div.second
+      span.subtitle.s-accent "Dining Out → Groceries"
+      span.status "Mar 19, 2024"
+    div.record.data.opens data-row="tbaqyuenlua43dveavntspnp6"
+     div.first
+      span.title "Ukejo Evadejab"
+      span.value "-$8.24"
+     div.second
+      span.subtitle.s-accent "Dining Out → Groceries"
+      span.status "Feb 29, 2024"
+    div.record.data.opens data-row="tko55gtwyhn23kvznatc47jlu"
+     div.first
+      span.title "Hosipafob 01747"
+      span.value "-$32.53"
+     div.second
+      span.subtitle.s-muted "Groceries"
+      span.status "Feb 24, 2024"
+    div.record.data.opens data-row="tvluxlsfyxd3bzutjc25nfbhe"
+     div.first
+      span.title "Urim   *zori"
+      span.value "-$28.10"
+     div.second
+      span.subtitle.s-accent "Uncategorized → Groceries"
+      span.status "Feb 19, 2024"
+    div.record.data.opens data-row="tox5h2ap23bfcnkrphw6kpw77"
+     div.first
+      span.title "Hosipafob 27241"
+      span.value "-$1.68"
+     div.second
+      span.subtitle.s-muted "Groceries"
+      span.status "Feb 18, 2024"
+    div.record.data.opens data-row="tcy3hc243i3s7b4ygvrjo45wu"
+     div.first
+      span.title "Urim   *zori"
+      span.value "-$93.63"
+     div.second
+      span.subtitle.s-accent "Uncategorized → Groceries"
+      span.status "Feb 18, 2024"
+    div.record.data.opens data-row="tvp7eapmybcvpug2utms4jfas"
+     div.first
+      span.title "Ukejo Evadejab"
+      span.value "-$4.39"
+     div.second
+      span.subtitle.s-accent "Dining Out → Groceries"
+      span.status "Feb 18, 2024"
+    div.record.data.opens data-row="tbmtsufufnbu54te23lrr2ogg"
+     div.first
+      span.title "lah.isigabivah.jak"
+      span.value "-$16.94"
+     div.second
+      span.subtitle.s-muted "Groceries"
+      span.status "Feb 16, 2024"
+    div.record.data.opens data-row="trq3k6go2eakrpojhnopeofkd"
+     div.first
+      span.title "Oneku Ugehigu Ohor #64"
+      span.value "-$46.54"
+     div.second
+      span.subtitle.s-muted "Groceries"
+      span.status "Feb 15, 2024"
+    div.record.data.opens data-row="tclddcedmbgljesc23n25skab"
+     div.first
+      span.title "Urim   *zori"
+      span.value "-$93.08"
+     div.second
+      span.subtitle.s-accent "Uncategorized → Groceries"
+      span.status "Feb 15, 2024"
+    div.record.data.opens data-row="tqmrcohihkviiscdymrcroajr"
+     div.first
+      span.title "Urim   *zori"
+      span.value "-$73.18"
+     div.second
+      span.subtitle.s-accent "Uncategorized → Groceries"
+      span.status "Feb 14, 2024"
+   p.more
+    button type="button" data-do="more:3" "Load more rows"
+ footer
+  p.status
+   span.loaded "20 loaded so far"
+   span "Not saved yet. Saving changes 242 transactions."
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "Rule preview"
+   p.subtitle "A new rule, tested first"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:1" title="Saves the rule, which makes the changes listed here." "Save rule"
+  button type="button" data-do="action:2" title="Changes the rule's conditions or what it sets; you see the effect before saving." "Edit"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.detail
+   dl
+    div.item
+     dt "When"
+     dd "description ends with “USA”"
+   h2 "Sets"
+   dl
+    div.item
+     dt "Category"
+     dd "Groceries"
+    div.item
+     dt "Merchant name"
+     dd.s-muted "Left as it is"
+  section.stats
+   dl.tiles
+    div.tile title="Transactions the rule's conditions fit, in all accounts and months."
+     dt "Matches"
+     dd "327"
+    div.tile title="Transactions that would move to another category, or to none."
+     dt "Category changes"
+     dd.s-accent "242"
+    div.tile title="Transactions whose merchant would be shown under another name."
+     dt "Name changes"
+     dd.s-muted "0"
+  section.text
+   p.s-strong "The transactions it matches"
+  section.list
+   table.elastic-2
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Statement text"
+      th.right scope="col" "Amount"
+      th scope="col" "Category"
+      th.elastic scope="col"
+       span.cut "Merchant name"
+      th scope="col" "Date"
+    tbody
+     tr.data.opens data-row="tvala5ia5xrzx7agolwsq3ajv"
+      td.elastic title="Ajibetojot Orihome"
+       span.cut "Ajibetojot Orihome"
+      td.right "-$41.89"
+      td.s-accent "Uncategorized → Groceries"
+      td.elastic.s-muted title="Ajibetojot Orihome"
+       span.cut "Ajibetojot Orihome"
+      td "Nov 23, 2024"
+     tr.data.opens data-row="tdgmjsi4ybvjeepm2rqoq7g7r"
+      td.elastic title="Ajibetojot Orihome"
+       span.cut "Ajibetojot Orihome"
+      td.right "-$55.26"
+      td.s-accent "Uncategorized → Groceries"
+      td.elastic.s-muted title="Ajibetojot Orihome"
+       span.cut "Ajibetojot Orihome"
+      td "Aug 2, 2024"
+     tr.data.opens data-row="twdjjuurolhf5ayey7p5zps2d"
+      td.elastic title="Ijofodi* Amavaponut"
+       span.cut "Ijofodi* Amavaponut"
+      td.right "-$50.90"
+      td.s-accent "Uncategorized → Groceries"
+      td.elastic.s-muted title="Ijofodi* Amavaponut"
+       span.cut "Ijofodi* Amavaponut"
+      td "Jun 8, 2024"
+     tr.data.opens data-row="ti4dba23sbyetdr4ig2tx6cie"
+      td.elastic title="Eri*ukim Kubogubuje Fu"
+       span.cut "Eri*ukim Kubogubuje Fu"
+      td.right "-$52.62"
+      td.s-accent "Uncategorized → Groceries"
+      td.elastic.s-muted title="Eri*ukim Kubogubuje Fu"
+       span.cut "Eri*ukim Kubogubuje Fu"
+      td "Apr 18, 2024"
+     tr.data.opens data-row="tbermz3rl6l7j73lf3cfkt6gw"
+      td.elastic title="Ukejo Evadejab"
+       span.cut "Ukejo Evadejab"
+      td.right "-$8.24"
+      td.s-accent "Dining Out → Groceries"
+      td.elastic.s-muted title="Ukejo Evadejab"
+       span.cut "Ukejo Evadejab"
+      td "Mar 30, 2024"
+     tr.data.opens data-row="tx3a3pt6aunldhrkikujeckdr"
+      td.elastic title="Fivop Ezihabe Ofahiseb"
+       span.cut "Fivop Ezihabe Ofahiseb"
+      td.right "-$58.28"
+      td.s-accent "Uncategorized → Groceries"
+      td.elastic.s-muted title="Fivop Ezihabe Ofahiseb"
+       span.cut "Fivop Ezihabe Ofahiseb"
+      td "Mar 28, 2024"
+     tr.data.opens data-row="tlyktmyxauvevhttnsbdltlzn"
+      td.elastic title="Faditim 3792"
+       span.cut "Faditim 3792"
+      td.right "-$81.52"
+      td.s-muted "Groceries"
+      td.elastic.s-muted title="Faditim 3792"
+       span.cut "Faditim 3792"
+      td "Mar 27, 2024"
+     tr.data.opens data-row="tzlctegueg3hdxeduseuxr37g"
+      td.elastic title="Ukejo Evadejab"
+       span.cut "Ukejo Evadejab"
+      td.right "-$18.42"
+      td.s-accent "Dining Out → Groceries"
+      td.elastic.s-muted title="Ukejo Evadejab"
+       span.cut "Ukejo Evadejab"
+      td "Mar 25, 2024"
+     tr.data.opens data-row="txsz7b4h3k5jbpydfrtgy5wub"
+      td.elastic title="Isig Umujivimop Ifucog"
+       span.cut "Isig Umujivimop Ifucog"
+      td.right "-$5.54"
+      td.s-accent "Uncategorized → Groceries"
+      td.elastic.s-muted title="Isig Umujivimop Ifucog"
+       span.cut "Isig Umujivimop Ifucog"
+      td "Mar 23, 2024"
+     tr.data.opens data-row="tkoygjo7tmtf2bkjizrwqs2y2"
+      td.elastic title="Ukejo Evadejab"
+       span.cut "Ukejo Evadejab"
+      td.right "-$4.39"
+      td.s-accent "Dining Out → Groceries"
+      td.elastic.s-muted title="Ukejo Evadejab"
+       span.cut "Ukejo Evadejab"
+      td "Mar 19, 2024"
+     tr.data.opens data-row="tbaqyuenlua43dveavntspnp6"
+      td.elastic title="Ukejo Evadejab"
+       span.cut "Ukejo Evadejab"
+      td.right "-$8.24"
+      td.s-accent "Dining Out → Groceries"
+      td.elastic.s-muted title="Ukejo Evadejab"
+       span.cut "Ukejo Evadejab"
+      td "Feb 29, 2024"
+     tr.data.opens data-row="tko55gtwyhn23kvznatc47jlu"
+      td.elastic title="Hosipafob 01747"
+       span.cut "Hosipafob 01747"
+      td.right "-$32.53"
+      td.s-muted "Groceries"
+      td.elastic.s-muted title="Hosipafob 01747"
+       span.cut "Hosipafob 01747"
+      td "Feb 24, 2024"
+     tr.data.opens data-row="tvluxlsfyxd3bzutjc25nfbhe"
+      td.elastic title="Urim   *zori"
+       span.cut "Urim   *zori"
+      td.right "-$28.10"
+      td.s-accent "Uncategorized → Groceries"
+      td.elastic.s-muted title="Urim *zori"
+       span.cut "Urim *zori"
+      td "Feb 19, 2024"
+     tr.data.opens data-row="tox5h2ap23bfcnkrphw6kpw77"
+      td.elastic title="Hosipafob 27241"
+       span.cut "Hosipafob 27241"
+      td.right "-$1.68"
+      td.s-muted "Groceries"
+      td.elastic.s-muted title="Hosipafob 27241"
+       span.cut "Hosipafob 27241"
+      td "Feb 18, 2024"
+     tr.data.opens data-row="tcy3hc243i3s7b4ygvrjo45wu"
+      td.elastic title="Urim   *zori"
+       span.cut "Urim   *zori"
+      td.right "-$93.63"
+      td.s-accent "Uncategorized → Groceries"
+      td.elastic.s-muted title="Urim *zori"
+       span.cut "Urim *zori"
+      td "Feb 18, 2024"
+     tr.data.opens data-row="tvp7eapmybcvpug2utms4jfas"
+      td.elastic title="Ukejo Evadejab"
+       span.cut "Ukejo Evadejab"
+      td.right "-$4.39"
+      td.s-accent "Dining Out → Groceries"
+      td.elastic.s-muted title="Ukejo Evadejab"
+       span.cut "Ukejo Evadejab"
+      td "Feb 18, 2024"
+     tr.data.opens data-row="tbmtsufufnbu54te23lrr2ogg"
+      td.elastic title="lah.isigabivah.jak"
+       span.cut "lah.isigabivah.jak"
+      td.right "-$16.94"
+      td.s-muted "Groceries"
+      td.elastic.s-muted title="lah.isigabivah.jak"
+       span.cut "lah.isigabivah.jak"
+      td "Feb 16, 2024"
+     tr.data.opens data-row="trq3k6go2eakrpojhnopeofkd"
+      td.elastic title="Oneku Ugehigu Ohor #64"
+       span.cut "Oneku Ugehigu Ohor #64"
+      td.right "-$46.54"
+      td.s-muted "Groceries"
+      td.elastic.s-muted title="Oneku Ugehigu Ohor"
+       span.cut "Oneku Ugehigu Ohor"
+      td "Feb 15, 2024"
+     tr.data.opens data-row="tclddcedmbgljesc23n25skab"
+      td.elastic title="Urim   *zori"
+       span.cut "Urim   *zori"
+      td.right "-$93.08"
+      td.s-accent "Uncategorized → Groceries"
+      td.elastic.s-muted title="Urim *zori"
+       span.cut "Urim *zori"
+      td "Feb 15, 2024"
+     tr.data.opens data-row="tqmrcohihkviiscdymrcroajr"
+      td.elastic title="Urim   *zori"
+       span.cut "Urim   *zori"
+      td.right "-$73.18"
+      td.s-accent "Uncategorized → Groceries"
+      td.elastic.s-muted title="Urim *zori"
+       span.cut "Urim *zori"
+      td "Feb 14, 2024"
+   p.more
+    button type="button" data-do="more:3" "Load more rows"
+ footer
+  p.status
+   span.loaded "20 loaded so far"
+   span "Not saved yet. Saving changes 242 transactions."
+== 1280 ==
+as at 800

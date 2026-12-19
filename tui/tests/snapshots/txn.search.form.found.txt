@@ -1,0 +1,29 @@
+golden: txn.search.form.found.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Transactions  Search · Jun 6, 2024 – Nov 30, 2024 · Citi Card · Spend · $25.00 or more · statement text                                     |
+|  Statement text                              ▲ Amount  Kind   Category       Date    Account    Description                                |
+|> ZERESOCA AL 7597858995 PU                   -$908.52  Spend  Uncategorized  Oct 6   Citi Card  ZERESOCA AL 7597858995 PU null XXXXXXXXXXX…|
+|  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO     -$621.77  Spend  Uncategorized  Nov 20  Citi Card  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO    |
+|  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO     -$621.77  Spend  Uncategorized  Nov 6   Citi Card  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO    |
+|  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO     -$621.77  Spend  Uncategorized  Oct 23  Citi Card  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO    |
+|  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO     -$621.77  Spend  Uncategorized  Oct 9   Citi Card  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO    |
+|  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO     -$621.77  Spend  Uncategorized  Sep 11  Citi Card  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO    |
+|  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO     -$621.77  Spend  Uncategorized  Aug 28  Citi Card  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO    |
+|  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO     -$621.77  Spend  Housing        Aug 14  Citi Card  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO    |
+|  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO     -$621.77  Spend  Uncategorized  Jul 31  Citi Card  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO    |
+|  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO     -$621.77  Spend  Uncategorized  Jul 17  Citi Card  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO    |
+|  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO     -$621.77  Spend  Uncategorized  Jul 3   Citi Card  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO    |
+|  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO     -$621.77  Spend  Uncategorized  Jun 19  Citi Card  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO    |
+|  ROZE & LIBO DIKOMO AGI CAZOKUBEJ PU         -$530.03  Spend  Uncategorized  Nov 5   Citi Card  ROZE & LIBO DIKOMO AGI CAZOKUBEJ PU null X…|
+|  ROZE & LIBO DIKOMO AGI CAZOKUBEJ PU         -$530.03  Spend  Uncategorized  Jun 8   Citi Card  ROZE & LIBO DIKOMO AGI CAZOKUBEJ PU null X…|
+|  DOJABU, NIG 5287432052 MU                   -$183.15  Spend  Uncategorized  Jun 12  Citi Card  DOJABU, NIG 5287432052 MU                  |
+|  GU UPIRUTO IBIMIKO KU                       -$148.04  Spend  Uncategorized  Jul 29  Citi Card  GU UPIRUTO IBIMIKO KU null XXXXXXXXXXXX1950|
+|  GAGEHIMELERU AGI CAZOKUBEJ PU ×2             -$98.36  Spend  Uncategorized  Sep 17  Citi Card  GAGEHIMELERU AGI CAZOKUBEJ PU null XXXXXXX…|
+|  GAGEHIMELERU AGI CAZOKUBEJ PU ×2             -$98.36  Spend  Uncategorized  Sep 10  Citi Card  GAGEHIMELERU AGI CAZOKUBEJ PU null XXXXXXX…|
+|  GAGEHIMELERU AGI CAZOKUBEJ PU ×2             -$98.36  Spend  Uncategorized  Aug 20  Citi Card  GAGEHIMELERU AGI CAZOKUBEJ PU null XXXXXXX…|
+|  Total                                    -$11,534.52                                                                                      |
+|enter Open  p Period  / Search  C Clear search  c Categorize  x Exclude  n Note  s Spread  w What if  + Rule from this  P Patterns  ? help  |
+|49 transactions, by amount                                                                                                                  |
++--------------------------------------------------------------------------------------------------------------------------------------------+

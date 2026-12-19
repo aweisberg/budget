@@ -1,0 +1,156 @@
+{
+  "jsonrpc": "2.0",
+  "id": 293,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.spending", "params": {"month": "2025-05"}},
+      "title": "Spending",
+      "subtitle": "December 2024 – May 2025",
+      "blocks": [
+        {
+          "type": "list",
+          "fields": [
+            {"name": "category", "title": "Category", "role": "title", "priority": 1, "align": "left"},
+            {"name": "m2024-12", "title": "Dec 2024", "role": "meta", "priority": 8, "align": "right"},
+            {"name": "m2025-01", "title": "Jan 2025", "role": "meta", "priority": 7, "align": "right"},
+            {"name": "m2025-02", "title": "Feb 2025", "role": "meta", "priority": 6, "align": "right"},
+            {"name": "m2025-03", "title": "Mar 2025", "role": "meta", "priority": 5, "align": "right"},
+            {"name": "m2025-04", "title": "Apr 2025", "role": "meta", "priority": 4, "align": "right"},
+            {"name": "m2025-05", "title": "May 2025", "role": "value", "priority": 2, "align": "right"},
+            {"name": "total", "title": "Total", "role": "meta", "priority": 3, "align": "right"}
+          ],
+          "rows": [
+            {
+              "kind": "group",
+              "cells": [
+                "Lifestyle",
+                {"text": "$0.00", "style": "muted"},
+                {"text": "$0.00", "style": "muted"},
+                {"text": "$0.00", "style": "muted"},
+                "$195,543.01",
+                {"text": "$0.00", "style": "muted"},
+                {"text": "$0.00", "style": "muted"},
+                "$195,543.01"
+              ]
+            },
+            {
+              "id": "c12",
+              "kind": "data",
+              "cells": [
+                "Dining Out",
+                {"text": "$0.00", "style": "muted"},
+                {"text": "$0.00", "style": "muted"},
+                {"text": "$0.00", "style": "muted"},
+                "$195,543.01",
+                {"text": "$0.00", "style": "muted"},
+                {"text": "$0.00", "style": "muted"},
+                "$195,543.01"
+              ],
+              "ref": {"category": 12, "from": "2025-05-01", "to": "2025-05-31"}
+            },
+            {
+              "id": "uncategorized",
+              "kind": "data",
+              "cells": [
+                {"text": "Uncategorized", "style": "warn"},
+                "$25,298.49",
+                "$19,041.34",
+                "$15,352.24",
+                "$28,317.45",
+                "$14,864.78",
+                "$4,559.09",
+                "$107,433.39"
+              ],
+              "ref": {"uncategorized": true, "from": "2025-05-01", "to": "2025-05-31"}
+            },
+            {
+              "kind": "total",
+              "cells": [
+                "Total",
+                "$25,298.49",
+                "$19,041.34",
+                "$15,352.24",
+                "$223,860.46",
+                "$14,864.78",
+                "$4,559.09",
+                "$302,976.40"
+              ]
+            }
+          ],
+          "select": "row"
+        },
+        {
+          "type": "list",
+          "fields": [
+            {"name": "category", "title": "Category", "role": "title", "priority": 1, "align": "left"},
+            {"name": "m2024-12", "title": "Dec 2024", "role": "meta", "priority": 8, "align": "right"},
+            {"name": "m2025-01", "title": "Jan 2025", "role": "meta", "priority": 7, "align": "right"},
+            {"name": "m2025-02", "title": "Feb 2025", "role": "meta", "priority": 6, "align": "right"},
+            {"name": "m2025-03", "title": "Mar 2025", "role": "meta", "priority": 5, "align": "right"},
+            {"name": "m2025-04", "title": "Apr 2025", "role": "meta", "priority": 4, "align": "right"},
+            {"name": "m2025-05", "title": "May 2025", "role": "value", "priority": 2, "align": "right"},
+            {"name": "total", "title": "Total", "role": "meta", "priority": 3, "align": "right"}
+          ],
+          "rows": [
+            {
+              "id": "transfer",
+              "kind": "data",
+              "cells": [
+                {"text": "Transfers (not counted)", "style": "muted"},
+                {"text": "$8,416.42", "style": "muted"},
+                {"text": "$6,889.49", "style": "muted"},
+                {"text": "$4,783.06", "style": "muted"},
+                {"text": "$37,755.49", "style": "muted"},
+                {"text": "$14,132.99", "style": "muted"},
+                {"text": "$0.00", "style": "muted"},
+                {"text": "$71,977.45", "style": "muted"}
+              ],
+              "ref": {"from": "2025-05-01", "to": "2025-05-31"}
+            }
+          ],
+          "select": "row"
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Transactions",
+          "hint": "Lists the transactions that make up this row's figures.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.transactions", "params": {}}
+        },
+        {
+          "id": "range",
+          "label": "Period",
+          "hint": "Chooses which month, year or dates this screen is about.",
+          "role": "normal",
+          "key": "p",
+          "scope": "screen",
+          "call": {"method": "spending.range.form", "params": {"from": "2025-05-01", "to": "2025-05-31"}}
+        },
+        {
+          "id": "previous",
+          "label": "Earlier",
+          "hint": "Goes to the period just before the one shown.",
+          "role": "previous",
+          "key": "[",
+          "scope": "screen",
+          "call": {"method": "screen.spending", "params": {"month": "2025-04", "nav": "replace"}}
+        },
+        {
+          "id": "by_year",
+          "label": "By year",
+          "hint": "Widens the period from this month to the whole year it is in.",
+          "role": "normal",
+          "key": "y",
+          "scope": "screen",
+          "call": {"method": "screen.spending", "params": {"by": "year", "year": 2025, "nav": "replace"}}
+        }
+      ],
+      "status": "A row opens its transactions of May 2025."
+    }
+  }
+}

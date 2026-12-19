@@ -1,0 +1,239 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "What the suggestion changes"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Switches this suggestion between accepted and not; only accepted ones are applied." "Accept or not"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-strong "Add 1 rule"
+   p "Comes: Housing, named “Kuteb Rote”, when description contains “KUTEB ROTE”"
+   p "Paid every two weeks, as rent is, and no rule names it."
+  section.stats
+   dl.tiles
+    div.tile title="Transactions that would get another category or name."
+     dt "Transactions that change"
+     dd.s-accent "11"
+    div.tile title="Transactions that would move to another category, or to none."
+     dt "Category changes"
+     dd.s-warn "10"
+    div.tile title="Transactions whose merchant would be shown under another name."
+     dt "Name changes"
+     dd.s-accent "11"
+  section.text
+   p.s-strong "The transactions that change"
+  section.list
+   div.records
+    div.record.data.opens data-row="teg4dn7wtokvzpm6ik7sywdbe"
+     div.first
+      span.title "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      span.value "-$621.77"
+     div.second
+      span.subtitle.s-accent "Uncategorized → Housing"
+      span.status "Nov 20, 2024"
+    div.record.data.opens data-row="thgb2iorwfbvumxmiacl2epqd"
+     div.first
+      span.title "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      span.value "-$621.77"
+     div.second
+      span.subtitle.s-accent "Uncategorized → Housing"
+      span.status "Nov 6, 2024"
+    div.record.data.opens data-row="te5auixlkqvpagycs3yuhgv3f"
+     div.first
+      span.title "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      span.value "-$621.77"
+     div.second
+      span.subtitle.s-accent "Uncategorized → Housing"
+      span.status "Oct 23, 2024"
+    div.record.data.opens data-row="t7s43d6d7bk7icj6hvde4btil"
+     div.first
+      span.title "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      span.value "-$621.77"
+     div.second
+      span.subtitle.s-accent "Uncategorized → Housing"
+      span.status "Oct 9, 2024"
+    div.record.data.opens data-row="tbczelaorweyxb725osd5tfxl"
+     div.first
+      span.title "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      span.value "-$621.77"
+     div.second
+      span.subtitle.s-accent "Uncategorized → Housing"
+      span.status "Sep 11, 2024"
+    div.record.data.opens data-row="tipsbjc7l3pkjabnzrii3cvw4"
+     div.first
+      span.title "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      span.value "-$621.77"
+     div.second
+      span.subtitle.s-accent "Uncategorized → Housing"
+      span.status "Aug 28, 2024"
+    div.record.data.opens data-row="t662lwqfymnpzd6aldm6lmzod"
+     div.first
+      span.title "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      span.value "-$621.77"
+     div.second
+      span.subtitle.s-muted "Housing"
+      span.status "Aug 14, 2024"
+    div.record.data.opens data-row="trauwwf6r7nm5tuagmigw36rh"
+     div.first
+      span.title "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      span.value "-$621.77"
+     div.second
+      span.subtitle.s-accent "Uncategorized → Housing"
+      span.status "Jul 31, 2024"
+    div.record.data.opens data-row="t5enrnuzi65dlytrn5vppwg7q"
+     div.first
+      span.title "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      span.value "-$621.77"
+     div.second
+      span.subtitle.s-accent "Uncategorized → Housing"
+      span.status "Jul 17, 2024"
+    div.record.data.opens data-row="tphtl7h2of5j555wpc6znytza"
+     div.first
+      span.title "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      span.value "-$621.77"
+     div.second
+      span.subtitle.s-accent "Uncategorized → Housing"
+      span.status "Jul 3, 2024"
+    div.record.data.opens data-row="tkdz46loh5bzuthdkvn2cjlbp"
+     div.first
+      span.title "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      span.value "-$621.77"
+     div.second
+      span.subtitle.s-accent "Uncategorized → Housing"
+      span.status "Jun 19, 2024"
+ footer
+  p.status
+   span "Not accepted"
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "What the suggestion changes"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Switches this suggestion between accepted and not; only accepted ones are applied." "Accept or not"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-strong "Add 1 rule"
+   p "Comes: Housing, named “Kuteb Rote”, when description contains “KUTEB ROTE”"
+   p "Paid every two weeks, as rent is, and no rule names it."
+  section.stats
+   dl.tiles
+    div.tile title="Transactions that would get another category or name."
+     dt "Transactions that change"
+     dd.s-accent "11"
+    div.tile title="Transactions that would move to another category, or to none."
+     dt "Category changes"
+     dd.s-warn "10"
+    div.tile title="Transactions whose merchant would be shown under another name."
+     dt "Name changes"
+     dd.s-accent "11"
+  section.text
+   p.s-strong "The transactions that change"
+  section.list
+   table.elastic-2
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Statement text"
+      th.right scope="col" "Amount"
+      th scope="col" "Category"
+      th.elastic scope="col"
+       span.cut "Merchant name"
+      th scope="col" "Date"
+    tbody
+     tr.data.opens data-row="teg4dn7wtokvzpm6ik7sywdbe"
+      td.elastic title="KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+       span.cut "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      td.right "-$621.77"
+      td.s-accent "Uncategorized → Housing"
+      td.elastic.s-accent title="Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb Rote"
+       span.cut "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb Rote"
+      td "Nov 20, 2024"
+     tr.data.opens data-row="thgb2iorwfbvumxmiacl2epqd"
+      td.elastic title="KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+       span.cut "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      td.right "-$621.77"
+      td.s-accent "Uncategorized → Housing"
+      td.elastic.s-accent title="Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb Rote"
+       span.cut "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb Rote"
+      td "Nov 6, 2024"
+     tr.data.opens data-row="te5auixlkqvpagycs3yuhgv3f"
+      td.elastic title="KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+       span.cut "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      td.right "-$621.77"
+      td.s-accent "Uncategorized → Housing"
+      td.elastic.s-accent title="Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb Rote"
+       span.cut "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb Rote"
+      td "Oct 23, 2024"
+     tr.data.opens data-row="t7s43d6d7bk7icj6hvde4btil"
+      td.elastic title="KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+       span.cut "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      td.right "-$621.77"
+      td.s-accent "Uncategorized → Housing"
+      td.elastic.s-accent title="Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb Rote"
+       span.cut "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb Rote"
+      td "Oct 9, 2024"
+     tr.data.opens data-row="tbczelaorweyxb725osd5tfxl"
+      td.elastic title="KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+       span.cut "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      td.right "-$621.77"
+      td.s-accent "Uncategorized → Housing"
+      td.elastic.s-accent title="Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb Rote"
+       span.cut "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb Rote"
+      td "Sep 11, 2024"
+     tr.data.opens data-row="tipsbjc7l3pkjabnzrii3cvw4"
+      td.elastic title="KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+       span.cut "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      td.right "-$621.77"
+      td.s-accent "Uncategorized → Housing"
+      td.elastic.s-accent title="Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb Rote"
+       span.cut "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb Rote"
+      td "Aug 28, 2024"
+     tr.data.opens data-row="t662lwqfymnpzd6aldm6lmzod"
+      td.elastic title="KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+       span.cut "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      td.right "-$621.77"
+      td.s-muted "Housing"
+      td.elastic.s-accent title="Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb Rote"
+       span.cut "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb Rote"
+      td "Aug 14, 2024"
+     tr.data.opens data-row="trauwwf6r7nm5tuagmigw36rh"
+      td.elastic title="KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+       span.cut "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      td.right "-$621.77"
+      td.s-accent "Uncategorized → Housing"
+      td.elastic.s-accent title="Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb Rote"
+       span.cut "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb Rote"
+      td "Jul 31, 2024"
+     tr.data.opens data-row="t5enrnuzi65dlytrn5vppwg7q"
+      td.elastic title="KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+       span.cut "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      td.right "-$621.77"
+      td.s-accent "Uncategorized → Housing"
+      td.elastic.s-accent title="Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb Rote"
+       span.cut "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb Rote"
+      td "Jul 17, 2024"
+     tr.data.opens data-row="tphtl7h2of5j555wpc6znytza"
+      td.elastic title="KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+       span.cut "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      td.right "-$621.77"
+      td.s-accent "Uncategorized → Housing"
+      td.elastic.s-accent title="Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb Rote"
+       span.cut "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb Rote"
+      td "Jul 3, 2024"
+     tr.data.opens data-row="tkdz46loh5bzuthdkvn2cjlbp"
+      td.elastic title="KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+       span.cut "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      td.right "-$621.77"
+      td.s-accent "Uncategorized → Housing"
+      td.elastic.s-accent title="Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb Rote"
+       span.cut "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb Rote"
+      td "Jun 19, 2024"
+ footer
+  p.status
+   span "Not accepted"
+== 1280 ==
+as at 800

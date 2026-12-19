@@ -1,0 +1,9 @@
+{
+  "jsonrpc": "2.0",
+  "id": 6,
+  "result": {
+    "nav": "none",
+    "message": {"level": "warn", "text": "Saved before the change."},
+    "download": {"name": "budget.yaml", "media_type": "application/yaml", "data_b64": "Y2F0ZWdvcmllczogW10K"}
+  }
+}

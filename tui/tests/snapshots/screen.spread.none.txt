@@ -1,0 +1,29 @@
+golden: screen.spread.none.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Spread purchases  from May 2025                                                                                                             |
+|  No purchase has a part in May 2025 or after it. To spread one over months, open it or select it in a list of transactions and choose Spre…|
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|enter Open  s Spread  ? help                                                                                                                |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

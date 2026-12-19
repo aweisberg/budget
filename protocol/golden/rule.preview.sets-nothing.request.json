@@ -1,0 +1,25 @@
+{
+  "jsonrpc": "2.0",
+  "id": 220,
+  "method": "rule.preview",
+  "params": {
+    "values": {
+      "field1": "description",
+      "op1": "contains",
+      "value1": "GAGEHIMELERU",
+      "field2": "",
+      "op2": "contains",
+      "value2": "",
+      "field3": "",
+      "op3": "contains",
+      "value3": "",
+      "field4": "",
+      "op4": "contains",
+      "value4": "",
+      "category": "",
+      "merchant": "  ",
+      "note": "A note is not enough"
+    },
+    "client": {"protocol": 1, "kind": "tui", "size": "regular"}
+  }
+}

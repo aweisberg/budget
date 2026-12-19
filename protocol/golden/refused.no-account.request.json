@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 184,
+  "method": "screen.transactions",
+  "params": {"account": "savings", "client": {"protocol": 1, "kind": "tui", "size": "regular"}}
+}

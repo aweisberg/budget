@@ -1,0 +1,5 @@
+{
+  "jsonrpc": "2.0",
+  "id": 496,
+  "result": {"nav": "reload", "message": {"level": "info", "text": "Your answer waits: Ask again sends it to Claude."}}
+}

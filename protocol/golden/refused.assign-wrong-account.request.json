@@ -1,0 +1,10 @@
+{
+  "jsonrpc": "2.0",
+  "id": 179,
+  "method": "import.assign",
+  "params": {
+    "ref": {"file": 8},
+    "values": {"account": "apple-card"},
+    "client": {"protocol": 1, "kind": "tui", "size": "regular"}
+  }
+}

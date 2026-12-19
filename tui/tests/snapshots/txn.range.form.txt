@@ -1,0 +1,29 @@
+golden: txn.range.form.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ Period                                                       │                                      |
+|                                      │                                                              │                                      |
+|                                      │ The dates are read for a custom period only.                 │                                      |
+|                                      │                                                              │                                      |
+|                                      │ > Period         ← → changes, type narrows                   │                                      |
+|                                      │               Today  Mar 9, 2026                             │                                      |
+|                                      │               This week  Mar 9, 2026 – Mar 15, 2026          │                                      |
+|                                      │               This month  March 2026                         │                                      |
+|                                      │               3 months  January 2026 – March 2026            │                                      |
+|                                      │               6 months  October 2025 – March 2026            │                                      |
+|                                      │               Year to date  Jan 1, 2026 – Mar 9, 2026        │                                      |
+|                                      │               This year  2026                                │                                      |
+|                                      │               Custom  the two dates below                    │                                      |
+|                                      │   First date  2024-08-01  YYYY-MM-DD                         │                                      |
+|                                      │   Last date   2024-08-31  YYYY-MM-DD                         │                                      |
+|                                      │                                                              │                                      |
+|                                      │  Show   Enter submits, Esc cancels.                          │                                      |
+|                                      └──────────────────────────────────────────────────────────────┘                                      |
+|                                                                                                                                            |
+|? help                                                                                                                                      |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

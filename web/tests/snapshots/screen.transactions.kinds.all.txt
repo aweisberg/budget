@@ -1,0 +1,543 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Transactions"
+   p.subtitle "March 2026"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:2" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:9" title="Groups uncategorized transactions by merchant, so one rule can settle each group." "Patterns"
+  button.rest type="button" data-do="rest" "More"
+ main
+  section.list
+   div.records
+    div.record.data.opens data-row="t5pvnlr6r4yzgrcpfag7n3vg6"
+     div.first
+      span.title "Interest Earned"
+      span.value.s-money_in "$0.15"
+     div.second
+      span.subtitle "Money in"
+      span.status "Mar 27"
+     button.menu type="button" aria-label="Actions for Interest Earned" data-do="menu:t5pvnlr6r4yzgrcpfag7n3vg6" "…"
+    div.record.data.opens data-row="tjn7xyr2jt4fnnmggqketmnn6"
+     div.first
+      span.title "Invented Hardware Return"
+      span.value.s-good "$45.00"
+     div.second
+      span.subtitle "Home Care"
+      span.status "Mar 20"
+     button.menu type="button" aria-label="Actions for Invented Hardware Return" data-do="menu:tjn7xyr2jt4fnnmggqketmnn6" "…"
+    div.record.data.opens data-row="t2ugf6vcpe5zya5rzw4a6lax7"
+     div.first
+      span.title.s-struck "Invented Diner"
+      span.value.s-struck "-$21.50"
+     div.second
+      span.subtitle.s-struck "Uncategorized"
+      span.status.s-struck "Mar 18"
+     button.menu type="button" aria-label="Actions for Invented Diner" data-do="menu:t2ugf6vcpe5zya5rzw4a6lax7" "…"
+    div.record.data.opens data-row="ti673fmgc5csn4ilyawidcrqq"
+     div.first
+      span.title "Fernway Brokerage"
+      span.value.s-transfer "-$1,000.00"
+     div.second
+      span.subtitle "Account Transfers"
+      span.status "Mar 17"
+     button.menu type="button" aria-label="Actions for Fernway Brokerage" data-do="menu:ti673fmgc5csn4ilyawidcrqq" "…"
+    div.record.data.opens data-row="ta5r624bujv2y4pnofbw2xhq3"
+     div.first
+      span.title "Invented Bookshop"
+      span.value.s-good "$30.00"
+     div.second
+      span.subtitle "Uncategorized"
+      span.status "Mar 14"
+     button.menu type="button" aria-label="Actions for Invented Bookshop" data-do="menu:ta5r624bujv2y4pnofbw2xhq3" "…"
+    div.record.data.opens data-row="t5sejjbugj6e7qrwmz55ladid"
+     div.first
+      span.title "Pinegate Mills"
+      span.value.s-money_in "$2,510.00"
+     div.second
+      span.subtitle "Money in"
+      span.status "Mar 13"
+     button.menu type="button" aria-label="Actions for Pinegate Mills" data-do="menu:t5sejjbugj6e7qrwmz55ladid" "…"
+    div.record.data.opens data-row="tqcrst7p2662pf3p5pplpn4lp"
+     div.first
+      span.title "Invented Card"
+      span.value.s-payment "-$129.50"
+     div.second
+      span.subtitle "Card payment: Citi Card"
+      span.status "Mar 12"
+     button.menu type="button" aria-label="Actions for Invented Card" data-do="menu:tqcrst7p2662pf3p5pplpn4lp" "…"
+    div.record.data.opens data-row="tyeb5lwulitutbs6huj3dpklv"
+     div.first
+      span.title "Autopay 480922317745013rautopay Auto-PMT"
+      span.value.s-payment "$129.50"
+     div.second
+      span.subtitle "Card payment"
+      span.status "Mar 10"
+     button.menu type="button" aria-label="Actions for Autopay 480922317745013rautopay Auto-PMT" data-do="menu:tyeb5lwulitutbs6huj3dpklv" "…"
+    div.record.data.opens data-row="ttr3hwvdecvivhq3wi6wygavi"
+     div.first
+      span.title "Invented Bookshop"
+      span.value "-$30.00"
+     div.second
+      span.subtitle "Uncategorized"
+      span.status "Mar 9"
+     button.menu type="button" aria-label="Actions for Invented Bookshop" data-do="menu:ttr3hwvdecvivhq3wi6wygavi" "…"
+    div.record.data.opens data-row="tnlcqysjwixx5iqezaetgccam"
+     div.first
+      span.title "Invented Cafe"
+      span.value "-$4.75"
+     div.second
+      span.subtitle "Uncategorized"
+      span.status "Mar 6"
+     button.menu type="button" aria-label="Actions for Invented Cafe" data-do="menu:tnlcqysjwixx5iqezaetgccam" "…"
+    div.record.data.opens data-row="t5z5r67hbbrjhl443elk5biwx"
+     div.first
+      span.title "Invented Grocer"
+      span.value "-$64.20"
+     div.second
+      span.subtitle "Uncategorized"
+      span.status "Mar 3"
+     button.menu type="button" aria-label="Actions for Invented Grocer" data-do="menu:t5z5r67hbbrjhl443elk5biwx" "…"
+    div.record.data.opens data-row="tznobxixe2wpsjlhoslsztegp"
+     div.first
+      span.title "Harbor Property"
+      span.value "-$800.00"
+     div.second
+      span.subtitle "Uncategorized"
+      span.status "Mar 2"
+     button.menu type="button" aria-label="Actions for Harbor Property" data-do="menu:tznobxixe2wpsjlhoslsztegp" "…"
+    div.foot
+     div.record.total
+      div.first
+       span.title.s-strong "Total"
+       span.value.s-strong "-$823.95"
+    div.record.total
+     div.first
+      span.title.s-payment "Card payments (not counted)"
+      span.value.s-payment "$129.50"
+    div.record.total
+     div.first
+      span.title.s-transfer "Transfers (not counted)"
+      span.value.s-transfer "-$1,000.00"
+    div.record.total
+     div.first
+      span.title.s-excluded "Excluded (not counted)"
+      span.value.s-excluded "-$21.50"
+    div.record.total
+     div.first
+      span.title.s-money_in "Money in (not counted)"
+      span.value.s-money_in "$2,510.15"
+ footer
+  p.status
+   span "12 transactions, newest first"
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "Transactions"
+   p.subtitle "March 2026"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:2" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:9" title="Groups uncategorized transactions by merchant, so one rule can settle each group." "Patterns"
+  button type="button" data-do="action:10" title="Widens the period from this month to the whole year it is in." "By year"
+  button type="button" data-do="action:11" title="Lists each transaction by the text the bank wrote instead of its merchant name." "Show statement text"
+  button type="button" data-do="action:12" title="Chooses the column the list is in the order of, and which way round." "Sort"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       button type="button" data-do="sort:0:0" title="Sorts the list by merchant, A to Z."
+        span.cut "Merchant"
+      th.right scope="col"
+       button type="button" data-do="sort:0:1" title="Sorts the list by amount, largest charge first." "Amount"
+      th scope="col"
+       button type="button" data-do="sort:0:2" title="Sorts the list by kind, spends first." "Kind"
+      th scope="col"
+       button type="button" data-do="sort:0:3" title="Sorts the list by category, A to Z." "Category"
+      th scope="col" aria-sort="descending"
+       button type="button" data-do="sort:0:4" title="Sorts the list by date, oldest first." "Date"
+      th.end
+    tbody
+     tr.data.opens data-row="t5pvnlr6r4yzgrcpfag7n3vg6"
+      td.elastic title="Interest Earned"
+       span.cut "Interest Earned"
+      td.right.s-money_in "$0.15"
+      td.s-money_in "Money in"
+      td "Money in"
+      td "Mar 27"
+      td.end
+       button.menu type="button" aria-label="Actions for Interest Earned" data-do="menu:t5pvnlr6r4yzgrcpfag7n3vg6" "…"
+     tr.data.opens data-row="tjn7xyr2jt4fnnmggqketmnn6"
+      td.elastic title="Invented Hardware Return"
+       span.cut "Invented Hardware Return"
+      td.right.s-good "$45.00"
+      td.s-good "Refund"
+      td "Home Care"
+      td "Mar 20"
+      td.end
+       button.menu type="button" aria-label="Actions for Invented Hardware Return" data-do="menu:tjn7xyr2jt4fnnmggqketmnn6" "…"
+     tr.data.opens data-row="t2ugf6vcpe5zya5rzw4a6lax7"
+      td.elastic.s-struck title="Invented Diner"
+       span.cut "Invented Diner"
+      td.right.s-struck "-$21.50"
+      td.s-struck "Excluded: Reimbursed"
+      td.s-struck "Uncategorized"
+      td.s-struck "Mar 18"
+      td.end
+       button.menu type="button" aria-label="Actions for Invented Diner" data-do="menu:t2ugf6vcpe5zya5rzw4a6lax7" "…"
+     tr.data.opens data-row="ti673fmgc5csn4ilyawidcrqq"
+      td.elastic title="Fernway Brokerage"
+       span.cut "Fernway Brokerage"
+      td.right.s-transfer "-$1,000.00"
+      td.s-transfer "Transfer"
+      td "Account Transfers"
+      td "Mar 17"
+      td.end
+       button.menu type="button" aria-label="Actions for Fernway Brokerage" data-do="menu:ti673fmgc5csn4ilyawidcrqq" "…"
+     tr.data.opens data-row="ta5r624bujv2y4pnofbw2xhq3"
+      td.elastic title="Invented Bookshop"
+       span.cut "Invented Bookshop"
+      td.right.s-good "$30.00"
+      td.s-good "Refund"
+      td "Uncategorized"
+      td "Mar 14"
+      td.end
+       button.menu type="button" aria-label="Actions for Invented Bookshop" data-do="menu:ta5r624bujv2y4pnofbw2xhq3" "…"
+     tr.data.opens data-row="t5sejjbugj6e7qrwmz55ladid"
+      td.elastic title="Pinegate Mills"
+       span.cut "Pinegate Mills"
+      td.right.s-money_in "$2,510.00"
+      td.s-money_in "Money in"
+      td "Money in"
+      td "Mar 13"
+      td.end
+       button.menu type="button" aria-label="Actions for Pinegate Mills" data-do="menu:t5sejjbugj6e7qrwmz55ladid" "…"
+     tr.data.opens data-row="tqcrst7p2662pf3p5pplpn4lp"
+      td.elastic title="Invented Card"
+       span.cut "Invented Card"
+      td.right.s-payment "-$129.50"
+      td.s-payment "Card payment"
+      td "Card payment: Citi Card"
+      td "Mar 12"
+      td.end
+       button.menu type="button" aria-label="Actions for Invented Card" data-do="menu:tqcrst7p2662pf3p5pplpn4lp" "…"
+     tr.data.opens data-row="tyeb5lwulitutbs6huj3dpklv"
+      td.elastic title="Autopay 480922317745013rautopay Auto-PMT"
+       span.cut "Autopay 480922317745013rautopay Auto-PMT"
+      td.right.s-payment "$129.50"
+      td.s-payment "Card payment"
+      td "Card payment"
+      td "Mar 10"
+      td.end
+       button.menu type="button" aria-label="Actions for Autopay 480922317745013rautopay Auto-PMT" data-do="menu:tyeb5lwulitutbs6huj3dpklv" "…"
+     tr.data.opens data-row="ttr3hwvdecvivhq3wi6wygavi"
+      td.elastic title="Invented Bookshop"
+       span.cut "Invented Bookshop"
+      td.right "-$30.00"
+      td "Spend"
+      td "Uncategorized"
+      td "Mar 9"
+      td.end
+       button.menu type="button" aria-label="Actions for Invented Bookshop" data-do="menu:ttr3hwvdecvivhq3wi6wygavi" "…"
+     tr.data.opens data-row="tnlcqysjwixx5iqezaetgccam"
+      td.elastic title="Invented Cafe"
+       span.cut "Invented Cafe"
+      td.right "-$4.75"
+      td "Spend"
+      td "Uncategorized"
+      td "Mar 6"
+      td.end
+       button.menu type="button" aria-label="Actions for Invented Cafe" data-do="menu:tnlcqysjwixx5iqezaetgccam" "…"
+     tr.data.opens data-row="t5z5r67hbbrjhl443elk5biwx"
+      td.elastic title="Invented Grocer"
+       span.cut "Invented Grocer"
+      td.right "-$64.20"
+      td "Spend"
+      td "Uncategorized"
+      td "Mar 3"
+      td.end
+       button.menu type="button" aria-label="Actions for Invented Grocer" data-do="menu:t5z5r67hbbrjhl443elk5biwx" "…"
+     tr.data.opens data-row="tznobxixe2wpsjlhoslsztegp"
+      td.elastic title="Harbor Property"
+       span.cut "Harbor Property"
+      td.right "-$800.00"
+      td "Spend"
+      td "Uncategorized"
+      td "Mar 2"
+      td.end
+       button.menu type="button" aria-label="Actions for Harbor Property" data-do="menu:tznobxixe2wpsjlhoslsztegp" "…"
+    tfoot
+     tr.total
+      td.elastic.s-strong "Total"
+      td.right.s-strong "-$823.95"
+      td
+      td
+      td
+      td.end
+     tr.total
+      td.elastic.s-payment "Card payments (not counted)"
+      td.right.s-payment "$129.50"
+      td
+      td
+      td
+      td.end
+     tr.total
+      td.elastic.s-transfer "Transfers (not counted)"
+      td.right.s-transfer "-$1,000.00"
+      td
+      td
+      td
+      td.end
+     tr.total
+      td.elastic.s-excluded "Excluded (not counted)"
+      td.right.s-excluded "-$21.50"
+      td
+      td
+      td
+      td.end
+     tr.total
+      td.elastic.s-money_in "Money in (not counted)"
+      td.right.s-money_in "$2,510.15"
+      td
+      td
+      td
+      td.end
+ footer
+  p.status
+   span "12 transactions, newest first"
+== 1280 ==
+div.app
+ header
+  div.titles
+   h1 "Transactions"
+   p.subtitle "March 2026"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:2" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:9" title="Groups uncategorized transactions by merchant, so one rule can settle each group." "Patterns"
+  button type="button" data-do="action:10" title="Widens the period from this month to the whole year it is in." "By year"
+  button type="button" data-do="action:11" title="Lists each transaction by the text the bank wrote instead of its merchant name." "Show statement text"
+  button type="button" data-do="action:12" title="Chooses the column the list is in the order of, and which way round." "Sort"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   table.elastic-2
+    thead
+     tr
+      th.elastic scope="col"
+       button type="button" data-do="sort:0:0" title="Sorts the list by merchant, A to Z."
+        span.cut "Merchant"
+      th.right scope="col"
+       button type="button" data-do="sort:0:1" title="Sorts the list by amount, largest charge first." "Amount"
+      th scope="col"
+       button type="button" data-do="sort:0:2" title="Sorts the list by kind, spends first." "Kind"
+      th scope="col"
+       button type="button" data-do="sort:0:3" title="Sorts the list by category, A to Z." "Category"
+      th scope="col" aria-sort="descending"
+       button type="button" data-do="sort:0:4" title="Sorts the list by date, oldest first." "Date"
+      th scope="col"
+       button type="button" data-do="sort:0:5" title="Sorts the list by account, A to Z." "Account"
+      th.elastic scope="col"
+       button type="button" data-do="sort:0:6" title="Sorts the list by description, A to Z."
+        span.cut "Description"
+      th.end
+    tbody
+     tr.data.opens data-row="t5pvnlr6r4yzgrcpfag7n3vg6"
+      td.elastic title="Interest Earned"
+       span.cut "Interest Earned"
+      td.right.s-money_in "$0.15"
+      td.s-money_in "Money in"
+      td "Money in"
+      td "Mar 27"
+      td "BofA Checking"
+      td.elastic title="Interest Earned"
+       span.cut "Interest Earned"
+      td.end
+       button.menu type="button" aria-label="Actions for Interest Earned" data-do="menu:t5pvnlr6r4yzgrcpfag7n3vg6" "…"
+     tr.data.opens data-row="tjn7xyr2jt4fnnmggqketmnn6"
+      td.elastic title="Invented Hardware Return"
+       span.cut "Invented Hardware Return"
+      td.right.s-good "$45.00"
+      td.s-good "Refund"
+      td "Home Care"
+      td "Mar 20"
+      td "BofA Checking"
+      td.elastic title="INVENTED HARDWARE RETURN"
+       span.cut "INVENTED HARDWARE RETURN"
+      td.end
+       button.menu type="button" aria-label="Actions for Invented Hardware Return" data-do="menu:tjn7xyr2jt4fnnmggqketmnn6" "…"
+     tr.data.opens data-row="t2ugf6vcpe5zya5rzw4a6lax7"
+      td.elastic.s-struck title="Invented Diner"
+       span.cut "Invented Diner"
+      td.right.s-struck "-$21.50"
+      td.s-struck "Excluded: Reimbursed"
+      td.s-struck "Uncategorized"
+      td.s-struck "Mar 18"
+      td.s-struck "Citi Card"
+      td.elastic.s-struck title="INVENTED DINER"
+       span.cut "INVENTED DINER"
+      td.end
+       button.menu type="button" aria-label="Actions for Invented Diner" data-do="menu:t2ugf6vcpe5zya5rzw4a6lax7" "…"
+     tr.data.opens data-row="ti673fmgc5csn4ilyawidcrqq"
+      td.elastic title="Fernway Brokerage"
+       span.cut "Fernway Brokerage"
+      td.right.s-transfer "-$1,000.00"
+      td.s-transfer "Transfer"
+      td "Account Transfers"
+      td "Mar 17"
+      td "BofA Checking"
+      td.elastic title="FERNWAY BROKERAGE DES:TRANSFER ID:99812 INDN:JORDAN SAMPLE CO ID:5550142 PPD"
+       span.cut "FERNWAY BROKERAGE DES:TRANSFER ID:99812 INDN:JORDAN SAMPLE CO ID:5550142 PPD"
+      td.end
+       button.menu type="button" aria-label="Actions for Fernway Brokerage" data-do="menu:ti673fmgc5csn4ilyawidcrqq" "…"
+     tr.data.opens data-row="ta5r624bujv2y4pnofbw2xhq3"
+      td.elastic title="Invented Bookshop"
+       span.cut "Invented Bookshop"
+      td.right.s-good "$30.00"
+      td.s-good "Refund"
+      td "Uncategorized"
+      td "Mar 14"
+      td "Citi Card"
+      td.elastic title="INVENTED BOOKSHOP"
+       span.cut "INVENTED BOOKSHOP"
+      td.end
+       button.menu type="button" aria-label="Actions for Invented Bookshop" data-do="menu:ta5r624bujv2y4pnofbw2xhq3" "…"
+     tr.data.opens data-row="t5sejjbugj6e7qrwmz55ladid"
+      td.elastic title="Pinegate Mills"
+       span.cut "Pinegate Mills"
+      td.right.s-money_in "$2,510.00"
+      td.s-money_in "Money in"
+      td "Money in"
+      td "Mar 13"
+      td "BofA Checking"
+      td.elastic title="PINEGATE MILLS DES:PAYROLL ID:99812 INDN:JORDAN SAMPLE CO ID:5550142 PPD"
+       span.cut "PINEGATE MILLS DES:PAYROLL ID:99812 INDN:JORDAN SAMPLE CO ID:5550142 PPD"
+      td.end
+       button.menu type="button" aria-label="Actions for Pinegate Mills" data-do="menu:t5sejjbugj6e7qrwmz55ladid" "…"
+     tr.data.opens data-row="tqcrst7p2662pf3p5pplpn4lp"
+      td.elastic title="Invented Card"
+       span.cut "Invented Card"
+      td.right.s-payment "-$129.50"
+      td.s-payment "Card payment"
+      td "Card payment: Citi Card"
+      td "Mar 12"
+      td "BofA Checking"
+      td.elastic title="INVENTED CARD DES:AUTOPAY ID:99812 INDN:JORDAN SAMPLE CO ID:5550142 PPD"
+       span.cut "INVENTED CARD DES:AUTOPAY ID:99812 INDN:JORDAN SAMPLE CO ID:5550142 PPD"
+      td.end
+       button.menu type="button" aria-label="Actions for Invented Card" data-do="menu:tqcrst7p2662pf3p5pplpn4lp" "…"
+     tr.data.opens data-row="tyeb5lwulitutbs6huj3dpklv"
+      td.elastic title="Autopay 480922317745013rautopay Auto-PMT"
+       span.cut "Autopay 480922317745013rautopay Auto-PMT"
+      td.right.s-payment "$129.50"
+      td.s-payment "Card payment"
+      td "Card payment"
+      td "Mar 10"
+      td "Citi Card"
+      td.elastic title="AUTOPAY 480922317745013RAUTOPAY AUTO-PMT"
+       span.cut "AUTOPAY 480922317745013RAUTOPAY AUTO-PMT"
+      td.end
+       button.menu type="button" aria-label="Actions for Autopay 480922317745013rautopay Auto-PMT" data-do="menu:tyeb5lwulitutbs6huj3dpklv" "…"
+     tr.data.opens data-row="ttr3hwvdecvivhq3wi6wygavi"
+      td.elastic title="Invented Bookshop"
+       span.cut "Invented Bookshop"
+      td.right "-$30.00"
+      td "Spend"
+      td "Uncategorized"
+      td "Mar 9"
+      td "Citi Card"
+      td.elastic title="INVENTED BOOKSHOP"
+       span.cut "INVENTED BOOKSHOP"
+      td.end
+       button.menu type="button" aria-label="Actions for Invented Bookshop" data-do="menu:ttr3hwvdecvivhq3wi6wygavi" "…"
+     tr.data.opens data-row="tnlcqysjwixx5iqezaetgccam"
+      td.elastic title="Invented Cafe"
+       span.cut "Invented Cafe"
+      td.right "-$4.75"
+      td "Spend"
+      td "Uncategorized"
+      td "Mar 6"
+      td "Citi Card"
+      td.elastic title="INVENTED CAFE"
+       span.cut "INVENTED CAFE"
+      td.end
+       button.menu type="button" aria-label="Actions for Invented Cafe" data-do="menu:tnlcqysjwixx5iqezaetgccam" "…"
+     tr.data.opens data-row="t5z5r67hbbrjhl443elk5biwx"
+      td.elastic title="Invented Grocer"
+       span.cut "Invented Grocer"
+      td.right "-$64.20"
+      td "Spend"
+      td "Uncategorized"
+      td "Mar 3"
+      td "Citi Card"
+      td.elastic title="INVENTED GROCER"
+       span.cut "INVENTED GROCER"
+      td.end
+       button.menu type="button" aria-label="Actions for Invented Grocer" data-do="menu:t5z5r67hbbrjhl443elk5biwx" "…"
+     tr.data.opens data-row="tznobxixe2wpsjlhoslsztegp"
+      td.elastic title="Harbor Property"
+       span.cut "Harbor Property"
+      td.right "-$800.00"
+      td "Spend"
+      td "Uncategorized"
+      td "Mar 2"
+      td "BofA Checking"
+      td.elastic title="HARBOR PROPERTY DES:RENT ID:99812 INDN:JORDAN SAMPLE CO ID:5550142 PPD"
+       span.cut "HARBOR PROPERTY DES:RENT ID:99812 INDN:JORDAN SAMPLE CO ID:5550142 PPD"
+      td.end
+       button.menu type="button" aria-label="Actions for Harbor Property" data-do="menu:tznobxixe2wpsjlhoslsztegp" "…"
+    tfoot
+     tr.total
+      td.elastic.s-strong "Total"
+      td.right.s-strong "-$823.95"
+      td
+      td
+      td
+      td
+      td.elastic
+      td.end
+     tr.total
+      td.elastic.s-payment "Card payments (not counted)"
+      td.right.s-payment "$129.50"
+      td
+      td
+      td
+      td
+      td.elastic
+      td.end
+     tr.total
+      td.elastic.s-transfer "Transfers (not counted)"
+      td.right.s-transfer "-$1,000.00"
+      td
+      td
+      td
+      td
+      td.elastic
+      td.end
+     tr.total
+      td.elastic.s-excluded "Excluded (not counted)"
+      td.right.s-excluded "-$21.50"
+      td
+      td
+      td
+      td
+      td.elastic
+      td.end
+     tr.total
+      td.elastic.s-money_in "Money in (not counted)"
+      td.right.s-money_in "$2,510.15"
+      td
+      td
+      td
+      td
+      td.elastic
+      td.end
+ footer
+  p.status
+   span "12 transactions, newest first"

@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 261,
+  "method": "screen.accounts",
+  "params": {"client": {"protocol": 1, "kind": "tui", "size": "regular"}}
+}

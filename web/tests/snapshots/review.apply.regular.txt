@@ -1,0 +1,14 @@
+== 390 ==
+div.layer
+ section.sheet.form role="dialog" aria-modal="true" aria-label="Apply Claude's review?" tabindex="-1" data-key="0"
+  h2 "Apply Claude's review?"
+  p.says.s-strong "Makes 2 suggestions as rule edits, together."
+  p.says "23 transactions would change: 0 the category, 23 the merchant name."
+  p.says.s-muted "Each is an ordinary edit: a rule can be changed, added again or deleted afterwards. The suggestions you did not accept are dropped."
+  div.buttons
+   button.primary type="button" data-do="submit" "Apply"
+   button type="button" data-do="back" "Cancel"
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

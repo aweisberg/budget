@@ -1,0 +1,447 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Rules"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:3" title="Writes a rule that categorizes and names what matches; you see its effect first." "New rule"
+  button type="button" data-do="action:0" title="Removes the line saying Claude could not be asked; its log keeps what happened." "Clear Claude's failure"
+  button type="button" data-do="action:2" title="Asks Claude which rules to merge, correct or remove; nothing changes until you apply." "Review with Claude"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-warn "Claude could not be asked. The program ended with an error (exit status 1)."
+  section.text
+   p.s-muted "Tested from the top: the first rule that matches and sets a category decides it, and the same for the merchant name. What you decide by hand wins over every rule."
+  section.list
+   div.records
+    div.record.data.opens data-row="11"
+     div.first
+      span.title "description starts with “Thankyou Points Redeemed”"
+      span.value "1"
+     div.second
+      span.subtitle "Points"
+      span.status "Enabled"
+     button.menu type="button" aria-label="Actions for description starts with “Thankyou Points Redeemed”" data-do="menu:11" "…"
+    div.record.data.opens data-row="10"
+     div.first
+      span.title "description contains “RICA SUNAGASEV”"
+      span.value "2"
+     div.second
+      span.subtitle "Subscriptions"
+      span.status "Enabled"
+     button.menu type="button" aria-label="Actions for description contains “RICA SUNAGASEV”" data-do="menu:10" "…"
+    div.record.data.opens data-row="9"
+     div.first
+      span.title "description contains “SAFOJEKILES”"
+      span.value "3"
+     div.second
+      span.subtitle "named “Safojekiles”"
+      span.status "Enabled"
+     button.menu type="button" aria-label="Actions for description contains “SAFOJEKILES”" data-do="menu:9" "…"
+    div.record.data.opens data-row="8"
+     div.first
+      span.title "merchant matches “^(ugudejof|hosipafob|safojekiles|vocitine|etezud|faditim|resikaj|vehek|ak \\*nijopudo|isutez|abe okitu|raj otopo|coda ined|oneku ugehigu|lah\\.)” and account equals “apple-card”"
+      span.value "4"
+     div.second
+      span.subtitle "Groceries"
+      span.status "Enabled"
+     button.menu type="button" aria-label="Actions for merchant matches “^(ugudejof|hosipafob|safojekiles|vocitine|etezud|faditim|resikaj|vehek|ak \\*nijopudo|isutez|abe okitu|raj otopo|coda ined|oneku ugehigu|lah\\.)” and account equals “apple-card”" data-do="menu:8" "…"
+    div.record.data.opens data-row="7"
+     div.first
+      span.title "merchant contains “edanoc”"
+      span.value "5"
+     div.second
+      span.subtitle "Shopping, named “Edanoc”"
+      span.status "Enabled"
+     button.menu type="button" aria-label="Actions for merchant contains “edanoc”" data-do="menu:7" "…"
+    div.record.data.opens data-row="6"
+     div.first
+      span.title "merchant matches “^ezageh\\s+hunaza\\b”"
+      span.value "6"
+     div.second
+      span.subtitle "Groceries, named “Ezageh Hunaza”"
+      span.status "Enabled"
+     button.menu type="button" aria-label="Actions for merchant matches “^ezageh\\s+hunaza\\b”" data-do="menu:6" "…"
+    div.record.data.opens data-row="5"
+     div.first
+      span.title "merchant ends with “ AUTOPAY” and account equals “bofa-checking”"
+      span.value "7"
+     div.second
+      span.subtitle "Account Transfers"
+      span.status "Enabled"
+     button.menu type="button" aria-label="Actions for merchant ends with “ AUTOPAY” and account equals “bofa-checking”" data-do="menu:5" "…"
+    div.record.data.opens data-row="4"
+     div.first
+      span.title "description starts with “AUTOPAY ” and account equals “citi-card”"
+      span.value "8"
+     div.second
+      span.subtitle "Account Transfers, named “Citi autopay”"
+      span.status "Enabled"
+     button.menu type="button" aria-label="Actions for description starts with “AUTOPAY ” and account equals “citi-card”" data-do="menu:4" "…"
+    div.record.data.opens data-row="3"
+     div.first
+      span.title "merchant matches “^(payment|ach deposit)”"
+      span.value "9"
+     div.second
+      span.subtitle "Account Transfers"
+      span.status "Enabled"
+     button.menu type="button" aria-label="Actions for merchant matches “^(payment|ach deposit)”" data-do="menu:3" "…"
+    div.record.data.opens data-row="2"
+     div.first
+      span.title "merchant equals “UKEJO ISO.”"
+      span.value "10"
+     div.second
+      span.subtitle "Account Transfers, named “Ukejo Payroll”"
+      span.status "Enabled"
+     button.menu type="button" aria-label="Actions for merchant equals “UKEJO ISO.”" data-do="menu:2" "…"
+    div.record.data.opens data-row="1"
+     div.first
+      span.title "merchant starts with “Ukejo”"
+      span.value "11"
+     div.second
+      span.subtitle "Dining Out"
+      span.status "Enabled"
+     button.menu type="button" aria-label="Actions for merchant starts with “Ukejo”" data-do="menu:1" "…"
+    div.record.data.opens data-row="12"
+     div.first
+      span.title.s-muted "description contains “zuv”"
+      span.value.s-muted "12"
+     div.second
+      span.subtitle.s-muted "Housing"
+      span.status.s-muted "Disabled"
+     button.menu type="button" aria-label="Actions for description contains “zuv”" data-do="menu:12" "…"
+ footer
+  p.status
+   span "12 rules, 1 disabled"
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "Rules"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:3" title="Writes a rule that categorizes and names what matches; you see its effect first." "New rule"
+  button type="button" data-do="action:0" title="Removes the line saying Claude could not be asked; its log keeps what happened." "Clear Claude's failure"
+  button type="button" data-do="action:2" title="Asks Claude which rules to merge, correct or remove; nothing changes until you apply." "Review with Claude"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-warn "Claude could not be asked. The program ended with an error (exit status 1)."
+  section.text
+   p.s-muted "Tested from the top: the first rule that matches and sets a category decides it, and the same for the merchant name. What you decide by hand wins over every rule."
+  section.list
+   table.elastic-2
+    thead
+     tr
+      th.right scope="col" "#"
+      th.elastic scope="col"
+       span.cut "When"
+      th.elastic scope="col"
+       span.cut "Sets"
+      th.right scope="col" "Decides"
+      th.right scope="col" "Names"
+      th.end
+    tbody
+     tr.data.opens data-row="11"
+      td.right "1"
+      td.elastic title="description starts with “Thankyou Points Redeemed”"
+       span.cut "description starts with “Thankyou Points Redeemed”"
+      td.elastic title="Points"
+       span.cut "Points"
+      td.right "1"
+      td.right.s-muted "—"
+      td.end
+       button.menu type="button" aria-label="Actions for description starts with “Thankyou Points Redeemed”" data-do="menu:11" "…"
+     tr.data.opens data-row="10"
+      td.right "2"
+      td.elastic title="description contains “RICA SUNAGASEV”"
+       span.cut "description contains “RICA SUNAGASEV”"
+      td.elastic title="Subscriptions"
+       span.cut "Subscriptions"
+      td.right "2"
+      td.right.s-muted "—"
+      td.end
+       button.menu type="button" aria-label="Actions for description contains “RICA SUNAGASEV”" data-do="menu:10" "…"
+     tr.data.opens data-row="9"
+      td.right "3"
+      td.elastic title="description contains “SAFOJEKILES”"
+       span.cut "description contains “SAFOJEKILES”"
+      td.elastic title="named “Safojekiles”"
+       span.cut "named “Safojekiles”"
+      td.right.s-muted "—"
+      td.right "12"
+      td.end
+       button.menu type="button" aria-label="Actions for description contains “SAFOJEKILES”" data-do="menu:9" "…"
+     tr.data.opens data-row="8"
+      td.right "4"
+      td.elastic title="merchant matches “^(ugudejof|hosipafob|safojekiles|vocitine|etezud|faditim|resikaj|vehek|ak \\*nijopudo|isutez|abe okitu|raj otopo|coda ined|oneku ugehigu|lah\\.)” and account equals “apple-card”"
+       span.cut "merchant matches “^(ugudejof|hosipafob|safojekiles|vocitine|etezud|faditim|resikaj|vehek|ak \\*nijopudo|isutez|abe okitu|raj otopo|coda ined|oneku ugehigu|lah\\.)” and account equals “apple-card”"
+      td.elastic title="Groceries"
+       span.cut "Groceries"
+      td.right "86"
+      td.right.s-muted "—"
+      td.end
+       button.menu type="button" aria-label="Actions for merchant matches “^(ugudejof|hosipafob|safojekiles|vocitine|etezud|faditim|resikaj|vehek|ak \\*nijopudo|isutez|abe okitu|raj otopo|coda ined|oneku ugehigu|lah\\.)” and account equals “apple-card”" data-do="menu:8" "…"
+     tr.data.opens data-row="7"
+      td.right "5"
+      td.elastic title="merchant contains “edanoc”"
+       span.cut "merchant contains “edanoc”"
+      td.elastic title="Shopping, named “Edanoc”"
+       span.cut "Shopping, named “Edanoc”"
+      td.right "0"
+      td.right "0"
+      td.end
+       button.menu type="button" aria-label="Actions for merchant contains “edanoc”" data-do="menu:7" "…"
+     tr.data.opens data-row="6"
+      td.right "6"
+      td.elastic title="merchant matches “^ezageh\\s+hunaza\\b”"
+       span.cut "merchant matches “^ezageh\\s+hunaza\\b”"
+      td.elastic title="Groceries, named “Ezageh Hunaza”"
+       span.cut "Groceries, named “Ezageh Hunaza”"
+      td.right "0"
+      td.right "0"
+      td.end
+       button.menu type="button" aria-label="Actions for merchant matches “^ezageh\\s+hunaza\\b”" data-do="menu:6" "…"
+     tr.data.opens data-row="5"
+      td.right "7"
+      td.elastic title="merchant ends with “ AUTOPAY” and account equals “bofa-checking”"
+       span.cut "merchant ends with “ AUTOPAY” and account equals “bofa-checking”"
+      td.elastic title="Account Transfers"
+       span.cut "Account Transfers"
+      td.right "5"
+      td.right.s-muted "—"
+      td.end
+       button.menu type="button" aria-label="Actions for merchant ends with “ AUTOPAY” and account equals “bofa-checking”" data-do="menu:5" "…"
+     tr.data.opens data-row="4"
+      td.right "8"
+      td.elastic title="description starts with “AUTOPAY ” and account equals “citi-card”"
+       span.cut "description starts with “AUTOPAY ” and account equals “citi-card”"
+      td.elastic title="Account Transfers, named “Citi autopay”"
+       span.cut "Account Transfers, named “Citi autopay”"
+      td.right "0"
+      td.right "5"
+      td.end
+       button.menu type="button" aria-label="Actions for description starts with “AUTOPAY ” and account equals “citi-card”" data-do="menu:4" "…"
+     tr.data.opens data-row="3"
+      td.right "9"
+      td.elastic title="merchant matches “^(payment|ach deposit)”"
+       span.cut "merchant matches “^(payment|ach deposit)”"
+      td.elastic title="Account Transfers"
+       span.cut "Account Transfers"
+      td.right "0"
+      td.right.s-muted "—"
+      td.end
+       button.menu type="button" aria-label="Actions for merchant matches “^(payment|ach deposit)”" data-do="menu:3" "…"
+     tr.data.opens data-row="2"
+      td.right "10"
+      td.elastic title="merchant equals “UKEJO ISO.”"
+       span.cut "merchant equals “UKEJO ISO.”"
+      td.elastic title="Account Transfers, named “Ukejo Payroll”"
+       span.cut "Account Transfers, named “Ukejo Payroll”"
+      td.right "23"
+      td.right "23"
+      td.end
+       button.menu type="button" aria-label="Actions for merchant equals “UKEJO ISO.”" data-do="menu:2" "…"
+     tr.data.opens data-row="1"
+      td.right "11"
+      td.elastic title="merchant starts with “Ukejo”"
+       span.cut "merchant starts with “Ukejo”"
+      td.elastic title="Dining Out"
+       span.cut "Dining Out"
+      td.right "111"
+      td.right.s-muted "—"
+      td.end
+       button.menu type="button" aria-label="Actions for merchant starts with “Ukejo”" data-do="menu:1" "…"
+     tr.data.opens data-row="12"
+      td.right.s-muted "12"
+      td.elastic.s-muted title="description contains “zuv”"
+       span.cut "description contains “zuv”"
+      td.elastic.s-muted title="Housing"
+       span.cut "Housing"
+      td.right.s-muted "0"
+      td.right.s-muted "—"
+      td.end
+       button.menu type="button" aria-label="Actions for description contains “zuv”" data-do="menu:12" "…"
+ footer
+  p.status
+   span "12 rules, 1 disabled"
+== 1280 ==
+div.app
+ header
+  div.titles
+   h1 "Rules"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:3" title="Writes a rule that categorizes and names what matches; you see its effect first." "New rule"
+  button type="button" data-do="action:0" title="Removes the line saying Claude could not be asked; its log keeps what happened." "Clear Claude's failure"
+  button type="button" data-do="action:2" title="Asks Claude which rules to merge, correct or remove; nothing changes until you apply." "Review with Claude"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-warn "Claude could not be asked. The program ended with an error (exit status 1)."
+  section.text
+   p.s-muted "Tested from the top: the first rule that matches and sets a category decides it, and the same for the merchant name. What you decide by hand wins over every rule."
+  section.list
+   table.elastic-3
+    thead
+     tr
+      th.right scope="col" "#"
+      th.elastic scope="col"
+       span.cut "When"
+      th.elastic scope="col"
+       span.cut "Sets"
+      th.right scope="col" "Decides"
+      th.right scope="col" "Names"
+      th scope="col" "State"
+      th.elastic scope="col"
+       span.cut "Note"
+      th.end
+    tbody
+     tr.data.opens data-row="11"
+      td.right "1"
+      td.elastic title="description starts with “Thankyou Points Redeemed”"
+       span.cut "description starts with “Thankyou Points Redeemed”"
+      td.elastic title="Points"
+       span.cut "Points"
+      td.right "1"
+      td.right.s-muted "—"
+      td "Enabled"
+      td.elastic title="Points redeemed"
+       span.cut "Points redeemed"
+      td.end
+       button.menu type="button" aria-label="Actions for description starts with “Thankyou Points Redeemed”" data-do="menu:11" "…"
+     tr.data.opens data-row="10"
+      td.right "2"
+      td.elastic title="description contains “RICA SUNAGASEV”"
+       span.cut "description contains “RICA SUNAGASEV”"
+      td.elastic title="Subscriptions"
+       span.cut "Subscriptions"
+      td.right "2"
+      td.right.s-muted "—"
+      td "Enabled"
+      td.elastic
+      td.end
+       button.menu type="button" aria-label="Actions for description contains “RICA SUNAGASEV”" data-do="menu:10" "…"
+     tr.data.opens data-row="9"
+      td.right "3"
+      td.elastic title="description contains “SAFOJEKILES”"
+       span.cut "description contains “SAFOJEKILES”"
+      td.elastic title="named “Safojekiles”"
+       span.cut "named “Safojekiles”"
+      td.right.s-muted "—"
+      td.right "12"
+      td "Enabled"
+      td.elastic
+      td.end
+       button.menu type="button" aria-label="Actions for description contains “SAFOJEKILES”" data-do="menu:9" "…"
+     tr.data.opens data-row="8"
+      td.right "4"
+      td.elastic title="merchant matches “^(ugudejof|hosipafob|safojekiles|vocitine|etezud|faditim|resikaj|vehek|ak \\*nijopudo|isutez|abe okitu|raj otopo|coda ined|oneku ugehigu|lah\\.)” and account equals “apple-card”"
+       span.cut "merchant matches “^(ugudejof|hosipafob|safojekiles|vocitine|etezud|faditim|resikaj|vehek|ak \\*nijopudo|isutez|abe okitu|raj otopo|coda ined|oneku ugehigu|lah\\.)” and account equals “apple-card”"
+      td.elastic title="Groceries"
+       span.cut "Groceries"
+      td.right "86"
+      td.right.s-muted "—"
+      td "Enabled"
+      td.elastic
+      td.end
+       button.menu type="button" aria-label="Actions for merchant matches “^(ugudejof|hosipafob|safojekiles|vocitine|etezud|faditim|resikaj|vehek|ak \\*nijopudo|isutez|abe okitu|raj otopo|coda ined|oneku ugehigu|lah\\.)” and account equals “apple-card”" data-do="menu:8" "…"
+     tr.data.opens data-row="7"
+      td.right "5"
+      td.elastic title="merchant contains “edanoc”"
+       span.cut "merchant contains “edanoc”"
+      td.elastic title="Shopping, named “Edanoc”"
+       span.cut "Shopping, named “Edanoc”"
+      td.right "0"
+      td.right "0"
+      td "Enabled"
+      td.elastic
+      td.end
+       button.menu type="button" aria-label="Actions for merchant contains “edanoc”" data-do="menu:7" "…"
+     tr.data.opens data-row="6"
+      td.right "6"
+      td.elastic title="merchant matches “^ezageh\\s+hunaza\\b”"
+       span.cut "merchant matches “^ezageh\\s+hunaza\\b”"
+      td.elastic title="Groceries, named “Ezageh Hunaza”"
+       span.cut "Groceries, named “Ezageh Hunaza”"
+      td.right "0"
+      td.right "0"
+      td "Enabled"
+      td.elastic
+      td.end
+       button.menu type="button" aria-label="Actions for merchant matches “^ezageh\\s+hunaza\\b”" data-do="menu:6" "…"
+     tr.data.opens data-row="5"
+      td.right "7"
+      td.elastic title="merchant ends with “ AUTOPAY” and account equals “bofa-checking”"
+       span.cut "merchant ends with “ AUTOPAY” and account equals “bofa-checking”"
+      td.elastic title="Account Transfers"
+       span.cut "Account Transfers"
+      td.right "5"
+      td.right.s-muted "—"
+      td "Enabled"
+      td.elastic
+      td.end
+       button.menu type="button" aria-label="Actions for merchant ends with “ AUTOPAY” and account equals “bofa-checking”" data-do="menu:5" "…"
+     tr.data.opens data-row="4"
+      td.right "8"
+      td.elastic title="description starts with “AUTOPAY ” and account equals “citi-card”"
+       span.cut "description starts with “AUTOPAY ” and account equals “citi-card”"
+      td.elastic title="Account Transfers, named “Citi autopay”"
+       span.cut "Account Transfers, named “Citi autopay”"
+      td.right "0"
+      td.right "5"
+      td "Enabled"
+      td.elastic
+      td.end
+       button.menu type="button" aria-label="Actions for description starts with “AUTOPAY ” and account equals “citi-card”" data-do="menu:4" "…"
+     tr.data.opens data-row="3"
+      td.right "9"
+      td.elastic title="merchant matches “^(payment|ach deposit)”"
+       span.cut "merchant matches “^(payment|ach deposit)”"
+      td.elastic title="Account Transfers"
+       span.cut "Account Transfers"
+      td.right "0"
+      td.right.s-muted "—"
+      td "Enabled"
+      td.elastic
+      td.end
+       button.menu type="button" aria-label="Actions for merchant matches “^(payment|ach deposit)”" data-do="menu:3" "…"
+     tr.data.opens data-row="2"
+      td.right "10"
+      td.elastic title="merchant equals “UKEJO ISO.”"
+       span.cut "merchant equals “UKEJO ISO.”"
+      td.elastic title="Account Transfers, named “Ukejo Payroll”"
+       span.cut "Account Transfers, named “Ukejo Payroll”"
+      td.right "23"
+      td.right "23"
+      td "Enabled"
+      td.elastic
+      td.end
+       button.menu type="button" aria-label="Actions for merchant equals “UKEJO ISO.”" data-do="menu:2" "…"
+     tr.data.opens data-row="1"
+      td.right "11"
+      td.elastic title="merchant starts with “Ukejo”"
+       span.cut "merchant starts with “Ukejo”"
+      td.elastic title="Dining Out"
+       span.cut "Dining Out"
+      td.right "111"
+      td.right.s-muted "—"
+      td "Enabled"
+      td.elastic
+      td.end
+       button.menu type="button" aria-label="Actions for merchant starts with “Ukejo”" data-do="menu:1" "…"
+     tr.data.opens data-row="12"
+      td.right.s-muted "12"
+      td.elastic.s-muted title="description contains “zuv”"
+       span.cut "description contains “zuv”"
+      td.elastic.s-muted title="Housing"
+       span.cut "Housing"
+      td.right.s-muted "0"
+      td.right.s-muted "—"
+      td.s-muted "Disabled"
+      td.elastic.s-muted title="Far too broad"
+       span.cut "Far too broad"
+      td.end
+       button.menu type="button" aria-label="Actions for description contains “zuv”" data-do="menu:12" "…"
+ footer
+  p.status
+   span "12 rules, 1 disabled"

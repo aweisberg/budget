@@ -1,0 +1,5 @@
+{
+  "jsonrpc": "2.0",
+  "id": 178,
+  "error": {"code": -32000, "message": "Only a file that needs an account can be assigned one; this one is accepted."}
+}

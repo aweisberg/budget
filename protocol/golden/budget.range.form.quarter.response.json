@@ -1,0 +1,110 @@
+{
+  "jsonrpc": "2.0",
+  "id": 401,
+  "result": {
+    "nav": "replace",
+    "screen": {
+      "source": {"method": "screen.spending", "params": {"from": "2023-01-01", "to": "2023-03-31"}},
+      "title": "Spending",
+      "subtitle": "January 2023 – March 2023",
+      "blocks": [
+        {
+          "type": "list",
+          "fields": [
+            {"name": "category", "title": "Category", "role": "title", "priority": 1, "align": "left"},
+            {"name": "target", "title": "Budget", "role": "meta", "priority": 4, "align": "right"},
+            {"name": "spent", "title": "Spent", "role": "status", "priority": 3, "align": "right"},
+            {"name": "remaining", "title": "Left", "role": "value", "priority": 2, "align": "right"}
+          ],
+          "rows": [
+            {"kind": "group", "cells": ["Lifestyle", "", "$577.63", ""]},
+            {
+              "id": "c12",
+              "kind": "data",
+              "cells": ["Dining Out", "$450.00", "$577.63", {"text": "-$127.63", "style": "bad"}],
+              "ref": {"category": 12, "from": "2023-01-01", "to": "2023-03-31"}
+            },
+            {
+              "id": "c23",
+              "kind": "data",
+              "cells": ["Film Club", "$20.00", {"text": "$0.00", "style": "muted"}, "$20.00"],
+              "ref": {"category": 23, "from": "2023-01-01", "to": "2023-03-31"}
+            },
+            {"kind": "group", "cells": ["Living", "", "$1,047.38", ""]},
+            {
+              "id": "c5",
+              "kind": "data",
+              "cells": ["Groceries", "$750.00", "$1,047.38", {"text": "-$297.38", "style": "bad"}],
+              "ref": {"category": 5, "from": "2023-01-01", "to": "2023-03-31"}
+            },
+            {
+              "id": "c10",
+              "kind": "data",
+              "cells": ["Subscriptions", "$30.00", {"text": "$0.00", "style": "muted"}, "$30.00"],
+              "ref": {"category": 10, "from": "2023-01-01", "to": "2023-03-31"}
+            },
+            {
+              "id": "uncategorized",
+              "kind": "data",
+              "cells": [{"text": "Uncategorized", "style": "warn"}, "", "$2,663.53", ""],
+              "ref": {"uncategorized": true, "from": "2023-01-01", "to": "2023-03-31"}
+            },
+            {"kind": "total", "cells": ["Total", "", "$4,288.54", ""]}
+          ],
+          "select": "row"
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Transactions",
+          "hint": "Lists the transactions that make up this row's figures.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.transactions", "params": {}}
+        },
+        {
+          "id": "range",
+          "label": "Period",
+          "hint": "Chooses which month, year or dates this screen is about.",
+          "role": "normal",
+          "key": "p",
+          "scope": "screen",
+          "call": {
+            "method": "spending.range.form",
+            "params": {"from": "2023-01-01", "to": "2023-03-31", "nav": "replace"}
+          }
+        },
+        {
+          "id": "previous",
+          "label": "Earlier",
+          "hint": "Goes to the period just before the one shown.",
+          "role": "previous",
+          "key": "[",
+          "scope": "screen",
+          "call": {"method": "screen.spending", "params": {"from": "2022-10-01", "to": "2022-12-31", "nav": "replace"}}
+        },
+        {
+          "id": "next",
+          "label": "Later",
+          "hint": "Goes to the period just after the one shown.",
+          "role": "next",
+          "key": "]",
+          "scope": "screen",
+          "call": {"method": "screen.spending", "params": {"from": "2023-04-01", "to": "2023-06-30", "nav": "replace"}}
+        },
+        {
+          "id": "budget",
+          "label": "Budget",
+          "hint": "Shows each category's budget for a month: what it may spend, has spent and has left.",
+          "role": "normal",
+          "key": "b",
+          "scope": "screen",
+          "call": {"method": "screen.budget", "params": {"month": "2023-03", "nav": "replace"}}
+        }
+      ],
+      "status": "A row opens its transactions of January 2023 – March 2023."
+    }
+  }
+}

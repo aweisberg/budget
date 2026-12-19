@@ -1,0 +1,311 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "bofa-checking-csv-1-early.csv"
+   p.subtitle "Withdrawn · BofA Checking"
+ nav.actions aria-label="Actions"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.stats
+   dl.tiles
+    div.tile title="Rows of transactions the file holds, posted, pending and voided."
+     dt "Rows"
+     dd "137"
+    div.tile title="Charges the import brought that no earlier file had."
+     dt "Added"
+     dd "137"
+    div.tile title="Charges in the import that an earlier file had brought before."
+     dt "Already known"
+     dd "0"
+    div.tile title="Pending charges that went when the import brought them posted."
+     dt "Pending replaced"
+     dd "0"
+    div.tile title="Earlier charges that went: a newer file covers their dates without them."
+     dt "Superseded"
+     dd "0"
+  section.detail
+   dl
+    div.item
+     dt "File"
+     dd "bofa-checking-csv-1-early.csv"
+    div.item
+     dt "State"
+     dd.s-muted "Withdrawn"
+    div.item
+     dt "Format"
+     dd "bofa-checking-csv, parser 1"
+    div.item
+     dt "Account"
+     dd "BofA Checking"
+    div.item
+     dt "Dates"
+     dd "Dec 12, 2023 – Dec 2, 2024"
+    div.item
+     dt "Received"
+     dd "Nov 2, 2026, 9:00 AM"
+    div.item
+     dt "Rows"
+     dd "137 posted, 0 pending, 0 void"
+    div.item
+     dt "Archived as"
+     dd "archive/2026-11/112b0f82a1955cb7_bofa-checking-csv-1-early.csv"
+    div.item
+     dt "SHA-256"
+     dd "112b0f82a1955cb7"
+  section.text
+   p.s-strong "Checks"
+  section.list
+   div.records
+    div.record.data
+     div.first
+      span.title "bofa.csv"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "bofa.preamble"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "bofa.header"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "bofa.field-count"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "bofa.date"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "bofa.amount"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "bofa.text"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "bofa.ending-balance"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "bofa.totals"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "bofa.balance-chain"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "bofa.beginning-row"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "bofa.date-order"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+  section.text
+   p.s-strong "History"
+  section.list
+   div.records
+    div.record.data
+     div.first
+      span.title.s-good "Accepted"
+     div.second
+      span.subtitle "Import"
+      span.status "Nov 2, 2026, 9:00 AM"
+    div.record.data
+     div.first
+      span.title.s-muted "Withdrawn"
+     div.second
+      span.subtitle "Withdrawal"
+      span.status "Nov 25, 2026, 9:00 AM"
+ footer
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "bofa-checking-csv-1-early.csv"
+   p.subtitle "Withdrawn · BofA Checking"
+ nav.actions aria-label="Actions"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.stats
+   dl.tiles
+    div.tile title="Rows of transactions the file holds, posted, pending and voided."
+     dt "Rows"
+     dd "137"
+    div.tile title="Charges the import brought that no earlier file had."
+     dt "Added"
+     dd "137"
+    div.tile title="Charges in the import that an earlier file had brought before."
+     dt "Already known"
+     dd "0"
+    div.tile title="Pending charges that went when the import brought them posted."
+     dt "Pending replaced"
+     dd "0"
+    div.tile title="Earlier charges that went: a newer file covers their dates without them."
+     dt "Superseded"
+     dd "0"
+  section.detail
+   dl
+    div.item
+     dt "File"
+     dd "bofa-checking-csv-1-early.csv"
+    div.item
+     dt "State"
+     dd.s-muted "Withdrawn"
+    div.item
+     dt "Format"
+     dd "bofa-checking-csv, parser 1"
+    div.item
+     dt "Account"
+     dd "BofA Checking"
+    div.item
+     dt "Dates"
+     dd "Dec 12, 2023 – Dec 2, 2024"
+    div.item
+     dt "Received"
+     dd "Nov 2, 2026, 9:00 AM"
+    div.item
+     dt "Rows"
+     dd "137 posted, 0 pending, 0 void"
+    div.item
+     dt "Archived as"
+     dd "archive/2026-11/112b0f82a1955cb7_bofa-checking-csv-1-early.csv"
+    div.item
+     dt "SHA-256"
+     dd "112b0f82a1955cb7"
+  section.text
+   p.s-strong "Checks"
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th scope="col" "Check"
+      th scope="col" "Result"
+      th.elastic scope="col"
+       span.cut "Message"
+      th scope="col" "Line"
+    tbody
+     tr.data
+      td "bofa.csv"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "bofa.preamble"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "bofa.header"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "bofa.field-count"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "bofa.date"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "bofa.amount"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "bofa.text"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "bofa.ending-balance"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "bofa.totals"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "bofa.balance-chain"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "bofa.beginning-row"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "bofa.date-order"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+  section.text
+   p.s-strong "History"
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "State"
+      th scope="col" "When"
+      th scope="col" "Cause"
+      th scope="col" "Account"
+    tbody
+     tr.data
+      td.s-good "Accepted"
+      td "Nov 2, 2026, 9:00 AM"
+      td "Import"
+      td "BofA Checking"
+     tr.data
+      td.s-muted "Withdrawn"
+      td "Nov 25, 2026, 9:00 AM"
+      td "Withdrawal"
+      td "BofA Checking"
+ footer
+== 1280 ==
+as at 800

@@ -1,0 +1,258 @@
+{
+  "jsonrpc": "2.0",
+  "id": 440,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.proposal", "params": {}},
+      "title": "Suggested by Claude",
+      "blocks": [
+        {
+          "type": "text",
+          "lines": [
+            {
+              "text": "Of the 97 transactions Claude was asked about, the suggested rules would decide 20, 3 are categorised once and 74 have no suggestion.",
+              "style": "muted"
+            },
+            {
+              "text": "Those 74 stay without a category; the patterns screen can ask about them again.",
+              "style": "muted"
+            },
+            {"text": "Nothing is written until you apply; a line you do not accept is dropped then.", "style": "muted"}
+          ]
+        },
+        {"type": "text", "lines": [{"text": "Rules", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {"name": "sets", "title": "Sets", "role": "title", "priority": 1, "align": "left", "elastic": true},
+            {"name": "state", "title": "State", "role": "status", "priority": 2, "align": "left"},
+            {"name": "when", "title": "When", "role": "subtitle", "priority": 3, "align": "left", "elastic": true},
+            {"name": "place", "title": "As", "role": "meta", "priority": 4, "align": "left"},
+            {"name": "decides", "title": "Of those asked", "role": "meta", "priority": 5, "align": "right"},
+            {"name": "others", "title": "Others", "role": "meta", "priority": 6, "align": "left"},
+            {"name": "why", "title": "Why", "role": "meta", "priority": 7, "align": "left", "elastic": true}
+          ],
+          "rows": [
+            {
+              "id": "1",
+              "kind": "data",
+              "cells": [
+                "Housing, named “Kuteb Rote”",
+                "Accepted",
+                "description contains “KUTEB ROTE”",
+                "New, tested last",
+                "10",
+                {"text": "1 would change", "style": "warn"},
+                "Paid every two weeks, as rent is."
+              ],
+              "ref": {"line": 1}
+            },
+            {
+              "id": "2",
+              "kind": "data",
+              "cells": [
+                "Groceries",
+                "Accepted",
+                "description contains “GAGEHIMELERU”",
+                "New, before rule 11",
+                "10",
+                {"text": "—", "style": "muted"},
+                "A grocer, bought from most weeks."
+              ],
+              "ref": {"line": 2}
+            },
+            {
+              "id": "3",
+              "kind": "data",
+              "cells": [
+                "Subscriptions",
+                "Accepted",
+                "description contains “RICA SUNAGASEV MONTHLY”",
+                "In place of rule 2",
+                "0",
+                {"text": "2 would change", "style": "warn"},
+                "The monthly plan only."
+              ],
+              "ref": {"line": 3}
+            },
+            {
+              "id": "4",
+              "kind": "data",
+              "cells": [
+                "named “Safojekiles”",
+                {"text": "Saved", "style": "good"},
+                "description contains “SAFOJEKILES”",
+                "In place of rule 3",
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"},
+                "As it is."
+              ],
+              "ref": {"line": 4}
+            },
+            {
+              "id": "5",
+              "kind": "data",
+              "cells": [
+                "Car",
+                {"text": "Refused", "style": "bad"},
+                "description starts with “Okekefi*#”",
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"},
+                {
+                  "text": "A condition cannot hold #: it stands for digits that were masked, and matches nothing.",
+                  "style": "bad"
+                }
+              ],
+              "ref": {"line": 5}
+            },
+            {
+              "id": "6",
+              "kind": "data",
+              "cells": [
+                "Pets",
+                {"text": "Refused", "style": "bad"},
+                "description contains “ZODUTE”",
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"},
+                {"text": "“Pets” is not a category that can be given.", "style": "bad"}
+              ],
+              "ref": {"line": 6}
+            }
+          ],
+          "select": "row"
+        },
+        {"type": "text", "lines": [{"text": "Categorised once", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {"name": "text", "title": "Transaction", "role": "title", "priority": 1, "align": "left", "elastic": true},
+            {"name": "state", "title": "State", "role": "status", "priority": 2, "align": "left"},
+            {"name": "category", "title": "Category", "role": "subtitle", "priority": 3, "align": "left"},
+            {"name": "amount", "title": "Amount", "role": "value", "priority": 4, "align": "right"},
+            {"name": "date", "title": "Date", "role": "meta", "priority": 5, "align": "left"},
+            {"name": "account", "title": "Account", "role": "meta", "priority": 7, "align": "left"},
+            {"name": "why", "title": "Why", "role": "meta", "priority": 6, "align": "left", "elastic": true}
+          ],
+          "rows": [
+            {
+              "id": "7",
+              "kind": "data",
+              "cells": [
+                "ROZE & LIBO DIKOMO AGI CAZOKUBEJ PU",
+                "Accepted",
+                "Shopping",
+                "-$530.03",
+                "Nov 5, 2024",
+                "Citi Card",
+                "A single large purchase."
+              ],
+              "ref": {"line": 7}
+            },
+            {
+              "id": "8",
+              "kind": "data",
+              "cells": [
+                "I-ATERA RO JOGOPOV RO",
+                "Accepted",
+                "Travel",
+                "-$68.85",
+                "Oct 3, 2024",
+                "Citi Card",
+                "A fare, by its amount."
+              ],
+              "ref": {"line": 8}
+            },
+            {
+              "id": "9",
+              "kind": "data",
+              "cells": [
+                "ZERESOCA AL 7597858995 PU",
+                {"text": "Has a category", "style": "good"},
+                "Home Care",
+                "-$908.52",
+                "Oct 6, 2024",
+                "Citi Card",
+                "A repair."
+              ],
+              "ref": {"line": 9}
+            },
+            {
+              "id": "10",
+              "kind": "data",
+              "cells": [
+                {"text": "—", "style": "muted"},
+                {"text": "Refused", "style": "bad"},
+                "Travel",
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"},
+                {"text": "There is no transaction 999: those asked about are numbered from 1 to 97.", "style": "bad"}
+              ],
+              "ref": {"line": 10}
+            }
+          ],
+          "select": "row"
+        },
+        {
+          "type": "text",
+          "lines": [
+            {"text": "Claude's notes", "style": "strong"},
+            "I could not tell what Vapubojonum is.",
+            "A category for pets seems to be missing."
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Open",
+          "hint": "Opens what the row is about: the suggested rule, the transaction, or the question.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "proposal.open", "params": {}}
+        },
+        {
+          "id": "accept",
+          "label": "Accept or not",
+          "hint": "Switches this suggestion between accepted and not; only accepted ones are applied.",
+          "role": "normal",
+          "key": "o",
+          "scope": "row",
+          "call": {"method": "proposal.toggle", "params": {}}
+        },
+        {
+          "id": "apply",
+          "label": "Apply",
+          "hint": "Writes the accepted suggestions as rules and categories, once you confirm.",
+          "role": "primary",
+          "key": "y",
+          "scope": "screen",
+          "call": {"method": "proposal.apply", "params": {}}
+        },
+        {
+          "id": "categorize",
+          "label": "Categorize",
+          "hint": "Gives the transaction a category you choose, which then wins over the rules.",
+          "role": "normal",
+          "key": "c",
+          "scope": "row",
+          "call": {"method": "proposal.categorize.form", "params": {}}
+        },
+        {
+          "id": "dismiss",
+          "label": "Dismiss",
+          "hint": "Throws the suggestions away once you confirm; nothing of them is written.",
+          "role": "destructive",
+          "key": "D",
+          "scope": "screen",
+          "call": {"method": "proposal.dismiss", "params": {}}
+        }
+      ],
+      "status": "5 to apply, 1 saved, 1 has a category, 3 refused"
+    }
+  }
+}

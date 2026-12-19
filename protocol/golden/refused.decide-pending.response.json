@@ -1,0 +1,8 @@
+{
+  "jsonrpc": "2.0",
+  "id": 188,
+  "error": {
+    "code": -32000,
+    "message": "This transaction has not posted yet. A pending transaction is replaced by a new one when it posts, so it cannot keep a decision."
+  }
+}

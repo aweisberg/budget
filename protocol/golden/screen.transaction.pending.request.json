@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 157,
+  "method": "screen.transaction",
+  "params": {"ref": {"txn": "trloyxn5h4zbwlpkwwqhcgui2"}, "client": {"protocol": 1, "kind": "tui", "size": "regular"}}
+}

@@ -1,0 +1,57 @@
+== 390 ==
+div.layer
+ section.sheet.form role="dialog" aria-modal="true" aria-label="Search transactions" tabindex="-1" data-key="0"
+  h2 "Search transactions"
+  p.says "Amounts are without a sign. All dates is from the first transaction to the last, whatever the two dates say."
+  label.field
+   span.label "Text"
+   input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" value="market" data-field="0"
+  label.field
+   span.label "Account"
+   select data-field="1"
+    option value="0" "All accounts"
+    option value="1" "BofA Checking"
+    option value="2" selected="selected" "Citi Card"
+    option value="3" "Robinhood Card"
+    option value="4" "Apple Card"
+    option value="5" "Citi Card 2"
+  div.field role="group" aria-label="Category"
+   span.label "Category"
+   button.picked type="button" aria-expanded="false" data-do="list:2" data-field="2"
+    "Groceries"
+    span.hint "Living"
+  label.field
+   span.label "Kind"
+   select data-field="3"
+    option value="0" "Any"
+    option value="1" selected="selected" "Spend"
+    option value="2" "Refund"
+    option value="3" "Card payment"
+    option value="4" "Transfer"
+    option value="5" "Excluded"
+    option value="6" "Money in"
+  label.field
+   span.label "Amount from"
+   input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" value="10.00" inputmode="decimal" data-field="4"
+  label.field
+   span.label "Amount to"
+   input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" value="200.00" inputmode="decimal" data-field="5"
+  label.field
+   span.label "From date"
+   input type="date" placeholder="YYYY-MM-DD" value="2024-08-01" data-field="6"
+  label.field
+   span.label "To date"
+   input type="date" placeholder="YYYY-MM-DD" value="2024-08-31" data-field="7"
+  div.field role="group" aria-label="All dates"
+   span.label "All dates"
+   button.switch type="button" role="switch" aria-checked="false" aria-label="All dates" data-do="toggle:8" data-field="8" "No"
+  div.field role="group" aria-label="Show hidden"
+   span.label "Show hidden"
+   button.switch type="button" role="switch" aria-checked="true" aria-label="Show hidden" data-do="toggle:9" data-field="9" "Yes"
+  div.buttons
+   button.primary type="button" data-do="submit" "Search"
+   button type="button" data-do="back" "Cancel"
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

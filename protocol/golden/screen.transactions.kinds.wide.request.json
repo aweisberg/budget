@@ -1,0 +1,11 @@
+{
+  "jsonrpc": "2.0",
+  "id": 343,
+  "method": "screen.transactions",
+  "params": {
+    "from": "2026-03-01",
+    "to": "2026-03-31",
+    "account": "bofa-checking",
+    "client": {"protocol": 1, "kind": "tui", "size": "wide"}
+  }
+}

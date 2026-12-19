@@ -1,0 +1,9 @@
+{
+  "jsonrpc": "2.0",
+  "id": 176,
+  "method": "import.upload",
+  "params": {
+    "values": {"files": [{"name": "x.csv", "data_b64": "not base64!"}]},
+    "client": {"protocol": 1, "kind": "tui", "size": "regular"}
+  }
+}

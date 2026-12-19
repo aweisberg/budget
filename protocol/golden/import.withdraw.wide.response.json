@@ -1,0 +1,18 @@
+{
+  "jsonrpc": "2.0",
+  "id": 141,
+  "result": {
+    "nav": "none",
+    "form": {
+      "title": "Withdraw apple-card-csv-1-late.csv?",
+      "text": [
+        "127 transactions rest only on this file and will be removed.",
+        "The file stays archived. Importing it again brings it back."
+      ],
+      "fields": [],
+      "submit": {"method": "import.withdraw", "params": {"ref": {"file": 4}}},
+      "submit_label": "Withdraw",
+      "destructive": true
+    }
+  }
+}

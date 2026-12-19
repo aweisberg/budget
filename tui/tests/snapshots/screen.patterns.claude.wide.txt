@@ -1,0 +1,29 @@
+golden: screen.patterns.claude.wide.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Patterns                                                                                                                                    |
+|  Claude's suggestions wait.                                                                                                                |
+|                                                                                                                                            |
+|  Uncategorized spending by merchant, over every account, the largest first. Open one to make its rule: say once what it is, and the list   |
+|  gets shorter.                                                                                                                             |
+|                                                                                                                                            |
+|  Pattern                                                              Count        Total  Accounts               First         Last        |
+|> itudinico                                                               14  -$92,225.93  BofA Checking          Jun 25, 2024  Apr 28, 2025|
+|  abikec-cutamupep                                                        11  -$89,272.81  BofA Checking          Jul 8, 2024   May 6, 2025 |
+|  ofabak                                                                   1  -$69,235.79  BofA Checking          Sep 23, 2024  Sep 23, 2024|
+|  lac                                                                      1  -$16,552.39  BofA Checking          Sep 17, 2024  Sep 17, 2024|
+|  edogubuk                                                                 1  -$15,227.47  BofA Checking          Mar 19, 2025  Mar 19, 2025|
+|  abel                                                                     2   -$8,126.43  Apple Card             Jun 2, 2023   Jun 26, 2023|
+|  check                                                                   10   -$7,507.54  BofA Checking          Sep 9, 2024   Apr 21, 2025|
+|  etelid                                                                   5   -$7,333.87  Apple Card             Nov 19, 2022  Dec 22, 2023|
+|  mirij28                                                                 11   -$6,495.78  BofA Checking          Jul 5, 2024   Apr 30, 2025|
+|  wire                                                                     2   -$6,402.91  BofA Checking          Dec 2, 2024   Dec 2, 2024 |
+|  kuteb                                                                   10   -$6,217.70  Citi Card              Jun 19, 2024  Nov 20, 2024|
+|  azok                                                                     1   -$5,083.32  BofA Checking          Sep 18, 2024  Sep 18, 2024|
+|  cijon                                                                   11   -$4,753.87  BofA Checking          Jun 11, 2024  Apr 10, 2025|
+|  fivop                                                                   57   -$2,798.41  Citi Card, Apple Card  Jun 8, 2022   Oct 8, 2024 |
+|  educecizeh                                                               8   -$2,624.77  BofA Checking          Jul 30, 2024  Apr 29, 2025|
+|Z Claude's suggestions  enter Make a rule  T Ask Claude  I What Claude would be sent  ? help                                                |
+|353 uncategorized transactions, 80 patterns                                                                                                 |
++--------------------------------------------------------------------------------------------------------------------------------------------+

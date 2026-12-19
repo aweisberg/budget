@@ -1,0 +1,29 @@
+golden: screen.transaction.wide.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Gagehimeleru Market  Aug 6, 2024 · Citi Card · -$49.18                                                                                      |
+|  Merchant  Gagehimeleru Market                                                                                                             |
+|  Amount    -$49.18                                                                                                                         |
+|  Kind      Spend                                                                                                                           |
+|  Date      Aug 6, 2024                                                                                                                     |
+|  Status    Posted                                                                                                                          |
+|  Count     2                                                                                                                               |
+|  Hidden    1 of 2 copies: they are left out of every list and total                                                                        |
+|  Account   Citi Card                                                                                                                       |
+|  Note      The weekly shop                                                                                                                 |
+|                                                                                                                                            |
+|  Category                                                                                                                                  |
+|  Category       Groceries                                                                                                                  |
+|  Decided by     Your decision                                                                                                              |
+|  The rules say  Uncategorized                                                                                                              |
+|                                                                                                                                            |
+|  Merchant                                                                                                                                  |
+|  Name from       Your name for it                                                                                                          |
+|  Statement text  GAGEHIMELERU AGI CAZOKUBEJ PU                                                                                             |
+|  Description     GAGEHIMELERU AGI CAZOKUBEJ PU null XXXXXXXXXXXX7723                                                                       |
+|                                                                                                                                            |
+|  Decisions                                                                                                                                 |
+|enter Open import  c Categorize  x Exclude  e Rename merchant  n Note  h Hide copies  s Spread  w What if  + Rule from this  ? help         |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

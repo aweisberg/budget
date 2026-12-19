@@ -1,0 +1,357 @@
+{
+  "jsonrpc": "2.0",
+  "id": 214,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {
+        "method": "rule.preview",
+        "params": {"values": {"field1": "description", "op1": "ends_with", "value1": "USA", "category": "5"}}
+      },
+      "title": "Rule preview",
+      "subtitle": "A new rule, tested first",
+      "blocks": [
+        {
+          "type": "detail",
+          "groups": [
+            {"items": [{"label": "When", "value": "description ends with “USA”"}]},
+            {
+              "title": "Sets",
+              "items": [
+                {"label": "Category", "value": "Groceries"},
+                {"label": "Merchant name", "value": {"text": "Left as it is", "style": "muted"}}
+              ]
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "label": "Matches",
+              "hint": "Transactions the rule's conditions fit, in all accounts and months.",
+              "value": "327"
+            },
+            {
+              "label": "Category changes",
+              "hint": "Transactions that would move to another category, or to none.",
+              "value": {"text": "242", "style": "accent"}
+            },
+            {
+              "label": "Name changes",
+              "hint": "Transactions whose merchant would be shown under another name.",
+              "value": {"text": "0", "style": "muted"}
+            }
+          ]
+        },
+        {"type": "text", "lines": [{"text": "The transactions it matches", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {
+              "name": "statement",
+              "title": "Statement text",
+              "role": "title",
+              "priority": 1,
+              "align": "left",
+              "elastic": true
+            },
+            {"name": "amount", "title": "Amount", "role": "value", "priority": 4, "align": "right"},
+            {"name": "category", "title": "Category", "role": "subtitle", "priority": 2, "align": "left"},
+            {"name": "name", "title": "Merchant name", "role": "meta", "priority": 5, "align": "left", "elastic": true},
+            {"name": "date", "title": "Date", "role": "status", "priority": 3, "align": "left"}
+          ],
+          "rows": [
+            {
+              "id": "tvala5ia5xrzx7agolwsq3ajv",
+              "kind": "data",
+              "cells": [
+                "Ajibetojot Orihome",
+                "-$41.89",
+                {"text": "Uncategorized → Groceries", "style": "accent"},
+                {"text": "Ajibetojot Orihome", "style": "muted"},
+                "Nov 23, 2024"
+              ],
+              "ref": {"txn": "tvala5ia5xrzx7agolwsq3ajv"}
+            },
+            {
+              "id": "tdgmjsi4ybvjeepm2rqoq7g7r",
+              "kind": "data",
+              "cells": [
+                "Ajibetojot Orihome",
+                "-$55.26",
+                {"text": "Uncategorized → Groceries", "style": "accent"},
+                {"text": "Ajibetojot Orihome", "style": "muted"},
+                "Aug 2, 2024"
+              ],
+              "ref": {"txn": "tdgmjsi4ybvjeepm2rqoq7g7r"}
+            },
+            {
+              "id": "twdjjuurolhf5ayey7p5zps2d",
+              "kind": "data",
+              "cells": [
+                "Ijofodi* Amavaponut",
+                "-$50.90",
+                {"text": "Uncategorized → Groceries", "style": "accent"},
+                {"text": "Ijofodi* Amavaponut", "style": "muted"},
+                "Jun 8, 2024"
+              ],
+              "ref": {"txn": "twdjjuurolhf5ayey7p5zps2d"}
+            },
+            {
+              "id": "ti4dba23sbyetdr4ig2tx6cie",
+              "kind": "data",
+              "cells": [
+                "Eri*ukim Kubogubuje Fu",
+                "-$52.62",
+                {"text": "Uncategorized → Groceries", "style": "accent"},
+                {"text": "Eri*ukim Kubogubuje Fu", "style": "muted"},
+                "Apr 18, 2024"
+              ],
+              "ref": {"txn": "ti4dba23sbyetdr4ig2tx6cie"}
+            },
+            {
+              "id": "tbermz3rl6l7j73lf3cfkt6gw",
+              "kind": "data",
+              "cells": [
+                "Ukejo Evadejab",
+                "-$8.24",
+                {"text": "Dining Out → Groceries", "style": "accent"},
+                {"text": "Ukejo Evadejab", "style": "muted"},
+                "Mar 30, 2024"
+              ],
+              "ref": {"txn": "tbermz3rl6l7j73lf3cfkt6gw"}
+            },
+            {
+              "id": "tx3a3pt6aunldhrkikujeckdr",
+              "kind": "data",
+              "cells": [
+                "Fivop Ezihabe Ofahiseb",
+                "-$58.28",
+                {"text": "Uncategorized → Groceries", "style": "accent"},
+                {"text": "Fivop Ezihabe Ofahiseb", "style": "muted"},
+                "Mar 28, 2024"
+              ],
+              "ref": {"txn": "tx3a3pt6aunldhrkikujeckdr"}
+            },
+            {
+              "id": "tlyktmyxauvevhttnsbdltlzn",
+              "kind": "data",
+              "cells": [
+                "Faditim 3792",
+                "-$81.52",
+                {"text": "Groceries", "style": "muted"},
+                {"text": "Faditim 3792", "style": "muted"},
+                "Mar 27, 2024"
+              ],
+              "ref": {"txn": "tlyktmyxauvevhttnsbdltlzn"}
+            },
+            {
+              "id": "tzlctegueg3hdxeduseuxr37g",
+              "kind": "data",
+              "cells": [
+                "Ukejo Evadejab",
+                "-$18.42",
+                {"text": "Dining Out → Groceries", "style": "accent"},
+                {"text": "Ukejo Evadejab", "style": "muted"},
+                "Mar 25, 2024"
+              ],
+              "ref": {"txn": "tzlctegueg3hdxeduseuxr37g"}
+            },
+            {
+              "id": "txsz7b4h3k5jbpydfrtgy5wub",
+              "kind": "data",
+              "cells": [
+                "Isig Umujivimop Ifucog",
+                "-$5.54",
+                {"text": "Uncategorized → Groceries", "style": "accent"},
+                {"text": "Isig Umujivimop Ifucog", "style": "muted"},
+                "Mar 23, 2024"
+              ],
+              "ref": {"txn": "txsz7b4h3k5jbpydfrtgy5wub"}
+            },
+            {
+              "id": "tkoygjo7tmtf2bkjizrwqs2y2",
+              "kind": "data",
+              "cells": [
+                "Ukejo Evadejab",
+                "-$4.39",
+                {"text": "Dining Out → Groceries", "style": "accent"},
+                {"text": "Ukejo Evadejab", "style": "muted"},
+                "Mar 19, 2024"
+              ],
+              "ref": {"txn": "tkoygjo7tmtf2bkjizrwqs2y2"}
+            },
+            {
+              "id": "tbaqyuenlua43dveavntspnp6",
+              "kind": "data",
+              "cells": [
+                "Ukejo Evadejab",
+                "-$8.24",
+                {"text": "Dining Out → Groceries", "style": "accent"},
+                {"text": "Ukejo Evadejab", "style": "muted"},
+                "Feb 29, 2024"
+              ],
+              "ref": {"txn": "tbaqyuenlua43dveavntspnp6"}
+            },
+            {
+              "id": "tko55gtwyhn23kvznatc47jlu",
+              "kind": "data",
+              "cells": [
+                "Hosipafob 01747",
+                "-$32.53",
+                {"text": "Groceries", "style": "muted"},
+                {"text": "Hosipafob 01747", "style": "muted"},
+                "Feb 24, 2024"
+              ],
+              "ref": {"txn": "tko55gtwyhn23kvznatc47jlu"}
+            },
+            {
+              "id": "tvluxlsfyxd3bzutjc25nfbhe",
+              "kind": "data",
+              "cells": [
+                "Urim   *zori",
+                "-$28.10",
+                {"text": "Uncategorized → Groceries", "style": "accent"},
+                {"text": "Urim *zori", "style": "muted"},
+                "Feb 19, 2024"
+              ],
+              "ref": {"txn": "tvluxlsfyxd3bzutjc25nfbhe"}
+            },
+            {
+              "id": "tox5h2ap23bfcnkrphw6kpw77",
+              "kind": "data",
+              "cells": [
+                "Hosipafob 27241",
+                "-$1.68",
+                {"text": "Groceries", "style": "muted"},
+                {"text": "Hosipafob 27241", "style": "muted"},
+                "Feb 18, 2024"
+              ],
+              "ref": {"txn": "tox5h2ap23bfcnkrphw6kpw77"}
+            },
+            {
+              "id": "tcy3hc243i3s7b4ygvrjo45wu",
+              "kind": "data",
+              "cells": [
+                "Urim   *zori",
+                "-$93.63",
+                {"text": "Uncategorized → Groceries", "style": "accent"},
+                {"text": "Urim *zori", "style": "muted"},
+                "Feb 18, 2024"
+              ],
+              "ref": {"txn": "tcy3hc243i3s7b4ygvrjo45wu"}
+            },
+            {
+              "id": "tvp7eapmybcvpug2utms4jfas",
+              "kind": "data",
+              "cells": [
+                "Ukejo Evadejab",
+                "-$4.39",
+                {"text": "Dining Out → Groceries", "style": "accent"},
+                {"text": "Ukejo Evadejab", "style": "muted"},
+                "Feb 18, 2024"
+              ],
+              "ref": {"txn": "tvp7eapmybcvpug2utms4jfas"}
+            },
+            {
+              "id": "tbmtsufufnbu54te23lrr2ogg",
+              "kind": "data",
+              "cells": [
+                "lah.isigabivah.jak",
+                "-$16.94",
+                {"text": "Groceries", "style": "muted"},
+                {"text": "lah.isigabivah.jak", "style": "muted"},
+                "Feb 16, 2024"
+              ],
+              "ref": {"txn": "tbmtsufufnbu54te23lrr2ogg"}
+            },
+            {
+              "id": "trq3k6go2eakrpojhnopeofkd",
+              "kind": "data",
+              "cells": [
+                "Oneku Ugehigu Ohor #64",
+                "-$46.54",
+                {"text": "Groceries", "style": "muted"},
+                {"text": "Oneku Ugehigu Ohor", "style": "muted"},
+                "Feb 15, 2024"
+              ],
+              "ref": {"txn": "trq3k6go2eakrpojhnopeofkd"}
+            },
+            {
+              "id": "tclddcedmbgljesc23n25skab",
+              "kind": "data",
+              "cells": [
+                "Urim   *zori",
+                "-$93.08",
+                {"text": "Uncategorized → Groceries", "style": "accent"},
+                {"text": "Urim *zori", "style": "muted"},
+                "Feb 15, 2024"
+              ],
+              "ref": {"txn": "tclddcedmbgljesc23n25skab"}
+            },
+            {
+              "id": "tqmrcohihkviiscdymrcroajr",
+              "kind": "data",
+              "cells": [
+                "Urim   *zori",
+                "-$73.18",
+                {"text": "Uncategorized → Groceries", "style": "accent"},
+                {"text": "Urim *zori", "style": "muted"},
+                "Feb 14, 2024"
+              ],
+              "ref": {"txn": "tqmrcohihkviiscdymrcroajr"}
+            }
+          ],
+          "select": "row",
+          "more": {
+            "method": "rule.preview.more",
+            "params": {
+              "values": {"field1": "description", "op1": "ends_with", "value1": "USA", "category": "5"},
+              "after": 20
+            }
+          }
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Open",
+          "hint": "Shows the transaction in full: its source, its history and what can be changed.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.transaction", "params": {}}
+        },
+        {
+          "id": "save",
+          "label": "Save rule",
+          "hint": "Saves the rule, which makes the changes listed here.",
+          "role": "primary",
+          "key": "y",
+          "scope": "screen",
+          "call": {
+            "method": "rule.save",
+            "params": {"values": {"field1": "description", "op1": "ends_with", "value1": "USA", "category": "5"}}
+          }
+        },
+        {
+          "id": "edit",
+          "label": "Edit",
+          "hint": "Changes the rule's conditions or what it sets; you see the effect before saving.",
+          "role": "normal",
+          "key": "e",
+          "scope": "screen",
+          "call": {
+            "method": "rule.form",
+            "params": {
+              "values": {"field1": "description", "op1": "ends_with", "value1": "USA", "category": "5"},
+              "nav": "replace"
+            }
+          }
+        }
+      ],
+      "status": "Not saved yet. Saving changes 242 transactions."
+    }
+  }
+}

@@ -1,0 +1,317 @@
+{
+  "jsonrpc": "2.0",
+  "id": 392,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.budget", "params": {"month": "2025-03"}},
+      "title": "Budget",
+      "subtitle": "March 2025",
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "label": "Total",
+              "hint": "What may be spent in the month in all, as Set total says.",
+              "value": "$240,000.00"
+            },
+            {
+              "label": "Budgeted",
+              "hint": "What the categories' budgets allow in the period shown, added up.",
+              "value": "$1,035.00"
+            },
+            {
+              "label": "Discretionary",
+              "hint": "What the total allows beyond the budgets, to spend on anything else.",
+              "value": "$683,941.42",
+              "note": "$444,976.42 rolled over"
+            },
+            {
+              "label": "Discretionary spent",
+              "hint": "Spends less refunds outside the budgets: in a category without one, or in none.",
+              "value": "$223,860.46"
+            },
+            {
+              "label": "Discretionary left",
+              "hint": "What can still be spent outside the budgets before the month's total is reached.",
+              "value": "$460,080.96"
+            },
+            {
+              "label": "Uncategorized",
+              "hint": "What was spent in the period shown without a category.",
+              "value": {"text": "$28,317.45", "style": "warn"},
+              "note": "10 transactions"
+            },
+            {
+              "label": "Left without 2 what-ifs",
+              "hint": "What the month would have left had the transactions marked as what-ifs not been spent.",
+              "value": {"text": "$464,175.16", "style": "accent"}
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "fields": [
+            {"name": "category", "title": "Category", "role": "title", "priority": 1, "align": "left"},
+            {"name": "target", "title": "Budget", "role": "meta", "priority": 4, "align": "right"},
+            {"name": "carry_in", "title": "Rolled over", "role": "meta", "priority": 5, "align": "right"},
+            {"name": "available", "title": "Available", "role": "meta", "priority": 6, "align": "right"},
+            {"name": "spent", "title": "Spent", "role": "status", "priority": 3, "align": "right"},
+            {"name": "remaining", "title": "Left", "role": "value", "priority": 2, "align": "right"},
+            {"name": "used", "title": "Used", "role": "subtitle", "priority": 7, "align": "right"}
+          ],
+          "rows": [
+            {
+              "kind": "group",
+              "cells": [
+                "Lifestyle",
+                "$20.00",
+                {"text": "$0.00", "style": "muted"},
+                "$20.00",
+                {"text": "$0.00", "style": "muted"},
+                "$20.00",
+                {"text": "0%", "meter": 0.0}
+              ]
+            },
+            {
+              "id": "c23",
+              "kind": "data",
+              "cells": [
+                {"text": "Film Club (archived)", "style": "warn"},
+                {"text": "$20.00", "style": "muted"},
+                {"text": "$0.00", "style": "muted"},
+                {"text": "$20.00", "style": "muted"},
+                {"text": "$0.00", "style": "muted"},
+                {"text": "$20.00", "style": "muted"},
+                {"text": "0%", "style": "muted", "meter": 0.0}
+              ],
+              "ref": {"category": 23, "from": "2025-03-01", "to": "2025-03-31"}
+            },
+            {
+              "kind": "group",
+              "cells": [
+                "Living",
+                "$1,015.00",
+                "$630.00",
+                "$1,645.00",
+                {"text": "$0.00", "style": "muted"},
+                "$1,645.00",
+                {"text": "0%", "meter": 0.0}
+              ]
+            },
+            {
+              "id": "c1",
+              "kind": "data",
+              "cells": [
+                {"text": "Housing", "style": "muted"},
+                {"text": "$700.00", "style": "muted"},
+                {"text": "$0.00", "style": "muted"},
+                {"text": "$700.00", "style": "muted"},
+                {"text": "$0.00", "style": "muted"},
+                {"text": "$700.00", "style": "muted"},
+                {"text": "0%", "style": "muted", "meter": 0.0}
+              ],
+              "ref": {"category": 1, "from": "2025-03-01", "to": "2025-03-31"}
+            },
+            {
+              "id": "c5",
+              "kind": "data",
+              "cells": [
+                {"text": "Groceries", "style": "muted"},
+                {"text": "$300.00", "style": "muted"},
+                {"text": "$600.00", "style": "muted"},
+                {"text": "$900.00", "style": "muted"},
+                {"text": "$0.00", "style": "muted"},
+                {"text": "$900.00", "style": "muted"},
+                {"text": "0%", "style": "muted", "meter": 0.0}
+              ],
+              "ref": {"category": 5, "from": "2025-03-01", "to": "2025-03-31"}
+            },
+            {
+              "id": "c10",
+              "kind": "data",
+              "cells": [
+                {"text": "Subscriptions", "style": "muted"},
+                {"text": "$15.00", "style": "muted"},
+                {"text": "$30.00", "style": "muted"},
+                {"text": "$45.00", "style": "muted"},
+                {"text": "$0.00", "style": "muted"},
+                {"text": "$45.00", "style": "muted"},
+                {"text": "0%", "style": "muted", "meter": 0.0}
+              ],
+              "ref": {"category": 10, "from": "2025-03-01", "to": "2025-03-31"}
+            },
+            {
+              "kind": "group",
+              "cells": [
+                "Discretionary",
+                "$238,965.00",
+                "$444,976.42",
+                "$683,941.42",
+                "$223,860.46",
+                "$460,080.96",
+                {"text": "33%", "meter": 0.3273094061184363}
+              ]
+            },
+            {
+              "id": "c12",
+              "kind": "data",
+              "cells": ["Dining Out", "", "", "", "$195,543.01", "", ""],
+              "ref": {"category": 12, "from": "2025-03-01", "to": "2025-03-31"}
+            },
+            {
+              "id": "uncategorized",
+              "kind": "data",
+              "cells": [{"text": "Uncategorized", "style": "warn"}, "", "", "", "$28,317.45", "", ""],
+              "ref": {"uncategorized": true, "from": "2025-03-01", "to": "2025-03-31"}
+            },
+            {
+              "kind": "total",
+              "cells": [
+                "Total",
+                "$240,000.00",
+                "$445,606.42",
+                "$685,606.42",
+                "$223,860.46",
+                "$461,745.96",
+                {"text": "33%", "meter": 0.3265145329298404}
+              ]
+            }
+          ],
+          "select": "row"
+        },
+        {
+          "type": "text",
+          "lines": [
+            {
+              "text": "Film Club is archived and still has a budget. Choose Set budget on its row to end it.",
+              "style": "warn"
+            }
+          ]
+        },
+        {"type": "text", "lines": [{"text": "Without 2 what-ifs ($2,429.20)", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {"name": "category", "title": "Category", "role": "title", "priority": 1, "align": "left"},
+            {"name": "remaining", "title": "Left", "role": "value", "priority": 2, "align": "right"},
+            {"name": "without", "title": "Without them", "role": "status", "priority": 3, "align": "right"}
+          ],
+          "rows": [
+            {
+              "id": "discretionary",
+              "kind": "data",
+              "cells": ["Discretionary", "$460,080.96", {"text": "$462,510.16", "style": "accent"}]
+            },
+            {"kind": "total", "cells": ["Total", "$461,745.96", {"text": "$464,175.16", "style": "accent"}]}
+          ],
+          "select": "none"
+        },
+        {
+          "type": "list",
+          "fields": [
+            {"name": "category", "title": "Category", "role": "title", "priority": 1, "align": "left"},
+            {"name": "amount", "title": "This month", "role": "value", "priority": 2, "align": "right"}
+          ],
+          "rows": [
+            {
+              "id": "transfer",
+              "kind": "data",
+              "cells": [
+                {"text": "Transfers (not counted)", "style": "muted"},
+                {"text": "$37,755.49", "style": "muted"}
+              ],
+              "ref": {"from": "2025-03-01", "to": "2025-03-31"}
+            }
+          ],
+          "select": "row"
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Transactions",
+          "hint": "Lists the transactions that make up this row's figures.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.transactions", "params": {}}
+        },
+        {
+          "id": "range",
+          "label": "Period",
+          "hint": "Chooses which month, year or dates this screen is about.",
+          "role": "normal",
+          "key": "p",
+          "scope": "screen",
+          "call": {"method": "budget.range.form", "params": {"month": "2025-03"}}
+        },
+        {
+          "id": "previous",
+          "label": "Earlier",
+          "hint": "Goes to the period just before the one shown.",
+          "role": "previous",
+          "key": "[",
+          "scope": "screen",
+          "call": {"method": "screen.budget", "params": {"month": "2025-02", "nav": "replace"}}
+        },
+        {
+          "id": "next",
+          "label": "Later",
+          "hint": "Goes to the period just after the one shown.",
+          "role": "next",
+          "key": "]",
+          "scope": "screen",
+          "call": {"method": "screen.budget", "params": {"month": "2025-04", "nav": "replace"}}
+        },
+        {
+          "id": "set",
+          "label": "Set budget",
+          "hint": "Changes this category's budget from a month you choose, or ends it.",
+          "role": "normal",
+          "key": "e",
+          "scope": "row",
+          "call": {"method": "budget.form", "params": {"month": "2025-03"}}
+        },
+        {
+          "id": "new",
+          "label": "New budget",
+          "hint": "Gives a category without a budget an amount to spend each month or year.",
+          "role": "primary",
+          "key": "+",
+          "scope": "screen",
+          "call": {"method": "budget.form", "params": {"month": "2025-03"}}
+        },
+        {
+          "id": "total",
+          "label": "Set total",
+          "hint": "Sets what may be spent in a month in all; what budgets leave of it is discretionary.",
+          "role": "normal",
+          "key": "t",
+          "scope": "screen",
+          "call": {"method": "plan.form", "params": {"month": "2025-03"}}
+        },
+        {
+          "id": "ahead",
+          "label": "Look ahead",
+          "hint": "Shows what the next twelve months leave to spend if the budgets hold.",
+          "role": "normal",
+          "key": "a",
+          "scope": "screen",
+          "call": {"method": "screen.ahead", "params": {}}
+        },
+        {
+          "id": "spread_purchases",
+          "label": "Spread purchases",
+          "hint": "Lists the purchases counted in monthly parts that still have months to come.",
+          "role": "normal",
+          "key": "S",
+          "scope": "screen",
+          "call": {"method": "screen.spread", "params": {}}
+        }
+      ],
+      "status": "4 budgets"
+    }
+  }
+}

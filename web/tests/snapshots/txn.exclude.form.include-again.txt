@@ -1,0 +1,14 @@
+== 390 ==
+div.layer
+ section.sheet.form role="dialog" aria-modal="true" aria-label="Include again?" tabindex="-1" data-key="0"
+  h2 "Include again?"
+  p.says.s-strong "Gu Unolifif.jak Agi Cazokubej Pu · Aug 23, 2024 · -$99.43"
+  p.says "Your decision excludes it as Reimbursed."
+  p.says "Including it again leaves it in Groceries, the category you gave it."
+  div.buttons
+   button.primary type="button" data-do="submit" "Include again"
+   button type="button" data-do="back" "Cancel"
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

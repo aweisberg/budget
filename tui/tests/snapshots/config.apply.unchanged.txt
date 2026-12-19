@@ -1,0 +1,29 @@
+golden: config.apply.unchanged.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Apply a file  budget-config.yaml                                                                                                            |
+|  This file changes nothing.                                                                                                                |
+|  The categories, rules, totals and budgets are as it says, and so is every decision it lists.                                              |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|? help                                                                                                                                      |
+|Nothing to apply.                                                                                                                           |
++--------------------------------------------------------------------------------------------------------------------------------------------+

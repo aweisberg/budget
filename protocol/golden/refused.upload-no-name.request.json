@@ -1,0 +1,17 @@
+{
+  "jsonrpc": "2.0",
+  "id": 438,
+  "method": "import.upload",
+  "params": {
+    "values": {
+      "files": [
+        {
+          "name": "diner.csv",
+          "data_b64": "U3RhdHVzLERhdGUsRGVzY3JpcHRpb24sRGViaXQsQ3JlZGl0CkNsZWFyZWQsMDUvMDMvMjAyNSwiSU5WRU5URUQgRElORVIiLDIxLjUwLAo="
+        },
+        {"data_b64": ""}
+      ]
+    },
+    "client": {"protocol": 1, "kind": "tui", "size": "regular"}
+  }
+}

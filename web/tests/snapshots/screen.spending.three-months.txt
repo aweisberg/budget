@@ -1,0 +1,179 @@
+== 390 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Spending"
+   p.subtitle "February 2025 – April 2025"
+  button.step.next type="button" data-do="action:3" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:4" title="Shows each category's budget for a month: what it may spend, has spent and has left." "Budget"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   div.records
+    div.record.group
+     div.first
+      span.title "Lifestyle"
+      span.value
+     div.second
+      span.status "$195,543.01"
+    div.record.data.opens data-row="c12"
+     div.first
+      span.title "Dining Out"
+      span.value
+     div.second
+      span.status "$195,543.01"
+    div.record.data.opens data-row="c23"
+     div.first
+      span.title "Film Club"
+      span.value "$60.00"
+     div.second
+      span.status.s-muted "$0.00"
+    div.record.group
+     div.first
+      span.title "Living"
+      span.value
+     div.second
+      span.status.s-muted "$0.00"
+    div.record.data.opens data-row="c1"
+     div.first
+      span.title "Housing"
+      span.value "$2,100.00"
+     div.second
+      span.status.s-muted "$0.00"
+    div.record.data.opens data-row="c5"
+     div.first
+      span.title "Groceries"
+      span.value "$900.00"
+     div.second
+      span.status.s-muted "$0.00"
+    div.record.data.opens data-row="c10"
+     div.first
+      span.title "Subscriptions"
+      span.value "$45.00"
+     div.second
+      span.status.s-muted "$0.00"
+    div.record.data.opens data-row="uncategorized"
+     div.first
+      span.title.s-warn "Uncategorized"
+      span.value
+     div.second
+      span.status "$58,534.47"
+    div.foot
+     div.record.total
+      div.first
+       span.title "Discretionary"
+       span.value "$462,817.52"
+      div.second
+       span.status "$254,077.48"
+    div.record.total
+     div.first
+      span.title "Total"
+      span.value "$465,922.52"
+     div.second
+      span.status "$254,077.48"
+  section.list
+   div.records
+    div.record.data.opens data-row="transfer"
+     div.first
+      span.title.s-muted "Transfers (not counted)"
+      span.value
+     div.second
+      span.status.s-muted "$56,671.54"
+ footer
+  p.status
+   span "A row opens its transactions of February 2025 – April 2025."
+== 800 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Spending"
+   p.subtitle "February 2025 – April 2025"
+  button.step.next type="button" data-do="action:3" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:4" title="Shows each category's budget for a month: what it may spend, has spent and has left." "Budget"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Category"
+      th.right scope="col" "Budget"
+      th.right scope="col" "Spent"
+      th.right scope="col" "Left"
+    tbody
+     tr.group
+      td "Lifestyle"
+      td.right
+      td.right "$195,543.01"
+      td.right
+     tr.data.opens data-row="c12"
+      td "Dining Out"
+      td.right
+      td.right "$195,543.01"
+      td.right
+     tr.data.opens data-row="c23"
+      td "Film Club"
+      td.right "$60.00"
+      td.right.s-muted "$0.00"
+      td.right "$60.00"
+     tr.group
+      td "Living"
+      td.right
+      td.right.s-muted "$0.00"
+      td.right
+     tr.data.opens data-row="c1"
+      td "Housing"
+      td.right "$2,100.00"
+      td.right.s-muted "$0.00"
+      td.right "$2,100.00"
+     tr.data.opens data-row="c5"
+      td "Groceries"
+      td.right "$900.00"
+      td.right.s-muted "$0.00"
+      td.right "$900.00"
+     tr.data.opens data-row="c10"
+      td "Subscriptions"
+      td.right "$45.00"
+      td.right.s-muted "$0.00"
+      td.right "$45.00"
+     tr.data.opens data-row="uncategorized"
+      td.s-warn "Uncategorized"
+      td.right
+      td.right "$58,534.47"
+      td.right
+    tfoot
+     tr.total
+      td "Discretionary"
+      td.right "$716,895.00"
+      td.right "$254,077.48"
+      td.right "$462,817.52"
+     tr.total
+      td "Total"
+      td.right "$720,000.00"
+      td.right "$254,077.48"
+      td.right "$465,922.52"
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Category"
+      th.right scope="col" "Budget"
+      th.right scope="col" "Spent"
+      th.right scope="col" "Left"
+    tbody
+     tr.data.opens data-row="transfer"
+      td.s-muted "Transfers (not counted)"
+      td.right
+      td.right.s-muted "$56,671.54"
+      td.right
+ footer
+  p.status
+   span "A row opens its transactions of February 2025 – April 2025."
+== 1280 ==
+as at 800

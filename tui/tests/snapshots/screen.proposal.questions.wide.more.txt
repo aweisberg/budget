@@ -1,0 +1,29 @@
+golden: screen.proposal.questions.wide.response.json, keys: down down down down down down down
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Suggested by Claude                                                                                                                         |
+|                                                                                                                                            |
+|  Questions                                                                                                                                 |
+|  Answer a question opens the next one: give its transactions a category, the listed and the rest alike, or answer in words, which Ask again|
+|  sends to Claude.                                                                                                                          |
+|                                                                                                                                            |
+|  Charges I cannot place. What are they?                                                                                                    |
+|  Not answered.                                                                                                                             |
+|                                                                                                                                            |
+|  Transaction                                                                                    Category    Amount  Date          Account  |
+|  Okekefi*TY67X8ET1 8985811382 OK                                                                —           -$4.36  Nov 30, 2024  Citi Card|
+|  Ijofodi* Amavaponut Agi Cazokubej PU                                                           —           -$4.35  Nov 22, 2024  Citi Card|
+|  ZODUTE *VijUvahErelebo NURILESE TAMU PU                                                        —          -$19.96  Nov 16, 2024  Citi Card|
+|  VAPUBOJONUM AGI ZUGIJ PU                                                                       —          -$34.04  Nov 10, 2024  Citi Card|
+|  ROZE & LIBO DIKOMO AGI CAZOKUBEJ PU                                                            —         -$530.03  Nov 5, 2024   Citi Card|
+|  and 2 more of the 7 this question is about                                                                                                |
+|                                                                                                                                            |
+|  Is this a membership, or a single visit?                                                                                                  |
+|  Your answer, sent when you ask again: A gym, 2 visits a week.                                                                             |
+|                                                                                                                                            |
+|  Transaction                                                                                    Category    Amount  Date          Account  |
+|> KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO                                                        —         -$621.77  Nov 20, 2024  Citi Card|
+|N Answer a question  enter Open  o Accept or not  T Ask again  y Apply  c Categorize  D Dismiss  ? help                                     |
+|2 to apply, 2 questions open                                                                                                                |
++--------------------------------------------------------------------------------------------------------------------------------------------+

@@ -1,0 +1,29 @@
+golden: screen.budget.this-month.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Budget  May 2025                                                                                                                            |
+|  Total $240,000.00   Budgeted $1,035.00   Discretionary $924,586.18 ($685,621.18 rolled over)   Discretionary spent $4,559.09              |
+|  Discretionary left $920,027.09   Uncategorized $4,559.09 (3 transactions)                                                                 |
+|                                                                                                                                            |
+|  Category                                                                    Budget  Rolled over    Available      Spent         Left  Used|
+|  Lifestyle                                                                   $20.00        $0.00       $20.00      $0.00       $20.00    0%|
+|> Film Club (archived)                                                        $20.00        $0.00       $20.00      $0.00       $20.00    0%|
+|  Living                                                                   $1,015.00    $1,260.00    $2,275.00      $0.00    $2,275.00    0%|
+|  Housing                                                                    $700.00        $0.00      $700.00      $0.00      $700.00    0%|
+|  Groceries                                                                  $300.00    $1,200.00    $1,500.00      $0.00    $1,500.00    0%|
+|  Subscriptions                                                               $15.00       $60.00       $75.00      $0.00       $75.00    0%|
+|  Discretionary                                                          $238,965.00  $685,621.18  $924,586.18  $4,559.09  $920,027.09    0%|
+|  Uncategorized                                                                                                 $4,559.09                   |
+|  Total                                                                  $240,000.00  $686,881.18  $926,881.18  $4,559.09  $922,322.09    0%|
+|                                                                                                                                            |
+|  Film Club is archived and still has a budget. Choose Set budget on its row to end it.                                                     |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|enter Transactions  p Period  [ Earlier  ] Later  e Set budget  + New budget  t Set total  a Look ahead  S Spread purchases  ? help         |
+|4 budgets                                                                                                                                   |
++--------------------------------------------------------------------------------------------------------------------------------------------+

@@ -1,0 +1,29 @@
+golden: txn.categorize.form.wide.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ Categorize                                                   │                                      |
+|                                      │                                                              │                                      |
+|                                      │ Kuteb Rote Of Kigakuze Zuvan Hotoren Ro · Aug 28, 2024 ·     │                                      |
+|                                      │ -$621.77                                                     │                                      |
+|                                      │                                                              │                                      |
+|                                      │ > Category     ← → changes, type narrows                     │                                      |
+|                                      │             Housing  Living                                  │                                      |
+|                                      │             Dining Out  Lifestyle                            │                                      |
+|                                      │             Entertainment  Lifestyle                         │                                      |
+|                                      │             Travel  Lifestyle                                │                                      |
+|                                      │             Shopping  Lifestyle                              │                                      |
+|                                      │             Clothing  Lifestyle                              │                                      |
+|                                      │             Electronics and Software  Lifestyle              │                                      |
+|                                      │             Gifts and Donations  Lifestyle                   │                                      |
+|                                      │             Miscellaneous  Lifestyle                         │                                      |
+|                                      │             Property Taxes  Living                           │                                      |
+|                                      │             Insurance  Living                                │                                      |
+|                                      │             Utilities  Living                                │                                      |
+|                                      │             Groceries  Living                                │                                      |
+|                                      │             Health  Living                                   │                                      |
+|                                      │                                                              │                                      |
+|? help                                │  Categorize   Enter submits, Esc cancels.                    │                                      |
+|                                      └──────────────────────────────────────────────────────────────┘                                      |
++--------------------------------------------------------------------------------------------------------------------------------------------+

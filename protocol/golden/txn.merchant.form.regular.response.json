@@ -1,0 +1,25 @@
+{
+  "jsonrpc": "2.0",
+  "id": 125,
+  "result": {
+    "nav": "none",
+    "form": {
+      "title": "Rename merchant",
+      "text": [
+        {"text": "Zebumus*Sohafotep Oko Ujoc Zuhi Mu · Aug 5, 2024 · -$82.05", "style": "strong"},
+        "Leave it blank to go back to the name the rules or the statement text give."
+      ],
+      "fields": [
+        {
+          "name": "merchant",
+          "label": "Name",
+          "type": "text",
+          "value": "Zebumus*Sohafotep Oko Ujoc Zuhi Mu",
+          "required": false
+        }
+      ],
+      "submit": {"method": "txn.merchant", "params": {"ref": {"txn": "tnknfuph4utrto4sb7owq2k2h"}}},
+      "submit_label": "Rename"
+    }
+  }
+}

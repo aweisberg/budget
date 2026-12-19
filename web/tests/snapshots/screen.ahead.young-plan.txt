@@ -1,0 +1,198 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Looking ahead"
+   p.subtitle "from January 2025"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:0" title="Shows each category's budget for a month: what it may spend, has spent and has left." "Budget"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.stats
+   dl.tiles
+    div.tile title="What can still be spent outside the budgets before the month's total is reached."
+     dt "Discretionary left"
+     dd "$219,923.66"
+     dd.note "in January 2025"
+  section.text
+   p "Adds is the month's total less its budgets. At most is what discretionary would have left by the end of the month if nothing more were spent from it and each budget were spent in full; a budget already overspent in January 2025 counts against it."
+   p "The plan began in January 2025. Once a whole month of it is behind, a column says what is likely to be left at the rate discretionary is spent."
+  section.list
+   div.records
+    div.record.data
+     div.first
+      span.title "February 2025"
+      span.value "$458,888.66"
+     div.second
+      span.subtitle "$238,965.00"
+    div.record.data
+     div.first
+      span.title "March 2025"
+      span.value "$697,853.66"
+     div.second
+      span.subtitle "$238,965.00"
+    div.record.data
+     div.first
+      span.title "April 2025"
+      span.value "$936,818.66"
+     div.second
+      span.subtitle "$238,965.00"
+    div.record.data
+     div.first
+      span.title "May 2025"
+      span.value "$1,175,783.66"
+     div.second
+      span.subtitle "$238,965.00"
+    div.record.data
+     div.first
+      span.title "June 2025"
+      span.value "$1,414,748.66"
+     div.second
+      span.subtitle "$238,965.00"
+    div.record.data
+     div.first
+      span.title "July 2025"
+      span.value "$1,653,713.66"
+     div.second
+      span.subtitle "$238,965.00"
+    div.record.data
+     div.first
+      span.title "August 2025"
+      span.value "$1,892,678.66"
+     div.second
+      span.subtitle "$238,965.00"
+    div.record.data
+     div.first
+      span.title "September 2025"
+      span.value "$2,131,643.66"
+     div.second
+      span.subtitle "$238,965.00"
+    div.record.data
+     div.first
+      span.title "October 2025"
+      span.value "$2,370,608.66"
+     div.second
+      span.subtitle "$238,965.00"
+    div.record.data
+     div.first
+      span.title "November 2025"
+      span.value "$2,609,573.66"
+     div.second
+      span.subtitle "$238,965.00"
+    div.record.data
+     div.first
+      span.title "December 2025"
+      span.value "$2,848,538.66"
+     div.second
+      span.subtitle "$238,965.00"
+    div.record.data
+     div.first
+      span.title "January 2026"
+      span.value "$3,087,518.66"
+     div.second
+      span.subtitle "$238,965.00"
+ footer
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "Looking ahead"
+   p.subtitle "from January 2025"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:0" title="Shows each category's budget for a month: what it may spend, has spent and has left." "Budget"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.stats
+   dl.tiles
+    div.tile title="What can still be spent outside the budgets before the month's total is reached."
+     dt "Discretionary left"
+     dd "$219,923.66"
+     dd.note "in January 2025"
+  section.text
+   p "Adds is the month's total less its budgets. At most is what discretionary would have left by the end of the month if nothing more were spent from it and each budget were spent in full; a budget already overspent in January 2025 counts against it."
+   p "The plan began in January 2025. Once a whole month of it is behind, a column says what is likely to be left at the rate discretionary is spent."
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Month"
+      th.right scope="col" "Total"
+      th.right scope="col" "Budgeted"
+      th.right scope="col" "Adds"
+      th.right scope="col" "At most"
+    tbody
+     tr.data
+      td "February 2025"
+      td.right "$240,000.00"
+      td.right "$1,035.00"
+      td.right "$238,965.00"
+      td.right "$458,888.66"
+     tr.data
+      td "March 2025"
+      td.right "$240,000.00"
+      td.right "$1,035.00"
+      td.right "$238,965.00"
+      td.right "$697,853.66"
+     tr.data
+      td "April 2025"
+      td.right "$240,000.00"
+      td.right "$1,035.00"
+      td.right "$238,965.00"
+      td.right "$936,818.66"
+     tr.data
+      td "May 2025"
+      td.right "$240,000.00"
+      td.right "$1,035.00"
+      td.right "$238,965.00"
+      td.right "$1,175,783.66"
+     tr.data
+      td "June 2025"
+      td.right "$240,000.00"
+      td.right "$1,035.00"
+      td.right "$238,965.00"
+      td.right "$1,414,748.66"
+     tr.data
+      td "July 2025"
+      td.right "$240,000.00"
+      td.right "$1,035.00"
+      td.right "$238,965.00"
+      td.right "$1,653,713.66"
+     tr.data
+      td "August 2025"
+      td.right "$240,000.00"
+      td.right "$1,035.00"
+      td.right "$238,965.00"
+      td.right "$1,892,678.66"
+     tr.data
+      td "September 2025"
+      td.right "$240,000.00"
+      td.right "$1,035.00"
+      td.right "$238,965.00"
+      td.right "$2,131,643.66"
+     tr.data
+      td "October 2025"
+      td.right "$240,000.00"
+      td.right "$1,035.00"
+      td.right "$238,965.00"
+      td.right "$2,370,608.66"
+     tr.data
+      td "November 2025"
+      td.right "$240,000.00"
+      td.right "$1,035.00"
+      td.right "$238,965.00"
+      td.right "$2,609,573.66"
+     tr.data
+      td "December 2025"
+      td.right "$240,000.00"
+      td.right "$1,035.00"
+      td.right "$238,965.00"
+      td.right "$2,848,538.66"
+     tr.data
+      td "January 2026"
+      td.right "$240,000.00"
+      td.right "$1,035.00"
+      td.right "$238,965.00"
+      td.right "$3,087,518.66"
+ footer
+== 1280 ==
+as at 800

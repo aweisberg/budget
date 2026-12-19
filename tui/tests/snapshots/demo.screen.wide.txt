@@ -1,0 +1,29 @@
+golden: demo.screen.wide.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|March 2026  All accounts                                                                                                                    |
+|  Budgeted $600.00   Spent 73% ███████░░░ ($438.00)   Remaining $162.00                                                                     |
+|                                                                                                                                            |
+|  Month                                                                                                                                Spent|
+|  December 2025                                                                                                                      $412.50|
+|  January 2026                                                                                                                       $512.67|
+|  February 2026                                                                                                                      $612.84|
+|  March 2026                                                                                                                         $713.01|
+|                                                                                                                                            |
+|  Merchant                                                                                     Amount  Category       Date   Account   Count|
+|  Mar 9, 2026                                                                                                                               |
+|> Corner Bakery                                                                               -$12.50  Uncategorized  Mar 9  Card         ×2|
+|  Paycheck                                                                                  $2,500.00  Money in       Mar 9  Checking       |
+|  Total                                                                                     $2,475.00                                       |
+|                                                                                                                                            |
+|  Account  Card                                                                                                                             |
+|                                                                                                                                            |
+|  Sources                                                                                                                                   |
+|  File    card-2026-03.csv                                                                                                                  |
+|  Status  posted                                                                                                                            |
+|                                                                                                                                            |
+|  Two rows need a category.                                                                                                                 |
+|enter Open  c Categorize  a Categorize all  x Hide  [ Previous month  ] Next month  ? help                                                  |
+|2 uncategorized                                                                                                                             |
++--------------------------------------------------------------------------------------------------------------------------------------------+

@@ -1,0 +1,25 @@
+{
+  "jsonrpc": "2.0",
+  "id": 222,
+  "method": "rule.preview",
+  "params": {
+    "values": {
+      "field1": "description",
+      "op1": "regex",
+      "value1": "(unclosed",
+      "field2": "account",
+      "op2": "equals",
+      "value2": "savings",
+      "field3": "merchant",
+      "op3": "contains",
+      "value3": "",
+      "field4": "",
+      "op4": "contains",
+      "value4": "left behind",
+      "category": "5",
+      "merchant": "",
+      "note": ""
+    },
+    "client": {"protocol": 1, "kind": "tui", "size": "regular"}
+  }
+}

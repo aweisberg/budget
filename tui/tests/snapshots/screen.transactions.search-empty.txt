@@ -1,0 +1,29 @@
+golden: screen.transactions.search-empty.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Transactions  August 2024 · matching “no such shop”                                                                                         |
+|  Nothing in August 2024 matches “no such shop”.                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|enter Open  p Period  [ Earlier  ] Later  / Search  c Categorize  x Exclude  n Note  s Spread  w What if  + Rule from this  ? help          |
+|0 transactions, newest first                                                                                                                |
++--------------------------------------------------------------------------------------------------------------------------------------------+

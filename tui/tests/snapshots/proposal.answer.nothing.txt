@@ -1,0 +1,29 @@
+golden: proposal.answer.nothing.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                                                                                                                            |
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ Answer Claude's question                                     │                                      |
+|                                      │                                                              │                                      |
+|                                      │ Charges I cannot place. What are they?                       │                                      |
+|                                      │ Nov 30, 2024  -$4.36  Okekefi*TY67X8ET1 8985811382 OK        │                                      |
+|                                      │ Nov 22, 2024  -$4.35  Ijofodi* Amavaponut Agi Cazokubej PU   │                                      |
+|                                      │ Nov 16, 2024  -$19.96  ZODUTE *VijUvahErelebo NURILESE TAMU  │                                      |
+|                                      │ PU                                                           │                                      |
+|                                      │ Nov 10, 2024  -$34.04  VAPUBOJONUM AGI ZUGIJ PU              │                                      |
+|                                      │ Nov 5, 2024  -$530.03  ROZE & LIBO DIKOMO AGI CAZOKUBEJ PU   │                                      |
+|                                      │ and 2 more                                                   │                                      |
+|                                      │ An answer in words waits until you ask again. It is sent to  │                                      |
+|                                      │ Claude as you write it, numbers included.                    │                                      |
+|                                      │                                                              │                                      |
+|                                      │   Category  (none: answer in words)                          │                                      |
+|                                      │   As        These 7 transactions, once  with a category      │                                      |
+|                                      │ > Answer                                                     │                                      |
+|                                      │             Choose a category, or write an answer.           │                                      |
+|                                      │                                                              │                                      |
+|                                      │  Answer   Enter submits, Esc cancels.                        │                                      |
+|                                      └──────────────────────────────────────────────────────────────┘                                      |
+|? help                                                                                                                                      |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

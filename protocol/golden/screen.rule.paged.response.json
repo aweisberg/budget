@@ -1,0 +1,159 @@
+{
+  "jsonrpc": "2.0",
+  "id": 336,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.rule", "params": {"ref": {"rule": 1}}},
+      "title": "Rule 11",
+      "blocks": [
+        {
+          "type": "detail",
+          "groups": [
+            {"items": [{"label": "When", "value": "merchant starts with “Ukejo”"}]},
+            {
+              "title": "Sets",
+              "items": [
+                {"label": "Category", "value": "Dining Out"},
+                {"label": "Merchant name", "value": {"text": "Left as it is", "style": "muted"}}
+              ]
+            },
+            {
+              "title": "Now",
+              "items": [
+                {"label": "State", "value": "Enabled"},
+                {"label": "Position", "value": "11 of 12"},
+                {"label": "Decides", "value": "111 transactions"},
+                {"label": "Added", "value": "Nov 1, 2026, 7:00 AM"}
+              ]
+            }
+          ]
+        },
+        {"type": "text", "lines": [{"text": "Transactions it decides now", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {"name": "merchant", "title": "Merchant", "role": "title", "priority": 1, "align": "left", "elastic": true},
+            {"name": "amount", "title": "Amount", "role": "value", "priority": 2, "align": "right"},
+            {"name": "category", "title": "Category", "role": "subtitle", "priority": 3, "align": "left"},
+            {"name": "date", "title": "Date", "role": "status", "priority": 4, "align": "left"},
+            {"name": "gives", "title": "The rule gives", "role": "meta", "priority": 5, "align": "left"},
+            {"name": "account", "title": "Account", "role": "meta", "priority": 6, "align": "left"},
+            {
+              "name": "statement",
+              "title": "Statement text",
+              "role": "meta",
+              "priority": 7,
+              "align": "left",
+              "elastic": true
+            }
+          ],
+          "rows": [
+            {
+              "id": "tbszk7zpxqfpoxcswds6ynmyt",
+              "kind": "data",
+              "cells": [
+                "Ukejo Um Orovuta",
+                "-$2,382.45",
+                "Dining Out",
+                "Mar 26, 2025",
+                "Category",
+                "BofA Checking",
+                "UKEJO UM OROVUTA"
+              ],
+              "ref": {"txn": "tbszk7zpxqfpoxcswds6ynmyt"}
+            },
+            {
+              "id": "tcshtawe2lw6suwuwbr34wjqh",
+              "kind": "data",
+              "cells": [
+                "Ukejo Um Orovuta",
+                "-$193,160.56",
+                "Dining Out",
+                "Mar 26, 2025",
+                "Category",
+                "BofA Checking",
+                "UKEJO UM OROVUTA"
+              ],
+              "ref": {"txn": "tcshtawe2lw6suwuwbr34wjqh"}
+            },
+            {
+              "id": "tbermz3rl6l7j73lf3cfkt6gw",
+              "kind": "data",
+              "cells": [
+                "Ukejo Evadejab",
+                "-$8.24",
+                "Dining Out",
+                "Mar 30, 2024",
+                "Category",
+                "Apple Card",
+                "Ukejo Evadejab"
+              ],
+              "ref": {"txn": "tbermz3rl6l7j73lf3cfkt6gw"}
+            },
+            {
+              "id": "tzlctegueg3hdxeduseuxr37g",
+              "kind": "data",
+              "cells": [
+                "Ukejo Evadejab",
+                "-$18.42",
+                "Dining Out",
+                "Mar 25, 2024",
+                "Category",
+                "Apple Card",
+                "Ukejo Evadejab"
+              ],
+              "ref": {"txn": "tzlctegueg3hdxeduseuxr37g"}
+            },
+            {
+              "id": "tkoygjo7tmtf2bkjizrwqs2y2",
+              "kind": "data",
+              "cells": [
+                "Ukejo Evadejab",
+                "-$4.39",
+                "Dining Out",
+                "Mar 19, 2024",
+                "Category",
+                "Apple Card",
+                "Ukejo Evadejab"
+              ],
+              "ref": {"txn": "tkoygjo7tmtf2bkjizrwqs2y2"}
+            }
+          ],
+          "select": "row",
+          "empty_text": "No transaction, as things stand.",
+          "more": {"method": "screen.rule.more", "params": {"ref": {"rule": 1}, "after": 5}}
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Open",
+          "hint": "Shows the transaction in full: its source, its history and what can be changed.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.transaction", "params": {}}
+        },
+        {
+          "id": "edit",
+          "label": "Edit",
+          "hint": "Changes the rule's conditions or what it sets; you see the effect before saving.",
+          "role": "normal",
+          "key": "e",
+          "scope": "screen",
+          "call": {"method": "rule.form", "params": {"ref": {"rule": 1}}}
+        },
+        {
+          "id": "toggle",
+          "label": "Enable or disable",
+          "hint": "Switches the rule off without deleting it, or on again.",
+          "role": "normal",
+          "key": "o",
+          "scope": "screen",
+          "call": {"method": "rule.toggle", "params": {"ref": {"rule": 1}}}
+        }
+      ]
+    }
+  }
+}

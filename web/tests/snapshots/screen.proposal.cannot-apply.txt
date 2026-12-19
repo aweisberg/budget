@@ -1,0 +1,118 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Suggested by Claude"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:2" title="Writes the accepted suggestions as rules and categories, once you confirm." "Apply"
+  button.destructive type="button" data-do="action:3" title="Throws the suggestions away once you confirm; nothing of them is written." "Dismiss"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-muted "Of the 97 transactions Claude was asked about, 1 is categorised once and 96 have no suggestion."
+   p.s-muted "Those 96 stay without a category; the patterns screen can ask about them again."
+   p.s-muted "Nothing is written until you apply; a line you do not accept is dropped then."
+  section.text
+   p.s-strong "Rules"
+  section.list
+   div.records
+    div.record.data.opens data-row="1"
+     div.first
+      span.title "Clothing"
+     div.second
+      span.subtitle "description contains “ZODUTE”"
+      span.status.s-bad "Cannot be applied"
+     button.menu type="button" aria-label="Actions for Clothing" data-do="menu:1" "…"
+ footer
+  p.status
+   span "1 to apply"
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "Suggested by Claude"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:2" title="Writes the accepted suggestions as rules and categories, once you confirm." "Apply"
+  button.destructive type="button" data-do="action:3" title="Throws the suggestions away once you confirm; nothing of them is written." "Dismiss"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-muted "Of the 97 transactions Claude was asked about, 1 is categorised once and 96 have no suggestion."
+   p.s-muted "Those 96 stay without a category; the patterns screen can ask about them again."
+   p.s-muted "Nothing is written until you apply; a line you do not accept is dropped then."
+  section.text
+   p.s-strong "Rules"
+  section.list
+   table.elastic-2
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Sets"
+      th scope="col" "State"
+      th.elastic scope="col"
+       span.cut "When"
+      th scope="col" "As"
+      th.right scope="col" "Of those asked"
+      th.end
+    tbody
+     tr.data.opens data-row="1"
+      td.elastic title="Clothing"
+       span.cut "Clothing"
+      td.s-bad "Cannot be applied"
+      td.elastic title="description contains “ZODUTE”"
+       span.cut "description contains “ZODUTE”"
+      td "New, tested last"
+      td.right.s-muted "—"
+      td.end
+       button.menu type="button" aria-label="Actions for Clothing" data-do="menu:1" "…"
+ footer
+  p.status
+   span "1 to apply"
+== 1280 ==
+div.app
+ header
+  div.titles
+   h1 "Suggested by Claude"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:2" title="Writes the accepted suggestions as rules and categories, once you confirm." "Apply"
+  button.destructive type="button" data-do="action:3" title="Throws the suggestions away once you confirm; nothing of them is written." "Dismiss"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-muted "Of the 97 transactions Claude was asked about, 1 is categorised once and 96 have no suggestion."
+   p.s-muted "Those 96 stay without a category; the patterns screen can ask about them again."
+   p.s-muted "Nothing is written until you apply; a line you do not accept is dropped then."
+  section.text
+   p.s-strong "Rules"
+  section.list
+   table.elastic-3
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Sets"
+      th scope="col" "State"
+      th.elastic scope="col"
+       span.cut "When"
+      th scope="col" "As"
+      th.right scope="col" "Of those asked"
+      th scope="col" "Others"
+      th.elastic scope="col"
+       span.cut "Why"
+      th.end
+    tbody
+     tr.data.opens data-row="1"
+      td.elastic title="Clothing"
+       span.cut "Clothing"
+      td.s-bad "Cannot be applied"
+      td.elastic title="description contains “ZODUTE”"
+       span.cut "description contains “ZODUTE”"
+      td "New, tested last"
+      td.right.s-muted "—"
+      td.s-muted "—"
+      td.elastic.s-bad title="The category “Clothing” is archived. Bring it back to use it in a rule."
+       span.cut "The category “Clothing” is archived. Bring it back to use it in a rule."
+      td.end
+       button.menu type="button" aria-label="Actions for Clothing" data-do="menu:1" "…"
+ footer
+  p.status
+   span "1 to apply"

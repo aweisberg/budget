@@ -1,0 +1,29 @@
+golden: plan.form.wide.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                                                                                                                            |
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ Total                                                        │                                      |
+|                                      │                                                              │                                      |
+|                                      │ Now $240,000.00 a month since January 2025.                  │                                      |
+|                                      │ The total is what may be spent in a month, over all          │                                      |
+|                                      │ accounts. What the budgets do not take of it is              │                                      |
+|                                      │ discretionary, and what a month leaves of that rolls over to │                                      |
+|                                      │ the next.                                                    │                                      |
+|                                      │ The amount holds from From month on and replaces any change  │                                      |
+|                                      │ that started later. Earlier months keep the total they had.  │                                      |
+|                                      │ Until month is its last month; later ones stay as they were. │                                      |
+|                                      │ Remove the total that starts in the month given, and the one │                                      |
+|                                      │ before it runs on.                                           │                                      |
+|                                      │                                                              │                                      |
+|                                      │ > Amount            240000.00   0.00                         │                                      |
+|                                      │   For each          Month                                    │                                      |
+|                                      │   From month        2025-03  YYYY-MM                         │                                      |
+|                                      │   Until month         YYYY-MM                                │                                      |
+|                                      │   Remove the total  no  space changes                        │                                      |
+|                                      │                                                              │                                      |
+|                                      │  Save   Enter submits, Esc cancels.                          │                                      |
+|? help                                └──────────────────────────────────────────────────────────────┘                                      |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

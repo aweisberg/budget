@@ -1,0 +1,29 @@
+golden: screen.budget.wide.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Budget  March 2023                                                                                                                          |
+|  Budgeted $435.00   Spent $599.30   Left -$327.96 (-$163.66 rolled over)   Uncategorized $1,707.70 (10 transactions)   Unbudgeted $0.00    |
+|                                                                                                                                            |
+|  March 2023 has no total. Choose Set total to say what may be spent in a month: what the budgets do not take of it is discretionary.       |
+|  Category                                                                           Budget  Rolled over  Available    Spent      Left  Used|
+|  Lifestyle                                                                         $170.00        $0.00    $170.00  $230.58   -$60.58  136%|
+|> Dining Out                                                                        $150.00        $0.00    $150.00  $230.58   -$80.58  154%|
+|  Film Club (archived)                                                               $20.00        $0.00     $20.00    $0.00    $20.00    0%|
+|  Living                                                                            $265.00     -$163.66    $101.34  $368.72  -$267.38  364%|
+|  Groceries                                                                         $250.00     -$178.66     $71.34  $368.72  -$297.38  517%|
+|  Subscriptions                                                                      $15.00       $15.00     $30.00    $0.00    $30.00    0%|
+|  Total                                                                             $435.00     -$163.66    $271.34  $599.30  -$327.96  221%|
+|                                                                                                                                            |
+|  Film Club is archived and still has a budget. Choose Set budget on its row to end it.                                                     |
+|                                                                                                                                            |
+|  Not budgeted                                                                                                                              |
+|  Category                                                                                                                             Spent|
+|  Uncategorized                                                                                                                    $1,707.70|
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|enter Transactions  p Period  [ Earlier  ] Later  e Set budget  + New budget  t Set total  a Look ahead  S Spread purchases  ? help         |
+|4 budgets, 2 overspent                                                                                                                      |
++--------------------------------------------------------------------------------------------------------------------------------------------+

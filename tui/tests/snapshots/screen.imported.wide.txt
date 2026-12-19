@@ -1,0 +1,29 @@
+golden: screen.imported.wide.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Import of 6 files                                                                                                                           |
+|  Files imported 2 of 6   Added 19   Already known 0   Pending replaced 0   Superseded 0   Uncategorized 11                                 |
+|                                                                                                                                            |
+|  File                                                             State          Account         Result                                    |
+|> checking-invented.csv                                            Accepted       BofA Checking   15 added, 0 already known                 |
+|  robinhood-invented.csv                                           Duplicate      Robinhood Card  Imported before, on Nov 2, 2026, 9:00 AM  |
+|  apple-broken.csv                                                 Failed         Apple Card      transaction date is not a valid MM/DD/YYYY|
+|  notes.txt                                                        Unrecognized   —               —                                         |
+|  citi-invented.csv                                                Needs account  —               Open it to assign its account             |
+|  apple-invented.csv                                               Accepted       Apple Card      4 added, 0 already known                  |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|enter Open  z Uncategorized  ? help                                                                                                         |
+|2 of 6 files imported, 19 transactions added, 11 without a category                                                                         |
++--------------------------------------------------------------------------------------------------------------------------------------------+

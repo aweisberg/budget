@@ -1,0 +1,40 @@
+#!/usr/bin/env bash
+# Copyright 2026 Ariel Weisberg
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
+# budget canary pre-commit hook, installed by scripts/dev/install-hooks (06-security §4).
+# Refuses a commit whose staged content or path contains a line of the canary file.
+# Prints only the staged path, never the matched string or line.
+set -u
+
+canary=${BUDGET_CANARY_FILE:-$HOME/budget-secrets/canary.txt}
+[ -f "$canary" ] || exit 0
+
+patterns() {
+    sed -e 's/\r$//' -e 's/^[[:space:]]*//' -e 's/[[:space:]]*$//' -e '/^$/d' "$canary"
+}
+
+matches() {
+    LC_ALL=C grep -qaiF -f <(patterns)
+}
+
+status=0
+while IFS= read -r -d '' path; do
+    if printf '%s' "$path" | matches || git cat-file blob ":$path" 2>/dev/null | matches; then
+        echo "canary: $path: staged content matches a line of the canary file; commit refused" >&2
+        status=1
+    fi
+done < <(git diff --cached --name-only -z --diff-filter=ACMR)
+
+exit $status

@@ -1,0 +1,29 @@
+golden: screen.transactions.pending.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Transactions  March 2026                                                                                                                    |
+|  Merchant                        Amount  Kind          Category       Date ▼           Account         Description                         |
+|> Orchard                         -$6.49  Spend         Uncategorized  Mar 30, pending  Robinhood Card  Orchard                             |
+|  Craftly                        -$18.25  Spend         Uncategorized  Mar 29           Robinhood Card  Craftly.com*LUMENBEADS BROOKLYN NY  |
+|  Dellwood Drug                   $12.40  Refund        Uncategorized  Mar 28           Robinhood Card  DELLWOOD DRUG #3318 BRAMBLETON OH   |
+|  Fenn’s Bakery                  -$24.10  Spend         Uncategorized  Mar 24           Robinhood Card  FENN’S BAKERY ASHLAND OR            |
+|  Lark, Hollow & Pine            -$33.00  Spend         Uncategorized  Mar 23           Robinhood Card  LARK, HOLLOW & PINE CO "MAIN" DOVER…|
+|  Payment                      $3,200.00  Card payment  Card payment   Mar 22           Robinhood Card  PAYMENT - THANK YOU                 |
+|  Gold Annual Subscription       -$50.00  Spend         Uncategorized  Mar 16           Robinhood Card  GOLD ANNUAL SUBSCRIPTIO             |
+|  Total                         -$119.44                                                                                                    |
+|  Card payments (not counted)  $3,200.00                                                                                                    |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|enter Open  p Period  / Search  c Categorize  x Exclude  n Note  s Spread  w What if  + Rule from this  P Patterns  y By year  ? help       |
+|7 transactions, newest first                                                                                                                |
++--------------------------------------------------------------------------------------------------------------------------------------------+

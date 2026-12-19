@@ -1,0 +1,29 @@
+golden: screen.accounts.wide.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Accounts                                                                                                                                    |
+|  Account                  Type         Transactions  Imported     Files                   Dates                       Last import          |
+|> BofA Checking            Checking              136  17 days ago                          Jun 11, 2024 – May 9, 2025  Nov 16, 2026, 9:00 AM|
+|  Citi Card                Credit card           106  13 days ago                          Jun 6, 2024 – Nov 30, 2024  Nov 20, 2026, 9:00 AM|
+|  Robinhood Card           Credit card             0  Never                                No transactions             —                    |
+|  Apple Card               Credit card           386  16 days ago  1 file needs attention  Jun 7, 2022 – Jan 3, 2025   Nov 17, 2026, 9:00 AM|
+|  Citi Card 2              Credit card             0  Never                                No transactions             —                    |
+|  Old Savings (inactive)   Savings                 0  Never                                No transactions             —                    |
+|                                                                                                                                            |
+|  2 files need attention and belong to no account. Imports lists them.                                                                      |
+|  Accounts are set in core.yaml on the machine that runs the core.                                                                          |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|enter Transactions  i Imports  ? help                                                                                                       |
+|6 accounts, 1 inactive                                                                                                                      |
++--------------------------------------------------------------------------------------------------------------------------------------------+

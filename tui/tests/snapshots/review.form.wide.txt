@@ -1,0 +1,29 @@
+golden: review.form.wide.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ Review the rules with Claude                                 │                                      |
+|                                      │                                                              │                                      |
+|                                      │ Claude reads all 12 rules against the posted transactions of │                                      |
+|                                      │ a period, and suggests rules to remove, to merge and to put  │                                      |
+|                                      │ right.                                                       │                                      |
+|                                      │ The rules, and of each transaction its date, amount, account │                                      |
+|                                      │ and masked text, are sent to Claude: of more than 3,000      │                                      |
+|                                      │ transactions the newest. Nothing changes until you accept a  │                                      |
+|                                      │ suggestion and apply.                                        │                                      |
+|                                      │                                                              │                                      |
+|                                      │ > Transactions             ← → changes, type narrows         │                                      |
+|                                      │                         The last 3 months                    │                                      |
+|                                      │                         The last 6 months                    │                                      |
+|                                      │                         The last 12 months                   │                                      |
+|                                      │                         Everything  every transaction there  │                                      |
+|                                      │                           is                                 │                                      |
+|                                      │   Model                 opus                                 │                                      |
+|                                      │   Effort                high                                 │                                      |
+|                                      │   Time limit (seconds)  600                                  │                                      |
+|                                      │                                                              │                                      |
+|                                      │  Review   Enter submits, Esc cancels.                        │                                      |
+|? help                                └──────────────────────────────────────────────────────────────┘                                      |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

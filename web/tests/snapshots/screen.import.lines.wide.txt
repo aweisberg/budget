@@ -1,0 +1,299 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "citi-mistyped.csv"
+   p.subtitle "Failed · Citi Card"
+ nav.actions aria-label="Actions"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.stats
+   dl.tiles
+    div.tile title="Rows of transactions the file holds, posted, pending and voided."
+     dt "Rows"
+     dd "8"
+    div.tile title="Charges the import brought that no earlier file had."
+     dt "Added"
+     dd.s-muted "—"
+    div.tile title="Charges in the import that an earlier file had brought before."
+     dt "Already known"
+     dd.s-muted "—"
+    div.tile title="Pending charges that went when the import brought them posted."
+     dt "Pending replaced"
+     dd.s-muted "—"
+    div.tile title="Earlier charges that went: a newer file covers their dates without them."
+     dt "Superseded"
+     dd.s-muted "—"
+  section.detail
+   dl
+    div.item
+     dt "File"
+     dd "citi-mistyped.csv"
+    div.item
+     dt "State"
+     dd.s-bad "Failed"
+    div.item
+     dt "Format"
+     dd "citi-card-csv, parser 1"
+    div.item
+     dt "Account"
+     dd "Citi Card"
+    div.item
+     dt "Dates"
+     dd.s-muted "—"
+    div.item
+     dt "Received"
+     dd "Nov 2, 2026, 9:00 AM"
+    div.item
+     dt "Rows"
+     dd "0 posted, 0 pending, 0 void"
+    div.item
+     dt "Archived as"
+     dd "archive/2026-11/9c9a1a902796adbd_citi-mistyped.csv"
+    div.item
+     dt "SHA-256"
+     dd "9c9a1a902796adbd"
+  section.detail
+   h2 "citi.date (error, line 10): date is not a valid MM/DD/YYYY"
+   dl
+    div.item
+     dt "   7"
+     dd "Cleared,05/13/2025,\"INVENTED BAKERY\",6.00,"
+    div.item
+     dt "   8"
+     dd "Cleared,05/12/2025,\"INVENTED HARDWARE AND GARDEN SUPPLY OF THE NORTH SHORE 0042\",118.40,"
+    div.item
+     dt "   9"
+     dd "Cleared,05/09/2025,\"INVENTED FUEL STOP\",41.00,"
+    div.item
+     dt "> 10"
+     dd.s-strong "Cleared,13/45/2025,\"INVENTED TEA ROOM\",9.25,"
+    div.item
+     dt "  11"
+     dd "Cleared,05/06/2025,\"INVENTED   CAFE\",4.75,"
+    div.item
+     dt "  12"
+     dd "Cleared,05/05/2025,\"INVENTED GROCER\",64.20,"
+    div.item
+     dt "  13"
+     dd "Cleared,05/03/2025,\"INVENTED DINER\",21.50,"
+  section.text
+   p.s-strong "Checks"
+  section.list
+   div.records
+    div.record.data
+     div.first
+      span.title "citi.date"
+     div.second
+      span.subtitle "date is not a valid MM/DD/YYYY"
+      span.status.s-bad "Failed"
+    div.record.data
+     div.first
+      span.title "citi.csv"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "citi.header"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "citi.field-count"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "citi.amount"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "citi.text"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "citi.one-amount"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+  section.text
+   p.s-strong "History"
+  section.list
+   div.records
+    div.record.data
+     div.first
+      span.title.s-warn "Needs account"
+     div.second
+      span.subtitle "Import"
+      span.status "Nov 2, 2026, 9:00 AM"
+    div.record.data
+     div.first
+      span.title.s-bad "Failed"
+     div.second
+      span.subtitle "Account assigned"
+      span.status "Nov 2, 2026, 9:00 AM"
+ footer
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "citi-mistyped.csv"
+   p.subtitle "Failed · Citi Card"
+ nav.actions aria-label="Actions"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.stats
+   dl.tiles
+    div.tile title="Rows of transactions the file holds, posted, pending and voided."
+     dt "Rows"
+     dd "8"
+    div.tile title="Charges the import brought that no earlier file had."
+     dt "Added"
+     dd.s-muted "—"
+    div.tile title="Charges in the import that an earlier file had brought before."
+     dt "Already known"
+     dd.s-muted "—"
+    div.tile title="Pending charges that went when the import brought them posted."
+     dt "Pending replaced"
+     dd.s-muted "—"
+    div.tile title="Earlier charges that went: a newer file covers their dates without them."
+     dt "Superseded"
+     dd.s-muted "—"
+  section.detail
+   dl
+    div.item
+     dt "File"
+     dd "citi-mistyped.csv"
+    div.item
+     dt "State"
+     dd.s-bad "Failed"
+    div.item
+     dt "Format"
+     dd "citi-card-csv, parser 1"
+    div.item
+     dt "Account"
+     dd "Citi Card"
+    div.item
+     dt "Dates"
+     dd.s-muted "—"
+    div.item
+     dt "Received"
+     dd "Nov 2, 2026, 9:00 AM"
+    div.item
+     dt "Rows"
+     dd "0 posted, 0 pending, 0 void"
+    div.item
+     dt "Archived as"
+     dd "archive/2026-11/9c9a1a902796adbd_citi-mistyped.csv"
+    div.item
+     dt "SHA-256"
+     dd "9c9a1a902796adbd"
+  section.detail
+   h2 "citi.date (error, line 10): date is not a valid MM/DD/YYYY"
+   dl
+    div.item
+     dt "   7"
+     dd "Cleared,05/13/2025,\"INVENTED BAKERY\",6.00,"
+    div.item
+     dt "   8"
+     dd "Cleared,05/12/2025,\"INVENTED HARDWARE AND GARDEN SUPPLY OF THE NORTH SHORE 0042\",118.40,"
+    div.item
+     dt "   9"
+     dd "Cleared,05/09/2025,\"INVENTED FUEL STOP\",41.00,"
+    div.item
+     dt "> 10"
+     dd.s-strong "Cleared,13/45/2025,\"INVENTED TEA ROOM\",9.25,"
+    div.item
+     dt "  11"
+     dd "Cleared,05/06/2025,\"INVENTED   CAFE\",4.75,"
+    div.item
+     dt "  12"
+     dd "Cleared,05/05/2025,\"INVENTED GROCER\",64.20,"
+    div.item
+     dt "  13"
+     dd "Cleared,05/03/2025,\"INVENTED DINER\",21.50,"
+  section.text
+   p.s-strong "Checks"
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th scope="col" "Check"
+      th scope="col" "Result"
+      th.elastic scope="col"
+       span.cut "Message"
+      th scope="col" "Line"
+    tbody
+     tr.data
+      td "citi.date"
+      td.s-bad "Failed"
+      td.elastic title="date is not a valid MM/DD/YYYY"
+       span.cut "date is not a valid MM/DD/YYYY"
+      td "Line 10"
+     tr.data
+      td "citi.csv"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "citi.header"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "citi.field-count"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "citi.amount"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "citi.text"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "citi.one-amount"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+  section.text
+   p.s-strong "History"
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "State"
+      th scope="col" "When"
+      th scope="col" "Cause"
+      th scope="col" "Account"
+    tbody
+     tr.data
+      td.s-warn "Needs account"
+      td "Nov 2, 2026, 9:00 AM"
+      td "Import"
+      td.s-muted "—"
+     tr.data
+      td.s-bad "Failed"
+      td "Nov 2, 2026, 9:00 AM"
+      td "Account assigned"
+      td "Citi Card"
+ footer
+== 1280 ==
+as at 800

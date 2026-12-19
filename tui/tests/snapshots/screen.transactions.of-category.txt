@@ -1,0 +1,29 @@
+golden: screen.transactions.of-category.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Transactions  April 2025 · Account Transfers                                                                                                |
+|  Merchant           Amount  Kind      Category           Date ▼  Account        Description                                                |
+|> Ukejo Payroll   $4,777.40  Transfer  Account Transfers  Apr 25  BofA Checking  UKEJO ISO. DES:UCOMUCI ID:145969 INDN:Ulesa B Lobefena CO …|
+|  Noba Autopay     -$465.80  Transfer  Account Transfers  Apr 15  BofA Checking  NOBA AUTOPAY DES:PAYMENT ID:676875838754714 INDN:ULESA B L…|
+|  Ukejo Payroll   $9,821.39  Transfer  Account Transfers  Apr 4   BofA Checking  UKEJO ISO. DES:UCOMUCI ID:145969 INDN:Ulesa B Lobefena CO …|
+|  Total          $14,132.99                                                                                                                 |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|enter Open  p Period  [ Earlier  ] Later  / Search  c Categorize  x Exclude  n Note  s Spread  w What if  + Rule from this  ? help          |
+|3 transactions, newest first                                                                                                                |
++--------------------------------------------------------------------------------------------------------------------------------------------+

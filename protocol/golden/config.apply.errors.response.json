@@ -1,0 +1,44 @@
+{
+  "jsonrpc": "2.0",
+  "id": 307,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {
+        "method": "config.apply",
+        "params": {
+          "file": {
+            "name": "budget-config-wrong.yaml",
+            "data_b64": "dmVyc2lvbjogMgpjYXRlZ29yaWVzOgogIC0ge25hbWU6ICJHcm9jZXJpZXMiLCBncm91cDogIkxpdmluZyIsIGtpbmQ6ICJleHBlbnNlIiwgb3JkZXI6IDAsIGFyY2hpdmVkOiBmYWxzZX0KICAtIHtuYW1lOiAiZ3JvY2VyaWVzIiwgZ3JvdXA6ICJMaXZpbmciLCBraW5kOiAic3BlbmRpbmciLCBvcmRlcjogMSwgYXJjaGl2ZWQ6IGZhbHNlfQogIC0ge25hbWU6ICJBY2NvdW50IFRyYW5zZmVycyIsIGdyb3VwOiAiVHJhbnNmZXJzIiwga2luZDogInRyYW5zZmVyIiwgb3JkZXI6IDAsIGFyY2hpdmVkOiBmYWxzZX0KcnVsZXM6CiAgLSBjb25kaXRpb25zOgogICAgICAtIHtmaWVsZDogImRlc2NyaXB0aW9uIiwgb3A6ICJyZXNlbWJsZXMiLCB2YWx1ZTogIk1BUktFVCJ9CiAgICBjYXRlZ29yeTogIkRpbmluZyBPdXQiCiAgICBlbmFibGVkOiB0cnVlCiAgLSBjb25kaXRpb25zOiBbXQogICAgbWVyY2hhbnQ6ICJDb3JuZXIgTWFya2V0IgogICAgZW5hYmxlZDogeWVzCnBsYW46CiAgLSB7ZnJvbTogIjIwMjYtMDMiLCB0b3RhbDogIi0yNTAwLjAwIn0KYnVkZ2V0czoKICAtIHtjYXRlZ29yeTogIkdyb2NlcmllcyIsIHN0YXJ0OiAiTWFyY2giLCBhbW91bnQ6ICI0MCIsIGtlZXBzOiAibW9udGgifQogIC0ge2NhdGVnb3J5OiAiQWNjb3VudCBUcmFuc2ZlcnMiLCBzdGFydDogIjIwMjYtMDMiLCBhbW91bnQ6ICIxMDAuMDAiLCBrZWVwczogIm1vbnRoIn0KY29sb3VyOiBncmVlbgo="
+          }
+        }
+      },
+      "title": "Apply a file",
+      "subtitle": "budget-config-wrong.yaml",
+      "blocks": [
+        {
+          "type": "text",
+          "lines": [{"text": "This file cannot be applied as it is.", "style": "bad"}, "11 things are wrong with it:"]
+        },
+        {
+          "type": "text",
+          "lines": [
+            "colour: There is no key “colour” here. The keys are version, categories, rules, plan, budgets, decisions.",
+            "version: This core reads version 1 of this file, and the file says version 2.",
+            "categories[1].name: Two categories are named “Groceries”. Names must differ by more than capitals.",
+            "categories[1].kind: A category's kind is expense, transfer or excluded.",
+            "rules[0].conditions[0].op: There is no operator “resembles”. The field description takes contains, equals, starts_with, ends_with, regex.",
+            "rules[0].category: The file has no category “Dining Out”. Every category that is referred to is listed under categories.",
+            "rules[1].enabled: This is true or false.",
+            "rules[1].conditions: A rule needs at least one condition.",
+            "plan[0].total: A total cannot be less than zero.",
+            "budgets[0].start: A month is written as a year and a month in quotes, such as \"2026-03\".",
+            "budgets[1].category: Only an expense category can have a budget, and “Account Transfers” is not one."
+          ]
+        }
+      ],
+      "actions": [],
+      "status": "Nothing was applied. Correct the file and apply it again."
+    }
+  }
+}

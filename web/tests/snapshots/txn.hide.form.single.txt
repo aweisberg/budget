@@ -1,0 +1,20 @@
+== 390 ==
+div.layer
+ section.sheet.form role="dialog" aria-modal="true" aria-label="Hide transaction" tabindex="-1" data-key="0"
+  h2 "Hide transaction"
+  p.says.s-strong "Zebumus*Sohafotep Oko Ujoc Zuhi Mu · Aug 5, 2024 · -$82.05"
+  p.says "Hidden copies leave every list and total. Nothing is deleted: they can be shown again here."
+  label.field
+   span.label
+    "Transaction"
+    span.required "required"
+   select data-field="0" aria-required="true"
+    option value="0" selected="selected" "Show"
+    option value="1" "Hide"
+  div.buttons
+   button.primary type="button" data-do="submit" "Save"
+   button type="button" data-do="back" "Cancel"
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

@@ -1,0 +1,17 @@
+golden: screen.transactions.wide.response.json, keys: end
+
+140 x 12
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Transactions  August 2024 · Citi Card                                                                                                       |
+|  Merchant                                                                    Amount  Kind                  Category       Date ▼  Account  |
+|  Vapubojonum Tevigen Agi Zugij Pu                                           -$18.42  Spend                 Uncategorized  Aug 6   Citi Card|
+|  Gagehimeleru Market ×1 of 2 ✎                                              -$49.18  Spend                 Groceries      Aug 6   Citi Card|
+|  Zebumus*Sohafotep Oko Ujoc Zuhi Mu                                         -$82.05  Spend                 Uncategorized  Aug 5   Citi Card|
+|  Ijofodi* Amavaponut Agi Cazokubej PU                                        -$1.50  Spend                 Uncategorized  Aug 3   Citi Card|
+|> Okekefi*EC8EL88J1                                                           -$4.36  Spend                 Uncategorized  Aug 2   Citi Card|
+|  Total                                                                   -$1,627.31                                                        |
+|  Card payments (not counted)                                                $328.45                                                        |
+|  Excluded (not counted)                                                     $386.42                                                        |
+|enter Open  p Period  [ Earlier  ] Later  / Search  c Categorize  x Exclude  n Note  s Spread  w What if  + Rule from this  ? help          |
+|15 transactions, newest first                                                                                                               |
++--------------------------------------------------------------------------------------------------------------------------------------------+

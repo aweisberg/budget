@@ -1,0 +1,8 @@
+{
+  "jsonrpc": "2.0",
+  "id": 314,
+  "result": {
+    "nav": "reload",
+    "message": {"level": "info", "text": "Reparsed: 1 of 2 files reads differently, 2 transactions changed."}
+  }
+}

@@ -1,0 +1,29 @@
+golden: screen.proposal.questions.wide.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Suggested by Claude                                                                                                                         |
+|  Of the 97 transactions Claude was asked about, the suggested rules would decide 10, 2 are categorised once, the questions are about 7 and |
+|  78 have no suggestion.                                                                                                                    |
+|  Those 78 stay without a category; the patterns screen can ask about them again.                                                           |
+|  Nothing is written until you apply; a line you do not accept is dropped then.                                                             |
+|                                                                                                                                            |
+|  Rules                                                                                                                                     |
+|  Sets                                         State     When                               As                Of those asked  Others        |
+|> Housing, named “Kuteb Rote”                  Accepted  description contains “KUTEB ROTE”  New, tested last              10  1 would change|
+|                                                                                                                                            |
+|  Categorised once                                                                                                                          |
+|  Transaction                                                    State     Category   Amount  Date         Account    Why                   |
+|  I-ATERA RO JOGOPOV RO                                          Accepted  Travel    -$68.85  Oct 3, 2024  Citi Card  A fare, by its amount.|
+|                                                                                                                                            |
+|  Questions                                                                                                                                 |
+|  Answer a question opens the next one: give its transactions a category, the listed and the rest alike, or answer in words, which Ask again|
+|  sends to Claude.                                                                                                                          |
+|                                                                                                                                            |
+|  Charges I cannot place. What are they?                                                                                                    |
+|  Not answered.                                                                                                                             |
+|                                                                                                                                            |
+|  Transaction                                                                                    Category    Amount  Date          Account  |
+|N Answer a question  enter Open  o Accept or not  T Ask again  y Apply  c Categorize  D Dismiss  ? help                                     |
+|2 to apply, 2 questions open                                                                                                                |
++--------------------------------------------------------------------------------------------------------------------------------------------+

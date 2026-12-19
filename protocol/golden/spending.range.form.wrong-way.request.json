@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": 383,
+  "method": "spending.range.form",
+  "params": {
+    "from": "2024-08-12",
+    "to": "2024-08-18",
+    "nav": "replace",
+    "values": {"range": "custom", "from": "2024-08-18", "to": "2024-08-12"},
+    "client": {"protocol": 1, "kind": "tui", "size": "regular"}
+  }
+}

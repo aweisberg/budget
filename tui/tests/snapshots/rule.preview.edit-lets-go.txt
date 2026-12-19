@@ -1,0 +1,29 @@
+golden: rule.preview.edit-lets-go.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Rule preview  Rule 7, as edited                                                                                                             |
+|  When  merchant ends with “ AUTOPAY”                                                                                                       |
+|  and   account equals “bofa-checking”                                                                                                      |
+|  and   description contains “ID:4”                                                                                                         |
+|                                                                                                                                            |
+|  Sets                                                                                                                                      |
+|  Category       Account Transfers                                                                                                          |
+|  Merchant name  Left as it is                                                                                                              |
+|                                                                                                                                            |
+|  Matches 2   Category changes 0   Name changes 0                                                                                           |
+|                                                                                                                                            |
+|  1 of the matches is a card payment and stays one: no rule gives a payment a category.                                                     |
+|  4 transactions that the rule decides now would no longer match, and change too.                                                           |
+|                                                                                                                                            |
+|  The transactions it matches                                                                                                               |
+|  Statement text                                                                Amount  Category                 Merchant name  Date        |
+|> NOBA AUTOPAY                                                                 -$65.77  Account Transfers        Noba Autopay   Jan 13, 2025|
+|  NOBA AUTOPAY                                                                -$291.12  Card payment: Citi Card  Noba Autopay   Oct 14, 2024|
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|enter Open  y Save rule  e Edit  ? help                                                                                                     |
+|Not saved yet. Saving changes 4 transactions.                                                                                               |
++--------------------------------------------------------------------------------------------------------------------------------------------+

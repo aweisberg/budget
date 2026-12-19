@@ -1,0 +1,295 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "citi-card-csv-2-early.csv"
+   p.subtitle "Accepted · Citi Card"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:0" title="Stops the question Claude is working on; what it had found so far is dropped." "Stop Claude"
+  button.destructive type="button" data-do="action:1" title="Removes this file's transactions; the file stays archived and can be imported again." "Withdraw"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-strong "Claude (opus, high) is looking at 97 transactions."
+  section.stats
+   dl.tiles
+    div.tile title="Rows of transactions the file holds, posted, pending and voided."
+     dt "Rows"
+     dd "122"
+    div.tile title="Charges the import brought that no earlier file had."
+     dt "Added"
+     dd "122"
+    div.tile title="Charges in the import that an earlier file had brought before."
+     dt "Already known"
+     dd "0"
+    div.tile title="Pending charges that went when the import brought them posted."
+     dt "Pending replaced"
+     dd "0"
+    div.tile title="Earlier charges that went: a newer file covers their dates without them."
+     dt "Superseded"
+     dd "0"
+  section.detail
+   dl
+    div.item
+     dt "File"
+     dd "citi-card-csv-2-early.csv"
+    div.item
+     dt "State"
+     dd.s-good "Accepted"
+    div.item
+     dt "Format"
+     dd "citi-card-csv, parser 1"
+    div.item
+     dt "Account"
+     dd "Citi Card"
+    div.item
+     dt "Dates"
+     dd "Jun 6, 2024 – Nov 30, 2024"
+    div.item
+     dt "Received"
+     dd "Nov 20, 2026, 9:00 AM"
+    div.item
+     dt "Rows"
+     dd "122 posted, 0 pending, 0 void"
+    div.item
+     dt "Archived as"
+     dd "archive/2026-11/03626355fc326428_citi-card-csv-2-early.csv"
+    div.item
+     dt "SHA-256"
+     dd "03626355fc326428"
+  section.text
+   p.s-strong "Checks"
+  section.list
+   div.records
+    div.record.data
+     div.first
+      span.title "citi.csv"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "citi.header"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "citi.field-count"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "citi.date"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "citi.amount"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "citi.text"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "citi.one-amount"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "citi.sign"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "citi.date-order"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "citi.status"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+  section.text
+   p.s-strong "History"
+  section.list
+   div.records
+    div.record.data
+     div.first
+      span.title.s-warn "Needs account"
+     div.second
+      span.subtitle "Import"
+      span.status "Nov 20, 2026, 9:00 AM"
+    div.record.data
+     div.first
+      span.title.s-good "Accepted"
+     div.second
+      span.subtitle "Account assigned"
+      span.status "Nov 20, 2026, 9:00 AM"
+ footer
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "citi-card-csv-2-early.csv"
+   p.subtitle "Accepted · Citi Card"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:0" title="Stops the question Claude is working on; what it had found so far is dropped." "Stop Claude"
+  button.destructive type="button" data-do="action:1" title="Removes this file's transactions; the file stays archived and can be imported again." "Withdraw"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-strong "Claude (opus, high) is looking at 97 transactions."
+  section.stats
+   dl.tiles
+    div.tile title="Rows of transactions the file holds, posted, pending and voided."
+     dt "Rows"
+     dd "122"
+    div.tile title="Charges the import brought that no earlier file had."
+     dt "Added"
+     dd "122"
+    div.tile title="Charges in the import that an earlier file had brought before."
+     dt "Already known"
+     dd "0"
+    div.tile title="Pending charges that went when the import brought them posted."
+     dt "Pending replaced"
+     dd "0"
+    div.tile title="Earlier charges that went: a newer file covers their dates without them."
+     dt "Superseded"
+     dd "0"
+  section.detail
+   dl
+    div.item
+     dt "File"
+     dd "citi-card-csv-2-early.csv"
+    div.item
+     dt "State"
+     dd.s-good "Accepted"
+    div.item
+     dt "Format"
+     dd "citi-card-csv, parser 1"
+    div.item
+     dt "Account"
+     dd "Citi Card"
+    div.item
+     dt "Dates"
+     dd "Jun 6, 2024 – Nov 30, 2024"
+    div.item
+     dt "Received"
+     dd "Nov 20, 2026, 9:00 AM"
+    div.item
+     dt "Rows"
+     dd "122 posted, 0 pending, 0 void"
+    div.item
+     dt "Archived as"
+     dd "archive/2026-11/03626355fc326428_citi-card-csv-2-early.csv"
+    div.item
+     dt "SHA-256"
+     dd "03626355fc326428"
+  section.text
+   p.s-strong "Checks"
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th scope="col" "Check"
+      th scope="col" "Result"
+      th.elastic scope="col"
+       span.cut "Message"
+      th scope="col" "Line"
+    tbody
+     tr.data
+      td "citi.csv"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "citi.header"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "citi.field-count"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "citi.date"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "citi.amount"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "citi.text"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "citi.one-amount"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "citi.sign"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "citi.date-order"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "citi.status"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+  section.text
+   p.s-strong "History"
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "State"
+      th scope="col" "When"
+      th scope="col" "Cause"
+      th scope="col" "Account"
+    tbody
+     tr.data
+      td.s-warn "Needs account"
+      td "Nov 20, 2026, 9:00 AM"
+      td "Import"
+      td.s-muted "—"
+     tr.data
+      td.s-good "Accepted"
+      td "Nov 20, 2026, 9:00 AM"
+      td "Account assigned"
+      td "Citi Card"
+ footer
+== 1280 ==
+as at 800

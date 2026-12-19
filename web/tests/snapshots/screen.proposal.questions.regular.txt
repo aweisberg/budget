@@ -1,0 +1,499 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Suggested by Claude"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:4" title="Writes the accepted suggestions as rules and categories, once you confirm." "Apply"
+  button type="button" data-do="action:0" title="Answers what Claude asked: with a category, once or as a rule, or in your own words." "Answer a question"
+  button type="button" data-do="action:3" title="Sends your answers to Claude; the suggestions give way to what comes back." "Ask again"
+  button.rest type="button" data-do="rest" "More"
+ main
+  section.text
+   p.s-muted "Of the 97 transactions Claude was asked about, the suggested rules would decide 10, 2 are categorised once, the questions are about 7 and 78 have no suggestion."
+   p.s-muted "Those 78 stay without a category; the patterns screen can ask about them again."
+   p.s-muted "Nothing is written until you apply; a line you do not accept is dropped then."
+  section.text
+   p.s-strong "Rules"
+  section.list
+   div.records
+    div.record.data.opens data-row="1"
+     div.first
+      span.title "Housing, named “Kuteb Rote”"
+     div.second
+      span.subtitle "description contains “KUTEB ROTE”"
+      span.status "Accepted"
+     button.menu type="button" aria-label="Actions for Housing, named “Kuteb Rote”" data-do="menu:1" "…"
+  section.text
+   p.s-strong "Categorised once"
+  section.list
+   div.records
+    div.record.data.opens data-row="2"
+     div.first
+      span.title "I-ATERA RO JOGOPOV RO"
+      span.value "-$68.85"
+     div.second
+      span.subtitle "Travel"
+      span.status "Accepted"
+     button.menu type="button" aria-label="Actions for I-ATERA RO JOGOPOV RO" data-do="menu:2" "…"
+  section.text
+   p.s-strong "Questions"
+   p.s-muted "Answer a question opens the next one: give its transactions a category, the listed and the rest alike, or answer in words, which Ask again sends to Claude."
+  section.text
+   p.s-strong "Charges I cannot place. What are they?"
+   p.s-muted "Not answered."
+  section.list
+   div.records
+    div.record.data.opens data-row="q1.1"
+     div.first
+      span.title "Okekefi*TY67X8ET1 8985811382 OK"
+      span.value "-$4.36"
+     div.second
+      span.subtitle.s-muted "—"
+     button.menu type="button" aria-label="Actions for Okekefi*TY67X8ET1 8985811382 OK" data-do="menu:q1.1" "…"
+    div.record.data.opens data-row="q1.2"
+     div.first
+      span.title "Ijofodi* Amavaponut Agi Cazokubej PU"
+      span.value "-$4.35"
+     div.second
+      span.subtitle.s-muted "—"
+     button.menu type="button" aria-label="Actions for Ijofodi* Amavaponut Agi Cazokubej PU" data-do="menu:q1.2" "…"
+    div.record.data.opens data-row="q1.3"
+     div.first
+      span.title "ZODUTE *VijUvahErelebo NURILESE TAMU PU"
+      span.value "-$19.96"
+     div.second
+      span.subtitle.s-muted "—"
+     button.menu type="button" aria-label="Actions for ZODUTE *VijUvahErelebo NURILESE TAMU PU" data-do="menu:q1.3" "…"
+    div.record.data.opens data-row="q1.4"
+     div.first
+      span.title "VAPUBOJONUM AGI ZUGIJ PU"
+      span.value "-$34.04"
+     div.second
+      span.subtitle.s-muted "—"
+     button.menu type="button" aria-label="Actions for VAPUBOJONUM AGI ZUGIJ PU" data-do="menu:q1.4" "…"
+    div.record.data.opens data-row="q1.5"
+     div.first
+      span.title "ROZE & LIBO DIKOMO AGI CAZOKUBEJ PU"
+      span.value "-$530.03"
+     div.second
+      span.subtitle.s-muted "—"
+     button.menu type="button" aria-label="Actions for ROZE & LIBO DIKOMO AGI CAZOKUBEJ PU" data-do="menu:q1.5" "…"
+    h3.group "and 2 more of the 7 this question is about"
+  section.text
+   p.s-strong "Is this a membership, or a single visit?"
+   p "Your answer, sent when you ask again: A gym, 2 visits a week."
+  section.list
+   div.records
+    div.record.data.opens data-row="q2.1"
+     div.first
+      span.title "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      span.value "-$621.77"
+     div.second
+      span.subtitle.s-muted "—"
+     button.menu type="button" aria-label="Actions for KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO" data-do="menu:q2.1" "…"
+  section.text
+   p.s-strong "Was this a repair of the house or of the car?"
+   p.s-good "Answered: its transaction has a category."
+  section.list
+   div.records
+    div.record.data.opens data-row="q3.1"
+     div.first
+      span.title "ZERESOCA AL 7597858995 PU"
+      span.value "-$908.52"
+     div.second
+      span.subtitle "Home Care"
+     button.menu type="button" aria-label="Actions for ZERESOCA AL 7597858995 PU" data-do="menu:q3.1" "…"
+  section.text
+   p.s-strong "And this one?"
+   p.s-bad "Refused: There is no transaction 999: those asked about are numbered from 1 to 97."
+  section.text
+   p.s-strong "Claude's notes"
+   p "I asked where a category would have been a guess."
+ footer
+  p.status
+   span "2 to apply, 2 questions open"
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "Suggested by Claude"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:4" title="Writes the accepted suggestions as rules and categories, once you confirm." "Apply"
+  button type="button" data-do="action:0" title="Answers what Claude asked: with a category, once or as a rule, or in your own words." "Answer a question"
+  button type="button" data-do="action:3" title="Sends your answers to Claude; the suggestions give way to what comes back." "Ask again"
+  button.destructive type="button" data-do="action:6" title="Throws the suggestions away once you confirm; nothing of them is written." "Dismiss"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-muted "Of the 97 transactions Claude was asked about, the suggested rules would decide 10, 2 are categorised once, the questions are about 7 and 78 have no suggestion."
+   p.s-muted "Those 78 stay without a category; the patterns screen can ask about them again."
+   p.s-muted "Nothing is written until you apply; a line you do not accept is dropped then."
+  section.text
+   p.s-strong "Rules"
+  section.list
+   table.elastic-2
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Sets"
+      th scope="col" "State"
+      th.elastic scope="col"
+       span.cut "When"
+      th scope="col" "As"
+      th.right scope="col" "Of those asked"
+      th.end
+    tbody
+     tr.data.opens data-row="1"
+      td.elastic title="Housing, named “Kuteb Rote”"
+       span.cut "Housing, named “Kuteb Rote”"
+      td "Accepted"
+      td.elastic title="description contains “KUTEB ROTE”"
+       span.cut "description contains “KUTEB ROTE”"
+      td "New, tested last"
+      td.right "10"
+      td.end
+       button.menu type="button" aria-label="Actions for Housing, named “Kuteb Rote”" data-do="menu:1" "…"
+  section.text
+   p.s-strong "Categorised once"
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Transaction"
+      th scope="col" "State"
+      th scope="col" "Category"
+      th.right scope="col" "Amount"
+      th scope="col" "Date"
+      th.end
+    tbody
+     tr.data.opens data-row="2"
+      td.elastic title="I-ATERA RO JOGOPOV RO"
+       span.cut "I-ATERA RO JOGOPOV RO"
+      td "Accepted"
+      td "Travel"
+      td.right "-$68.85"
+      td "Oct 3, 2024"
+      td.end
+       button.menu type="button" aria-label="Actions for I-ATERA RO JOGOPOV RO" data-do="menu:2" "…"
+  section.text
+   p.s-strong "Questions"
+   p.s-muted "Answer a question opens the next one: give its transactions a category, the listed and the rest alike, or answer in words, which Ask again sends to Claude."
+  section.text
+   p.s-strong "Charges I cannot place. What are they?"
+   p.s-muted "Not answered."
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Transaction"
+      th scope="col" "Category"
+      th.right scope="col" "Amount"
+      th scope="col" "Date"
+      th scope="col" "Account"
+      th.end
+    tbody
+     tr.data.opens data-row="q1.1"
+      td.elastic title="Okekefi*TY67X8ET1 8985811382 OK"
+       span.cut "Okekefi*TY67X8ET1 8985811382 OK"
+      td.s-muted "—"
+      td.right "-$4.36"
+      td "Nov 30, 2024"
+      td "Citi Card"
+      td.end
+       button.menu type="button" aria-label="Actions for Okekefi*TY67X8ET1 8985811382 OK" data-do="menu:q1.1" "…"
+     tr.data.opens data-row="q1.2"
+      td.elastic title="Ijofodi* Amavaponut Agi Cazokubej PU"
+       span.cut "Ijofodi* Amavaponut Agi Cazokubej PU"
+      td.s-muted "—"
+      td.right "-$4.35"
+      td "Nov 22, 2024"
+      td "Citi Card"
+      td.end
+       button.menu type="button" aria-label="Actions for Ijofodi* Amavaponut Agi Cazokubej PU" data-do="menu:q1.2" "…"
+     tr.data.opens data-row="q1.3"
+      td.elastic title="ZODUTE *VijUvahErelebo NURILESE TAMU PU"
+       span.cut "ZODUTE *VijUvahErelebo NURILESE TAMU PU"
+      td.s-muted "—"
+      td.right "-$19.96"
+      td "Nov 16, 2024"
+      td "Citi Card"
+      td.end
+       button.menu type="button" aria-label="Actions for ZODUTE *VijUvahErelebo NURILESE TAMU PU" data-do="menu:q1.3" "…"
+     tr.data.opens data-row="q1.4"
+      td.elastic title="VAPUBOJONUM AGI ZUGIJ PU"
+       span.cut "VAPUBOJONUM AGI ZUGIJ PU"
+      td.s-muted "—"
+      td.right "-$34.04"
+      td "Nov 10, 2024"
+      td "Citi Card"
+      td.end
+       button.menu type="button" aria-label="Actions for VAPUBOJONUM AGI ZUGIJ PU" data-do="menu:q1.4" "…"
+     tr.data.opens data-row="q1.5"
+      td.elastic title="ROZE & LIBO DIKOMO AGI CAZOKUBEJ PU"
+       span.cut "ROZE & LIBO DIKOMO AGI CAZOKUBEJ PU"
+      td.s-muted "—"
+      td.right "-$530.03"
+      td "Nov 5, 2024"
+      td "Citi Card"
+      td.end
+       button.menu type="button" aria-label="Actions for ROZE & LIBO DIKOMO AGI CAZOKUBEJ PU" data-do="menu:q1.5" "…"
+     tr.group
+      th colspan="6" scope="colgroup" "and 2 more of the 7 this question is about"
+  section.text
+   p.s-strong "Is this a membership, or a single visit?"
+   p "Your answer, sent when you ask again: A gym, 2 visits a week."
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Transaction"
+      th scope="col" "Category"
+      th.right scope="col" "Amount"
+      th scope="col" "Date"
+      th scope="col" "Account"
+      th.end
+    tbody
+     tr.data.opens data-row="q2.1"
+      td.elastic title="KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+       span.cut "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      td.s-muted "—"
+      td.right "-$621.77"
+      td "Nov 20, 2024"
+      td "Citi Card"
+      td.end
+       button.menu type="button" aria-label="Actions for KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO" data-do="menu:q2.1" "…"
+  section.text
+   p.s-strong "Was this a repair of the house or of the car?"
+   p.s-good "Answered: its transaction has a category."
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Transaction"
+      th scope="col" "Category"
+      th.right scope="col" "Amount"
+      th scope="col" "Date"
+      th scope="col" "Account"
+      th.end
+    tbody
+     tr.data.opens data-row="q3.1"
+      td.elastic title="ZERESOCA AL 7597858995 PU"
+       span.cut "ZERESOCA AL 7597858995 PU"
+      td "Home Care"
+      td.right "-$908.52"
+      td "Oct 6, 2024"
+      td "Citi Card"
+      td.end
+       button.menu type="button" aria-label="Actions for ZERESOCA AL 7597858995 PU" data-do="menu:q3.1" "…"
+  section.text
+   p.s-strong "And this one?"
+   p.s-bad "Refused: There is no transaction 999: those asked about are numbered from 1 to 97."
+  section.text
+   p.s-strong "Claude's notes"
+   p "I asked where a category would have been a guess."
+ footer
+  p.status
+   span "2 to apply, 2 questions open"
+== 1280 ==
+div.app
+ header
+  div.titles
+   h1 "Suggested by Claude"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:4" title="Writes the accepted suggestions as rules and categories, once you confirm." "Apply"
+  button type="button" data-do="action:0" title="Answers what Claude asked: with a category, once or as a rule, or in your own words." "Answer a question"
+  button type="button" data-do="action:3" title="Sends your answers to Claude; the suggestions give way to what comes back." "Ask again"
+  button.destructive type="button" data-do="action:6" title="Throws the suggestions away once you confirm; nothing of them is written." "Dismiss"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-muted "Of the 97 transactions Claude was asked about, the suggested rules would decide 10, 2 are categorised once, the questions are about 7 and 78 have no suggestion."
+   p.s-muted "Those 78 stay without a category; the patterns screen can ask about them again."
+   p.s-muted "Nothing is written until you apply; a line you do not accept is dropped then."
+  section.text
+   p.s-strong "Rules"
+  section.list
+   table.elastic-3
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Sets"
+      th scope="col" "State"
+      th.elastic scope="col"
+       span.cut "When"
+      th scope="col" "As"
+      th.right scope="col" "Of those asked"
+      th scope="col" "Others"
+      th.elastic scope="col"
+       span.cut "Why"
+      th.end
+    tbody
+     tr.data.opens data-row="1"
+      td.elastic title="Housing, named “Kuteb Rote”"
+       span.cut "Housing, named “Kuteb Rote”"
+      td "Accepted"
+      td.elastic title="description contains “KUTEB ROTE”"
+       span.cut "description contains “KUTEB ROTE”"
+      td "New, tested last"
+      td.right "10"
+      td.s-warn "1 would change"
+      td.elastic title="Paid every two weeks, as rent is."
+       span.cut "Paid every two weeks, as rent is."
+      td.end
+       button.menu type="button" aria-label="Actions for Housing, named “Kuteb Rote”" data-do="menu:1" "…"
+  section.text
+   p.s-strong "Categorised once"
+  section.list
+   table.elastic-2
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Transaction"
+      th scope="col" "State"
+      th scope="col" "Category"
+      th.right scope="col" "Amount"
+      th scope="col" "Date"
+      th scope="col" "Account"
+      th.elastic scope="col"
+       span.cut "Why"
+      th.end
+    tbody
+     tr.data.opens data-row="2"
+      td.elastic title="I-ATERA RO JOGOPOV RO"
+       span.cut "I-ATERA RO JOGOPOV RO"
+      td "Accepted"
+      td "Travel"
+      td.right "-$68.85"
+      td "Oct 3, 2024"
+      td "Citi Card"
+      td.elastic title="A fare, by its amount."
+       span.cut "A fare, by its amount."
+      td.end
+       button.menu type="button" aria-label="Actions for I-ATERA RO JOGOPOV RO" data-do="menu:2" "…"
+  section.text
+   p.s-strong "Questions"
+   p.s-muted "Answer a question opens the next one: give its transactions a category, the listed and the rest alike, or answer in words, which Ask again sends to Claude."
+  section.text
+   p.s-strong "Charges I cannot place. What are they?"
+   p.s-muted "Not answered."
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Transaction"
+      th scope="col" "Category"
+      th.right scope="col" "Amount"
+      th scope="col" "Date"
+      th scope="col" "Account"
+      th.end
+    tbody
+     tr.data.opens data-row="q1.1"
+      td.elastic title="Okekefi*TY67X8ET1 8985811382 OK"
+       span.cut "Okekefi*TY67X8ET1 8985811382 OK"
+      td.s-muted "—"
+      td.right "-$4.36"
+      td "Nov 30, 2024"
+      td "Citi Card"
+      td.end
+       button.menu type="button" aria-label="Actions for Okekefi*TY67X8ET1 8985811382 OK" data-do="menu:q1.1" "…"
+     tr.data.opens data-row="q1.2"
+      td.elastic title="Ijofodi* Amavaponut Agi Cazokubej PU"
+       span.cut "Ijofodi* Amavaponut Agi Cazokubej PU"
+      td.s-muted "—"
+      td.right "-$4.35"
+      td "Nov 22, 2024"
+      td "Citi Card"
+      td.end
+       button.menu type="button" aria-label="Actions for Ijofodi* Amavaponut Agi Cazokubej PU" data-do="menu:q1.2" "…"
+     tr.data.opens data-row="q1.3"
+      td.elastic title="ZODUTE *VijUvahErelebo NURILESE TAMU PU"
+       span.cut "ZODUTE *VijUvahErelebo NURILESE TAMU PU"
+      td.s-muted "—"
+      td.right "-$19.96"
+      td "Nov 16, 2024"
+      td "Citi Card"
+      td.end
+       button.menu type="button" aria-label="Actions for ZODUTE *VijUvahErelebo NURILESE TAMU PU" data-do="menu:q1.3" "…"
+     tr.data.opens data-row="q1.4"
+      td.elastic title="VAPUBOJONUM AGI ZUGIJ PU"
+       span.cut "VAPUBOJONUM AGI ZUGIJ PU"
+      td.s-muted "—"
+      td.right "-$34.04"
+      td "Nov 10, 2024"
+      td "Citi Card"
+      td.end
+       button.menu type="button" aria-label="Actions for VAPUBOJONUM AGI ZUGIJ PU" data-do="menu:q1.4" "…"
+     tr.data.opens data-row="q1.5"
+      td.elastic title="ROZE & LIBO DIKOMO AGI CAZOKUBEJ PU"
+       span.cut "ROZE & LIBO DIKOMO AGI CAZOKUBEJ PU"
+      td.s-muted "—"
+      td.right "-$530.03"
+      td "Nov 5, 2024"
+      td "Citi Card"
+      td.end
+       button.menu type="button" aria-label="Actions for ROZE & LIBO DIKOMO AGI CAZOKUBEJ PU" data-do="menu:q1.5" "…"
+     tr.group
+      th colspan="6" scope="colgroup" "and 2 more of the 7 this question is about"
+  section.text
+   p.s-strong "Is this a membership, or a single visit?"
+   p "Your answer, sent when you ask again: A gym, 2 visits a week."
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Transaction"
+      th scope="col" "Category"
+      th.right scope="col" "Amount"
+      th scope="col" "Date"
+      th scope="col" "Account"
+      th.end
+    tbody
+     tr.data.opens data-row="q2.1"
+      td.elastic title="KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+       span.cut "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      td.s-muted "—"
+      td.right "-$621.77"
+      td "Nov 20, 2024"
+      td "Citi Card"
+      td.end
+       button.menu type="button" aria-label="Actions for KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO" data-do="menu:q2.1" "…"
+  section.text
+   p.s-strong "Was this a repair of the house or of the car?"
+   p.s-good "Answered: its transaction has a category."
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Transaction"
+      th scope="col" "Category"
+      th.right scope="col" "Amount"
+      th scope="col" "Date"
+      th scope="col" "Account"
+      th.end
+    tbody
+     tr.data.opens data-row="q3.1"
+      td.elastic title="ZERESOCA AL 7597858995 PU"
+       span.cut "ZERESOCA AL 7597858995 PU"
+      td "Home Care"
+      td.right "-$908.52"
+      td "Oct 6, 2024"
+      td "Citi Card"
+      td.end
+       button.menu type="button" aria-label="Actions for ZERESOCA AL 7597858995 PU" data-do="menu:q3.1" "…"
+  section.text
+   p.s-strong "And this one?"
+   p.s-bad "Refused: There is no transaction 999: those asked about are numbered from 1 to 97."
+  section.text
+   p.s-strong "Claude's notes"
+   p "I asked where a category would have been a guess."
+ footer
+  p.status
+   span "2 to apply, 2 questions open"

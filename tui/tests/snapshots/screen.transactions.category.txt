@@ -1,0 +1,29 @@
+golden: screen.transactions.category.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Transactions  August 2024 · Citi Card · Groceries                                                                                           |
+|  Merchant                             Amount  Kind                  Category   Date ▼  Account    Description                              |
+|> G̶u̶ U̶n̶o̶l̶i̶f̶i̶f̶.̶j̶a̶k̶ A̶g̶i̶ C̶a̶z̶o̶k̶u̶b̶e̶j̶ P̶u̶ ✎̶  -̶$̶9̶9̶.̶4̶3̶  E̶x̶c̶l̶u̶d̶e̶d̶:̶ R̶e̶i̶m̶b̶u̶r̶s̶e̶d̶  G̶r̶o̶c̶e̶r̶i̶e̶s̶  A̶u̶g̶ 2̶3̶  C̶i̶t̶i̶ C̶a̶r̶d̶  G̶U̶ U̶N̶O̶L̶I̶F̶I̶F̶.̶J̶A̶K̶ A̶G̶I̶ C̶A̶Z̶O̶K̶U̶B̶E̶J̶ P̶U̶ n̶u̶l̶l̶ X̶X̶…|
+|  Gagehimeleru Market ×1 of 2 ✎       -$49.18  Spend                 Groceries  Aug 6   Citi Card  GAGEHIMELERU AGI CAZOKUBEJ PU null XXXXX…|
+|  Total                               -$49.18                                                                                               |
+|  Excluded (not counted)              -$99.43                                                                                               |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|enter Open  p Period  [ Earlier  ] Later  / Search  c Categorize  x Exclude  n Note  s Spread  w What if  + Rule from this  ? help          |
+|2 transactions, newest first                                                                                                                |
++--------------------------------------------------------------------------------------------------------------------------------------------+

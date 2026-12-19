@@ -1,0 +1,29 @@
+golden: proposal.answer.refused.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ Answer Claude's question                                     │                                      |
+|                                      │                                                              │                                      |
+|                                      │ Charges I cannot place. What are they?                       │                                      |
+|                                      │ Nov 30, 2024  -$4.36  Okekefi*TY67X8ET1 8985811382 OK        │                                      |
+|                                      │ Nov 22, 2024  -$4.35  Ijofodi* Amavaponut Agi Cazokubej PU   │                                      |
+|                                      │ Nov 16, 2024  -$19.96  ZODUTE *VijUvahErelebo NURILESE TAMU  │                                      |
+|                                      │ PU                                                           │                                      |
+|                                      │ Nov 10, 2024  -$34.04  VAPUBOJONUM AGI ZUGIJ PU              │                                      |
+|                                      │ Nov 5, 2024  -$530.03  ROZE & LIBO DIKOMO AGI CAZOKUBEJ PU   │                                      |
+|                                      │ and 2 more                                                   │                                      |
+|                                      │ An answer in words waits until you ask again. It is sent to  │                                      |
+|                                      │ Claude as you write it, numbers included.                    │                                      |
+|                                      │                                                              │                                      |
+|                                      │   Category  Housing  Living                                  │                                      |
+|                                      │ > As           ← → changes, type narrows                     │                                      |
+|                                      │             These 7 transactions, once  with a category      │                                      |
+|                                      │             A rule  with a category: the rule form, filled   │                                      |
+|                                      │               in from the first of them                      │                                      |
+|                                      │             Choose once or a rule.                           │                                      |
+|                                      │   Answer    It is the rent.                                  │                                      |
+|                                      │             With a category chosen nothing is sent to        │                                      |
+|? help                                │             Claude: leave this empty.                        │                                      |
+|                                      └──────────────────────────────────────────────────────────────┘                                      |
++--------------------------------------------------------------------------------------------------------------------------------------------+

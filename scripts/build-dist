@@ -1,0 +1,34 @@
+#!/usr/bin/env bash
+# Copyright 2026 Ariel Weisberg
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
+# Builds the core's distribution (docs/design/09-build-deploy.md §5): dist/budget-core, a folder that runs by
+# itself.
+# Usage: scripts/build-dist
+#
+# dist/budget-core holds runtime/ (a Java runtime made with jlink from JDK 25, with only the modules the server
+# needs, so the Mac it runs on needs no JDK), lib/ (the server's jars, with the CA certificate and the server's
+# certificate and key inside the server jar), bin/budget-core (starts the core; --home defaults to ~/Budget) and
+# VERSION (the core's version and the git commit, or "uncommitted" when the working tree holds changes). The
+# folder is mode 0700, and git ignores dist/.
+#
+# The certificates come from $BUDGET_PKI_DIR, else ~/budget-secrets/pki. Nothing is built, and nothing written,
+# when that folder, its ca.pem, server.p12 or server.pem is missing, or the server certificate has expired or
+# has fewer than 7 days left. $BUDGET_DIST_DIR, when set, is used in place of dist/.
+set -u
+
+root=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd -P)
+. "$root/scripts/lib/python.sh"
+require_python || exit 2
+PYTHONDONTWRITEBYTECODE=1 exec "$PYTHON" "$root/scripts/lib/build_dist.py" "$@"

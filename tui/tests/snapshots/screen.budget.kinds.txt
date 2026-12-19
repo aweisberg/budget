@@ -1,0 +1,29 @@
+golden: screen.budget.kinds.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Budget  March 2026                                                                                                                          |
+|  Budgeted $0.00   Spent $0.00   Left $0.00   Uncategorized $868.95 (5 transactions)   Unbudgeted -$45.00                                   |
+|                                                                                                                                            |
+|  March 2026 has no total. Choose Set total to say what may be spent in a month: what the budgets do not take of it is discretionary.       |
+|                                                                                                                                            |
+|  No budget is set for March 2026.                                                                                                          |
+|  Choose New budget, or Set budget on a category that has spending.                                                                         |
+|                                                                                                                                            |
+|  Not budgeted                                                                                                                              |
+|  Category                                                                                                                             Spent|
+|> Home Care                                                                                                                          -$45.00|
+|  Uncategorized                                                                                                                      $868.95|
+|                                                                                                                                            |
+|  Category                                                                                                                        This month|
+|  Transfers (not counted)                                                                                                         -$1,000.00|
+|  Excluded (not counted)                                                                                                             -$21.50|
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|enter Transactions  p Period  e Set budget  + New budget  t Set total  a Look ahead  S Spread purchases  ? help                             |
+|No budgets                                                                                                                                  |
++--------------------------------------------------------------------------------------------------------------------------------------------+

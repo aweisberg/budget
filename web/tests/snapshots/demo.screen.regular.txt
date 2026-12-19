@@ -1,0 +1,300 @@
+== 390 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:4" title="Goes to February." aria-label="Previous month" "‹"
+  div.titles
+   h1 "March 2026"
+   p.subtitle "All accounts"
+  button.step.next type="button" data-do="action:5" title="Goes to April." aria-label="Next month" "›"
+ nav.actions aria-label="Actions"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.stats
+   dl.tiles
+    div.tile title="An invented figure of what a month allows."
+     dt "Budgeted"
+     dd "$600.00"
+    div.tile title="An invented figure with a meter beside it."
+     dt "Spent"
+     dd.s-warn
+      "73%"
+      progress.meter max="1" value="0.73" aria-hidden="true"
+     dd.note "$438.00"
+    div.tile title="An invented figure in the style of a good one."
+     dt "Remaining"
+     dd.s-good "$162.00"
+  section.list
+   div.records
+    div.record.data
+     div.first
+      span.title "January 2026"
+      span.value "$412.50"
+    div.record.data
+     div.first
+      span.title "February 2026"
+      span.value "$512.67"
+    div.record.data
+     div.first
+      span.title "March 2026"
+      span.value "$612.84"
+  section.list
+   div.records
+    h3.group "Mar 9, 2026"
+    div.record.data.opens data-row="t1"
+     button.mark type="button" role="checkbox" aria-checked="false" aria-label="Mark Corner Bakery" data-do="mark:t1"
+     div.first
+      span.title "Corner Bakery"
+      span.value.s-bad "-$12.50"
+     div.second
+      span.subtitle.s-muted "Uncategorized"
+      span.status "Mar 9"
+     button.menu type="button" aria-label="Actions for Corner Bakery" data-do="menu:t1" "…"
+    div.record.data.opens data-row="t2"
+     button.mark type="button" role="checkbox" aria-checked="false" aria-label="Mark Paycheck" data-do="mark:t2"
+     div.first
+      span.title "Paycheck"
+      span.value "$2,500.00"
+     div.second
+      span.subtitle "Money in"
+      span.status "Mar 9"
+     button.menu type="button" aria-label="Actions for Paycheck" data-do="menu:t2" "…"
+    div.foot
+     div.record.total
+      div.first
+       span.title "Total"
+       span.value "$2,475.00"
+  section.detail
+   dl
+    div.item
+     dt "Account"
+     dd "Card"
+   h2 "Sources"
+   dl
+    div.item
+     dt "File"
+     dd "card-2026-03.csv"
+    div.item
+     dt "Status"
+     dd.s-accent "posted"
+  section.text
+   p "Two rows need a category."
+   p.s-strong "Imported Mar 9."
+ footer
+  p.status
+   span "2 uncategorized"
+== 800 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:4" title="Goes to February." aria-label="Previous month" "‹"
+  div.titles
+   h1 "March 2026"
+   p.subtitle "All accounts"
+  button.step.next type="button" data-do="action:5" title="Goes to April." aria-label="Next month" "›"
+ nav.actions aria-label="Actions"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.stats
+   dl.tiles
+    div.tile title="An invented figure of what a month allows."
+     dt "Budgeted"
+     dd "$600.00"
+    div.tile title="An invented figure with a meter beside it."
+     dt "Spent"
+     dd.s-warn
+      "73%"
+      progress.meter max="1" value="0.73" aria-hidden="true"
+     dd.note "$438.00"
+    div.tile title="An invented figure in the style of a good one."
+     dt "Remaining"
+     dd.s-good "$162.00"
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Month"
+      th.right scope="col" "Spent"
+    tbody
+     tr.data
+      td "January 2026"
+      td.right "$412.50"
+     tr.data
+      td "February 2026"
+      td.right "$512.67"
+     tr.data
+      td "March 2026"
+      td.right "$612.84"
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.check
+      th.elastic scope="col"
+       span.cut "Merchant"
+      th.right scope="col" "Amount"
+      th scope="col" "Category"
+      th scope="col" "Date"
+      th scope="col" "Account"
+      th.end
+    tbody
+     tr.group
+      th colspan="7" scope="colgroup" "Mar 9, 2026"
+     tr.data.opens data-row="t1"
+      td.check
+       button.mark type="button" role="checkbox" aria-checked="false" aria-label="Mark Corner Bakery" data-do="mark:t1"
+      td.elastic title="Corner Bakery"
+       span.cut "Corner Bakery"
+      td.right.s-bad "-$12.50"
+      td.s-muted "Uncategorized"
+      td "Mar 9"
+      td "Card"
+      td.end
+       button.menu type="button" aria-label="Actions for Corner Bakery" data-do="menu:t1" "…"
+     tr.data.opens data-row="t2"
+      td.check
+       button.mark type="button" role="checkbox" aria-checked="false" aria-label="Mark Paycheck" data-do="mark:t2"
+      td.elastic title="Paycheck"
+       span.cut "Paycheck"
+      td.right "$2,500.00"
+      td "Money in"
+      td "Mar 9"
+      td "Checking"
+      td.end
+       button.menu type="button" aria-label="Actions for Paycheck" data-do="menu:t2" "…"
+    tfoot
+     tr.total
+      td.check
+      td.elastic "Total"
+      td.right "$2,475.00"
+      td
+      td
+      td
+      td.end
+  section.detail
+   dl
+    div.item
+     dt "Account"
+     dd "Card"
+   h2 "Sources"
+   dl
+    div.item
+     dt "File"
+     dd "card-2026-03.csv"
+    div.item
+     dt "Status"
+     dd.s-accent "posted"
+  section.text
+   p "Two rows need a category."
+   p.s-strong "Imported Mar 9."
+ footer
+  p.status
+   span "2 uncategorized"
+== 1280 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:4" title="Goes to February." aria-label="Previous month" "‹"
+  div.titles
+   h1 "March 2026"
+   p.subtitle "All accounts"
+  button.step.next type="button" data-do="action:5" title="Goes to April." aria-label="Next month" "›"
+ nav.actions aria-label="Actions"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.stats
+   dl.tiles
+    div.tile title="An invented figure of what a month allows."
+     dt "Budgeted"
+     dd "$600.00"
+    div.tile title="An invented figure with a meter beside it."
+     dt "Spent"
+     dd.s-warn
+      "73%"
+      progress.meter max="1" value="0.73" aria-hidden="true"
+     dd.note "$438.00"
+    div.tile title="An invented figure in the style of a good one."
+     dt "Remaining"
+     dd.s-good "$162.00"
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Month"
+      th.right scope="col" "Spent"
+    tbody
+     tr.data
+      td "January 2026"
+      td.right "$412.50"
+     tr.data
+      td "February 2026"
+      td.right "$512.67"
+     tr.data
+      td "March 2026"
+      td.right "$612.84"
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.check
+      th.elastic scope="col"
+       span.cut "Merchant"
+      th.right scope="col" "Amount"
+      th scope="col" "Category"
+      th scope="col" "Date"
+      th scope="col" "Account"
+      th.right scope="col" "Count"
+      th.end
+    tbody
+     tr.group
+      th colspan="8" scope="colgroup" "Mar 9, 2026"
+     tr.data.opens data-row="t1"
+      td.check
+       button.mark type="button" role="checkbox" aria-checked="false" aria-label="Mark Corner Bakery" data-do="mark:t1"
+      td.elastic title="Corner Bakery"
+       span.cut "Corner Bakery"
+      td.right.s-bad "-$12.50"
+      td.s-muted "Uncategorized"
+      td "Mar 9"
+      td "Card"
+      td.right "×2"
+      td.end
+       button.menu type="button" aria-label="Actions for Corner Bakery" data-do="menu:t1" "…"
+     tr.data.opens data-row="t2"
+      td.check
+       button.mark type="button" role="checkbox" aria-checked="false" aria-label="Mark Paycheck" data-do="mark:t2"
+      td.elastic title="Paycheck"
+       span.cut "Paycheck"
+      td.right "$2,500.00"
+      td "Money in"
+      td "Mar 9"
+      td "Checking"
+      td.right
+      td.end
+       button.menu type="button" aria-label="Actions for Paycheck" data-do="menu:t2" "…"
+    tfoot
+     tr.total
+      td.check
+      td.elastic "Total"
+      td.right "$2,475.00"
+      td
+      td
+      td
+      td.right
+      td.end
+  section.detail
+   dl
+    div.item
+     dt "Account"
+     dd "Card"
+   h2 "Sources"
+   dl
+    div.item
+     dt "File"
+     dd "card-2026-03.csv"
+    div.item
+     dt "Status"
+     dd.s-accent "posted"
+  section.text
+   p "Two rows need a category."
+   p.s-strong "Imported Mar 9."
+ footer
+  p.status
+   span "2 uncategorized"

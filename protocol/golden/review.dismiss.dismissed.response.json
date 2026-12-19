@@ -1,0 +1,5 @@
+{
+  "jsonrpc": "2.0",
+  "id": 548,
+  "result": {"nav": "pop", "message": {"level": "info", "text": "Claude's review is dismissed."}}
+}

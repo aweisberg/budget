@@ -1,0 +1,173 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Transactions"
+   p.subtitle "March 2026 · Money in"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:2" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:9" title="Groups uncategorized transactions by merchant, so one rule can settle each group." "Patterns"
+  button.rest type="button" data-do="rest" "More"
+ main
+  section.list
+   div.records
+    div.record.data.opens data-row="t5pvnlr6r4yzgrcpfag7n3vg6"
+     div.first
+      span.title "Interest Earned"
+      span.value.s-money_in "$0.15"
+     div.second
+      span.subtitle "Money in"
+      span.status "Mar 27"
+     button.menu type="button" aria-label="Actions for Interest Earned" data-do="menu:t5pvnlr6r4yzgrcpfag7n3vg6" "…"
+    div.record.data.opens data-row="t5sejjbugj6e7qrwmz55ladid"
+     div.first
+      span.title "Pinegate Mills"
+      span.value.s-money_in "$2,510.00"
+     div.second
+      span.subtitle "Money in"
+      span.status "Mar 13"
+     button.menu type="button" aria-label="Actions for Pinegate Mills" data-do="menu:t5sejjbugj6e7qrwmz55ladid" "…"
+    div.foot
+     div.record.total
+      div.first
+       span.title.s-strong "Total"
+       span.value.s-strong "$2,510.15"
+ footer
+  p.status
+   span "2 transactions, newest first"
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "Transactions"
+   p.subtitle "March 2026 · Money in"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:2" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:9" title="Groups uncategorized transactions by merchant, so one rule can settle each group." "Patterns"
+  button type="button" data-do="action:10" title="Widens the period from this month to the whole year it is in." "By year"
+  button type="button" data-do="action:11" title="Lists each transaction by the text the bank wrote instead of its merchant name." "Show statement text"
+  button type="button" data-do="action:12" title="Chooses the column the list is in the order of, and which way round." "Sort"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       button type="button" data-do="sort:0:0" title="Sorts the list by merchant, A to Z."
+        span.cut "Merchant"
+      th.right scope="col"
+       button type="button" data-do="sort:0:1" title="Sorts the list by amount, largest charge first." "Amount"
+      th scope="col"
+       button type="button" data-do="sort:0:2" title="Sorts the list by kind, spends first." "Kind"
+      th scope="col"
+       button type="button" data-do="sort:0:3" title="Sorts the list by category, A to Z." "Category"
+      th scope="col" aria-sort="descending"
+       button type="button" data-do="sort:0:4" title="Sorts the list by date, oldest first." "Date"
+      th.end
+    tbody
+     tr.data.opens data-row="t5pvnlr6r4yzgrcpfag7n3vg6"
+      td.elastic title="Interest Earned"
+       span.cut "Interest Earned"
+      td.right.s-money_in "$0.15"
+      td.s-money_in "Money in"
+      td "Money in"
+      td "Mar 27"
+      td.end
+       button.menu type="button" aria-label="Actions for Interest Earned" data-do="menu:t5pvnlr6r4yzgrcpfag7n3vg6" "…"
+     tr.data.opens data-row="t5sejjbugj6e7qrwmz55ladid"
+      td.elastic title="Pinegate Mills"
+       span.cut "Pinegate Mills"
+      td.right.s-money_in "$2,510.00"
+      td.s-money_in "Money in"
+      td "Money in"
+      td "Mar 13"
+      td.end
+       button.menu type="button" aria-label="Actions for Pinegate Mills" data-do="menu:t5sejjbugj6e7qrwmz55ladid" "…"
+    tfoot
+     tr.total
+      td.elastic.s-strong "Total"
+      td.right.s-strong "$2,510.15"
+      td
+      td
+      td
+      td.end
+ footer
+  p.status
+   span "2 transactions, newest first"
+== 1280 ==
+div.app
+ header
+  div.titles
+   h1 "Transactions"
+   p.subtitle "March 2026 · Money in"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:2" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:9" title="Groups uncategorized transactions by merchant, so one rule can settle each group." "Patterns"
+  button type="button" data-do="action:10" title="Widens the period from this month to the whole year it is in." "By year"
+  button type="button" data-do="action:11" title="Lists each transaction by the text the bank wrote instead of its merchant name." "Show statement text"
+  button type="button" data-do="action:12" title="Chooses the column the list is in the order of, and which way round." "Sort"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   table.elastic-2
+    thead
+     tr
+      th.elastic scope="col"
+       button type="button" data-do="sort:0:0" title="Sorts the list by merchant, A to Z."
+        span.cut "Merchant"
+      th.right scope="col"
+       button type="button" data-do="sort:0:1" title="Sorts the list by amount, largest charge first." "Amount"
+      th scope="col"
+       button type="button" data-do="sort:0:2" title="Sorts the list by kind, spends first." "Kind"
+      th scope="col"
+       button type="button" data-do="sort:0:3" title="Sorts the list by category, A to Z." "Category"
+      th scope="col" aria-sort="descending"
+       button type="button" data-do="sort:0:4" title="Sorts the list by date, oldest first." "Date"
+      th scope="col"
+       button type="button" data-do="sort:0:5" title="Sorts the list by account, A to Z." "Account"
+      th.elastic scope="col"
+       button type="button" data-do="sort:0:6" title="Sorts the list by description, A to Z."
+        span.cut "Description"
+      th.end
+    tbody
+     tr.data.opens data-row="t5pvnlr6r4yzgrcpfag7n3vg6"
+      td.elastic title="Interest Earned"
+       span.cut "Interest Earned"
+      td.right.s-money_in "$0.15"
+      td.s-money_in "Money in"
+      td "Money in"
+      td "Mar 27"
+      td "BofA Checking"
+      td.elastic title="Interest Earned"
+       span.cut "Interest Earned"
+      td.end
+       button.menu type="button" aria-label="Actions for Interest Earned" data-do="menu:t5pvnlr6r4yzgrcpfag7n3vg6" "…"
+     tr.data.opens data-row="t5sejjbugj6e7qrwmz55ladid"
+      td.elastic title="Pinegate Mills"
+       span.cut "Pinegate Mills"
+      td.right.s-money_in "$2,510.00"
+      td.s-money_in "Money in"
+      td "Money in"
+      td "Mar 13"
+      td "BofA Checking"
+      td.elastic title="PINEGATE MILLS DES:PAYROLL ID:99812 INDN:JORDAN SAMPLE CO ID:5550142 PPD"
+       span.cut "PINEGATE MILLS DES:PAYROLL ID:99812 INDN:JORDAN SAMPLE CO ID:5550142 PPD"
+      td.end
+       button.menu type="button" aria-label="Actions for Pinegate Mills" data-do="menu:t5sejjbugj6e7qrwmz55ladid" "…"
+    tfoot
+     tr.total
+      td.elastic.s-strong "Total"
+      td.right.s-strong "$2,510.15"
+      td
+      td
+      td
+      td
+      td.elastic
+      td.end
+ footer
+  p.status
+   span "2 transactions, newest first"

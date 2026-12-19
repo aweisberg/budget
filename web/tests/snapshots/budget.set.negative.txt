@@ -1,0 +1,47 @@
+== 390 ==
+div.layer
+ section.sheet.form role="dialog" aria-modal="true" aria-label="Budget for Groceries" tabindex="-1" data-key="0"
+  h2 "Budget for Groceries"
+  p.says "Now $250.00 a month since January 2023. It keeps what is left for good."
+  p.says.s-muted "Spent in Dec 2022, Jan 2023, Feb 2023: $628.53, $231.23, $447.43."
+  p.says "The amount holds from From month on and replaces any change that started later. Earlier months keep the budget they had."
+  p.says "Until month is its last month; later ones stay as they were."
+  p.says "What is left is what a month does not spend of its budget, or overspends."
+  p.says "End the budget: the category has none from the month given."
+  label.field.invalid
+   span.label "Amount"
+   input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" value="-5.00" inputmode="decimal" data-field="0" aria-invalid="true"
+   span.error "A budget cannot be less than zero."
+  label.field
+   span.label
+    "For each"
+    span.required "required"
+   select data-field="1" aria-required="true"
+    option value="0" selected="selected" "Month"
+    option value="1" "Year — a twelfth of it each month"
+  label.field
+   span.label
+    "From month"
+    span.required "required"
+   input type="month" placeholder="YYYY-MM" value="2023-03" data-field="2" aria-required="true"
+  label.field
+   span.label "Until month"
+   input type="month" placeholder="YYYY-MM" data-field="3"
+  label.field
+   span.label
+    "Keeps what is left"
+    span.required "required"
+   select data-field="4" aria-required="true"
+    option value="0" "No: each month it goes back to discretionary"
+    option value="1" "Until the end of the year"
+    option value="2" selected="selected" "For good"
+  div.field role="group" aria-label="End the budget"
+   span.label "End the budget"
+   button.switch type="button" role="switch" aria-checked="false" aria-label="End the budget" data-do="toggle:5" data-field="5" "No"
+  div.buttons
+   button.primary type="button" data-do="submit" "Save"
+   button type="button" data-do="back" "Cancel"
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

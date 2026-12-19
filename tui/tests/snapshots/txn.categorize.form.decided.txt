@@ -1,0 +1,29 @@
+golden: txn.categorize.form.decided.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ Categorize                                                   │                                      |
+|                                      │                                                              │                                      |
+|                                      │ Gagehimeleru Market · Aug 6, 2024 · -$49.18 ×2               │                                      |
+|                                      │                                                              │                                      |
+|                                      │ > Category     ← → changes, type narrows                     │                                      |
+|                                      │             Groceries  Living                                │                                      |
+|                                      │             Dining Out  Lifestyle                            │                                      |
+|                                      │             Entertainment  Lifestyle                         │                                      |
+|                                      │             Travel  Lifestyle                                │                                      |
+|                                      │             Shopping  Lifestyle                              │                                      |
+|                                      │             Clothing  Lifestyle                              │                                      |
+|                                      │             Electronics and Software  Lifestyle              │                                      |
+|                                      │             Gifts and Donations  Lifestyle                   │                                      |
+|                                      │             Miscellaneous  Lifestyle                         │                                      |
+|                                      │             Housing  Living                                  │                                      |
+|                                      │             Property Taxes  Living                           │                                      |
+|                                      │             Insurance  Living                                │                                      |
+|                                      │             Utilities  Living                                │                                      |
+|                                      │             Health  Living                                   │                                      |
+|                                      │             Home Care  Living                                │                                      |
+|                                      │                                                              │                                      |
+|? help                                │  Categorize   Enter submits, Esc cancels.                    │                                      |
+|                                      └──────────────────────────────────────────────────────────────┘                                      |
++--------------------------------------------------------------------------------------------------------------------------------------------+

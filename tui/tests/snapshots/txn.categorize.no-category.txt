@@ -1,0 +1,29 @@
+golden: txn.categorize.no-category.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ Categorize                                                   │                                      |
+|                                      │                                                              │                                      |
+|                                      │ Zebumus*Sohafotep Oko Ujoc Zuhi Mu · Aug 5, 2024 · -$82.05   │                                      |
+|                                      │                                                              │                                      |
+|                                      │ > Category     ← → changes, type narrows                     │                                      |
+|                                      │             Housing  Living                                  │                                      |
+|                                      │             Property Taxes  Living                           │                                      |
+|                                      │             Insurance  Living                                │                                      |
+|                                      │             Utilities  Living                                │                                      |
+|                                      │             Groceries  Living                                │                                      |
+|                                      │             Health  Living                                   │                                      |
+|                                      │             Home Care  Living                                │                                      |
+|                                      │             Home Services  Living                            │                                      |
+|                                      │             Car  Living                                      │                                      |
+|                                      │             Subscriptions  Living                            │                                      |
+|                                      │             Taxes  Living                                    │                                      |
+|                                      │             Account Transfers  Transfers                     │                                      |
+|                                      │             No decision (leave it to the rules)  no rule     │                                      |
+|                                      │               gives it a category                            │                                      |
+|                                      │             Choose a category.                               │                                      |
+|                                      │                                                              │                                      |
+|? help                                │  Categorize   Enter submits, Esc cancels.                    │                                      |
+|                                      └──────────────────────────────────────────────────────────────┘                                      |
++--------------------------------------------------------------------------------------------------------------------------------------------+

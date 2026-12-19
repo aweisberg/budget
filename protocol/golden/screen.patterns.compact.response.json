@@ -1,0 +1,98 @@
+{
+  "jsonrpc": "2.0",
+  "id": 326,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.patterns", "params": {}},
+      "title": "Patterns",
+      "blocks": [
+        {
+          "type": "text",
+          "lines": [
+            {
+              "text": "Uncategorized spending by merchant, over every account, the largest first. Open one to make its rule: say once what it is, and the list gets shorter.",
+              "style": "muted"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "fields": [
+            {"name": "pattern", "title": "Pattern", "role": "title", "priority": 1, "align": "left", "elastic": true},
+            {"name": "count", "title": "Count", "role": "value", "priority": 2, "align": "right"},
+            {"name": "total", "title": "Total", "role": "status", "priority": 3, "align": "right"},
+            {
+              "name": "accounts",
+              "title": "Accounts",
+              "role": "subtitle",
+              "priority": 4,
+              "align": "left",
+              "elastic": true
+            },
+            {"name": "first", "title": "First", "role": "meta", "priority": 5, "align": "left"},
+            {"name": "last", "title": "Last", "role": "meta", "priority": 6, "align": "left"}
+          ],
+          "rows": [
+            {
+              "id": "twkrxce2kpglw7rc6utcmtg5u",
+              "kind": "data",
+              "cells": ["harbor", "3", "-$2,400.00", "BofA Checking", "Jan 5, 2026", "Mar 5, 2026"],
+              "ref": {"txn": "twkrxce2kpglw7rc6utcmtg5u"}
+            },
+            {
+              "id": "t6iiwbxgghtocihil4haxicjo",
+              "kind": "data",
+              "cells": ["fernway", "1", "-$1,000.00", "BofA Checking", "Feb 17, 2026", "Feb 17, 2026"],
+              "ref": {"txn": "t6iiwbxgghtocihil4haxicjo"}
+            },
+            {
+              "id": "tu74wz2aiwjbb3ifjc6kaciwu",
+              "kind": "data",
+              "cells": ["irs treas", "1", "-$312.00", "BofA Checking", "Apr 15, 2026", "Apr 15, 2026"],
+              "ref": {"txn": "tu74wz2aiwjbb3ifjc6kaciwu"}
+            },
+            {
+              "id": "tvan664ldoamdlwkzcfvpgdlo",
+              "kind": "data",
+              "cells": ["invented", "4", "-$108.45", "Citi Card, Citi Card 2", "May 3, 2025", "Jun 4, 2025"],
+              "ref": {"txn": "tvan664ldoamdlwkzcfvpgdlo"}
+            },
+            {
+              "id": "tdezpkxt6dxbxeikxe4qx64wr",
+              "kind": "data",
+              "cells": ["check", "2", "-$75.00", "BofA Checking", "Jan 20, 2026", "Mar 16, 2026"],
+              "ref": {"txn": "tdezpkxt6dxbxeikxe4qx64wr"}
+            },
+            {
+              "id": "tn3xrwkfswb2eq24rvophsmvm",
+              "kind": "data",
+              "cells": ["wire", "1", "-$30.00", "BofA Checking", "Apr 20, 2026", "Apr 20, 2026"],
+              "ref": {"txn": "tn3xrwkfswb2eq24rvophsmvm"}
+            },
+            {
+              "id": "trbtwc5pkiy4nnhmaf65d4pcu",
+              "kind": "data",
+              "cells": ["willow", "4", "-$21.60", "Citi Card 2", "Jun 2, 2025", "Jun 10, 2025"],
+              "ref": {"txn": "trbtwc5pkiy4nnhmaf65d4pcu"}
+            }
+          ],
+          "select": "row",
+          "empty_text": "No uncategorized transactions: nothing is left to find."
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Make a rule",
+          "hint": "Starts a rule for this pattern's transactions; you see its effect before saving.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "rule.form", "params": {}}
+        }
+      ],
+      "status": "16 uncategorized transactions, 7 patterns"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 418,
+  "method": "screen.spread",
+  "params": {"client": {"protocol": 1, "kind": "tui", "size": "compact"}}
+}

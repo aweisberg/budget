@@ -1,0 +1,29 @@
+golden: budget.form.this-month.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ New budget                                                   │                                      |
+|                                      │                                                              │                                      |
+|                                      │ For an expense category that has no budget in May 2025.      │                                      |
+|                                      │ Beside each category: what it spent in Feb 2025, Mar 2025,   │                                      |
+|                                      │ Apr 2025.                                                    │                                      |
+|                                      │ The amount holds from From month on and replaces any change  │                                      |
+|                                      │ that started later. Earlier months keep the budget they had. │                                      |
+|                                      │ Until month is its last month; later ones stay as they were. │                                      |
+|                                      │ What is left is what a month does not spend of its budget,   │                                      |
+|                                      │ or overspends.                                               │                                      |
+|                                      │                                                              │                                      |
+|                                      │ > Category               ← → changes, type narrows           │                                      |
+|                                      │                       Dining Out  $0.00, $195,543.01, $0.00  │                                      |
+|                                      │                       Entertainment  nothing spent           │                                      |
+|                                      │                       Travel  nothing spent                  │                                      |
+|                                      │                       Shopping  nothing spent                │                                      |
+|                                      │                       Clothing  nothing spent                │                                      |
+|                                      │   Amount                0.00                                 │                                      |
+|                                      │   For each            Month                                  │                                      |
+|                                      │   From month          2025-05  YYYY-MM                       │                                      |
+|                                      │   Until month           YYYY-MM                              │                                      |
+|? help                                │   Keeps what is left  No: each month it goes back to         │                                      |
+|                                      └──────────────────────────────────────────────────────────────┘                                      |
++--------------------------------------------------------------------------------------------------------------------------------------------+

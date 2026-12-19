@@ -1,0 +1,9 @@
+{
+  "jsonrpc": "2.0",
+  "id": 564,
+  "method": "assist.ask",
+  "params": {
+    "values": {"model": "haiku", "effort": "low"},
+    "client": {"protocol": 1, "kind": "tui", "size": "regular"}
+  }
+}

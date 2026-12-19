@@ -1,0 +1,17 @@
+{
+  "jsonrpc": "2.0",
+  "id": 448,
+  "result": {
+    "nav": "none",
+    "form": {
+      "title": "Dismiss Claude's suggestions?",
+      "text": [
+        "Nothing of them is written, and they are gone. An import that leaves transactions without a category asks again."
+      ],
+      "fields": [],
+      "submit": {"method": "proposal.dismiss", "params": {}},
+      "submit_label": "Dismiss",
+      "destructive": true
+    }
+  }
+}

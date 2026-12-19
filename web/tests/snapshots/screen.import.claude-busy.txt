@@ -1,0 +1,282 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "apple-card-csv-1-late.csv"
+   p.subtitle "Accepted · Apple Card"
+ nav.actions aria-label="Actions"
+  button.destructive type="button" data-do="action:0" title="Removes this file's transactions; the file stays archived and can be imported again." "Withdraw"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.stats
+   dl.tiles
+    div.tile title="Rows of transactions the file holds, posted, pending and voided."
+     dt "Rows"
+     dd "261"
+    div.tile title="Charges the import brought that no earlier file had."
+     dt "Added"
+     dd "130"
+    div.tile title="Charges in the import that an earlier file had brought before."
+     dt "Already known"
+     dd "131"
+    div.tile title="Pending charges that went when the import brought them posted."
+     dt "Pending replaced"
+     dd "0"
+    div.tile title="Earlier charges that went: a newer file covers their dates without them."
+     dt "Superseded"
+     dd "0"
+  section.text
+   p.s-muted "Claude was not asked about this import: it was busy with an earlier one."
+  section.detail
+   dl
+    div.item
+     dt "File"
+     dd "apple-card-csv-1-late.csv"
+    div.item
+     dt "State"
+     dd.s-good "Accepted"
+    div.item
+     dt "Format"
+     dd "apple-card-csv, parser 1"
+    div.item
+     dt "Account"
+     dd "Apple Card"
+    div.item
+     dt "Dates"
+     dd "Nov 28, 2022 – Jan 3, 2025"
+    div.item
+     dt "Received"
+     dd "Nov 17, 2026, 9:00 AM"
+    div.item
+     dt "Rows"
+     dd "261 posted, 0 pending, 0 void"
+    div.item
+     dt "Archived as"
+     dd "archive/2026-11/8f4e4e55516373b1_apple-card-csv-1-late.csv"
+    div.item
+     dt "SHA-256"
+     dd "8f4e4e55516373b1"
+  section.text
+   p.s-strong "Checks"
+  section.list
+   div.records
+    div.record.data
+     div.first
+      span.title "apple.csv"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "apple.header"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "apple.field-count"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "apple.date"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "apple.amount"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "apple.text"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "apple.clearing-date"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "apple.sign"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "apple.date-order"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "apple.type"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+  section.text
+   p.s-strong "History"
+  section.list
+   div.records
+    div.record.data
+     div.first
+      span.title.s-good "Accepted"
+     div.second
+      span.subtitle "Import"
+      span.status "Nov 17, 2026, 9:00 AM"
+ footer
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "apple-card-csv-1-late.csv"
+   p.subtitle "Accepted · Apple Card"
+ nav.actions aria-label="Actions"
+  button.destructive type="button" data-do="action:0" title="Removes this file's transactions; the file stays archived and can be imported again." "Withdraw"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.stats
+   dl.tiles
+    div.tile title="Rows of transactions the file holds, posted, pending and voided."
+     dt "Rows"
+     dd "261"
+    div.tile title="Charges the import brought that no earlier file had."
+     dt "Added"
+     dd "130"
+    div.tile title="Charges in the import that an earlier file had brought before."
+     dt "Already known"
+     dd "131"
+    div.tile title="Pending charges that went when the import brought them posted."
+     dt "Pending replaced"
+     dd "0"
+    div.tile title="Earlier charges that went: a newer file covers their dates without them."
+     dt "Superseded"
+     dd "0"
+  section.text
+   p.s-muted "Claude was not asked about this import: it was busy with an earlier one."
+  section.detail
+   dl
+    div.item
+     dt "File"
+     dd "apple-card-csv-1-late.csv"
+    div.item
+     dt "State"
+     dd.s-good "Accepted"
+    div.item
+     dt "Format"
+     dd "apple-card-csv, parser 1"
+    div.item
+     dt "Account"
+     dd "Apple Card"
+    div.item
+     dt "Dates"
+     dd "Nov 28, 2022 – Jan 3, 2025"
+    div.item
+     dt "Received"
+     dd "Nov 17, 2026, 9:00 AM"
+    div.item
+     dt "Rows"
+     dd "261 posted, 0 pending, 0 void"
+    div.item
+     dt "Archived as"
+     dd "archive/2026-11/8f4e4e55516373b1_apple-card-csv-1-late.csv"
+    div.item
+     dt "SHA-256"
+     dd "8f4e4e55516373b1"
+  section.text
+   p.s-strong "Checks"
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th scope="col" "Check"
+      th scope="col" "Result"
+      th.elastic scope="col"
+       span.cut "Message"
+      th scope="col" "Line"
+    tbody
+     tr.data
+      td "apple.csv"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "apple.header"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "apple.field-count"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "apple.date"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "apple.amount"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "apple.text"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "apple.clearing-date"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "apple.sign"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "apple.date-order"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "apple.type"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+  section.text
+   p.s-strong "History"
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "State"
+      th scope="col" "When"
+      th scope="col" "Cause"
+      th scope="col" "Account"
+    tbody
+     tr.data
+      td.s-good "Accepted"
+      td "Nov 17, 2026, 9:00 AM"
+      td "Import"
+      td "Apple Card"
+ footer
+== 1280 ==
+as at 800

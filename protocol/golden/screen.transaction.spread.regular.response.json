@@ -1,0 +1,189 @@
+{
+  "jsonrpc": "2.0",
+  "id": 422,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.transaction", "params": {"ref": {"txn": "tyv7kflzi5wwok6y4s34r4oz5"}}},
+      "title": "Itudinico Muzu",
+      "subtitle": "Apr 28, 2025 · BofA Checking · -$5,566.23",
+      "blocks": [
+        {
+          "type": "detail",
+          "groups": [
+            {
+              "items": [
+                {"label": "Merchant", "value": "Itudinico Muzu"},
+                {"label": "Amount", "value": "-$5,566.23"},
+                {"label": "Kind", "value": "Spend"},
+                {"label": "Date", "value": "Apr 28, 2025"},
+                {"label": "Status", "value": "Posted"},
+                {"label": "Count", "value": "1"},
+                {"label": "Account", "value": "BofA Checking"}
+              ]
+            },
+            {
+              "title": "Category",
+              "items": [
+                {"label": "Category", "value": {"text": "Uncategorized", "style": "warn"}},
+                {"label": "Decided by", "value": {"text": "Nothing: no rule gives it a category", "style": "muted"}}
+              ]
+            },
+            {
+              "title": "Spread over months",
+              "items": [
+                {"label": "Total", "value": "$5,566.23"},
+                {"label": "Months", "value": "24"},
+                {"label": "Counts", "value": "$231.92 a month, $232.07 the last"},
+                {"label": "First month", "value": "April 2025"},
+                {"label": "Last month", "value": "March 2027"}
+              ]
+            },
+            {
+              "title": "Merchant",
+              "items": [
+                {"label": "Name from", "value": "The statement text, cleaned up"},
+                {"label": "Statement text", "value": "Itudinico Muzu"},
+                {
+                  "label": "Description",
+                  "value": "Itudinico Muzu DES:Payment ID: INDN:ULESA EDIKE LOBEFENA CO ID:7223810589 PPD"
+                }
+              ]
+            }
+          ]
+        },
+        {"type": "text", "lines": [{"text": "Decisions", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {"name": "decision", "title": "Decision", "role": "title", "priority": 1, "align": "left", "elastic": true},
+            {"name": "when", "title": "When", "role": "status", "priority": 2, "align": "left"}
+          ],
+          "rows": [{"id": "d1", "kind": "data", "cells": ["Spread over 24 months", "Nov 29, 2026, 10:01 AM"]}],
+          "select": "none"
+        },
+        {"type": "text", "lines": [{"text": "History", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {"name": "change", "title": "Change", "role": "title", "priority": 1, "align": "left"},
+            {"name": "when", "title": "When", "role": "status", "priority": 2, "align": "left"},
+            {"name": "cause", "title": "Cause", "role": "subtitle", "priority": 3, "align": "left"},
+            {"name": "file", "title": "File", "role": "meta", "priority": 4, "align": "left", "elastic": true}
+          ],
+          "rows": [
+            {
+              "id": "v1",
+              "kind": "data",
+              "cells": ["Added", "Nov 16, 2026, 9:00 AM", "Import", "bofa-checking-csv-1-late.csv"],
+              "ref": {"file": 3}
+            }
+          ],
+          "select": "row"
+        },
+        {"type": "text", "lines": [{"text": "Source rows", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {"name": "file", "title": "File", "role": "title", "priority": 1, "align": "left", "elastic": true},
+            {"name": "line", "title": "Line", "role": "value", "priority": 2, "align": "right"},
+            {"name": "received", "title": "Received", "role": "status", "priority": 3, "align": "left"}
+          ],
+          "rows": [
+            {
+              "id": "s1",
+              "kind": "data",
+              "cells": ["bofa-checking-csv-1-late.csv", "Line 137", "Nov 16, 2026, 9:00 AM"],
+              "ref": {"file": 3}
+            }
+          ],
+          "select": "row",
+          "empty_text": "No source rows."
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Open import",
+          "hint": "Shows the imported file: what was read from it, its checks and its state.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.import", "params": {}}
+        },
+        {
+          "id": "categorize",
+          "label": "Categorize",
+          "hint": "Gives the transaction a category you choose, which then wins over the rules.",
+          "role": "primary",
+          "key": "c",
+          "scope": "screen",
+          "call": {"method": "txn.categorize.form", "params": {"ref": {"txn": "tyv7kflzi5wwok6y4s34r4oz5"}}}
+        },
+        {
+          "id": "exclude",
+          "label": "Exclude",
+          "hint": "Leaves the transaction out of spending and budgets, for a reason you choose.",
+          "role": "normal",
+          "key": "x",
+          "scope": "screen",
+          "call": {"method": "txn.exclude.form", "params": {"ref": {"txn": "tyv7kflzi5wwok6y4s34r4oz5"}}}
+        },
+        {
+          "id": "merchant",
+          "label": "Rename merchant",
+          "hint": "Names the merchant yourself for this transaction; blank returns to the rules' name.",
+          "role": "normal",
+          "key": "e",
+          "scope": "screen",
+          "call": {"method": "txn.merchant.form", "params": {"ref": {"txn": "tyv7kflzi5wwok6y4s34r4oz5"}}}
+        },
+        {
+          "id": "note",
+          "label": "Note",
+          "hint": "Writes a note of your own on the transaction, or clears the one it has.",
+          "role": "normal",
+          "key": "n",
+          "scope": "screen",
+          "call": {"method": "txn.note.form", "params": {"ref": {"txn": "tyv7kflzi5wwok6y4s34r4oz5"}}}
+        },
+        {
+          "id": "hide",
+          "label": "Hide",
+          "hint": "Takes the transaction out of every list and total; nothing is deleted.",
+          "role": "normal",
+          "key": "h",
+          "scope": "screen",
+          "call": {"method": "txn.hide.form", "params": {"ref": {"txn": "tyv7kflzi5wwok6y4s34r4oz5"}}}
+        },
+        {
+          "id": "spread",
+          "label": "Spread",
+          "hint": "Counts a purchase in equal monthly parts instead of all in the month it was bought.",
+          "role": "normal",
+          "key": "s",
+          "scope": "screen",
+          "call": {"method": "txn.spread.form", "params": {"ref": {"txn": "tyv7kflzi5wwok6y4s34r4oz5"}}}
+        },
+        {
+          "id": "what_if",
+          "label": "What if",
+          "hint": "Marks the transaction to see totals as if it were not spent; again to unmark.",
+          "role": "normal",
+          "key": "w",
+          "scope": "screen",
+          "call": {"method": "txn.whatif", "params": {"ref": {"txn": "tyv7kflzi5wwok6y4s34r4oz5"}}}
+        },
+        {
+          "id": "rule",
+          "label": "Rule from this",
+          "hint": "Starts a rule from this transaction's text; you see its effect before saving.",
+          "role": "normal",
+          "key": "+",
+          "scope": "screen",
+          "call": {"method": "rule.form", "params": {"ref": {"txn": "tyv7kflzi5wwok6y4s34r4oz5"}}}
+        }
+      ]
+    }
+  }
+}

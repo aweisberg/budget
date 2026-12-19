@@ -1,0 +1,111 @@
+{
+  "jsonrpc": "2.0",
+  "id": 378,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.spending", "params": {"from": "2024-08-12", "to": "2024-08-18"}},
+      "title": "Spending",
+      "subtitle": "Aug 12, 2024 – Aug 18, 2024",
+      "blocks": [
+        {
+          "type": "list",
+          "fields": [
+            {"name": "category", "title": "Category", "role": "title", "priority": 1, "align": "left"},
+            {"name": "spent", "title": "Spent", "role": "value", "priority": 2, "align": "right"}
+          ],
+          "rows": [
+            {"kind": "group", "cells": ["Living", "$621.77"]},
+            {
+              "id": "c1",
+              "kind": "data",
+              "cells": ["Housing", "$621.77"],
+              "ref": {"category": 1, "from": "2024-08-12", "to": "2024-08-18"}
+            },
+            {
+              "id": "uncategorized",
+              "kind": "data",
+              "cells": [{"text": "Uncategorized", "style": "warn"}, "$812.98"],
+              "ref": {"uncategorized": true, "from": "2024-08-12", "to": "2024-08-18"}
+            },
+            {"kind": "total", "cells": ["Total", "$1,434.75"]}
+          ],
+          "select": "row"
+        },
+        {
+          "type": "list",
+          "fields": [
+            {"name": "category", "title": "Category", "role": "title", "priority": 1, "align": "left"},
+            {"name": "spent", "title": "Spent", "role": "value", "priority": 2, "align": "right"}
+          ],
+          "rows": [
+            {
+              "id": "transfer",
+              "kind": "data",
+              "cells": [{"text": "Transfers (not counted)", "style": "muted"}, {"text": "$1,977.58", "style": "muted"}],
+              "ref": {"from": "2024-08-12", "to": "2024-08-18"}
+            }
+          ],
+          "select": "row"
+        },
+        {
+          "type": "text",
+          "lines": [
+            {"text": "The budget is by the month: a period of whole months is shown against it.", "style": "muted"}
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Transactions",
+          "hint": "Lists the transactions that make up this row's figures.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.transactions", "params": {}}
+        },
+        {
+          "id": "range",
+          "label": "Period",
+          "hint": "Chooses which month, year or dates this screen is about.",
+          "role": "normal",
+          "key": "p",
+          "scope": "screen",
+          "call": {
+            "method": "spending.range.form",
+            "params": {"from": "2024-08-12", "to": "2024-08-18", "nav": "replace"}
+          }
+        },
+        {
+          "id": "previous",
+          "label": "Earlier",
+          "hint": "Goes to the period just before the one shown.",
+          "role": "previous",
+          "key": "[",
+          "scope": "screen",
+          "call": {"method": "screen.spending", "params": {"from": "2024-08-05", "to": "2024-08-11", "nav": "replace"}}
+        },
+        {
+          "id": "next",
+          "label": "Later",
+          "hint": "Goes to the period just after the one shown.",
+          "role": "next",
+          "key": "]",
+          "scope": "screen",
+          "call": {"method": "screen.spending", "params": {"from": "2024-08-19", "to": "2024-08-25", "nav": "replace"}}
+        },
+        {
+          "id": "budget",
+          "label": "Budget",
+          "hint": "Shows each category's budget for a month: what it may spend, has spent and has left.",
+          "role": "normal",
+          "key": "b",
+          "scope": "screen",
+          "call": {"method": "screen.budget", "params": {"month": "2024-08", "nav": "replace"}}
+        }
+      ],
+      "status": "A row opens its transactions of Aug 12, 2024 – Aug 18, 2024."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "jsonrpc": "2.0",
+  "id": 533,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.review", "params": {}},
+      "title": "Claude's review of the rules",
+      "blocks": [
+        {
+          "type": "text",
+          "lines": [
+            {"text": "No review waits.", "style": "strong"},
+            {"text": "Claude reviews the rules when you ask it to, from the rules screen.", "style": "muted"}
+          ]
+        }
+      ],
+      "actions": []
+    }
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "jsonrpc": "2.0",
+  "id": 170,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.import", "params": {"ref": {"file": 1}}},
+      "title": "bofa-checking-csv-1-early.csv",
+      "subtitle": "Withdrawn · BofA Checking",
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "label": "Rows",
+              "hint": "Rows of transactions the file holds, posted, pending and voided.",
+              "value": "137"
+            },
+            {"label": "Added", "hint": "Charges the import brought that no earlier file had.", "value": "137"},
+            {
+              "label": "Already known",
+              "hint": "Charges in the import that an earlier file had brought before.",
+              "value": "0"
+            },
+            {
+              "label": "Pending replaced",
+              "hint": "Pending charges that went when the import brought them posted.",
+              "value": "0"
+            },
+            {
+              "label": "Superseded",
+              "hint": "Earlier charges that went: a newer file covers their dates without them.",
+              "value": "0"
+            }
+          ]
+        },
+        {
+          "type": "detail",
+          "groups": [
+            {
+              "items": [
+                {"label": "File", "value": "bofa-checking-csv-1-early.csv"},
+                {"label": "State", "value": {"text": "Withdrawn", "style": "muted"}},
+                {"label": "Format", "value": "bofa-checking-csv, parser 1"},
+                {"label": "Account", "value": "BofA Checking"},
+                {"label": "Dates", "value": "Dec 12, 2023 – Dec 2, 2024"},
+                {"label": "Received", "value": "Nov 2, 2026, 9:00 AM"},
+                {"label": "Rows", "value": "137 posted, 0 pending, 0 void"},
+                {"label": "Archived as", "value": "archive/2026-11/112b0f82a1955cb7_bofa-checking-csv-1-early.csv"},
+                {"label": "SHA-256", "value": "112b0f82a1955cb7"}
+              ]
+            }
+          ]
+        },
+        {"type": "text", "lines": [{"text": "Checks", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {"name": "check", "title": "Check", "role": "title", "priority": 1, "align": "left"},
+            {"name": "result", "title": "Result", "role": "status", "priority": 2, "align": "left"},
+            {
+              "name": "message",
+              "title": "Message",
+              "role": "subtitle",
+              "priority": 3,
+              "align": "left",
+              "elastic": true
+            },
+            {"name": "line", "title": "Line", "role": "meta", "priority": 4, "align": "left"}
+          ],
+          "rows": [
+            {
+              "id": "bofa.csv",
+              "kind": "data",
+              "cells": [
+                "bofa.csv",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "bofa.preamble",
+              "kind": "data",
+              "cells": [
+                "bofa.preamble",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "bofa.header",
+              "kind": "data",
+              "cells": [
+                "bofa.header",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "bofa.field-count",
+              "kind": "data",
+              "cells": [
+                "bofa.field-count",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "bofa.date",
+              "kind": "data",
+              "cells": [
+                "bofa.date",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "bofa.amount",
+              "kind": "data",
+              "cells": [
+                "bofa.amount",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "bofa.text",
+              "kind": "data",
+              "cells": [
+                "bofa.text",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "bofa.ending-balance",
+              "kind": "data",
+              "cells": [
+                "bofa.ending-balance",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "bofa.totals",
+              "kind": "data",
+              "cells": [
+                "bofa.totals",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "bofa.balance-chain",
+              "kind": "data",
+              "cells": [
+                "bofa.balance-chain",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "bofa.beginning-row",
+              "kind": "data",
+              "cells": [
+                "bofa.beginning-row",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "bofa.date-order",
+              "kind": "data",
+              "cells": [
+                "bofa.date-order",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            }
+          ],
+          "select": "none",
+          "empty_text": "No checks ran: the file was not parsed."
+        },
+        {"type": "text", "lines": [{"text": "History", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {"name": "state", "title": "State", "role": "title", "priority": 1, "align": "left"},
+            {"name": "when", "title": "When", "role": "status", "priority": 2, "align": "left"},
+            {"name": "cause", "title": "Cause", "role": "subtitle", "priority": 3, "align": "left"},
+            {"name": "account", "title": "Account", "role": "meta", "priority": 4, "align": "left"}
+          ],
+          "rows": [
+            {
+              "id": "s1",
+              "kind": "data",
+              "cells": [{"text": "Accepted", "style": "good"}, "Nov 2, 2026, 9:00 AM", "Import", "BofA Checking"]
+            },
+            {
+              "id": "s2",
+              "kind": "data",
+              "cells": [
+                {"text": "Withdrawn", "style": "muted"},
+                "Nov 25, 2026, 9:00 AM",
+                "Withdrawal",
+                "BofA Checking"
+              ]
+            }
+          ],
+          "select": "none"
+        }
+      ],
+      "actions": []
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": 151,
+  "method": "screen.transactions",
+  "params": {
+    "from": "2025-01-01",
+    "to": "2025-01-31",
+    "account": "apple-card",
+    "uncategorized": true,
+    "client": {"protocol": 1, "kind": "tui", "size": "regular"}
+  }
+}

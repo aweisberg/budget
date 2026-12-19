@@ -1,0 +1,15 @@
+== 390 ==
+div.layer
+ section.sheet.form.destructive role="dialog" aria-modal="true" aria-label="Delete rule 8?" tabindex="-1" data-key="0"
+  h2 "Delete rule 8?"
+  p.says.s-strong "description starts with “AUTOPAY ” and account equals “citi-card”"
+  p.says "Sets: Account Transfers, named “Citi autopay”"
+  p.says "Now it decides the category of no transactions and names 5 transactions. They go back to what the other rules say."
+  p.says.s-muted "A deleted rule is gone. Disabling it stops it just the same and can be undone."
+  div.buttons
+   button.primary.destructive type="button" data-do="submit" "Delete"
+   button type="button" data-do="back" "Cancel"
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

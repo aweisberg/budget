@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 314,
+  "method": "import.reparse",
+  "params": {"values": {}, "client": {"protocol": 1, "kind": "tui", "size": "regular"}}
+}

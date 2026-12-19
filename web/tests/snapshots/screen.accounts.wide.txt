@@ -1,0 +1,202 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Accounts"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Lists every file that was imported, and what was read from each." "Imports"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   div.records
+    div.record.data.opens data-row="bofa-checking"
+     div.first
+      span.title "BofA Checking"
+      span.value "136"
+     div.second
+      span.subtitle
+      span.status "17 days ago"
+    div.record.data.opens data-row="citi-card"
+     div.first
+      span.title "Citi Card"
+      span.value "106"
+     div.second
+      span.subtitle
+      span.status "13 days ago"
+    div.record.data.opens data-row="robinhood-card"
+     div.first
+      span.title "Robinhood Card"
+      span.value "0"
+     div.second
+      span.subtitle
+      span.status.s-muted "Never"
+    div.record.data.opens data-row="apple-card"
+     div.first
+      span.title "Apple Card"
+      span.value "386"
+     div.second
+      span.subtitle.s-warn "1 file needs attention"
+      span.status "16 days ago"
+    div.record.data.opens data-row="citi-card-2"
+     div.first
+      span.title "Citi Card 2"
+      span.value "0"
+     div.second
+      span.subtitle
+      span.status.s-muted "Never"
+    div.record.data.opens data-row="old-savings"
+     div.first
+      span.title.s-muted "Old Savings (inactive)"
+      span.value.s-muted "0"
+     div.second
+      span.subtitle
+      span.status.s-muted "Never"
+  section.text
+   p.s-warn "2 files need attention and belong to no account. Imports lists them."
+   p.s-muted "Accounts are set in core.yaml on the machine that runs the core."
+ footer
+  p.status
+   span "6 accounts, 1 inactive"
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "Accounts"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Lists every file that was imported, and what was read from each." "Imports"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Account"
+      th scope="col" "Type"
+      th.right scope="col" "Transactions"
+      th scope="col" "Imported"
+      th scope="col" "Files"
+    tbody
+     tr.data.opens data-row="bofa-checking"
+      td "BofA Checking"
+      td "Checking"
+      td.right "136"
+      td "17 days ago"
+      td
+     tr.data.opens data-row="citi-card"
+      td "Citi Card"
+      td "Credit card"
+      td.right "106"
+      td "13 days ago"
+      td
+     tr.data.opens data-row="robinhood-card"
+      td "Robinhood Card"
+      td "Credit card"
+      td.right "0"
+      td.s-muted "Never"
+      td
+     tr.data.opens data-row="apple-card"
+      td "Apple Card"
+      td "Credit card"
+      td.right "386"
+      td "16 days ago"
+      td.s-warn "1 file needs attention"
+     tr.data.opens data-row="citi-card-2"
+      td "Citi Card 2"
+      td "Credit card"
+      td.right "0"
+      td.s-muted "Never"
+      td
+     tr.data.opens data-row="old-savings"
+      td.s-muted "Old Savings (inactive)"
+      td.s-muted "Savings"
+      td.right.s-muted "0"
+      td.s-muted "Never"
+      td
+  section.text
+   p.s-warn "2 files need attention and belong to no account. Imports lists them."
+   p.s-muted "Accounts are set in core.yaml on the machine that runs the core."
+ footer
+  p.status
+   span "6 accounts, 1 inactive"
+== 1280 ==
+div.app
+ header
+  div.titles
+   h1 "Accounts"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Lists every file that was imported, and what was read from each." "Imports"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Account"
+      th scope="col" "Type"
+      th.right scope="col" "Transactions"
+      th scope="col" "Imported"
+      th scope="col" "Files"
+      th scope="col" "Dates"
+      th scope="col" "Last import"
+      th scope="col" "Format"
+    tbody
+     tr.data.opens data-row="bofa-checking"
+      td "BofA Checking"
+      td "Checking"
+      td.right "136"
+      td "17 days ago"
+      td
+      td "Jun 11, 2024 – May 9, 2025"
+      td "Nov 16, 2026, 9:00 AM"
+      td "bofa-checking-csv"
+     tr.data.opens data-row="citi-card"
+      td "Citi Card"
+      td "Credit card"
+      td.right "106"
+      td "13 days ago"
+      td
+      td "Jun 6, 2024 – Nov 30, 2024"
+      td "Nov 20, 2026, 9:00 AM"
+      td "citi-card-csv"
+     tr.data.opens data-row="robinhood-card"
+      td "Robinhood Card"
+      td "Credit card"
+      td.right "0"
+      td.s-muted "Never"
+      td
+      td.s-muted "No transactions"
+      td.s-muted "—"
+      td "robinhood-card-csv"
+     tr.data.opens data-row="apple-card"
+      td "Apple Card"
+      td "Credit card"
+      td.right "386"
+      td "16 days ago"
+      td.s-warn "1 file needs attention"
+      td "Jun 7, 2022 – Jan 3, 2025"
+      td "Nov 17, 2026, 9:00 AM"
+      td "apple-card-csv"
+     tr.data.opens data-row="citi-card-2"
+      td "Citi Card 2"
+      td "Credit card"
+      td.right "0"
+      td.s-muted "Never"
+      td
+      td.s-muted "No transactions"
+      td.s-muted "—"
+      td "citi-card-csv"
+     tr.data.opens data-row="old-savings"
+      td.s-muted "Old Savings (inactive)"
+      td.s-muted "Savings"
+      td.right.s-muted "0"
+      td.s-muted "Never"
+      td
+      td.s-muted "No transactions"
+      td.s-muted "—"
+      td.s-muted "bofa-checking-csv"
+  section.text
+   p.s-warn "2 files need attention and belong to no account. Imports lists them."
+   p.s-muted "Accounts are set in core.yaml on the machine that runs the core."
+ footer
+  p.status
+   span "6 accounts, 1 inactive"

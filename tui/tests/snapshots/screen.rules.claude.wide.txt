@@ -1,0 +1,29 @@
+golden: screen.rules.claude.wide.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Rules                                                                                                                                       |
+|  Tested from the top: the first rule that matches and sets a category decides it, and the same for the merchant name. What you decide by   |
+|  hand wins over every rule.                                                                                                                |
+|                                                                                                                                            |
+|   #  When                                                         Sets                            Decides  Names  State     Note           |
+|>  1  description starts with “Thankyou Points Redeemed”           Points                                1      —  Enabled   Points redeemed|
+|   2  description contains “RICA SUNAGASEV”                        Subscriptions                         2      —  Enabled                  |
+|   3  description contains “SAFOJEKILES”                           named “Safojekiles”                   —     12  Enabled                  |
+|   4  merchant matches “^(ugudejof|hosipafob|safojekiles|vocitin…  Groceries                            86      —  Enabled                  |
+|   5  merchant contains “edanoc”                                   Shopping, named “Edanoc”              0      0  Enabled                  |
+|   6  merchant matches “^ezageh\s+hunaza\b”                        Groceries, named “Ezageh Huna…        0      0  Enabled                  |
+|   7  merchant ends with “ AUTOPAY” and account equals “bofa-che…  Account Transfers                     5      —  Enabled                  |
+|   8  description starts with “AUTOPAY ” and account equals “cit…  Account Transfers, named “Cit…        0      5  Enabled                  |
+|   9  merchant matches “^(payment|ach deposit)”                    Account Transfers                     0      —  Enabled                  |
+|  10  merchant equals “UKEJO ISO.”                                 Account Transfers, named “Uke…       23     23  Enabled                  |
+|  11  merchant starts with “Ukejo”                                 Dining Out                          111      —  Enabled                  |
+|  12  description contains “zuv”                                   Housing                               0      —  Disabled  Far too broad  |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|enter Open  V Review with Claude  + New rule  e Edit  < Move up  > Move down  ^ Move to top  o Enable or disable  - Delete  ? help          |
+|12 rules, 1 disabled                                                                                                                        |
++--------------------------------------------------------------------------------------------------------------------------------------------+

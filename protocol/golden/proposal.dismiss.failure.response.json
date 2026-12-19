@@ -1,0 +1,14 @@
+{
+  "jsonrpc": "2.0",
+  "id": 463,
+  "result": {
+    "nav": "none",
+    "form": {
+      "title": "Clear Claude's failure?",
+      "text": ["The line that says Claude could not be asked goes; its log keeps what happened."],
+      "fields": [],
+      "submit": {"method": "proposal.dismiss", "params": {}},
+      "submit_label": "Clear"
+    }
+  }
+}

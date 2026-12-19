@@ -1,0 +1,406 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Rule preview"
+   p.subtitle "Rule 11, as edited"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:1" title="Saves the rule, which makes the changes listed here." "Save rule"
+  button type="button" data-do="action:2" title="Changes the rule's conditions or what it sets; you see the effect before saving." "Edit"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.detail
+   dl
+    div.item
+     dt "When"
+     dd "merchant contains “ukejo”"
+   h2 "Sets"
+   dl
+    div.item
+     dt "Category"
+     dd "Dining Out"
+    div.item
+     dt "Merchant name"
+     dd.s-muted "Left as it is"
+  section.stats
+   dl.tiles
+    div.tile title="Transactions the rule's conditions fit, in all accounts and months."
+     dt "Matches"
+     dd "136"
+    div.tile title="Transactions that would move to another category, or to none."
+     dt "Category changes"
+     dd.s-muted "0"
+    div.tile title="Transactions whose merchant would be shown under another name."
+     dt "Name changes"
+     dd.s-muted "0"
+  section.text
+   p "25 of the matches keep what a rule tested before this one gives."
+  section.text
+   p.s-strong "The transactions it matches"
+  section.list
+   div.records
+    div.record.data.opens data-row="tr4pem2z4eie62qsamhxeffrj"
+     div.first
+      span.title "UKEJO ISO."
+      span.value.s-good "$4,777.40"
+     div.second
+      span.subtitle.s-muted "Account Transfers"
+      span.status "Apr 25, 2025"
+    div.record.data.opens data-row="tuzazvp7oy2gmpmd2giuoecsj"
+     div.first
+      span.title "UKEJO ISO."
+      span.value.s-good "$9,821.39"
+     div.second
+      span.subtitle.s-muted "Account Transfers"
+      span.status "Apr 4, 2025"
+    div.record.data.opens data-row="tbwqwjr5aamxj23xve7onx3dg"
+     div.first
+      span.title "UKEJO ISO."
+      span.value.s-good "$8,042.55"
+     div.second
+      span.subtitle.s-muted "Account Transfers"
+      span.status "Mar 28, 2025"
+    div.record.data.opens data-row="tbszk7zpxqfpoxcswds6ynmyt"
+     div.first
+      span.title "UKEJO UM OROVUTA"
+      span.value "-$2,382.45"
+     div.second
+      span.subtitle.s-muted "Dining Out"
+      span.status "Mar 26, 2025"
+    div.record.data.opens data-row="tcshtawe2lw6suwuwbr34wjqh"
+     div.first
+      span.title "UKEJO UM OROVUTA"
+      span.value "-$193,160.56"
+     div.second
+      span.subtitle.s-muted "Dining Out"
+      span.status "Mar 26, 2025"
+    div.record.data.opens data-row="tljw3bdod7wnpbvoy7hrzeudb"
+     div.first
+      span.title "UKEJO ISO."
+      span.value.s-good "$29,916.21"
+     div.second
+      span.subtitle.s-muted "Account Transfers"
+      span.status "Mar 14, 2025"
+    div.record.data.opens data-row="tmvj4kgchm4daik7eb2zobgdq"
+     div.first
+      span.title "UKEJO ISO."
+      span.value.s-good "$1,846.41"
+     div.second
+      span.subtitle.s-muted "Account Transfers"
+      span.status "Feb 28, 2025"
+    div.record.data.opens data-row="t3m757hjrsxld6jqlbsrl6p6j"
+     div.first
+      span.title "UKEJO ISO."
+      span.value.s-good "$3,368.52"
+     div.second
+      span.subtitle.s-muted "Account Transfers"
+      span.status "Feb 14, 2025"
+    div.record.data.opens data-row="tymvmehngjh46wmj7pzz25lm6"
+     div.first
+      span.title "UKEJO ISO."
+      span.value.s-good "$3,368.52"
+     div.second
+      span.subtitle.s-muted "Account Transfers"
+      span.status "Jan 31, 2025"
+    div.record.data.opens data-row="to2sms4awxbxtjspwalgsihnb"
+     div.first
+      span.title "UKEJO ISO."
+      span.value.s-good "$1,846.41"
+     div.second
+      span.subtitle.s-muted "Account Transfers"
+      span.status "Jan 17, 2025"
+    div.record.data.opens data-row="tpu7b2f3ca2jntp7amms6vpk6"
+     div.first
+      span.title "UKEJO ISO."
+      span.value.s-good "$1,740.33"
+     div.second
+      span.subtitle.s-muted "Account Transfers"
+      span.status "Jan 3, 2025"
+    div.record.data.opens data-row="t2iilh5wroofsqilhwkt6s43r"
+     div.first
+      span.title "UKEJO ISO."
+      span.value.s-good "$1,740.33"
+     div.second
+      span.subtitle.s-muted "Account Transfers"
+      span.status "Dec 20, 2024"
+    div.record.data.opens data-row="t3b34cm2sfju3vlvhuhokdvji"
+     div.first
+      span.title "UKEJO ISO."
+      span.value.s-good "$7,223.26"
+     div.second
+      span.subtitle.s-muted "Account Transfers"
+      span.status "Dec 5, 2024"
+    div.record.data.opens data-row="tlhinwymvrfnpccsfctjq33xi"
+     div.first
+      span.title "UKEJO ISO."
+      span.value.s-good "$1,740.33"
+     div.second
+      span.subtitle.s-muted "Account Transfers"
+      span.status "Nov 21, 2024"
+    div.record.data.opens data-row="tpf47v7botjnu3php2uqpivda"
+     div.first
+      span.title "UKEJO ISO."
+      span.value.s-good "$7,223.26"
+     div.second
+      span.subtitle.s-muted "Account Transfers"
+      span.status "Nov 8, 2024"
+    div.record.data.opens data-row="t5pp2zidzy5oehgyw3y6famp5"
+     div.first
+      span.title "UKEJO ISO."
+      span.value.s-good "$1,740.33"
+     div.second
+      span.subtitle.s-muted "Account Transfers"
+      span.status "Oct 25, 2024"
+    div.record.data.opens data-row="thgylkaeoascy76coczwdleae"
+     div.first
+      span.title "UKEJO ISO."
+      span.value.s-good "$6,347.14"
+     div.second
+      span.subtitle.s-muted "Account Transfers"
+      span.status "Oct 11, 2024"
+    div.record.data.opens data-row="tejuye2zmogrrr7wxcd6rjrwu"
+     div.first
+      span.title "UKEJO ISO."
+      span.value.s-good "$1,977.58"
+     div.second
+      span.subtitle.s-muted "Account Transfers"
+      span.status "Sep 27, 2024"
+    div.record.data.opens data-row="t3rhrcstsolazbqblb35kvcqb"
+     div.first
+      span.title "UKEJO ISO."
+      span.value.s-good "$1,977.58"
+     div.second
+      span.subtitle.s-muted "Account Transfers"
+      span.status "Sep 13, 2024"
+    div.record.data.opens data-row="thj2snhpnivminjb3lkwxk2ix"
+     div.first
+      span.title "UKEJO ISO."
+      span.value.s-good "$4,052.72"
+     div.second
+      span.subtitle.s-muted "Account Transfers"
+      span.status "Aug 30, 2024"
+   p.more
+    button type="button" data-do="more:4" "Load more rows"
+ footer
+  p.status
+   span.loaded "20 loaded so far"
+   span "Not saved yet. Saving changes no transactions."
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "Rule preview"
+   p.subtitle "Rule 11, as edited"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:1" title="Saves the rule, which makes the changes listed here." "Save rule"
+  button type="button" data-do="action:2" title="Changes the rule's conditions or what it sets; you see the effect before saving." "Edit"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.detail
+   dl
+    div.item
+     dt "When"
+     dd "merchant contains “ukejo”"
+   h2 "Sets"
+   dl
+    div.item
+     dt "Category"
+     dd "Dining Out"
+    div.item
+     dt "Merchant name"
+     dd.s-muted "Left as it is"
+  section.stats
+   dl.tiles
+    div.tile title="Transactions the rule's conditions fit, in all accounts and months."
+     dt "Matches"
+     dd "136"
+    div.tile title="Transactions that would move to another category, or to none."
+     dt "Category changes"
+     dd.s-muted "0"
+    div.tile title="Transactions whose merchant would be shown under another name."
+     dt "Name changes"
+     dd.s-muted "0"
+  section.text
+   p "25 of the matches keep what a rule tested before this one gives."
+  section.text
+   p.s-strong "The transactions it matches"
+  section.list
+   table.elastic-2
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Statement text"
+      th.right scope="col" "Amount"
+      th scope="col" "Category"
+      th.elastic scope="col"
+       span.cut "Merchant name"
+      th scope="col" "Date"
+    tbody
+     tr.data.opens data-row="tr4pem2z4eie62qsamhxeffrj"
+      td.elastic title="UKEJO ISO."
+       span.cut "UKEJO ISO."
+      td.right.s-good "$4,777.40"
+      td.s-muted "Account Transfers"
+      td.elastic.s-muted title="Ukejo Payroll"
+       span.cut "Ukejo Payroll"
+      td "Apr 25, 2025"
+     tr.data.opens data-row="tuzazvp7oy2gmpmd2giuoecsj"
+      td.elastic title="UKEJO ISO."
+       span.cut "UKEJO ISO."
+      td.right.s-good "$9,821.39"
+      td.s-muted "Account Transfers"
+      td.elastic.s-muted title="Ukejo Payroll"
+       span.cut "Ukejo Payroll"
+      td "Apr 4, 2025"
+     tr.data.opens data-row="tbwqwjr5aamxj23xve7onx3dg"
+      td.elastic title="UKEJO ISO."
+       span.cut "UKEJO ISO."
+      td.right.s-good "$8,042.55"
+      td.s-muted "Account Transfers"
+      td.elastic.s-muted title="Ukejo Payroll"
+       span.cut "Ukejo Payroll"
+      td "Mar 28, 2025"
+     tr.data.opens data-row="tbszk7zpxqfpoxcswds6ynmyt"
+      td.elastic title="UKEJO UM OROVUTA"
+       span.cut "UKEJO UM OROVUTA"
+      td.right "-$2,382.45"
+      td.s-muted "Dining Out"
+      td.elastic.s-muted title="Ukejo Um Orovuta"
+       span.cut "Ukejo Um Orovuta"
+      td "Mar 26, 2025"
+     tr.data.opens data-row="tcshtawe2lw6suwuwbr34wjqh"
+      td.elastic title="UKEJO UM OROVUTA"
+       span.cut "UKEJO UM OROVUTA"
+      td.right "-$193,160.56"
+      td.s-muted "Dining Out"
+      td.elastic.s-muted title="Ukejo Um Orovuta"
+       span.cut "Ukejo Um Orovuta"
+      td "Mar 26, 2025"
+     tr.data.opens data-row="tljw3bdod7wnpbvoy7hrzeudb"
+      td.elastic title="UKEJO ISO."
+       span.cut "UKEJO ISO."
+      td.right.s-good "$29,916.21"
+      td.s-muted "Account Transfers"
+      td.elastic.s-muted title="Ukejo Payroll"
+       span.cut "Ukejo Payroll"
+      td "Mar 14, 2025"
+     tr.data.opens data-row="tmvj4kgchm4daik7eb2zobgdq"
+      td.elastic title="UKEJO ISO."
+       span.cut "UKEJO ISO."
+      td.right.s-good "$1,846.41"
+      td.s-muted "Account Transfers"
+      td.elastic.s-muted title="Ukejo Payroll"
+       span.cut "Ukejo Payroll"
+      td "Feb 28, 2025"
+     tr.data.opens data-row="t3m757hjrsxld6jqlbsrl6p6j"
+      td.elastic title="UKEJO ISO."
+       span.cut "UKEJO ISO."
+      td.right.s-good "$3,368.52"
+      td.s-muted "Account Transfers"
+      td.elastic.s-muted title="Ukejo Payroll"
+       span.cut "Ukejo Payroll"
+      td "Feb 14, 2025"
+     tr.data.opens data-row="tymvmehngjh46wmj7pzz25lm6"
+      td.elastic title="UKEJO ISO."
+       span.cut "UKEJO ISO."
+      td.right.s-good "$3,368.52"
+      td.s-muted "Account Transfers"
+      td.elastic.s-muted title="Ukejo Payroll"
+       span.cut "Ukejo Payroll"
+      td "Jan 31, 2025"
+     tr.data.opens data-row="to2sms4awxbxtjspwalgsihnb"
+      td.elastic title="UKEJO ISO."
+       span.cut "UKEJO ISO."
+      td.right.s-good "$1,846.41"
+      td.s-muted "Account Transfers"
+      td.elastic.s-muted title="Ukejo Payroll"
+       span.cut "Ukejo Payroll"
+      td "Jan 17, 2025"
+     tr.data.opens data-row="tpu7b2f3ca2jntp7amms6vpk6"
+      td.elastic title="UKEJO ISO."
+       span.cut "UKEJO ISO."
+      td.right.s-good "$1,740.33"
+      td.s-muted "Account Transfers"
+      td.elastic.s-muted title="Ukejo Payroll"
+       span.cut "Ukejo Payroll"
+      td "Jan 3, 2025"
+     tr.data.opens data-row="t2iilh5wroofsqilhwkt6s43r"
+      td.elastic title="UKEJO ISO."
+       span.cut "UKEJO ISO."
+      td.right.s-good "$1,740.33"
+      td.s-muted "Account Transfers"
+      td.elastic.s-muted title="Ukejo Payroll"
+       span.cut "Ukejo Payroll"
+      td "Dec 20, 2024"
+     tr.data.opens data-row="t3b34cm2sfju3vlvhuhokdvji"
+      td.elastic title="UKEJO ISO."
+       span.cut "UKEJO ISO."
+      td.right.s-good "$7,223.26"
+      td.s-muted "Account Transfers"
+      td.elastic.s-muted title="Ukejo Payroll"
+       span.cut "Ukejo Payroll"
+      td "Dec 5, 2024"
+     tr.data.opens data-row="tlhinwymvrfnpccsfctjq33xi"
+      td.elastic title="UKEJO ISO."
+       span.cut "UKEJO ISO."
+      td.right.s-good "$1,740.33"
+      td.s-muted "Account Transfers"
+      td.elastic.s-muted title="Ukejo Payroll"
+       span.cut "Ukejo Payroll"
+      td "Nov 21, 2024"
+     tr.data.opens data-row="tpf47v7botjnu3php2uqpivda"
+      td.elastic title="UKEJO ISO."
+       span.cut "UKEJO ISO."
+      td.right.s-good "$7,223.26"
+      td.s-muted "Account Transfers"
+      td.elastic.s-muted title="Ukejo Payroll"
+       span.cut "Ukejo Payroll"
+      td "Nov 8, 2024"
+     tr.data.opens data-row="t5pp2zidzy5oehgyw3y6famp5"
+      td.elastic title="UKEJO ISO."
+       span.cut "UKEJO ISO."
+      td.right.s-good "$1,740.33"
+      td.s-muted "Account Transfers"
+      td.elastic.s-muted title="Ukejo Payroll"
+       span.cut "Ukejo Payroll"
+      td "Oct 25, 2024"
+     tr.data.opens data-row="thgylkaeoascy76coczwdleae"
+      td.elastic title="UKEJO ISO."
+       span.cut "UKEJO ISO."
+      td.right.s-good "$6,347.14"
+      td.s-muted "Account Transfers"
+      td.elastic.s-muted title="Ukejo Payroll"
+       span.cut "Ukejo Payroll"
+      td "Oct 11, 2024"
+     tr.data.opens data-row="tejuye2zmogrrr7wxcd6rjrwu"
+      td.elastic title="UKEJO ISO."
+       span.cut "UKEJO ISO."
+      td.right.s-good "$1,977.58"
+      td.s-muted "Account Transfers"
+      td.elastic.s-muted title="Ukejo Payroll"
+       span.cut "Ukejo Payroll"
+      td "Sep 27, 2024"
+     tr.data.opens data-row="t3rhrcstsolazbqblb35kvcqb"
+      td.elastic title="UKEJO ISO."
+       span.cut "UKEJO ISO."
+      td.right.s-good "$1,977.58"
+      td.s-muted "Account Transfers"
+      td.elastic.s-muted title="Ukejo Payroll"
+       span.cut "Ukejo Payroll"
+      td "Sep 13, 2024"
+     tr.data.opens data-row="thj2snhpnivminjb3lkwxk2ix"
+      td.elastic title="UKEJO ISO."
+       span.cut "UKEJO ISO."
+      td.right.s-good "$4,052.72"
+      td.s-muted "Account Transfers"
+      td.elastic.s-muted title="Ukejo Payroll"
+       span.cut "Ukejo Payroll"
+      td "Aug 30, 2024"
+   p.more
+    button type="button" data-do="more:4" "Load more rows"
+ footer
+  p.status
+   span.loaded "20 loaded so far"
+   span "Not saved yet. Saving changes no transactions."
+== 1280 ==
+as at 800

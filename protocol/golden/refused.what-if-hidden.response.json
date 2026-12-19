@@ -1,0 +1,5 @@
+{
+  "jsonrpc": "2.0",
+  "id": 399,
+  "error": {"code": -32000, "message": "Only a spend can be marked what if, and this transaction is hidden."}
+}

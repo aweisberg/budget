@@ -1,0 +1,29 @@
+golden: import.reparse.nothing.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ Reparse the imported files?                                  │                                      |
+|                                      │                                                              │                                      |
+|                                      │ Every file that is not withdrawn is read again from the      │                                      |
+|                                      │ archive with the parsers of this version. What reads         │                                      |
+|                                      │ differently is added to the history; nothing is deleted.     │                                      |
+|                                      │ Nothing would change: all 7 files read as before.            │                                      |
+|                                      │ A snapshot of the database is taken first.                   │                                      |
+|                                      │                                                              │                                      |
+|                                      │  Reparse   Enter confirms, Esc cancels.                      │                                      |
+|                                      └──────────────────────────────────────────────────────────────┘                                      |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|? help                                                                                                                                      |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

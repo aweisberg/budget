@@ -1,0 +1,29 @@
+golden: rule.preview.bad-values.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ New rule                                                     │                                      |
+|                                      │                                                              │                                      |
+|                                      │ Every condition must match. Text is compared ignoring case,  │                                      |
+|                                      │ and a shorter text matches more.                             │                                      |
+|                                      │ A merchant name is optional: left empty, each transaction    │                                      |
+|                                      │ keeps the name it shows now.                                 │                                      |
+|                                      │ Nothing is saved until you have seen what the rule would     │                                      |
+|                                      │ change.                                                      │                                      |
+|                                      │                                                              │                                      |
+|                                      │   Condition 1    description  the statement's text           │                                      |
+|                                      │   Operator 1     matches  a regular expression               │                                      |
+|                                      │ > Value 1        (unclosed                                   │                                      |
+|                                      │                  “(unclosed” is not a valid pattern:         │                                      |
+|                                      │                  Unclosed group.                             │                                      |
+|                                      │   Condition 2    account  an account's id                    │                                      |
+|                                      │   Operator 2     equals                                      │                                      |
+|                                      │   Value 2        savings                                     │                                      |
+|                                      │                  There is no account “savings”. The accounts │                                      |
+|                                      │                  are bofa-checking, citi-card,               │                                      |
+|                                      │                  robinhood-card, apple-card, citi-card-2.    │                                      |
+|                                      │   Condition 3    merchant  the source's merchant text        │                                      |
+|? help                                │   Operator 3     contains                                    │                                      |
+|                                      └──────────────────────────────────────────────────────────────┘                                      |
++--------------------------------------------------------------------------------------------------------------------------------------------+

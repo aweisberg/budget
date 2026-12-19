@@ -1,0 +1,111 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Import of 2 files"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:0" title="Stops the question Claude is working on; what it had found so far is dropped." "Stop Claude"
+  button type="button" data-do="action:2" title="Lists the transactions of the period that have no category yet." "Uncategorized"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-strong "Claude (opus, high) is looking at 97 transactions."
+  section.stats
+   dl.tiles
+    div.tile title="How many of the files chosen were read, checked and taken in."
+     dt "Files imported"
+     dd "1 of 2"
+    div.tile title="Charges the import brought that no earlier file had."
+     dt "Added"
+     dd "122"
+    div.tile title="Charges in the import that an earlier file had brought before."
+     dt "Already known"
+     dd "0"
+    div.tile title="Pending charges that went when the import brought them posted."
+     dt "Pending replaced"
+     dd "0"
+    div.tile title="Earlier charges that went: a newer file covers their dates without them."
+     dt "Superseded"
+     dd "0"
+    div.tile title="Transactions these files added that wait for a category."
+     dt "Uncategorized"
+     dd.s-warn "96"
+  section.list
+   div.records
+    div.record.data.opens data-row="i1"
+     div.first
+      span.title "citi-card-csv-2-early.csv"
+     div.second
+      span.subtitle "122 added, 0 already known"
+      span.status.s-good "Accepted"
+    div.record.data.opens data-row="i2"
+     div.first
+      span.title "bofa-checking-csv-1-early.csv"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-muted "Withdrawn"
+ footer
+  p.status
+   span "1 of 2 files imported, 122 transactions added, 96 without a category"
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "Import of 2 files"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:0" title="Stops the question Claude is working on; what it had found so far is dropped." "Stop Claude"
+  button type="button" data-do="action:2" title="Lists the transactions of the period that have no category yet." "Uncategorized"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-strong "Claude (opus, high) is looking at 97 transactions."
+  section.stats
+   dl.tiles
+    div.tile title="How many of the files chosen were read, checked and taken in."
+     dt "Files imported"
+     dd "1 of 2"
+    div.tile title="Charges the import brought that no earlier file had."
+     dt "Added"
+     dd "122"
+    div.tile title="Charges in the import that an earlier file had brought before."
+     dt "Already known"
+     dd "0"
+    div.tile title="Pending charges that went when the import brought them posted."
+     dt "Pending replaced"
+     dd "0"
+    div.tile title="Earlier charges that went: a newer file covers their dates without them."
+     dt "Superseded"
+     dd "0"
+    div.tile title="Transactions these files added that wait for a category."
+     dt "Uncategorized"
+     dd.s-warn "96"
+  section.list
+   table.elastic-2
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "File"
+      th scope="col" "State"
+      th scope="col" "Account"
+      th.elastic scope="col"
+       span.cut "Result"
+    tbody
+     tr.data.opens data-row="i1"
+      td.elastic title="citi-card-csv-2-early.csv"
+       span.cut "citi-card-csv-2-early.csv"
+      td.s-good "Accepted"
+      td "Citi Card"
+      td.elastic title="122 added, 0 already known"
+       span.cut "122 added, 0 already known"
+     tr.data.opens data-row="i2"
+      td.elastic title="bofa-checking-csv-1-early.csv"
+       span.cut "bofa-checking-csv-1-early.csv"
+      td.s-muted "Withdrawn"
+      td "BofA Checking"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+ footer
+  p.status
+   span "1 of 2 files imported, 122 transactions added, 96 without a category"
+== 1280 ==
+as at 800

@@ -1,0 +1,36 @@
+== 390 ==
+div.layer
+ section.sheet.form role="dialog" aria-modal="true" aria-label="Total" tabindex="-1" data-key="0"
+  h2 "Total"
+  p.says "No total in March 2026."
+  p.says "The total is what may be spent in a month, over all accounts. What the budgets do not take of it is discretionary, and what a month leaves of that rolls over to the next."
+  p.says "The amount holds from From month on and replaces any change that started later. Earlier months keep the total they had."
+  p.says "Until month is its last month; later ones stay as they were."
+  p.says.s-warn "The plan begins in that month: nothing rolls over into it, so every budget starts there from its amount, whatever it had left before."
+  label.field
+   span.label
+    "Amount"
+    span.required "required"
+   input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" inputmode="decimal" data-field="0" aria-required="true"
+  label.field
+   span.label
+    "For each"
+    span.required "required"
+   select data-field="1" aria-required="true"
+    option value="0" selected="selected" "Month"
+    option value="1" "Year — a twelfth of it each month"
+  label.field
+   span.label
+    "From month"
+    span.required "required"
+   input type="month" placeholder="YYYY-MM" value="2026-03" data-field="2" aria-required="true"
+  label.field
+   span.label "Until month"
+   input type="month" placeholder="YYYY-MM" data-field="3"
+  div.buttons
+   button.primary type="button" data-do="submit" "Save"
+   button type="button" data-do="back" "Cancel"
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

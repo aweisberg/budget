@@ -1,0 +1,887 @@
+== 390 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Transactions"
+   p.subtitle "March 2023"
+  button.step.next type="button" data-do="action:3" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:4" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:10" title="Unmarks every what-if of the period shown; no transaction is changed." "Clear what-ifs"
+  button.rest type="button" data-do="rest" "More"
+ main
+  section.list
+   div.records
+    div.record.data.opens data-row="tfi5pwf54xsglwajjqg24xbk7"
+     div.first
+      span.title "Fivop"
+      span.value "-$93.32"
+     div.second
+      span.subtitle "Uncategorized"
+      span.status "Mar 31"
+     button.menu type="button" aria-label="Actions for Fivop" data-do="menu:tfi5pwf54xsglwajjqg24xbk7" "…"
+    div.record.data.opens data-row="t7skjqcg5l7il47eg65s5u7x5"
+     div.first
+      span.title "Ugudejof Kizilu"
+      span.value "-$24.88"
+     div.second
+      span.subtitle "Groceries"
+      span.status "Mar 31"
+     button.menu type="button" aria-label="Actions for Ugudejof Kizilu" data-do="menu:t7skjqcg5l7il47eg65s5u7x5" "…"
+    div.record.data.opens data-row="t6htvc3ihrcgrf6tlslfk334b"
+     div.first
+      span.title "Ukejo"
+      span.value "-$50.38"
+     div.second
+      span.subtitle "Dining Out"
+      span.status "Mar 31"
+     button.menu type="button" aria-label="Actions for Ukejo" data-do="menu:t6htvc3ihrcgrf6tlslfk334b" "…"
+    div.record.data.opens data-row="tatmke3nqlayno32jpmxy2vio"
+     div.first
+      span.title "Fivop Vemele Podet Tit"
+      span.value "-$84.45"
+     div.second
+      span.subtitle "Uncategorized"
+      span.status "Mar 26"
+     button.menu type="button" aria-label="Actions for Fivop Vemele Podet Tit" data-do="menu:tatmke3nqlayno32jpmxy2vio" "…"
+    div.record.data.opens data-row="tzn4ctkt43lr7oiz3ygsrj5oy"
+     div.first
+      span.title "VoCitine'r ⊘"
+      span.value.s-accent "-$88.18"
+     div.second
+      span.subtitle "Groceries"
+      span.status "Mar 24"
+     button.menu type="button" aria-label="Actions for VoCitine'r ⊘" data-do="menu:tzn4ctkt43lr7oiz3ygsrj5oy" "…"
+    div.record.data.opens data-row="tgcjnaygiu5djekx26k5qqiid"
+     div.first
+      span.title "Etezud'"
+      span.value "-$8.32"
+     div.second
+      span.subtitle "Groceries"
+      span.status "Mar 24"
+     button.menu type="button" aria-label="Actions for Etezud'" data-do="menu:tgcjnaygiu5djekx26k5qqiid" "…"
+    div.record.data.opens data-row="txlcqfihthjks5h4rycexp2t7"
+     div.first
+      span.title "Fivop"
+      span.value "-$56.90"
+     div.second
+      span.subtitle "Uncategorized"
+      span.status "Mar 22"
+     button.menu type="button" aria-label="Actions for Fivop" data-do="menu:txlcqfihthjks5h4rycexp2t7" "…"
+    div.record.data.opens data-row="tnli2qfico3xdzs3pnervj2wy"
+     div.first
+      span.title "Tepi"
+      span.value "-$406.24"
+     div.second
+      span.subtitle "Uncategorized"
+      span.status "Mar 21"
+     button.menu type="button" aria-label="Actions for Tepi" data-do="menu:tnli2qfico3xdzs3pnervj2wy" "…"
+    div.record.data.opens data-row="tbzkvmrfu37x3vx6p2hpwyw7v"
+     div.first
+      span.title "Ugudejof Ugehigu Loveg"
+      span.value "-$24.88"
+     div.second
+      span.subtitle "Groceries"
+      span.status "Mar 20"
+     button.menu type="button" aria-label="Actions for Ugudejof Ugehigu Loveg" data-do="menu:tbzkvmrfu37x3vx6p2hpwyw7v" "…"
+    div.record.data.opens data-row="t5du6wqpv2tultq4xno7wjhaa"
+     div.first
+      span.title "Ukejo Evadejab"
+      span.value "-$4.39"
+     div.second
+      span.subtitle "Dining Out"
+      span.status "Mar 20"
+     button.menu type="button" aria-label="Actions for Ukejo Evadejab" data-do="menu:t5du6wqpv2tultq4xno7wjhaa" "…"
+    div.record.data.opens data-row="t6skz3ayezjazaudixe2hw6bu"
+     div.first
+      span.title "Ukejo Evadejab"
+      span.value "-$80.78"
+     div.second
+      span.subtitle "Dining Out"
+      span.status "Mar 19"
+     button.menu type="button" aria-label="Actions for Ukejo Evadejab" data-do="menu:t6skz3ayezjazaudixe2hw6bu" "…"
+    div.record.data.opens data-row="tnu7e65swxsyqk4imyqcwzy5u"
+     div.first
+      span.title "VoCitine'r"
+      span.value "-$5.56"
+     div.second
+      span.subtitle "Groceries"
+      span.status "Mar 18"
+     button.menu type="button" aria-label="Actions for VoCitine'r" data-do="menu:tnu7e65swxsyqk4imyqcwzy5u" "…"
+    div.record.data.opens data-row="thbbzkatynq2lpt3khf46kaah"
+     div.first
+      span.title "Fivop Ezihabe Ofahiseb"
+      span.value "-$16.79"
+     div.second
+      span.subtitle "Uncategorized"
+      span.status "Mar 18"
+     button.menu type="button" aria-label="Actions for Fivop Ezihabe Ofahiseb" data-do="menu:thbbzkatynq2lpt3khf46kaah" "…"
+    div.record.data.opens data-row="t4bt7zfddwwwz7ypoegbta36e"
+     div.first
+      span.title "Safojekiles"
+      span.value "-$21.30"
+     div.second
+      span.subtitle "Groceries"
+      span.status "Mar 16"
+     button.menu type="button" aria-label="Actions for Safojekiles" data-do="menu:t4bt7zfddwwwz7ypoegbta36e" "…"
+    div.record.data.opens data-row="txv7kmpouzwwalerctcuj2zcl"
+     div.first
+      span.title "Urim"
+      span.value "-$87.48"
+     div.second
+      span.subtitle "Uncategorized"
+      span.status "Mar 15"
+     button.menu type="button" aria-label="Actions for Urim" data-do="menu:txv7kmpouzwwalerctcuj2zcl" "…"
+    div.record.data.opens data-row="tttt7z5feim6lmgc62vtxtwcp"
+     div.first
+      span.title "Ivar Use"
+      span.value "-$42.13"
+     div.second
+      span.subtitle "Uncategorized"
+      span.status "Mar 12"
+     button.menu type="button" aria-label="Actions for Ivar Use" data-do="menu:tttt7z5feim6lmgc62vtxtwcp" "…"
+    div.record.data.opens data-row="t2gw4vqvcz37fjve6nyf2b6kk"
+     div.first
+      span.title "Urim"
+      span.value "-$74.36"
+     div.second
+      span.subtitle "Uncategorized"
+      span.status "Mar 12"
+     button.menu type="button" aria-label="Actions for Urim" data-do="menu:t2gw4vqvcz37fjve6nyf2b6kk" "…"
+    div.record.data.opens data-row="t7fbaxpdoackt4o72yfule6uu"
+     div.first
+      span.title "Etezud' ⊘"
+      span.value.s-accent "-$90.00"
+     div.second
+      span.subtitle "Groceries"
+      span.status "Mar 12"
+     button.menu type="button" aria-label="Actions for Etezud' ⊘" data-do="menu:t7fbaxpdoackt4o72yfule6uu" "…"
+    div.record.data.opens data-row="twytzfk2qw4pgcwnf5ngfhsxs"
+     div.first
+      span.title "Ukejo Evadejab"
+      span.value "-$8.24"
+     div.second
+      span.subtitle "Dining Out"
+      span.status "Mar 11"
+     button.menu type="button" aria-label="Actions for Ukejo Evadejab" data-do="menu:twytzfk2qw4pgcwnf5ngfhsxs" "…"
+    div.record.data.opens data-row="tm7vnswux7suu2qtpqzoggv3a"
+     div.first
+      span.title "Fivop"
+      span.value "-$66.65"
+     div.second
+      span.subtitle "Uncategorized"
+      span.status "Mar 8"
+     button.menu type="button" aria-label="Actions for Fivop" data-do="menu:tm7vnswux7suu2qtpqzoggv3a" "…"
+    div.record.data.opens data-row="tfcnmm4rao4kmsrvbtgwrtnql"
+     div.first
+      span.title "Idahizo"
+      span.value "-$779.38"
+     div.second
+      span.subtitle "Uncategorized"
+      span.status "Mar 7"
+     button.menu type="button" aria-label="Actions for Idahizo" data-do="menu:tfcnmm4rao4kmsrvbtgwrtnql" "…"
+    div.record.data.opens data-row="tiqnekrygwp5tnix726jtrvjb"
+     div.first
+      span.title "Ach Deposit Internet Transfer From Account Ending In 3414"
+      span.value.s-payment "$860.07"
+     div.second
+      span.subtitle "Card payment"
+      span.status "Mar 6"
+     button.menu type="button" aria-label="Actions for Ach Deposit Internet Transfer From Account Ending In 3414" data-do="menu:tiqnekrygwp5tnix726jtrvjb" "…"
+    div.record.data.opens data-row="tbvci2bnxlakuxgsnqqitsxem"
+     div.first
+      span.title "Safojekiles"
+      span.value "-$25.34"
+     div.second
+      span.subtitle "Groceries"
+      span.status "Mar 5"
+     button.menu type="button" aria-label="Actions for Safojekiles" data-do="menu:tbvci2bnxlakuxgsnqqitsxem" "…"
+    div.record.data.opens data-row="tiqifqkkf44sk2kxeh2vrwktr"
+     div.first
+      span.title "Ugudejof Kizilu"
+      span.value "-$80.26"
+     div.second
+      span.subtitle "Groceries"
+      span.status "Mar 1"
+     button.menu type="button" aria-label="Actions for Ugudejof Kizilu" data-do="menu:tiqifqkkf44sk2kxeh2vrwktr" "…"
+    div.record.data.opens data-row="t5abqrhataaoi2bq6ivfmjhrd"
+     div.first
+      span.title "Ukejo ⊘"
+      span.value.s-accent "-$86.79"
+     div.second
+      span.subtitle "Dining Out"
+      span.status "Mar 1"
+     button.menu type="button" aria-label="Actions for Ukejo ⊘" data-do="menu:t5abqrhataaoi2bq6ivfmjhrd" "…"
+    div.foot
+     div.record.total
+      div.first
+       span.title.s-strong "Total"
+       span.value.s-strong "-$2,307.00"
+    div.record.total
+     div.first
+      span.title.s-payment "Card payments (not counted)"
+      span.value.s-payment "$860.07"
+    div.record.total
+     div.first
+      span.title.s-accent "Without 3 what-ifs (-$264.97)"
+      span.value.s-accent "-$2,042.03"
+ footer
+  p.status
+   span "25 transactions, newest first"
+== 800 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Transactions"
+   p.subtitle "March 2023"
+  button.step.next type="button" data-do="action:3" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:4" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:10" title="Unmarks every what-if of the period shown; no transaction is changed." "Clear what-ifs"
+  button type="button" data-do="action:12" title="Groups uncategorized transactions by merchant, so one rule can settle each group." "Patterns"
+  button type="button" data-do="action:13" title="Widens the period from this month to the whole year it is in." "By year"
+  button type="button" data-do="action:14" title="Lists each transaction by the text the bank wrote instead of its merchant name." "Show statement text"
+  button.rest type="button" data-do="rest" "More"
+ main
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       button type="button" data-do="sort:0:0" title="Sorts the list by merchant, A to Z."
+        span.cut "Merchant"
+      th.right scope="col"
+       button type="button" data-do="sort:0:1" title="Sorts the list by amount, largest charge first." "Amount"
+      th scope="col"
+       button type="button" data-do="sort:0:2" title="Sorts the list by kind, spends first." "Kind"
+      th scope="col"
+       button type="button" data-do="sort:0:3" title="Sorts the list by category, A to Z." "Category"
+      th scope="col" aria-sort="descending"
+       button type="button" data-do="sort:0:4" title="Sorts the list by date, oldest first." "Date"
+      th.end
+    tbody
+     tr.data.opens data-row="tfi5pwf54xsglwajjqg24xbk7"
+      td.elastic title="Fivop"
+       span.cut "Fivop"
+      td.right "-$93.32"
+      td "Spend"
+      td "Uncategorized"
+      td "Mar 31"
+      td.end
+       button.menu type="button" aria-label="Actions for Fivop" data-do="menu:tfi5pwf54xsglwajjqg24xbk7" "…"
+     tr.data.opens data-row="t7skjqcg5l7il47eg65s5u7x5"
+      td.elastic title="Ugudejof Kizilu"
+       span.cut "Ugudejof Kizilu"
+      td.right "-$24.88"
+      td "Spend"
+      td "Groceries"
+      td "Mar 31"
+      td.end
+       button.menu type="button" aria-label="Actions for Ugudejof Kizilu" data-do="menu:t7skjqcg5l7il47eg65s5u7x5" "…"
+     tr.data.opens data-row="t6htvc3ihrcgrf6tlslfk334b"
+      td.elastic title="Ukejo"
+       span.cut "Ukejo"
+      td.right "-$50.38"
+      td "Spend"
+      td "Dining Out"
+      td "Mar 31"
+      td.end
+       button.menu type="button" aria-label="Actions for Ukejo" data-do="menu:t6htvc3ihrcgrf6tlslfk334b" "…"
+     tr.data.opens data-row="tatmke3nqlayno32jpmxy2vio"
+      td.elastic title="Fivop Vemele Podet Tit"
+       span.cut "Fivop Vemele Podet Tit"
+      td.right "-$84.45"
+      td "Spend"
+      td "Uncategorized"
+      td "Mar 26"
+      td.end
+       button.menu type="button" aria-label="Actions for Fivop Vemele Podet Tit" data-do="menu:tatmke3nqlayno32jpmxy2vio" "…"
+     tr.data.opens data-row="tzn4ctkt43lr7oiz3ygsrj5oy"
+      td.elastic title="VoCitine'r ⊘"
+       span.cut "VoCitine'r ⊘"
+      td.right.s-accent "-$88.18"
+      td.s-accent "Spend, what if"
+      td "Groceries"
+      td "Mar 24"
+      td.end
+       button.menu type="button" aria-label="Actions for VoCitine'r ⊘" data-do="menu:tzn4ctkt43lr7oiz3ygsrj5oy" "…"
+     tr.data.opens data-row="tgcjnaygiu5djekx26k5qqiid"
+      td.elastic title="Etezud'"
+       span.cut "Etezud'"
+      td.right "-$8.32"
+      td "Spend"
+      td "Groceries"
+      td "Mar 24"
+      td.end
+       button.menu type="button" aria-label="Actions for Etezud'" data-do="menu:tgcjnaygiu5djekx26k5qqiid" "…"
+     tr.data.opens data-row="txlcqfihthjks5h4rycexp2t7"
+      td.elastic title="Fivop"
+       span.cut "Fivop"
+      td.right "-$56.90"
+      td "Spend"
+      td "Uncategorized"
+      td "Mar 22"
+      td.end
+       button.menu type="button" aria-label="Actions for Fivop" data-do="menu:txlcqfihthjks5h4rycexp2t7" "…"
+     tr.data.opens data-row="tnli2qfico3xdzs3pnervj2wy"
+      td.elastic title="Tepi"
+       span.cut "Tepi"
+      td.right "-$406.24"
+      td "Spend"
+      td "Uncategorized"
+      td "Mar 21"
+      td.end
+       button.menu type="button" aria-label="Actions for Tepi" data-do="menu:tnli2qfico3xdzs3pnervj2wy" "…"
+     tr.data.opens data-row="tbzkvmrfu37x3vx6p2hpwyw7v"
+      td.elastic title="Ugudejof Ugehigu Loveg"
+       span.cut "Ugudejof Ugehigu Loveg"
+      td.right "-$24.88"
+      td "Spend"
+      td "Groceries"
+      td "Mar 20"
+      td.end
+       button.menu type="button" aria-label="Actions for Ugudejof Ugehigu Loveg" data-do="menu:tbzkvmrfu37x3vx6p2hpwyw7v" "…"
+     tr.data.opens data-row="t5du6wqpv2tultq4xno7wjhaa"
+      td.elastic title="Ukejo Evadejab"
+       span.cut "Ukejo Evadejab"
+      td.right "-$4.39"
+      td "Spend"
+      td "Dining Out"
+      td "Mar 20"
+      td.end
+       button.menu type="button" aria-label="Actions for Ukejo Evadejab" data-do="menu:t5du6wqpv2tultq4xno7wjhaa" "…"
+     tr.data.opens data-row="t6skz3ayezjazaudixe2hw6bu"
+      td.elastic title="Ukejo Evadejab"
+       span.cut "Ukejo Evadejab"
+      td.right "-$80.78"
+      td "Spend"
+      td "Dining Out"
+      td "Mar 19"
+      td.end
+       button.menu type="button" aria-label="Actions for Ukejo Evadejab" data-do="menu:t6skz3ayezjazaudixe2hw6bu" "…"
+     tr.data.opens data-row="tnu7e65swxsyqk4imyqcwzy5u"
+      td.elastic title="VoCitine'r"
+       span.cut "VoCitine'r"
+      td.right "-$5.56"
+      td "Spend"
+      td "Groceries"
+      td "Mar 18"
+      td.end
+       button.menu type="button" aria-label="Actions for VoCitine'r" data-do="menu:tnu7e65swxsyqk4imyqcwzy5u" "…"
+     tr.data.opens data-row="thbbzkatynq2lpt3khf46kaah"
+      td.elastic title="Fivop Ezihabe Ofahiseb"
+       span.cut "Fivop Ezihabe Ofahiseb"
+      td.right "-$16.79"
+      td "Spend"
+      td "Uncategorized"
+      td "Mar 18"
+      td.end
+       button.menu type="button" aria-label="Actions for Fivop Ezihabe Ofahiseb" data-do="menu:thbbzkatynq2lpt3khf46kaah" "…"
+     tr.data.opens data-row="t4bt7zfddwwwz7ypoegbta36e"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+      td.right "-$21.30"
+      td "Spend"
+      td "Groceries"
+      td "Mar 16"
+      td.end
+       button.menu type="button" aria-label="Actions for Safojekiles" data-do="menu:t4bt7zfddwwwz7ypoegbta36e" "…"
+     tr.data.opens data-row="txv7kmpouzwwalerctcuj2zcl"
+      td.elastic title="Urim"
+       span.cut "Urim"
+      td.right "-$87.48"
+      td "Spend"
+      td "Uncategorized"
+      td "Mar 15"
+      td.end
+       button.menu type="button" aria-label="Actions for Urim" data-do="menu:txv7kmpouzwwalerctcuj2zcl" "…"
+     tr.data.opens data-row="tttt7z5feim6lmgc62vtxtwcp"
+      td.elastic title="Ivar Use"
+       span.cut "Ivar Use"
+      td.right "-$42.13"
+      td "Spend"
+      td "Uncategorized"
+      td "Mar 12"
+      td.end
+       button.menu type="button" aria-label="Actions for Ivar Use" data-do="menu:tttt7z5feim6lmgc62vtxtwcp" "…"
+     tr.data.opens data-row="t2gw4vqvcz37fjve6nyf2b6kk"
+      td.elastic title="Urim"
+       span.cut "Urim"
+      td.right "-$74.36"
+      td "Spend"
+      td "Uncategorized"
+      td "Mar 12"
+      td.end
+       button.menu type="button" aria-label="Actions for Urim" data-do="menu:t2gw4vqvcz37fjve6nyf2b6kk" "…"
+     tr.data.opens data-row="t7fbaxpdoackt4o72yfule6uu"
+      td.elastic title="Etezud' ⊘"
+       span.cut "Etezud' ⊘"
+      td.right.s-accent "-$90.00"
+      td.s-accent "Spend, what if"
+      td "Groceries"
+      td "Mar 12"
+      td.end
+       button.menu type="button" aria-label="Actions for Etezud' ⊘" data-do="menu:t7fbaxpdoackt4o72yfule6uu" "…"
+     tr.data.opens data-row="twytzfk2qw4pgcwnf5ngfhsxs"
+      td.elastic title="Ukejo Evadejab"
+       span.cut "Ukejo Evadejab"
+      td.right "-$8.24"
+      td "Spend"
+      td "Dining Out"
+      td "Mar 11"
+      td.end
+       button.menu type="button" aria-label="Actions for Ukejo Evadejab" data-do="menu:twytzfk2qw4pgcwnf5ngfhsxs" "…"
+     tr.data.opens data-row="tm7vnswux7suu2qtpqzoggv3a"
+      td.elastic title="Fivop"
+       span.cut "Fivop"
+      td.right "-$66.65"
+      td "Spend"
+      td "Uncategorized"
+      td "Mar 8"
+      td.end
+       button.menu type="button" aria-label="Actions for Fivop" data-do="menu:tm7vnswux7suu2qtpqzoggv3a" "…"
+     tr.data.opens data-row="tfcnmm4rao4kmsrvbtgwrtnql"
+      td.elastic title="Idahizo"
+       span.cut "Idahizo"
+      td.right "-$779.38"
+      td "Spend"
+      td "Uncategorized"
+      td "Mar 7"
+      td.end
+       button.menu type="button" aria-label="Actions for Idahizo" data-do="menu:tfcnmm4rao4kmsrvbtgwrtnql" "…"
+     tr.data.opens data-row="tiqnekrygwp5tnix726jtrvjb"
+      td.elastic title="Ach Deposit Internet Transfer From Account Ending In 3414"
+       span.cut "Ach Deposit Internet Transfer From Account Ending In 3414"
+      td.right.s-payment "$860.07"
+      td.s-payment "Card payment"
+      td "Card payment"
+      td "Mar 6"
+      td.end
+       button.menu type="button" aria-label="Actions for Ach Deposit Internet Transfer From Account Ending In 3414" data-do="menu:tiqnekrygwp5tnix726jtrvjb" "…"
+     tr.data.opens data-row="tbvci2bnxlakuxgsnqqitsxem"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+      td.right "-$25.34"
+      td "Spend"
+      td "Groceries"
+      td "Mar 5"
+      td.end
+       button.menu type="button" aria-label="Actions for Safojekiles" data-do="menu:tbvci2bnxlakuxgsnqqitsxem" "…"
+     tr.data.opens data-row="tiqifqkkf44sk2kxeh2vrwktr"
+      td.elastic title="Ugudejof Kizilu"
+       span.cut "Ugudejof Kizilu"
+      td.right "-$80.26"
+      td "Spend"
+      td "Groceries"
+      td "Mar 1"
+      td.end
+       button.menu type="button" aria-label="Actions for Ugudejof Kizilu" data-do="menu:tiqifqkkf44sk2kxeh2vrwktr" "…"
+     tr.data.opens data-row="t5abqrhataaoi2bq6ivfmjhrd"
+      td.elastic title="Ukejo ⊘"
+       span.cut "Ukejo ⊘"
+      td.right.s-accent "-$86.79"
+      td.s-accent "Spend, what if"
+      td "Dining Out"
+      td "Mar 1"
+      td.end
+       button.menu type="button" aria-label="Actions for Ukejo ⊘" data-do="menu:t5abqrhataaoi2bq6ivfmjhrd" "…"
+    tfoot
+     tr.total
+      td.elastic.s-strong "Total"
+      td.right.s-strong "-$2,307.00"
+      td
+      td
+      td
+      td.end
+     tr.total
+      td.elastic.s-payment "Card payments (not counted)"
+      td.right.s-payment "$860.07"
+      td
+      td
+      td
+      td.end
+     tr.total
+      td.elastic.s-accent "Without 3 what-ifs (-$264.97)"
+      td.right.s-accent "-$2,042.03"
+      td
+      td
+      td
+      td.end
+ footer
+  p.status
+   span "25 transactions, newest first"
+== 1280 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Transactions"
+   p.subtitle "March 2023"
+  button.step.next type="button" data-do="action:3" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:4" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:10" title="Unmarks every what-if of the period shown; no transaction is changed." "Clear what-ifs"
+  button type="button" data-do="action:12" title="Groups uncategorized transactions by merchant, so one rule can settle each group." "Patterns"
+  button type="button" data-do="action:13" title="Widens the period from this month to the whole year it is in." "By year"
+  button type="button" data-do="action:14" title="Lists each transaction by the text the bank wrote instead of its merchant name." "Show statement text"
+  button type="button" data-do="action:15" title="Chooses the column the list is in the order of, and which way round." "Sort"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   table.elastic-2
+    thead
+     tr
+      th.elastic scope="col"
+       button type="button" data-do="sort:0:0" title="Sorts the list by merchant, A to Z."
+        span.cut "Merchant"
+      th.right scope="col"
+       button type="button" data-do="sort:0:1" title="Sorts the list by amount, largest charge first." "Amount"
+      th scope="col"
+       button type="button" data-do="sort:0:2" title="Sorts the list by kind, spends first." "Kind"
+      th scope="col"
+       button type="button" data-do="sort:0:3" title="Sorts the list by category, A to Z." "Category"
+      th scope="col" aria-sort="descending"
+       button type="button" data-do="sort:0:4" title="Sorts the list by date, oldest first." "Date"
+      th scope="col"
+       button type="button" data-do="sort:0:5" title="Sorts the list by account, A to Z." "Account"
+      th.elastic scope="col"
+       button type="button" data-do="sort:0:6" title="Sorts the list by description, A to Z."
+        span.cut "Description"
+      th.end
+    tbody
+     tr.data.opens data-row="tfi5pwf54xsglwajjqg24xbk7"
+      td.elastic title="Fivop"
+       span.cut "Fivop"
+      td.right "-$93.32"
+      td "Spend"
+      td "Uncategorized"
+      td "Mar 31"
+      td "Apple Card"
+      td.elastic title="FIVOP EZIHABE OFAHISEB3 TURITIVU INUH ZUVAN GEFURIH11877 RO USA"
+       span.cut "FIVOP EZIHABE OFAHISEB3 TURITIVU INUH ZUVAN GEFURIH11877 RO USA"
+      td.end
+       button.menu type="button" aria-label="Actions for Fivop" data-do="menu:tfi5pwf54xsglwajjqg24xbk7" "…"
+     tr.data.opens data-row="t7skjqcg5l7il47eg65s5u7x5"
+      td.elastic title="Ugudejof Kizilu"
+       span.cut "Ugudejof Kizilu"
+      td.right "-$24.88"
+      td "Spend"
+      td "Groceries"
+      td "Mar 31"
+      td "Apple Card"
+      td.elastic title="UGUDEJOF KIZILU 158 OKULEBU ITU AMI9815 UGUDEJOF.JAK 79896 PU USA"
+       span.cut "UGUDEJOF KIZILU 158 OKULEBU ITU AMI9815 UGUDEJOF.JAK 79896 PU USA"
+      td.end
+       button.menu type="button" aria-label="Actions for Ugudejof Kizilu" data-do="menu:t7skjqcg5l7il47eg65s5u7x5" "…"
+     tr.data.opens data-row="t6htvc3ihrcgrf6tlslfk334b"
+      td.elastic title="Ukejo"
+       span.cut "Ukejo"
+      td.right "-$50.38"
+      td "Spend"
+      td "Dining Out"
+      td "Mar 31"
+      td "Apple Card"
+      td.elastic title="UKEJO.JAK/ABAG JIF UKEJO RICA GUN 020-618-1678 90980 PU USA"
+       span.cut "UKEJO.JAK/ABAG JIF UKEJO RICA GUN 020-618-1678 90980 PU USA"
+      td.end
+       button.menu type="button" aria-label="Actions for Ukejo" data-do="menu:t6htvc3ihrcgrf6tlslfk334b" "…"
+     tr.data.opens data-row="tatmke3nqlayno32jpmxy2vio"
+      td.elastic title="Fivop Vemele Podet Tit"
+       span.cut "Fivop Vemele Podet Tit"
+      td.right "-$84.45"
+      td "Spend"
+      td "Uncategorized"
+      td "Mar 26"
+      td "Apple Card"
+      td.elastic title="FIVOP VEMELE PODET TIT15 GUVUHA CI ZUVAN GUSUK 42048 DI USA"
+       span.cut "FIVOP VEMELE PODET TIT15 GUVUHA CI ZUVAN GUSUK 42048 DI USA"
+      td.end
+       button.menu type="button" aria-label="Actions for Fivop Vemele Podet Tit" data-do="menu:tatmke3nqlayno32jpmxy2vio" "…"
+     tr.data.opens data-row="tzn4ctkt43lr7oiz3ygsrj5oy"
+      td.elastic title="VoCitine'r ⊘"
+       span.cut "VoCitine'r ⊘"
+      td.right.s-accent "-$88.18"
+      td.s-accent "Spend, what if"
+      td "Groceries"
+      td "Mar 24"
+      td "Apple Card"
+      td.elastic title="HOSIPAFOB 25647 IGOJ OZIR B-82 KAJOM RORA 5K TUVUGIZE 43 UGAJAVAB 15400 RO USA"
+       span.cut "HOSIPAFOB 25647 IGOJ OZIR B-82 KAJOM RORA 5K TUVUGIZE 43 UGAJAVAB 15400 RO USA"
+      td.end
+       button.menu type="button" aria-label="Actions for VoCitine'r ⊘" data-do="menu:tzn4ctkt43lr7oiz3ygsrj5oy" "…"
+     tr.data.opens data-row="tgcjnaygiu5djekx26k5qqiid"
+      td.elastic title="Etezud'"
+       span.cut "Etezud'"
+      td.right "-$8.32"
+      td "Spend"
+      td "Groceries"
+      td "Mar 24"
+      td "Apple Card"
+      td.elastic title="ETEZUD #716302 8 VEMELE PODET RUKI DO NOPEHA 03672 DI USA"
+       span.cut "ETEZUD #716302 8 VEMELE PODET RUKI DO NOPEHA 03672 DI USA"
+      td.end
+       button.menu type="button" aria-label="Actions for Etezud'" data-do="menu:tgcjnaygiu5djekx26k5qqiid" "…"
+     tr.data.opens data-row="txlcqfihthjks5h4rycexp2t7"
+      td.elastic title="Fivop"
+       span.cut "Fivop"
+      td.right "-$56.90"
+      td "Spend"
+      td "Uncategorized"
+      td "Mar 22"
+      td "Apple Card"
+      td.elastic title="FIVOP EZIHABE OFAHISEB3 TURITIVU INUH ZUVAN GEFURIH11877 RO USA"
+       span.cut "FIVOP EZIHABE OFAHISEB3 TURITIVU INUH ZUVAN GEFURIH11877 RO USA"
+      td.end
+       button.menu type="button" aria-label="Actions for Fivop" data-do="menu:txlcqfihthjks5h4rycexp2t7" "…"
+     tr.data.opens data-row="tnli2qfico3xdzs3pnervj2wy"
+      td.elastic title="Tepi"
+       span.cut "Tepi"
+      td.right "-$406.24"
+      td "Spend"
+      td "Uncategorized"
+      td "Mar 21"
+      td "Apple Card"
+      td.elastic title="TEPI 885 AHEFU OJ, EJUKE 693 ARAPUVOLEN 61957 OP USA"
+       span.cut "TEPI 885 AHEFU OJ, EJUKE 693 ARAPUVOLEN 61957 OP USA"
+      td.end
+       button.menu type="button" aria-label="Actions for Tepi" data-do="menu:tnli2qfico3xdzs3pnervj2wy" "…"
+     tr.data.opens data-row="tbzkvmrfu37x3vx6p2hpwyw7v"
+      td.elastic title="Ugudejof Ugehigu Loveg"
+       span.cut "Ugudejof Ugehigu Loveg"
+      td.right "-$24.88"
+      td "Spend"
+      td "Groceries"
+      td "Mar 20"
+      td "Apple Card"
+      td.elastic title="UGUDEJOF KIZILU 158 OKULEBU ITU AMI9815 UGUDEJOF.JAK 79896 PU USA"
+       span.cut "UGUDEJOF KIZILU 158 OKULEBU ITU AMI9815 UGUDEJOF.JAK 79896 PU USA"
+      td.end
+       button.menu type="button" aria-label="Actions for Ugudejof Ugehigu Loveg" data-do="menu:tbzkvmrfu37x3vx6p2hpwyw7v" "…"
+     tr.data.opens data-row="t5du6wqpv2tultq4xno7wjhaa"
+      td.elastic title="Ukejo Evadejab"
+       span.cut "Ukejo Evadejab"
+      td.right "-$4.39"
+      td "Spend"
+      td "Dining Out"
+      td "Mar 20"
+      td "Apple Card"
+      td.elastic title="UKEJO.JAK/ABAG JIF UKEJO RICA GUN 020-618-1678 90980 PU USA"
+       span.cut "UKEJO.JAK/ABAG JIF UKEJO RICA GUN 020-618-1678 90980 PU USA"
+      td.end
+       button.menu type="button" aria-label="Actions for Ukejo Evadejab" data-do="menu:t5du6wqpv2tultq4xno7wjhaa" "…"
+     tr.data.opens data-row="t6skz3ayezjazaudixe2hw6bu"
+      td.elastic title="Ukejo Evadejab"
+       span.cut "Ukejo Evadejab"
+      td.right "-$80.78"
+      td "Spend"
+      td "Dining Out"
+      td "Mar 19"
+      td "Apple Card"
+      td.elastic title="UKEJO.JAK/ABAG JIF UKEJO RICA GUN 020-618-1678 90980 PU USA"
+       span.cut "UKEJO.JAK/ABAG JIF UKEJO RICA GUN 020-618-1678 90980 PU USA"
+      td.end
+       button.menu type="button" aria-label="Actions for Ukejo Evadejab" data-do="menu:t6skz3ayezjazaudixe2hw6bu" "…"
+     tr.data.opens data-row="tnu7e65swxsyqk4imyqcwzy5u"
+      td.elastic title="VoCitine'r"
+       span.cut "VoCitine'r"
+      td.right "-$5.56"
+      td "Spend"
+      td "Groceries"
+      td "Mar 18"
+      td "Apple Card"
+      td.elastic title="HOSIPAFOB 1461 31 LECI CI REMUDAH 28300 DI USA"
+       span.cut "HOSIPAFOB 1461 31 LECI CI REMUDAH 28300 DI USA"
+      td.end
+       button.menu type="button" aria-label="Actions for VoCitine'r" data-do="menu:tnu7e65swxsyqk4imyqcwzy5u" "…"
+     tr.data.opens data-row="thbbzkatynq2lpt3khf46kaah"
+      td.elastic title="Fivop Ezihabe Ofahiseb"
+       span.cut "Fivop Ezihabe Ofahiseb"
+      td.right "-$16.79"
+      td "Spend"
+      td "Uncategorized"
+      td "Mar 18"
+      td "Apple Card"
+      td.elastic title="FIVOP EZIHABE OFAHISEB3 TURITIVU INUH ZUVAN GEFURIH11877 RO USA"
+       span.cut "FIVOP EZIHABE OFAHISEB3 TURITIVU INUH ZUVAN GEFURIH11877 RO USA"
+      td.end
+       button.menu type="button" aria-label="Actions for Fivop Ezihabe Ofahiseb" data-do="menu:thbbzkatynq2lpt3khf46kaah" "…"
+     tr.data.opens data-row="t4bt7zfddwwwz7ypoegbta36e"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+      td.right "-$21.30"
+      td "Spend"
+      td "Groceries"
+      td "Mar 16"
+      td "Apple Card"
+      td.elastic title="SAFOJEKILES 408 TOKECANED INUH EDUCECIZEH 36289 RO USA"
+       span.cut "SAFOJEKILES 408 TOKECANED INUH EDUCECIZEH 36289 RO USA"
+      td.end
+       button.menu type="button" aria-label="Actions for Safojekiles" data-do="menu:t4bt7zfddwwwz7ypoegbta36e" "…"
+     tr.data.opens data-row="txv7kmpouzwwalerctcuj2zcl"
+      td.elastic title="Urim"
+       span.cut "Urim"
+      td.right "-$87.48"
+      td "Spend"
+      td "Uncategorized"
+      td "Mar 15"
+      td "Apple Card"
+      td.elastic title="URIM *ZORI 518 BUHEZIP CI 6001749477 93071 PU USA"
+       span.cut "URIM *ZORI 518 BUHEZIP CI 6001749477 93071 PU USA"
+      td.end
+       button.menu type="button" aria-label="Actions for Urim" data-do="menu:txv7kmpouzwwalerctcuj2zcl" "…"
+     tr.data.opens data-row="tttt7z5feim6lmgc62vtxtwcp"
+      td.elastic title="Ivar Use"
+       span.cut "Ivar Use"
+      td.right "-$42.13"
+      td "Spend"
+      td "Uncategorized"
+      td "Mar 12"
+      td "Apple Card"
+      td.elastic title="RANIDUP.JAK 1820 DAMI VER R ATIRAZUHI 99181 AB USA"
+       span.cut "RANIDUP.JAK 1820 DAMI VER R ATIRAZUHI 99181 AB USA"
+      td.end
+       button.menu type="button" aria-label="Actions for Ivar Use" data-do="menu:tttt7z5feim6lmgc62vtxtwcp" "…"
+     tr.data.opens data-row="t2gw4vqvcz37fjve6nyf2b6kk"
+      td.elastic title="Urim"
+       span.cut "Urim"
+      td.right "-$74.36"
+      td "Spend"
+      td "Uncategorized"
+      td "Mar 12"
+      td "Apple Card"
+      td.elastic title="URIM *ZORI 518 BUHEZIP CI 6001749477 93071 PU USA"
+       span.cut "URIM *ZORI 518 BUHEZIP CI 6001749477 93071 PU USA"
+      td.end
+       button.menu type="button" aria-label="Actions for Urim" data-do="menu:t2gw4vqvcz37fjve6nyf2b6kk" "…"
+     tr.data.opens data-row="t7fbaxpdoackt4o72yfule6uu"
+      td.elastic title="Etezud' ⊘"
+       span.cut "Etezud' ⊘"
+      td.right.s-accent "-$90.00"
+      td.s-accent "Spend, what if"
+      td "Groceries"
+      td "Mar 12"
+      td "Apple Card"
+      td.elastic title="ETEZUD #148501 S38 317 KERUZUVU E SUPUNEB O I IRITEC 83480 RO USA"
+       span.cut "ETEZUD #148501 S38 317 KERUZUVU E SUPUNEB O I IRITEC 83480 RO USA"
+      td.end
+       button.menu type="button" aria-label="Actions for Etezud' ⊘" data-do="menu:t7fbaxpdoackt4o72yfule6uu" "…"
+     tr.data.opens data-row="twytzfk2qw4pgcwnf5ngfhsxs"
+      td.elastic title="Ukejo Evadejab"
+       span.cut "Ukejo Evadejab"
+      td.right "-$8.24"
+      td "Spend"
+      td "Dining Out"
+      td "Mar 11"
+      td "Apple Card"
+      td.elastic title="UKEJO.JAK/ABAG JIF UKEJO RICA GUN 020-618-1678 90980 PU USA"
+       span.cut "UKEJO.JAK/ABAG JIF UKEJO RICA GUN 020-618-1678 90980 PU USA"
+      td.end
+       button.menu type="button" aria-label="Actions for Ukejo Evadejab" data-do="menu:twytzfk2qw4pgcwnf5ngfhsxs" "…"
+     tr.data.opens data-row="tm7vnswux7suu2qtpqzoggv3a"
+      td.elastic title="Fivop"
+       span.cut "Fivop"
+      td.right "-$66.65"
+      td "Spend"
+      td "Uncategorized"
+      td "Mar 8"
+      td "Apple Card"
+      td.elastic title="FIVOP EZIHABE OFAHISEB3 TURITIVU INUH ZUVAN GEFURIH11877 RO USA"
+       span.cut "FIVOP EZIHABE OFAHISEB3 TURITIVU INUH ZUVAN GEFURIH11877 RO USA"
+      td.end
+       button.menu type="button" aria-label="Actions for Fivop" data-do="menu:tm7vnswux7suu2qtpqzoggv3a" "…"
+     tr.data.opens data-row="tfcnmm4rao4kmsrvbtgwrtnql"
+      td.elastic title="Idahizo"
+       span.cut "Idahizo"
+      td.right "-$779.38"
+      td "Spend"
+      td "Uncategorized"
+      td "Mar 7"
+      td "Apple Card"
+      td.elastic title="IDAHIZO ISUH/MA 58 TIT E129/T VOPE GUF KIDAMUFAS OVOF VOPE GUF VIFIJO"
+       span.cut "IDAHIZO ISUH/MA 58 TIT E129/T VOPE GUF KIDAMUFAS OVOF VOPE GUF VIFIJO"
+      td.end
+       button.menu type="button" aria-label="Actions for Idahizo" data-do="menu:tfcnmm4rao4kmsrvbtgwrtnql" "…"
+     tr.data.opens data-row="tiqnekrygwp5tnix726jtrvjb"
+      td.elastic title="Ach Deposit Internet Transfer From Account Ending In 3414"
+       span.cut "Ach Deposit Internet Transfer From Account Ending In 3414"
+      td.right.s-payment "$860.07"
+      td.s-payment "Card payment"
+      td "Card payment"
+      td "Mar 6"
+      td "Apple Card"
+      td.elastic title="ACH DEPOSIT INTERNET TRANSFER FROM ACCOUNT ENDING IN 3414"
+       span.cut "ACH DEPOSIT INTERNET TRANSFER FROM ACCOUNT ENDING IN 3414"
+      td.end
+       button.menu type="button" aria-label="Actions for Ach Deposit Internet Transfer From Account Ending In 3414" data-do="menu:tiqnekrygwp5tnix726jtrvjb" "…"
+     tr.data.opens data-row="tbvci2bnxlakuxgsnqqitsxem"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+      td.right "-$25.34"
+      td "Spend"
+      td "Groceries"
+      td "Mar 5"
+      td "Apple Card"
+      td.elastic title="SAFOJEKILES 408 TOKECANED INUH EDUCECIZEH 36289 RO USA"
+       span.cut "SAFOJEKILES 408 TOKECANED INUH EDUCECIZEH 36289 RO USA"
+      td.end
+       button.menu type="button" aria-label="Actions for Safojekiles" data-do="menu:tbvci2bnxlakuxgsnqqitsxem" "…"
+     tr.data.opens data-row="tiqifqkkf44sk2kxeh2vrwktr"
+      td.elastic title="Ugudejof Kizilu"
+       span.cut "Ugudejof Kizilu"
+      td.right "-$80.26"
+      td "Spend"
+      td "Groceries"
+      td "Mar 1"
+      td "Apple Card"
+      td.elastic title="UGUDEJOF KIZILU 158 OKULEBU ITU AMI9815 UGUDEJOF.JAK 79896 PU USA"
+       span.cut "UGUDEJOF KIZILU 158 OKULEBU ITU AMI9815 UGUDEJOF.JAK 79896 PU USA"
+      td.end
+       button.menu type="button" aria-label="Actions for Ugudejof Kizilu" data-do="menu:tiqifqkkf44sk2kxeh2vrwktr" "…"
+     tr.data.opens data-row="t5abqrhataaoi2bq6ivfmjhrd"
+      td.elastic title="Ukejo ⊘"
+       span.cut "Ukejo ⊘"
+      td.right.s-accent "-$86.79"
+      td.s-accent "Spend, what if"
+      td "Dining Out"
+      td "Mar 1"
+      td "Apple Card"
+      td.elastic title="UKEJO.JAK/ABAG JIF UKEJO RICA GUN 020-618-1678 90980 PU USA"
+       span.cut "UKEJO.JAK/ABAG JIF UKEJO RICA GUN 020-618-1678 90980 PU USA"
+      td.end
+       button.menu type="button" aria-label="Actions for Ukejo ⊘" data-do="menu:t5abqrhataaoi2bq6ivfmjhrd" "…"
+    tfoot
+     tr.total
+      td.elastic.s-strong "Total"
+      td.right.s-strong "-$2,307.00"
+      td
+      td
+      td
+      td
+      td.elastic
+      td.end
+     tr.total
+      td.elastic.s-payment "Card payments (not counted)"
+      td.right.s-payment "$860.07"
+      td
+      td
+      td
+      td
+      td.elastic
+      td.end
+     tr.total
+      td.elastic.s-accent "Without 3 what-ifs (-$264.97)"
+      td.right.s-accent "-$2,042.03"
+      td
+      td
+      td
+      td
+      td.elastic
+      td.end
+ footer
+  p.status
+   span "25 transactions, newest first"

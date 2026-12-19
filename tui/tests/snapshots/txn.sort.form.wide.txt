@@ -1,0 +1,29 @@
+golden: txn.sort.form.wide.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ Sort                                                         │                                      |
+|                                      │                                                              │                                      |
+|                                      │ Rows that are equal in the column are newest first.          │                                      |
+|                                      │                                                              │                                      |
+|                                      │ > Sort by                 ← → changes, type narrows          │                                      |
+|                                      │                        Merchant  A to Z                      │                                      |
+|                                      │                        Amount  largest charge first          │                                      |
+|                                      │                        Kind  spends first                    │                                      |
+|                                      │                        Category  A to Z                      │                                      |
+|                                      │                        Date  newest first                    │                                      |
+|                                      │                        Account  A to Z                       │                                      |
+|                                      │                        Description  A to Z                   │                                      |
+|                                      │   The other way round  no  space changes                     │                                      |
+|                                      │                                                              │                                      |
+|                                      │  Sort   Enter submits, Esc cancels.                          │                                      |
+|                                      └──────────────────────────────────────────────────────────────┘                                      |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|? help                                                                                                                                      |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

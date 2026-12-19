@@ -1,0 +1,608 @@
+{
+  "jsonrpc": "2.0",
+  "id": 103,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {
+        "method": "screen.transactions",
+        "params": {"from": "2024-08-01", "to": "2024-08-31", "account": "citi-card", "sort": "date"}
+      },
+      "title": "Transactions",
+      "subtitle": "August 2024 · Citi Card",
+      "blocks": [
+        {
+          "type": "list",
+          "fields": [
+            {
+              "name": "merchant",
+              "title": "Merchant",
+              "role": "title",
+              "priority": 1,
+              "align": "left",
+              "elastic": true,
+              "sort": {
+                "hint": "Sorts the list by merchant, A to Z.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {
+                    "from": "2024-08-01",
+                    "to": "2024-08-31",
+                    "account": "citi-card",
+                    "sort": "merchant",
+                    "nav": "replace"
+                  }
+                }
+              }
+            },
+            {
+              "name": "amount",
+              "title": "Amount",
+              "role": "value",
+              "priority": 2,
+              "align": "right",
+              "sort": {
+                "hint": "Sorts the list by amount, largest charge first.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {
+                    "from": "2024-08-01",
+                    "to": "2024-08-31",
+                    "account": "citi-card",
+                    "sort": "amount",
+                    "nav": "replace"
+                  }
+                }
+              }
+            },
+            {
+              "name": "kind",
+              "title": "Kind",
+              "role": "meta",
+              "priority": 5,
+              "align": "left",
+              "sort": {
+                "hint": "Sorts the list by kind, spends first.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {
+                    "from": "2024-08-01",
+                    "to": "2024-08-31",
+                    "account": "citi-card",
+                    "sort": "kind",
+                    "nav": "replace"
+                  }
+                }
+              }
+            },
+            {
+              "name": "category",
+              "title": "Category",
+              "role": "subtitle",
+              "priority": 3,
+              "align": "left",
+              "sort": {
+                "hint": "Sorts the list by category, A to Z.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {
+                    "from": "2024-08-01",
+                    "to": "2024-08-31",
+                    "account": "citi-card",
+                    "sort": "category",
+                    "nav": "replace"
+                  }
+                }
+              }
+            },
+            {
+              "name": "date",
+              "title": "Date",
+              "role": "status",
+              "priority": 4,
+              "align": "left",
+              "sort": {
+                "hint": "Sorts the list by date, oldest first.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {
+                    "from": "2024-08-01",
+                    "to": "2024-08-31",
+                    "account": "citi-card",
+                    "sort": "date",
+                    "reversed": true,
+                    "nav": "replace"
+                  }
+                }
+              },
+              "sorted": "descending"
+            },
+            {
+              "name": "account",
+              "title": "Account",
+              "role": "meta",
+              "priority": 6,
+              "align": "left",
+              "sort": {
+                "hint": "Sorts the list by account, A to Z.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {
+                    "from": "2024-08-01",
+                    "to": "2024-08-31",
+                    "account": "citi-card",
+                    "sort": "account",
+                    "nav": "replace"
+                  }
+                }
+              }
+            },
+            {
+              "name": "description",
+              "title": "Description",
+              "role": "meta",
+              "priority": 7,
+              "align": "left",
+              "elastic": true,
+              "sort": {
+                "hint": "Sorts the list by description, A to Z.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {
+                    "from": "2024-08-01",
+                    "to": "2024-08-31",
+                    "account": "citi-card",
+                    "sort": "description",
+                    "nav": "replace"
+                  }
+                }
+              }
+            }
+          ],
+          "rows": [
+            {
+              "id": "tmihwzflkmehjqysg5a5rakhk",
+              "kind": "data",
+              "cells": [
+                "Okekefi*AN06X8AD1",
+                "-$4.36",
+                "Spend",
+                "Uncategorized",
+                "Aug 30",
+                "Citi Card",
+                "Okekefi*AN06X8AD1 8985811382 OK null XXXXXXXXXXXX3773"
+              ],
+              "ref": {"txn": "tmihwzflkmehjqysg5a5rakhk"}
+            },
+            {
+              "id": "tipsbjc7l3pkjabnzrii3cvw4",
+              "kind": "data",
+              "cells": [
+                "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro",
+                "-$621.77",
+                "Spend",
+                "Uncategorized",
+                "Aug 28",
+                "Citi Card",
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+              ],
+              "ref": {"txn": "tipsbjc7l3pkjabnzrii3cvw4"}
+            },
+            {
+              "id": "te3ynayew4ngi3rudkcr4wmld",
+              "kind": "data",
+              "cells": [
+                {"text": "Thankyou Points Redeemed TY OR763066523", "style": "struck"},
+                {"text": "$485.85", "style": "struck"},
+                {"text": "Excluded: Points", "style": "struck"},
+                {"text": "Uncategorized", "style": "struck"},
+                {"text": "Aug 24", "style": "struck"},
+                {"text": "Citi Card", "style": "struck"},
+                {"text": "Thankyou Points Redeemed TY OR763066523", "style": "struck"}
+              ],
+              "ref": {"txn": "te3ynayew4ngi3rudkcr4wmld"}
+            },
+            {
+              "id": "tiriwin5vkr22ojg4olup7htv",
+              "kind": "data",
+              "cells": [
+                {"text": "Gu Unolifif.jak Agi Cazokubej Pu ✎", "style": "struck"},
+                {"text": "-$99.43", "style": "struck"},
+                {"text": "Excluded: Reimbursed", "style": "struck"},
+                {"text": "Groceries", "style": "struck"},
+                {"text": "Aug 23", "style": "struck"},
+                {"text": "Citi Card", "style": "struck"},
+                {"text": "GU UNOLIFIF.JAK AGI CAZOKUBEJ PU null XXXXXXXXXXXX9476", "style": "struck"}
+              ],
+              "ref": {"txn": "tiriwin5vkr22ojg4olup7htv"}
+            },
+            {
+              "id": "teducpqkard6evf7sd6agiuea",
+              "kind": "data",
+              "cells": [
+                "Ijofodi* Amavaponut Agi Cazokubej PU",
+                "-$4.35",
+                "Spend",
+                "Uncategorized",
+                "Aug 22",
+                "Citi Card",
+                "Ijofodi* Amavaponut Agi Cazokubej PU null XXXXXXXXXXXX3385"
+              ],
+              "ref": {"txn": "teducpqkard6evf7sd6agiuea"}
+            },
+            {
+              "id": "ttbnzgycedh3xuc4jdigdgr2y",
+              "kind": "data",
+              "cells": [
+                "Gagehimeleru Agi Cazokubej Pu ×2",
+                "-$98.36",
+                "Spend",
+                "Uncategorized",
+                "Aug 20",
+                "Citi Card",
+                "GAGEHIMELERU AGI CAZOKUBEJ PU null XXXXXXXXXXXX7723"
+              ],
+              "ref": {"txn": "ttbnzgycedh3xuc4jdigdgr2y"}
+            },
+            {
+              "id": "tez24ci7dwewzijzvupgmvdwg",
+              "kind": "data",
+              "cells": [
+                "Zodute Books",
+                "-$22.83",
+                "Spend",
+                "Uncategorized",
+                "Aug 16",
+                "Citi Card",
+                "ZODUTE *VijUvahErelebo NURILESE TAMU PU"
+              ],
+              "ref": {"txn": "tez24ci7dwewzijzvupgmvdwg"}
+            },
+            {
+              "id": "t662lwqfymnpzd6aldm6lmzod",
+              "kind": "data",
+              "cells": [
+                "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro",
+                "-$621.77",
+                "Spend",
+                "Housing",
+                "Aug 14",
+                "Citi Card",
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+              ],
+              "ref": {"txn": "t662lwqfymnpzd6aldm6lmzod"}
+            },
+            {
+              "id": "tvbkeph3j2yb3gqh3zd4nmaxq",
+              "kind": "data",
+              "cells": [
+                "Citi autopay",
+                {"text": "$328.45", "style": "payment"},
+                {"text": "Card payment", "style": "payment"},
+                "Card payment",
+                "Aug 13",
+                "Citi Card",
+                "AUTOPAY 549142659333872RAUTOPAY AUTO-PMT"
+              ],
+              "ref": {"txn": "tvbkeph3j2yb3gqh3zd4nmaxq"}
+            },
+            {
+              "id": "tfxnsikghiacrgkhsisvx2cnb",
+              "kind": "data",
+              "cells": [
+                "Gagehimeleru Agi Cazokubej Pu ×2",
+                "-$98.36",
+                "Spend",
+                "Uncategorized",
+                "Aug 13",
+                "Citi Card",
+                "GAGEHIMELERU AGI CAZOKUBEJ PU null XXXXXXXXXXXX7723"
+              ],
+              "ref": {"txn": "tfxnsikghiacrgkhsisvx2cnb"}
+            },
+            {
+              "id": "thzuo47ebvhzmp266px57w5qa",
+              "kind": "data",
+              "cells": [
+                "Vapubojonum Tevigen Agi Zugij Pu",
+                "-$18.42",
+                "Spend",
+                "Uncategorized",
+                "Aug 6",
+                "Citi Card",
+                "VAPUBOJONUM TEVIGEN AGI ZUGIJ PU"
+              ],
+              "ref": {"txn": "thzuo47ebvhzmp266px57w5qa"}
+            },
+            {
+              "id": "tigpovp2d4tmewllob2iu4qdk",
+              "kind": "data",
+              "cells": [
+                "Gagehimeleru Market ×1 of 2 ✎",
+                "-$49.18",
+                "Spend",
+                "Groceries",
+                "Aug 6",
+                "Citi Card",
+                "GAGEHIMELERU AGI CAZOKUBEJ PU null XXXXXXXXXXXX7723"
+              ],
+              "ref": {"txn": "tigpovp2d4tmewllob2iu4qdk"}
+            },
+            {
+              "id": "tnknfuph4utrto4sb7owq2k2h",
+              "kind": "data",
+              "cells": [
+                "Zebumus*Sohafotep Oko Ujoc Zuhi Mu",
+                "-$82.05",
+                "Spend",
+                "Uncategorized",
+                "Aug 5",
+                "Citi Card",
+                "ZEBUMUS*SOHAFOTEP OKO UJOC ZUHI MU null XXXXXXXXXXXX7563"
+              ],
+              "ref": {"txn": "tnknfuph4utrto4sb7owq2k2h"}
+            },
+            {
+              "id": "tntgvjdfe4krrrlgttgq7ueum",
+              "kind": "data",
+              "cells": [
+                "Ijofodi* Amavaponut Agi Cazokubej PU",
+                "-$1.50",
+                "Spend",
+                "Uncategorized",
+                "Aug 3",
+                "Citi Card",
+                "Ijofodi* Amavaponut Agi Cazokubej PU null XXXXXXXXXXXX3385"
+              ],
+              "ref": {"txn": "tntgvjdfe4krrrlgttgq7ueum"}
+            },
+            {
+              "id": "tmo5fv7p6jf6gykvnxc2koqh6",
+              "kind": "data",
+              "cells": [
+                "Okekefi*EC8EL88J1",
+                "-$4.36",
+                "Spend",
+                "Uncategorized",
+                "Aug 2",
+                "Citi Card",
+                "Okekefi*EC8EL88J1 8985811382 OK null XXXXXXXXXXXX3773"
+              ],
+              "ref": {"txn": "tmo5fv7p6jf6gykvnxc2koqh6"}
+            },
+            {
+              "kind": "total",
+              "cells": [
+                {"text": "Total", "style": "strong"},
+                {"text": "-$1,627.31", "style": "strong"},
+                "",
+                "",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "kind": "total",
+              "cells": [
+                {"text": "Card payments (not counted)", "style": "payment"},
+                {"text": "$328.45", "style": "payment"},
+                "",
+                "",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "kind": "total",
+              "cells": [
+                {"text": "Excluded (not counted)", "style": "excluded"},
+                {"text": "$386.42", "style": "excluded"},
+                "",
+                "",
+                "",
+                "",
+                ""
+              ]
+            }
+          ],
+          "select": "row",
+          "empty_text": "No transactions in August 2024."
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Open",
+          "hint": "Shows the transaction in full: its source, its history and what can be changed.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.transaction", "params": {}}
+        },
+        {
+          "id": "range",
+          "label": "Period",
+          "hint": "Chooses which month, year or dates this screen is about.",
+          "role": "normal",
+          "key": "p",
+          "scope": "screen",
+          "call": {
+            "method": "txn.range.form",
+            "params": {"screen": {"from": "2024-08-01", "to": "2024-08-31", "account": "citi-card", "sort": "date"}}
+          }
+        },
+        {
+          "id": "previous",
+          "label": "Earlier",
+          "hint": "Goes to the period just before the one shown.",
+          "role": "previous",
+          "key": "[",
+          "scope": "screen",
+          "call": {
+            "method": "screen.transactions",
+            "params": {
+              "from": "2024-07-01",
+              "to": "2024-07-31",
+              "account": "citi-card",
+              "sort": "date",
+              "nav": "replace"
+            }
+          }
+        },
+        {
+          "id": "next",
+          "label": "Later",
+          "hint": "Goes to the period just after the one shown.",
+          "role": "next",
+          "key": "]",
+          "scope": "screen",
+          "call": {
+            "method": "screen.transactions",
+            "params": {
+              "from": "2024-09-01",
+              "to": "2024-09-30",
+              "account": "citi-card",
+              "sort": "date",
+              "nav": "replace"
+            }
+          }
+        },
+        {
+          "id": "search",
+          "label": "Search",
+          "hint": "Finds transactions by text, account, category, kind, amount or date.",
+          "role": "normal",
+          "key": "/",
+          "scope": "screen",
+          "call": {
+            "method": "txn.search.form",
+            "params": {
+              "screen": {
+                "from": "2024-08-01",
+                "to": "2024-08-31",
+                "account": "citi-card",
+                "sort": "date",
+                "nav": "replace"
+              }
+            }
+          }
+        },
+        {
+          "id": "categorize",
+          "label": "Categorize",
+          "hint": "Gives the transaction a category you choose, which then wins over the rules.",
+          "role": "normal",
+          "key": "c",
+          "scope": "row",
+          "call": {"method": "txn.categorize.form", "params": {}}
+        },
+        {
+          "id": "exclude",
+          "label": "Exclude",
+          "hint": "Leaves the transaction out of spending and budgets, for a reason you choose.",
+          "role": "normal",
+          "key": "x",
+          "scope": "row",
+          "call": {"method": "txn.exclude.form", "params": {}}
+        },
+        {
+          "id": "note",
+          "label": "Note",
+          "hint": "Writes a note of your own on the transaction, or clears the one it has.",
+          "role": "normal",
+          "key": "n",
+          "scope": "row",
+          "call": {"method": "txn.note.form", "params": {}}
+        },
+        {
+          "id": "spread",
+          "label": "Spread",
+          "hint": "Counts a purchase in equal monthly parts instead of all in the month it was bought.",
+          "role": "normal",
+          "key": "s",
+          "scope": "row",
+          "call": {"method": "txn.spread.form", "params": {}}
+        },
+        {
+          "id": "what_if",
+          "label": "What if",
+          "hint": "Marks the transaction to see totals as if it were not spent; again to unmark.",
+          "role": "normal",
+          "key": "w",
+          "scope": "row",
+          "call": {"method": "txn.whatif", "params": {}}
+        },
+        {
+          "id": "rule",
+          "label": "Rule from this",
+          "hint": "Starts a rule from this transaction's text; you see its effect before saving.",
+          "role": "normal",
+          "key": "+",
+          "scope": "row",
+          "call": {"method": "rule.form", "params": {}}
+        },
+        {
+          "id": "patterns",
+          "label": "Patterns",
+          "hint": "Groups uncategorized transactions by merchant, so one rule can settle each group.",
+          "role": "normal",
+          "key": "P",
+          "scope": "screen",
+          "call": {"method": "screen.patterns", "params": {}}
+        },
+        {
+          "id": "by_year",
+          "label": "By year",
+          "hint": "Widens the period from this month to the whole year it is in.",
+          "role": "normal",
+          "key": "y",
+          "scope": "screen",
+          "call": {
+            "method": "screen.transactions",
+            "params": {
+              "from": "2024-01-01",
+              "to": "2024-12-31",
+              "account": "citi-card",
+              "sort": "date",
+              "nav": "replace"
+            }
+          }
+        },
+        {
+          "id": "merchant_text",
+          "label": "Show statement text",
+          "hint": "Lists each transaction by the text the bank wrote instead of its merchant name.",
+          "role": "normal",
+          "key": "v",
+          "scope": "screen",
+          "call": {
+            "method": "screen.transactions",
+            "params": {
+              "from": "2024-08-01",
+              "to": "2024-08-31",
+              "account": "citi-card",
+              "sort": "date",
+              "statement_text": true,
+              "nav": "replace"
+            }
+          }
+        },
+        {
+          "id": "sort",
+          "label": "Sort",
+          "hint": "Chooses the column the list is in the order of, and which way round.",
+          "role": "normal",
+          "key": "o",
+          "scope": "screen",
+          "call": {
+            "method": "txn.sort.form",
+            "params": {"screen": {"from": "2024-08-01", "to": "2024-08-31", "account": "citi-card", "sort": "date"}}
+          }
+        }
+      ],
+      "status": "15 transactions, newest first"
+    }
+  }
+}

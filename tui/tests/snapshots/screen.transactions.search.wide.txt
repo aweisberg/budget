@@ -1,0 +1,29 @@
+golden: screen.transactions.search.wide.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Transactions  Search · August 2024 · Citi Card · Spend · $25.00 or more                                                                     |
+|  Merchant                                     Amount  Kind   Category       Date ▼  Account    Description                                 |
+|> Kuteb Rote Of Kigakuze Zuvan Hotoren Ro    -$621.77  Spend  Uncategorized  Aug 28  Citi Card  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO     |
+|  Gagehimeleru Agi Cazokubej Pu ×2            -$98.36  Spend  Uncategorized  Aug 20  Citi Card  GAGEHIMELERU AGI CAZOKUBEJ PU null XXXXXXXX…|
+|  Kuteb Rote Of Kigakuze Zuvan Hotoren Ro    -$621.77  Spend  Housing        Aug 14  Citi Card  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO     |
+|  Gagehimeleru Agi Cazokubej Pu ×2            -$98.36  Spend  Uncategorized  Aug 13  Citi Card  GAGEHIMELERU AGI CAZOKUBEJ PU null XXXXXXXX…|
+|  Gagehimeleru Market ×1 of 2 ✎               -$49.18  Spend  Groceries      Aug 6   Citi Card  GAGEHIMELERU AGI CAZOKUBEJ PU null XXXXXXXX…|
+|  Zebumus*Sohafotep Oko Ujoc Zuhi Mu          -$82.05  Spend  Uncategorized  Aug 5   Citi Card  ZEBUMUS*SOHAFOTEP OKO UJOC ZUHI MU null XXX…|
+|  Total                                    -$1,571.49                                                                                       |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|enter Open  p Period  [ Earlier  ] Later  / Search  C Clear search  c Categorize  x Exclude  n Note  s Spread  w What if  ? help            |
+|6 transactions, newest first                                                                                                                |
++--------------------------------------------------------------------------------------------------------------------------------------------+

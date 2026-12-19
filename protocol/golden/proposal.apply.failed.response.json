@@ -1,0 +1,11 @@
+{
+  "jsonrpc": "2.0",
+  "id": 461,
+  "result": {
+    "nav": "reload",
+    "message": {
+      "level": "warn",
+      "text": "A line could not be applied, and nothing was written: The category “Clothing” is archived. Bring it back to use it in a rule."
+    }
+  }
+}

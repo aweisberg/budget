@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 345,
+  "method": "screen.transactions",
+  "params": {"from": "2026-03-01", "to": "2026-03-31", "client": {"protocol": 1, "kind": "tui", "size": "regular"}}
+}

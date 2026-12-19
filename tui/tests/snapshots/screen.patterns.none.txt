@@ -1,0 +1,29 @@
+golden: screen.patterns.none.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Patterns                                                                                                                                    |
+|  Uncategorized spending by merchant, over every account, the largest first. Open one to make its rule: say once what it is, and the list   |
+|  gets shorter.                                                                                                                             |
+|                                                                                                                                            |
+|  No uncategorized transactions: nothing is left to find.                                                                                   |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|enter Make a rule  ? help                                                                                                                   |
+|0 uncategorized transactions, 0 patterns                                                                                                    |
++--------------------------------------------------------------------------------------------------------------------------------------------+

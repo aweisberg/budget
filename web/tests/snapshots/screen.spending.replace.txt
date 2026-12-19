@@ -1,0 +1,190 @@
+== 390 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Spending"
+   p.subtitle "February 2023 – July 2023"
+  button.step.next type="button" data-do="action:3" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:4" title="Widens the period from this month to the whole year it is in." "By year"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   div.records
+    div.record.group
+     div.first
+      span.title "Lifestyle"
+      span.value "$93.41"
+    div.record.data.opens data-row="c12"
+     div.first
+      span.title "Dining Out"
+      span.value "$93.41"
+    div.record.group
+     div.first
+      span.title "Living"
+      span.value "$200.90"
+    div.record.data.opens data-row="c5"
+     div.first
+      span.title "Groceries"
+      span.value "$200.90"
+    div.record.data.opens data-row="uncategorized"
+     div.first
+      span.title.s-warn "Uncategorized"
+      span.value "$161.87"
+    div.foot
+     div.record.total
+      div.first
+       span.title "Total"
+       span.value "$456.18"
+ footer
+  p.status
+   span "A row opens its transactions of July 2023."
+== 800 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Spending"
+   p.subtitle "February 2023 – July 2023"
+  button.step.next type="button" data-do="action:3" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:4" title="Widens the period from this month to the whole year it is in." "By year"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Category"
+      th.right scope="col" "May 2023"
+      th.right scope="col" "Jun 2023"
+      th.right scope="col" "Jul 2023"
+      th.right scope="col" "Total"
+    tbody
+     tr.group
+      td "Lifestyle"
+      td.right "$322.85"
+      td.right "$93.41"
+      td.right "$93.41"
+      td.right "$992.35"
+     tr.data.opens data-row="c12"
+      td "Dining Out"
+      td.right "$322.85"
+      td.right "$93.41"
+      td.right "$93.41"
+      td.right "$992.35"
+     tr.group
+      td "Living"
+      td.right "$98.55"
+      td.right "$238.64"
+      td.right "$200.90"
+      td.right "$1,610.56"
+     tr.data.opens data-row="c5"
+      td "Groceries"
+      td.right "$98.55"
+      td.right "$238.64"
+      td.right "$200.90"
+      td.right "$1,610.56"
+     tr.data.opens data-row="uncategorized"
+      td.s-warn "Uncategorized"
+      td.right "$697.08"
+      td.right "$8,531.47"
+      td.right "$161.87"
+      td.right "$12,140.32"
+    tfoot
+     tr.total
+      td "Total"
+      td.right "$1,118.48"
+      td.right "$8,863.52"
+      td.right "$456.18"
+      td.right "$14,743.23"
+ footer
+  p.status
+   span "A row opens its transactions of July 2023."
+== 1280 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Spending"
+   p.subtitle "February 2023 – July 2023"
+  button.step.next type="button" data-do="action:3" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:4" title="Widens the period from this month to the whole year it is in." "By year"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Category"
+      th.right scope="col" "Feb 2023"
+      th.right scope="col" "Mar 2023"
+      th.right scope="col" "Apr 2023"
+      th.right scope="col" "May 2023"
+      th.right scope="col" "Jun 2023"
+      th.right scope="col" "Jul 2023"
+      th.right scope="col" "Total"
+    tbody
+     tr.group
+      td "Lifestyle"
+      td.right "$158.69"
+      td.right "$230.58"
+      td.right "$93.41"
+      td.right "$322.85"
+      td.right "$93.41"
+      td.right "$93.41"
+      td.right "$992.35"
+     tr.data.opens data-row="c12"
+      td "Dining Out"
+      td.right "$158.69"
+      td.right "$230.58"
+      td.right "$93.41"
+      td.right "$322.85"
+      td.right "$93.41"
+      td.right "$93.41"
+      td.right "$992.35"
+     tr.group
+      td "Living"
+      td.right "$447.43"
+      td.right "$368.72"
+      td.right "$256.32"
+      td.right "$98.55"
+      td.right "$238.64"
+      td.right "$200.90"
+      td.right "$1,610.56"
+     tr.data.opens data-row="c5"
+      td "Groceries"
+      td.right "$447.43"
+      td.right "$368.72"
+      td.right "$256.32"
+      td.right "$98.55"
+      td.right "$238.64"
+      td.right "$200.90"
+      td.right "$1,610.56"
+     tr.data.opens data-row="uncategorized"
+      td.s-warn "Uncategorized"
+      td.right "$841.76"
+      td.right "$1,707.70"
+      td.right "$200.44"
+      td.right "$697.08"
+      td.right "$8,531.47"
+      td.right "$161.87"
+      td.right "$12,140.32"
+    tfoot
+     tr.total
+      td "Total"
+      td.right "$1,447.88"
+      td.right "$2,307.00"
+      td.right "$550.17"
+      td.right "$1,118.48"
+      td.right "$8,863.52"
+      td.right "$456.18"
+      td.right "$14,743.23"
+ footer
+  p.status
+   span "A row opens its transactions of July 2023."

@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 542,
+  "method": "review.open",
+  "params": {"ref": {"suggestion": 5}, "client": {"protocol": 1, "kind": "tui", "size": "regular"}}
+}

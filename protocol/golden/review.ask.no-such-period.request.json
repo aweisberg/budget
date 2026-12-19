@@ -1,0 +1,9 @@
+{
+  "jsonrpc": "2.0",
+  "id": 518,
+  "method": "review.ask",
+  "params": {
+    "values": {"months": "5", "model": "opus", "effort": "most"},
+    "client": {"protocol": 1, "kind": "tui", "size": "regular"}
+  }
+}

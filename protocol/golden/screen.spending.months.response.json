@@ -1,0 +1,128 @@
+{
+  "jsonrpc": "2.0",
+  "id": 294,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.spending", "params": {"months": 2, "month": "2024-08"}},
+      "title": "Spending",
+      "subtitle": "July 2024 – August 2024",
+      "blocks": [
+        {
+          "type": "list",
+          "fields": [
+            {"name": "category", "title": "Category", "role": "title", "priority": 1, "align": "left"},
+            {"name": "m2024-07", "title": "Jul 2024", "role": "meta", "priority": 4, "align": "right"},
+            {"name": "m2024-08", "title": "Aug 2024", "role": "value", "priority": 2, "align": "right"},
+            {"name": "total", "title": "Total", "role": "meta", "priority": 3, "align": "right"}
+          ],
+          "rows": [
+            {"kind": "group", "cells": ["Living", {"text": "$0.00", "style": "muted"}, "$670.95", "$670.95"]},
+            {
+              "id": "c1",
+              "kind": "data",
+              "cells": ["Housing", {"text": "$0.00", "style": "muted"}, "$621.77", "$621.77"],
+              "ref": {"category": 1, "from": "2024-08-01", "to": "2024-08-31"}
+            },
+            {
+              "id": "c5",
+              "kind": "data",
+              "cells": ["Groceries", {"text": "$0.00", "style": "muted"}, "$49.18", "$49.18"],
+              "ref": {"category": 5, "from": "2024-08-01", "to": "2024-08-31"}
+            },
+            {
+              "id": "uncategorized",
+              "kind": "data",
+              "cells": [{"text": "Uncategorized", "style": "warn"}, "$31,119.91", "$21,051.95", "$52,171.86"],
+              "ref": {"uncategorized": true, "from": "2024-08-01", "to": "2024-08-31"}
+            },
+            {"kind": "total", "cells": ["Total", "$31,119.91", "$21,722.90", "$52,842.81"]}
+          ],
+          "select": "row"
+        },
+        {
+          "type": "list",
+          "fields": [
+            {"name": "category", "title": "Category", "role": "title", "priority": 1, "align": "left"},
+            {"name": "m2024-07", "title": "Jul 2024", "role": "meta", "priority": 4, "align": "right"},
+            {"name": "m2024-08", "title": "Aug 2024", "role": "value", "priority": 2, "align": "right"},
+            {"name": "total", "title": "Total", "role": "meta", "priority": 3, "align": "right"}
+          ],
+          "rows": [
+            {
+              "id": "transfer",
+              "kind": "data",
+              "cells": [
+                {"text": "Transfers (not counted)", "style": "muted"},
+                {"text": "$12,083.85", "style": "muted"},
+                {"text": "$10,083.02", "style": "muted"},
+                {"text": "$22,166.87", "style": "muted"}
+              ],
+              "ref": {"from": "2024-08-01", "to": "2024-08-31"}
+            },
+            {
+              "id": "excluded",
+              "kind": "data",
+              "cells": [
+                {"text": "Excluded (not counted)", "style": "muted"},
+                {"text": "$0.00", "style": "muted"},
+                {"text": "$386.42", "style": "muted"},
+                {"text": "$386.42", "style": "muted"}
+              ],
+              "ref": {"from": "2024-08-01", "to": "2024-08-31"}
+            }
+          ],
+          "select": "row"
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Transactions",
+          "hint": "Lists the transactions that make up this row's figures.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.transactions", "params": {}}
+        },
+        {
+          "id": "range",
+          "label": "Period",
+          "hint": "Chooses which month, year or dates this screen is about.",
+          "role": "normal",
+          "key": "p",
+          "scope": "screen",
+          "call": {"method": "spending.range.form", "params": {"from": "2024-08-01", "to": "2024-08-31"}}
+        },
+        {
+          "id": "previous",
+          "label": "Earlier",
+          "hint": "Goes to the period just before the one shown.",
+          "role": "previous",
+          "key": "[",
+          "scope": "screen",
+          "call": {"method": "screen.spending", "params": {"months": 2, "month": "2024-07", "nav": "replace"}}
+        },
+        {
+          "id": "next",
+          "label": "Later",
+          "hint": "Goes to the period just after the one shown.",
+          "role": "next",
+          "key": "]",
+          "scope": "screen",
+          "call": {"method": "screen.spending", "params": {"months": 2, "month": "2024-09", "nav": "replace"}}
+        },
+        {
+          "id": "by_year",
+          "label": "By year",
+          "hint": "Widens the period from this month to the whole year it is in.",
+          "role": "normal",
+          "key": "y",
+          "scope": "screen",
+          "call": {"method": "screen.spending", "params": {"by": "year", "year": 2024, "nav": "replace"}}
+        }
+      ],
+      "status": "A row opens its transactions of August 2024."
+    }
+  }
+}

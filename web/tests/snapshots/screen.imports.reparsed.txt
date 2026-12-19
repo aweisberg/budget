@@ -1,0 +1,118 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Imports"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:0" title="Reads bank exports you choose and adds their transactions." "Import files"
+  button type="button" data-do="action:2" title="Reads every imported file again with today's parsers; shows what changes first." "Reparse"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-strong "Last reparse, Nov 30, 2026, 9:00 AM: 2 files read again, 1 reads differently."
+   p "Transactions: 1 added, 0 changed, 1 removed; 10 before, 10 after."
+   p.s-warn "1 decision is kept without its transaction, and applies again if it comes back."
+  section.list
+   div.records
+    div.record.data.opens data-row="f2"
+     div.first
+      span.title "robinhood-invented.csv"
+     div.second
+      span.subtitle "Robinhood Card"
+      span.status.s-good "Accepted"
+    div.record.data.opens data-row="f1"
+     div.first
+      span.title "citi-invented.csv"
+     div.second
+      span.subtitle "Citi Card"
+      span.status.s-good "Accepted"
+ footer
+  p.status
+   span "2 files"
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "Imports"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:0" title="Reads bank exports you choose and adds their transactions." "Import files"
+  button type="button" data-do="action:2" title="Reads every imported file again with today's parsers; shows what changes first." "Reparse"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-strong "Last reparse, Nov 30, 2026, 9:00 AM: 2 files read again, 1 reads differently."
+   p "Transactions: 1 added, 0 changed, 1 removed; 10 before, 10 after."
+   p.s-warn "1 decision is kept without its transaction, and applies again if it comes back."
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "File"
+      th scope="col" "State"
+      th scope="col" "Account"
+      th scope="col" "Received"
+      th.right scope="col" "Rows"
+    tbody
+     tr.data.opens data-row="f2"
+      td.elastic title="robinhood-invented.csv"
+       span.cut "robinhood-invented.csv"
+      td.s-good "Accepted"
+      td "Robinhood Card"
+      td "Nov 3, 2026, 9:00 AM"
+      td.right "9"
+     tr.data.opens data-row="f1"
+      td.elastic title="citi-invented.csv"
+       span.cut "citi-invented.csv"
+      td.s-good "Accepted"
+      td "Citi Card"
+      td "Nov 2, 2026, 9:00 AM"
+      td.right "3"
+ footer
+  p.status
+   span "2 files"
+== 1280 ==
+div.app
+ header
+  div.titles
+   h1 "Imports"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:0" title="Reads bank exports you choose and adds their transactions." "Import files"
+  button type="button" data-do="action:2" title="Reads every imported file again with today's parsers; shows what changes first." "Reparse"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-strong "Last reparse, Nov 30, 2026, 9:00 AM: 2 files read again, 1 reads differently."
+   p "Transactions: 1 added, 0 changed, 1 removed; 10 before, 10 after."
+   p.s-warn "1 decision is kept without its transaction, and applies again if it comes back."
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "File"
+      th scope="col" "State"
+      th scope="col" "Account"
+      th scope="col" "Received"
+      th.right scope="col" "Rows"
+      th scope="col" "Format"
+    tbody
+     tr.data.opens data-row="f2"
+      td.elastic title="robinhood-invented.csv"
+       span.cut "robinhood-invented.csv"
+      td.s-good "Accepted"
+      td "Robinhood Card"
+      td "Nov 3, 2026, 9:00 AM"
+      td.right "9"
+      td "robinhood-card-csv"
+     tr.data.opens data-row="f1"
+      td.elastic title="citi-invented.csv"
+       span.cut "citi-invented.csv"
+      td.s-good "Accepted"
+      td "Citi Card"
+      td "Nov 2, 2026, 9:00 AM"
+      td.right "3"
+      td "citi-card-csv"
+ footer
+  p.status
+   span "2 files"

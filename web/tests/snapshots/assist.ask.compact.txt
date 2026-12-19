@@ -1,0 +1,34 @@
+== 390 ==
+div.layer
+ section.sheet.form role="dialog" aria-modal="true" aria-label="Ask Claude?" tabindex="-1" data-key="0"
+  h2 "Ask Claude?"
+  p.says "Asks Claude about the transactions without a category, in every account: 353 now, the newest first, as many as Transactions at most says."
+  p.says.s-warn "The suggestions that wait give way to what comes back: 2 open questions go, and any answer you have not sent."
+  label.field
+   span.label "Model"
+   select data-field="0"
+    option value="0" selected="selected" "opus"
+    option value="1" "sonnet"
+    option value="2" "haiku"
+    option value="3" "fable"
+  label.field
+   span.label "Effort"
+   select data-field="1"
+    option value="0" "low"
+    option value="1" "medium"
+    option value="2" selected="selected" "high"
+    option value="3" "xhigh"
+    option value="4" "max"
+  label.field
+   span.label "Time limit (seconds)"
+   input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" value="600" data-field="2"
+  label.field
+   span.label "Transactions at most"
+   input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" value="100" data-field="3"
+  div.buttons
+   button.primary type="button" data-do="submit" "Ask"
+   button type="button" data-do="back" "Cancel"
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

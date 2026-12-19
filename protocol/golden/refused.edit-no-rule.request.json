@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 234,
+  "method": "rule.form",
+  "params": {"ref": {"rule": 99}, "client": {"protocol": 1, "kind": "tui", "size": "regular"}}
+}

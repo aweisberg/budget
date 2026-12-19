@@ -1,0 +1,23 @@
+{
+  "jsonrpc": "2.0",
+  "id": 115,
+  "method": "txn.search.form",
+  "params": {
+    "screen": {
+      "from": "2024-08-01",
+      "to": "2024-08-31",
+      "account": "citi-card",
+      "category": 5,
+      "hidden": true,
+      "q": "market",
+      "search": true,
+      "kind": "spend",
+      "amount_from": 1000,
+      "amount_to": 20000,
+      "sort": "amount",
+      "statement_text": true,
+      "nav": "replace"
+    },
+    "client": {"protocol": 1, "kind": "tui", "size": "compact"}
+  }
+}

@@ -1,0 +1,43 @@
+== 390 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Transactions"
+   p.subtitle "August 2024 · matching “no such shop”"
+  button.step.next type="button" data-do="action:3" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:4" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:11" title="Groups uncategorized transactions by merchant, so one rule can settle each group." "Patterns"
+  button.rest type="button" data-do="rest" "More"
+ main
+  section.list
+   p.empty "Nothing in August 2024 matches “no such shop”."
+ footer
+  p.status
+   span "0 transactions, newest first"
+== 800 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Transactions"
+   p.subtitle "August 2024 · matching “no such shop”"
+  button.step.next type="button" data-do="action:3" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:4" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:11" title="Groups uncategorized transactions by merchant, so one rule can settle each group." "Patterns"
+  button type="button" data-do="action:12" title="Widens the period from this month to the whole year it is in." "By year"
+  button type="button" data-do="action:13" title="Lists each transaction by the text the bank wrote instead of its merchant name." "Show statement text"
+  button type="button" data-do="action:14" title="Chooses the column the list is in the order of, and which way round." "Sort"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   p.empty "Nothing in August 2024 matches “no such shop”."
+ footer
+  p.status
+   span "0 transactions, newest first"
+== 1280 ==
+as at 800

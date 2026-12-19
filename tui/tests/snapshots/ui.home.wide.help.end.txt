@@ -1,0 +1,29 @@
+golden: ui.home.wide.response.json, keys: ? G
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Budg┌─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐     |
+|  Bu│ [                        Earlier           Goes to the period just before the one shown.                                        │     |
+|    │ ]                        Later             Goes to the period just after the one shown.                                         │     |
+|  To│ s                        Spending          Compares what each category spent, month beside month or year beside year.           │     |
+|    │ z                        Uncategorized     Lists the transactions of the period that have no category yet.                      │     |
+|  Bu│ /                        Search            Finds transactions by text, account, category, kind, amount or date.                 │     |
+|  Ca│ enter                    Open (row)        Lists the transactions that make up this row's figures.                              │ Left|
+|> Gr│ a                        Look ahead        Shows what the next twelve months leave to spend if the budgets hold.                │97.38|
+|  Di│ S                        Spread purchases  Lists the purchases counted in monthly parts that still have months to come.         │80.58|
+|  Fi│ i                        Imports           Lists every file that was imported, and what was read from each.                     │20.00|
+|  Su│ l                        Rules             Lists the rules that give transactions their category and merchant name.             │30.00|
+|    │ P                        Patterns          Groups uncategorized transactions by merchant, so one rule can settle each group.    │     |
+|  Ac│ c                        Categories        Lists the categories, to add one, rename it, change its kind or retire it.           │     |
+|  Ac│ A                        Accounts          Lists the accounts: how many transactions each has, and when it last imported.       │     |
+|  Bo│ E                        Export            Saves rules, categories, budgets and decisions to a settings file; changes nothing.  │     |
+|  Ci│ F                        Apply a file      Loads settings from a file Export saved; shows what would change before it does.     │     |
+|  Ro│                                                                                                                                 │     |
+|  Ap│ Keys everywhere                                                                                                                 │ntion|
+|  Ci│ space                    mark a row                                                                                             │     |
+|    │ r                        reload                                                                                                 │     |
+|  Tr│ q Esc                    back; quit from the first screen                                                                       │     |
+|    │ ?                        this help                                                                                              │     |
+|u Im│ Movement keys scroll; any other key closes.                                                                                     │     |
+|    └─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘     |
++--------------------------------------------------------------------------------------------------------------------------------------------+

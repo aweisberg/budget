@@ -1,0 +1,37 @@
+== 390 ==
+div.layer
+ section.sheet.form role="dialog" aria-modal="true" aria-label="Edit category" tabindex="-1" data-key="0"
+  h2 "Edit category"
+  p.says "Expense: money spent. It counts as spending and against budgets."
+  p.says "Transfer: money moving between your own accounts, such as a card payment. Not counted."
+  p.says "Excluded: a reason for leaving a transaction out, such as Reimbursed. Not counted."
+  p.says.s-warn "Changing the kind changes what counts as spending, for every transaction in the category."
+  p.says.s-muted "Groups in use: Excluded, Lifestyle, Living, Transfers."
+  label.field
+   span.label
+    "Name"
+    span.required "required"
+   input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" value="Groceries" data-field="0" aria-required="true"
+  label.field
+   span.label "Group"
+   input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" value="Living" data-field="1"
+  label.field.invalid
+   span.label
+    "Kind"
+    span.required "required"
+   select data-field="2" aria-invalid="true" aria-required="true"
+    option value="0" selected="selected" "Expense — counted"
+    option value="1" "Transfer — not counted"
+    option value="2" "Excluded — not counted"
+   span.error "Choose one of the three kinds."
+  label.field.invalid
+   span.label "Order in group"
+   input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" value="first" data-field="3" aria-invalid="true"
+   span.error "Type a whole number, or leave it blank to put the category last in its group."
+  div.buttons
+   button.primary type="button" data-do="submit" "Save"
+   button type="button" data-do="back" "Cancel"
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

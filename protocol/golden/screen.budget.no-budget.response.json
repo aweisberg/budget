@@ -1,0 +1,167 @@
+{
+  "jsonrpc": "2.0",
+  "id": 265,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.budget", "params": {"month": "2022-08"}},
+      "title": "Budget",
+      "subtitle": "August 2022",
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "label": "Budgeted",
+              "hint": "What the categories' budgets allow in the period shown, added up.",
+              "value": "$0.00"
+            },
+            {"label": "Spent", "hint": "Spends less refunds in the categories that have a budget.", "value": "$0.00"},
+            {
+              "label": "Left",
+              "hint": "What the budgets still allow: budgeted and rolled over, less what was spent.",
+              "value": {"text": "$0.00", "style": "muted"}
+            },
+            {
+              "label": "Uncategorized",
+              "hint": "What was spent in the period shown without a category.",
+              "value": {"text": "$1,589.98", "style": "warn"},
+              "note": "16 transactions"
+            },
+            {
+              "label": "Unbudgeted",
+              "hint": "Spends less refunds in the categories without a budget this month.",
+              "value": "$178.19"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "lines": [
+            "August 2022 has no total. Choose Set total to say what may be spent in a month: what the budgets do not take of it is discretionary."
+          ]
+        },
+        {
+          "type": "text",
+          "lines": [
+            {"text": "No budget is set for August 2022.", "style": "strong"},
+            "Choose New budget, or Set budget on a category that has spending."
+          ]
+        },
+        {"type": "text", "lines": [{"text": "Not budgeted", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {"name": "category", "title": "Category", "role": "title", "priority": 1, "align": "left"},
+            {"name": "spent", "title": "Spent", "role": "value", "priority": 2, "align": "right"}
+          ],
+          "rows": [
+            {
+              "id": "c12",
+              "kind": "data",
+              "cells": ["Dining Out", "$69.35"],
+              "ref": {"category": 12, "from": "2022-08-01", "to": "2022-08-31"}
+            },
+            {
+              "id": "c5",
+              "kind": "data",
+              "cells": ["Groceries", "$108.84"],
+              "ref": {"category": 5, "from": "2022-08-01", "to": "2022-08-31"}
+            },
+            {
+              "id": "uncategorized",
+              "kind": "data",
+              "cells": [{"text": "Uncategorized", "style": "warn"}, "$1,589.98"],
+              "ref": {"uncategorized": true, "from": "2022-08-01", "to": "2022-08-31"}
+            }
+          ],
+          "select": "row"
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Transactions",
+          "hint": "Lists the transactions that make up this row's figures.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.transactions", "params": {}}
+        },
+        {
+          "id": "range",
+          "label": "Period",
+          "hint": "Chooses which month, year or dates this screen is about.",
+          "role": "normal",
+          "key": "p",
+          "scope": "screen",
+          "call": {"method": "budget.range.form", "params": {"month": "2022-08"}}
+        },
+        {
+          "id": "previous",
+          "label": "Earlier",
+          "hint": "Goes to the period just before the one shown.",
+          "role": "previous",
+          "key": "[",
+          "scope": "screen",
+          "call": {"method": "screen.budget", "params": {"month": "2022-07", "nav": "replace"}}
+        },
+        {
+          "id": "next",
+          "label": "Later",
+          "hint": "Goes to the period just after the one shown.",
+          "role": "next",
+          "key": "]",
+          "scope": "screen",
+          "call": {"method": "screen.budget", "params": {"month": "2022-09", "nav": "replace"}}
+        },
+        {
+          "id": "set",
+          "label": "Set budget",
+          "hint": "Changes this category's budget from a month you choose, or ends it.",
+          "role": "normal",
+          "key": "e",
+          "scope": "row",
+          "call": {"method": "budget.form", "params": {"month": "2022-08"}}
+        },
+        {
+          "id": "new",
+          "label": "New budget",
+          "hint": "Gives a category without a budget an amount to spend each month or year.",
+          "role": "primary",
+          "key": "+",
+          "scope": "screen",
+          "call": {"method": "budget.form", "params": {"month": "2022-08"}}
+        },
+        {
+          "id": "total",
+          "label": "Set total",
+          "hint": "Sets what may be spent in a month in all; what budgets leave of it is discretionary.",
+          "role": "normal",
+          "key": "t",
+          "scope": "screen",
+          "call": {"method": "plan.form", "params": {"month": "2022-08"}}
+        },
+        {
+          "id": "ahead",
+          "label": "Look ahead",
+          "hint": "Shows what the next twelve months leave to spend if the budgets hold.",
+          "role": "normal",
+          "key": "a",
+          "scope": "screen",
+          "call": {"method": "screen.ahead", "params": {}}
+        },
+        {
+          "id": "spread_purchases",
+          "label": "Spread purchases",
+          "hint": "Lists the purchases counted in monthly parts that still have months to come.",
+          "role": "normal",
+          "key": "S",
+          "scope": "screen",
+          "call": {"method": "screen.spread", "params": {}}
+        }
+      ],
+      "status": "No budgets"
+    }
+  }
+}

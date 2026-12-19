@@ -1,0 +1,183 @@
+{
+  "jsonrpc": "2.0",
+  "id": 174,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.import", "params": {"ref": {"file": 7}}},
+      "title": "apple-broken.csv",
+      "subtitle": "Failed · Apple Card",
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {"label": "Rows", "hint": "Rows of transactions the file holds, posted, pending and voided.", "value": "0"},
+            {
+              "label": "Added",
+              "hint": "Charges the import brought that no earlier file had.",
+              "value": {"text": "—", "style": "muted"}
+            },
+            {
+              "label": "Already known",
+              "hint": "Charges in the import that an earlier file had brought before.",
+              "value": {"text": "—", "style": "muted"}
+            },
+            {
+              "label": "Pending replaced",
+              "hint": "Pending charges that went when the import brought them posted.",
+              "value": {"text": "—", "style": "muted"}
+            },
+            {
+              "label": "Superseded",
+              "hint": "Earlier charges that went: a newer file covers their dates without them.",
+              "value": {"text": "—", "style": "muted"}
+            }
+          ]
+        },
+        {
+          "type": "detail",
+          "groups": [
+            {
+              "items": [
+                {"label": "File", "value": "apple-broken.csv"},
+                {"label": "State", "value": {"text": "Failed", "style": "bad"}},
+                {"label": "Format", "value": "apple-card-csv, parser 1"},
+                {"label": "Account", "value": "Apple Card"},
+                {"label": "Dates", "value": {"text": "—", "style": "muted"}},
+                {"label": "Received", "value": "Nov 22, 2026, 9:00 AM"},
+                {"label": "Rows", "value": "0 posted, 0 pending, 0 void"},
+                {"label": "Archived as", "value": "archive/2026-11/f530c21b73f503a0_apple-broken.csv"},
+                {"label": "SHA-256", "value": "f530c21b73f503a0"}
+              ]
+            }
+          ]
+        },
+        {
+          "type": "detail",
+          "groups": [
+            {
+              "title": "apple.date (error, line 2): transaction date is not a valid MM/DD/YYYY",
+              "items": [
+                {
+                  "label": "  1",
+                  "value": "Transaction Date,Clearing Date,Description,Merchant,Category,Type,Amount (USD),Purchased By"
+                },
+                {
+                  "label": "> 2",
+                  "value": {
+                    "text": "13/45/2025,05/02/2025,\"INVENTED SHOP\",\"Invented Shop\",\"Other\",\"Purchase\",\"12.00\",\"Invented Person\"",
+                    "style": "strong"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {"type": "text", "lines": [{"text": "Checks", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {"name": "check", "title": "Check", "role": "title", "priority": 1, "align": "left"},
+            {"name": "result", "title": "Result", "role": "status", "priority": 2, "align": "left"},
+            {
+              "name": "message",
+              "title": "Message",
+              "role": "subtitle",
+              "priority": 3,
+              "align": "left",
+              "elastic": true
+            },
+            {"name": "line", "title": "Line", "role": "meta", "priority": 4, "align": "left"}
+          ],
+          "rows": [
+            {
+              "id": "apple.date",
+              "kind": "data",
+              "cells": [
+                "apple.date",
+                {"text": "Failed", "style": "bad"},
+                "transaction date is not a valid MM/DD/YYYY",
+                "Line 2"
+              ]
+            },
+            {
+              "id": "apple.csv",
+              "kind": "data",
+              "cells": [
+                "apple.csv",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "apple.header",
+              "kind": "data",
+              "cells": [
+                "apple.header",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "apple.field-count",
+              "kind": "data",
+              "cells": [
+                "apple.field-count",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "apple.amount",
+              "kind": "data",
+              "cells": [
+                "apple.amount",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "apple.text",
+              "kind": "data",
+              "cells": [
+                "apple.text",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            }
+          ],
+          "select": "none",
+          "empty_text": "No checks ran: the file was not parsed."
+        },
+        {"type": "text", "lines": [{"text": "History", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {"name": "state", "title": "State", "role": "title", "priority": 1, "align": "left"},
+            {"name": "when", "title": "When", "role": "status", "priority": 2, "align": "left"},
+            {"name": "cause", "title": "Cause", "role": "subtitle", "priority": 3, "align": "left"},
+            {"name": "account", "title": "Account", "role": "meta", "priority": 4, "align": "left"}
+          ],
+          "rows": [
+            {
+              "id": "s1",
+              "kind": "data",
+              "cells": [{"text": "Failed", "style": "bad"}, "Nov 22, 2026, 9:00 AM", "Import", "Apple Card"]
+            }
+          ],
+          "select": "none"
+        }
+      ],
+      "actions": []
+    },
+    "message": {
+      "level": "warn",
+      "text": "This file was sent before, on Nov 22, 2026, 9:00 AM, and is not imported: it failed a check."
+    }
+  }
+}

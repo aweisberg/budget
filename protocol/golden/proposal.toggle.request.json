@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 453,
+  "method": "proposal.toggle",
+  "params": {"ref": {"line": 1}, "client": {"protocol": 1, "kind": "tui", "size": "regular"}}
+}

@@ -1,0 +1,57 @@
+{
+  "jsonrpc": "2.0",
+  "id": 280,
+  "result": {
+    "nav": "none",
+    "form": {
+      "title": "Budget for Film Club",
+      "text": [
+        "Now $20.00 a month since March 2023. What is left goes back to discretionary each month.",
+        {"text": "Nothing spent in Dec 2022, Jan 2023, Feb 2023.", "style": "muted"},
+        {"text": "Film Club is archived: its budget can be ended, not changed.", "style": "warn"},
+        "The amount holds from From month on and replaces any change that started later. Earlier months keep the budget they had.",
+        "Until month is its last month; later ones stay as they were.",
+        "What is left is what a month does not spend of its budget, or overspends.",
+        "End the budget: the category has none from the month given."
+      ],
+      "fields": [
+        {
+          "name": "amount",
+          "label": "Amount",
+          "type": "money",
+          "value": "25.00",
+          "required": false,
+          "error": "“Film Club” is archived and takes no new budget."
+        },
+        {
+          "name": "per",
+          "label": "For each",
+          "type": "choice",
+          "value": "month",
+          "options": [
+            {"value": "month", "label": "Month"},
+            {"value": "year", "label": "Year", "hint": "a twelfth of it each month"}
+          ],
+          "required": true
+        },
+        {"name": "month", "label": "From month", "type": "month", "value": "2023-04", "required": true},
+        {"name": "until", "label": "Until month", "type": "month", "value": "", "required": false},
+        {
+          "name": "keeps",
+          "label": "Keeps what is left",
+          "type": "choice",
+          "value": "month",
+          "options": [
+            {"value": "month", "label": "No: each month it goes back to discretionary"},
+            {"value": "year", "label": "Until the end of the year"},
+            {"value": "always", "label": "For good"}
+          ],
+          "required": true
+        },
+        {"name": "end", "label": "End the budget", "type": "toggle", "value": false, "required": false}
+      ],
+      "submit": {"method": "budget.set", "params": {"month": "2023-03", "ref": {"category": 23}}},
+      "submit_label": "Save"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+golden: review.open.paged.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|What the suggestion changes                                                                                                                 |
+|  Replace 1 rule with 1                                                                                                                     |
+|  Goes: Dining Out, when merchant starts with “Ukejo”                                                                                       |
+|  Comes: Groceries, when merchant starts with “Ukejo”                                                                                       |
+|  Ukejo sells food to cook, not meals.                                                                                                      |
+|                                                                                                                                            |
+|  Transactions that change 111   Category changes 111   Name changes 0                                                                      |
+|                                                                                                                                            |
+|  The transactions that change                                                                                                              |
+|  Statement text                                                              Amount  Category                Merchant name     Date        |
+|> UKEJO UM OROVUTA                                                        -$2,382.45  Dining Out → Groceries  Ukejo Um Orovuta  Mar 26, 2025|
+|  UKEJO UM OROVUTA                                                      -$193,160.56  Dining Out → Groceries  Ukejo Um Orovuta  Mar 26, 2025|
+|  Ukejo Evadejab                                                              -$8.24  Dining Out → Groceries  Ukejo Evadejab    Mar 30, 2024|
+|  Ukejo Evadejab                                                             -$18.42  Dining Out → Groceries  Ukejo Evadejab    Mar 25, 2024|
+|  Ukejo Evadejab                                                              -$4.39  Dining Out → Groceries  Ukejo Evadejab    Mar 19, 2024|
+|  Ukejo Evadejab                                                              -$8.24  Dining Out → Groceries  Ukejo Evadejab    Feb 29, 2024|
+|  Ukejo Evadejab                                                              -$4.39  Dining Out → Groceries  Ukejo Evadejab    Feb 18, 2024|
+|  Ukejo Evadejab                                                              -$6.67  Dining Out → Groceries  Ukejo Evadejab    Feb 8, 2024 |
+|  Ukejo Evadejab                                                             -$75.34  Dining Out → Groceries  Ukejo Evadejab    Jan 29, 2024|
+|  Ukejo Evadejab                                                              -$4.39  Dining Out → Groceries  Ukejo Evadejab    Jan 18, 2024|
+|  Ukejo Evadejab                                                             -$19.04  Dining Out → Groceries  Ukejo Evadejab    Jan 8, 2024 |
+|  Ukejo Evadejab                                                             -$38.77  Dining Out → Groceries  Ukejo Evadejab    Dec 23, 2023|
+|enter Open  o Accept or not  ? help                                                                                                         |
+|Not accepted                                                                                                                                |
++--------------------------------------------------------------------------------------------------------------------------------------------+

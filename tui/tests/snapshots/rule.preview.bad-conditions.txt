@@ -1,0 +1,29 @@
+golden: rule.preview.bad-conditions.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ New rule                                                     │                                      |
+|                                      │                                                              │                                      |
+|                                      │ Every condition must match. Text is compared ignoring case,  │                                      |
+|                                      │ and a shorter text matches more.                             │                                      |
+|                                      │ A merchant name is optional: left empty, each transaction    │                                      |
+|                                      │ keeps the name it shows now.                                 │                                      |
+|                                      │ Nothing is saved until you have seen what the rule would     │                                      |
+|                                      │ change.                                                      │                                      |
+|                                      │                                                              │                                      |
+|                                      │   Condition 1    account  an account's id                    │                                      |
+|                                      │ > Operator 1        ← → changes, type narrows                │                                      |
+|                                      │                  contains                                    │                                      |
+|                                      │                  equals                                      │                                      |
+|                                      │                  starts with                                 │                                      |
+|                                      │                  ends with                                   │                                      |
+|                                      │                  matches  a regular expression               │                                      |
+|                                      │                  For account choose equals.                  │                                      |
+|                                      │   Value 1        citi                                        │                                      |
+|                                      │   Condition 2    merchant  the source's merchant text        │                                      |
+|                                      │   Operator 2     contains                                    │                                      |
+|                                      │                  For merchant choose contains, equals,       │                                      |
+|? help                                │                  starts with, ends with or matches.          │                                      |
+|                                      └──────────────────────────────────────────────────────────────┘                                      |
++--------------------------------------------------------------------------------------------------------------------------------------------+

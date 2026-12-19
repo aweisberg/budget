@@ -1,0 +1,234 @@
+{
+  "jsonrpc": "2.0",
+  "id": 474,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.import", "params": {"ref": {"file": 5}}},
+      "title": "citi-card-csv-2-early.csv",
+      "subtitle": "Accepted · Citi Card",
+      "blocks": [
+        {"type": "text", "lines": [{"text": "Claude (opus, high) is looking at 97 transactions.", "style": "strong"}]},
+        {
+          "type": "stats",
+          "items": [
+            {
+              "label": "Rows",
+              "hint": "Rows of transactions the file holds, posted, pending and voided.",
+              "value": "122"
+            },
+            {"label": "Added", "hint": "Charges the import brought that no earlier file had.", "value": "122"},
+            {
+              "label": "Already known",
+              "hint": "Charges in the import that an earlier file had brought before.",
+              "value": "0"
+            },
+            {
+              "label": "Pending replaced",
+              "hint": "Pending charges that went when the import brought them posted.",
+              "value": "0"
+            },
+            {
+              "label": "Superseded",
+              "hint": "Earlier charges that went: a newer file covers their dates without them.",
+              "value": "0"
+            }
+          ]
+        },
+        {
+          "type": "detail",
+          "groups": [
+            {
+              "items": [
+                {"label": "File", "value": "citi-card-csv-2-early.csv"},
+                {"label": "State", "value": {"text": "Accepted", "style": "good"}},
+                {"label": "Format", "value": "citi-card-csv, parser 1"},
+                {"label": "Account", "value": "Citi Card"},
+                {"label": "Dates", "value": "Jun 6, 2024 – Nov 30, 2024"},
+                {"label": "Received", "value": "Nov 20, 2026, 9:00 AM"},
+                {"label": "Rows", "value": "122 posted, 0 pending, 0 void"},
+                {"label": "Archived as", "value": "archive/2026-11/03626355fc326428_citi-card-csv-2-early.csv"},
+                {"label": "SHA-256", "value": "03626355fc326428"}
+              ]
+            }
+          ]
+        },
+        {"type": "text", "lines": [{"text": "Checks", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {"name": "check", "title": "Check", "role": "title", "priority": 1, "align": "left"},
+            {"name": "result", "title": "Result", "role": "status", "priority": 2, "align": "left"},
+            {
+              "name": "message",
+              "title": "Message",
+              "role": "subtitle",
+              "priority": 3,
+              "align": "left",
+              "elastic": true
+            },
+            {"name": "line", "title": "Line", "role": "meta", "priority": 4, "align": "left"}
+          ],
+          "rows": [
+            {
+              "id": "citi.csv",
+              "kind": "data",
+              "cells": [
+                "citi.csv",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "citi.header",
+              "kind": "data",
+              "cells": [
+                "citi.header",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "citi.field-count",
+              "kind": "data",
+              "cells": [
+                "citi.field-count",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "citi.date",
+              "kind": "data",
+              "cells": [
+                "citi.date",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "citi.amount",
+              "kind": "data",
+              "cells": [
+                "citi.amount",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "citi.text",
+              "kind": "data",
+              "cells": [
+                "citi.text",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "citi.one-amount",
+              "kind": "data",
+              "cells": [
+                "citi.one-amount",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "citi.sign",
+              "kind": "data",
+              "cells": [
+                "citi.sign",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "citi.date-order",
+              "kind": "data",
+              "cells": [
+                "citi.date-order",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "citi.status",
+              "kind": "data",
+              "cells": [
+                "citi.status",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            }
+          ],
+          "select": "none",
+          "empty_text": "No checks ran: the file was not parsed."
+        },
+        {"type": "text", "lines": [{"text": "History", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {"name": "state", "title": "State", "role": "title", "priority": 1, "align": "left"},
+            {"name": "when", "title": "When", "role": "status", "priority": 2, "align": "left"},
+            {"name": "cause", "title": "Cause", "role": "subtitle", "priority": 3, "align": "left"},
+            {"name": "account", "title": "Account", "role": "meta", "priority": 4, "align": "left"}
+          ],
+          "rows": [
+            {
+              "id": "s1",
+              "kind": "data",
+              "cells": [
+                {"text": "Needs account", "style": "warn"},
+                "Nov 20, 2026, 9:00 AM",
+                "Import",
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "s2",
+              "kind": "data",
+              "cells": [
+                {"text": "Accepted", "style": "good"},
+                "Nov 20, 2026, 9:00 AM",
+                "Account assigned",
+                "Citi Card"
+              ]
+            }
+          ],
+          "select": "none"
+        }
+      ],
+      "actions": [
+        {
+          "id": "stop",
+          "label": "Stop Claude",
+          "hint": "Stops the question Claude is working on; what it had found so far is dropped.",
+          "role": "normal",
+          "key": "X",
+          "scope": "screen",
+          "call": {"method": "assist.cancel", "params": {}}
+        },
+        {
+          "id": "withdraw",
+          "label": "Withdraw",
+          "hint": "Removes this file's transactions; the file stays archived and can be imported again.",
+          "role": "destructive",
+          "key": "w",
+          "scope": "screen",
+          "call": {"method": "import.withdraw", "params": {"ref": {"file": 5}}}
+        }
+      ],
+      "refresh": {"after": 2, "call": {"method": "assist.poll", "params": {}}}
+    }
+  }
+}

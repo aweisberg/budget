@@ -1,0 +1,29 @@
+golden: category.form.new.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ New category                                                 │                                      |
+|                                      │                                                              │                                      |
+|                                      │ Expense: money spent. It counts as spending and against      │                                      |
+|                                      │ budgets.                                                     │                                      |
+|                                      │ Transfer: money moving between your own accounts, such as a  │                                      |
+|                                      │ card payment. Not counted.                                   │                                      |
+|                                      │ Excluded: a reason for leaving a transaction out, such as    │                                      |
+|                                      │ Reimbursed. Not counted.                                     │                                      |
+|                                      │ Groups in use: Excluded, Lifestyle, Living, Transfers.       │                                      |
+|                                      │                                                              │                                      |
+|                                      │ > Name                                                       │                                      |
+|                                      │   Group                                                      │                                      |
+|                                      │   Kind            Expense  counted                           │                                      |
+|                                      │   Order in group                                             │                                      |
+|                                      │                                                              │                                      |
+|                                      │  Save   Enter submits, Esc cancels.                          │                                      |
+|                                      └──────────────────────────────────────────────────────────────┘                                      |
+|                                                                                                                                            |
+|? help                                                                                                                                      |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

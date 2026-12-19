@@ -1,0 +1,15 @@
+golden: screen.rule.paged.response.json, keys: end
+
+140 x 10
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Rule 11                                                                                                                                     |
+|  Transactions it decides now                                                                                                               |
+|  Merchant                                                 Amount  Category    Date          The rule gives  Account        Statement text  |
+|  Ukejo Um Orovuta                                     -$2,382.45  Dining Out  Mar 26, 2025  Category        BofA Checking  UKEJO UM OROVUTA|
+|  Ukejo Um Orovuta                                   -$193,160.56  Dining Out  Mar 26, 2025  Category        BofA Checking  UKEJO UM OROVUTA|
+|  Ukejo Evadejab                                           -$8.24  Dining Out  Mar 30, 2024  Category        Apple Card     Ukejo Evadejab  |
+|  Ukejo Evadejab                                          -$18.42  Dining Out  Mar 25, 2024  Category        Apple Card     Ukejo Evadejab  |
+|> Ukejo Evadejab                                           -$4.39  Dining Out  Mar 19, 2024  Category        Apple Card     Ukejo Evadejab  |
+|enter Open  e Edit  o Enable or disable  ? help                                                                                             |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

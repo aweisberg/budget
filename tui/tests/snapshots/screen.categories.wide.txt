@@ -1,0 +1,29 @@
+golden: screen.categories.wide.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Categories                                                                                                                                  |
+|  Category                                                                                                  Transactions  Kind      State   |
+|  Excluded                                                                                                                                  |
+|> Reimbursed                                                                                                           1  Excluded          |
+|  Points                                                                                                               1  Excluded          |
+|  Lifestyle                                                                                                                                 |
+|  Dining Out                                                                                                         111  Expense           |
+|  Entertainment                                                                                                        0  Expense           |
+|  Travel                                                                                                               0  Expense           |
+|  Shopping                                                                                                             0  Expense           |
+|  Clothing                                                                                                             0  Expense           |
+|  Electronics and Software                                                                                             0  Expense           |
+|  Gifts and Donations                                                                                                  0  Expense           |
+|  Miscellaneous                                                                                                        0  Expense           |
+|  Film Club                                                                                                            0  Expense   Archived|
+|  Living                                                                                                                                    |
+|  Housing                                                                                                              1  Expense           |
+|  Property Taxes                                                                                                       0  Expense           |
+|  Insurance                                                                                                            0  Expense           |
+|  Utilities                                                                                                            0  Expense           |
+|  Groceries                                                                                                           88  Expense           |
+|  Health                                                                                                               0  Expense           |
+|enter Transactions  + New category  e Edit  o Archive or bring back  ? help                                                                 |
+|23 categories, 1 archived                                                                                                                   |
++--------------------------------------------------------------------------------------------------------------------------------------------+

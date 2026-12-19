@@ -1,0 +1,288 @@
+{
+  "jsonrpc": "2.0",
+  "id": 257,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "ui.home", "params": {}},
+      "title": "Budget",
+      "subtitle": "March 2026",
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "label": "Spending",
+              "hint": "Spends less refunds in the period shown, with or without a category.",
+              "value": "$119.44"
+            },
+            {
+              "label": "Uncategorized",
+              "hint": "What was spent in the period shown without a category.",
+              "value": {"text": "$119.44", "style": "warn"},
+              "note": "6 transactions"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "lines": [
+            {"text": "To give the uncategorized a category, open Uncategorized or Patterns.", "style": "muted"}
+          ]
+        },
+        {"type": "text", "lines": ["No budget is set for March 2026. To set one, open Budget and choose New budget."]},
+        {"type": "text", "lines": [{"text": "Accounts", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {"name": "account", "title": "Account", "role": "title", "priority": 1, "align": "left"},
+            {"name": "transactions", "title": "Transactions", "role": "value", "priority": 2, "align": "right"},
+            {"name": "dates", "title": "Dates", "role": "status", "priority": 3, "align": "left"},
+            {"name": "last_import", "title": "Last import", "role": "meta", "priority": 4, "align": "left"},
+            {"name": "attention", "title": "Files", "role": "subtitle", "priority": 5, "align": "left"}
+          ],
+          "rows": [
+            {
+              "id": "bofa-checking",
+              "kind": "data",
+              "cells": [
+                "BofA Checking",
+                "0",
+                {"text": "No transactions", "style": "muted"},
+                {"text": "—", "style": "muted"},
+                ""
+              ],
+              "ref": {"from": "2026-03-01", "to": "2026-03-31", "account": "bofa-checking"}
+            },
+            {
+              "id": "citi-card",
+              "kind": "data",
+              "cells": [
+                "Citi Card",
+                "0",
+                {"text": "No transactions", "style": "muted"},
+                {"text": "—", "style": "muted"},
+                ""
+              ],
+              "ref": {"from": "2026-03-01", "to": "2026-03-31", "account": "citi-card"}
+            },
+            {
+              "id": "robinhood-card",
+              "kind": "data",
+              "cells": ["Robinhood Card", "7", "Mar 16, 2026 – Mar 30, 2026", "Nov 2, 2026, 9:00 AM", ""],
+              "ref": {"from": "2026-03-01", "to": "2026-03-31", "account": "robinhood-card"}
+            },
+            {
+              "id": "apple-card",
+              "kind": "data",
+              "cells": [
+                "Apple Card",
+                "0",
+                {"text": "No transactions", "style": "muted"},
+                {"text": "—", "style": "muted"},
+                ""
+              ],
+              "ref": {"from": "2026-03-01", "to": "2026-03-31", "account": "apple-card"}
+            },
+            {
+              "id": "citi-card-2",
+              "kind": "data",
+              "cells": [
+                "Citi Card 2",
+                "0",
+                {"text": "No transactions", "style": "muted"},
+                {"text": "—", "style": "muted"},
+                ""
+              ],
+              "ref": {"from": "2026-03-01", "to": "2026-03-31", "account": "citi-card-2"}
+            }
+          ],
+          "select": "row",
+          "empty_text": "No accounts are configured."
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "label": "Transactions",
+              "hint": "Every transaction imported, in all accounts and all months.",
+              "value": "7"
+            },
+            {
+              "label": "Uncategorized, all months",
+              "hint": "Transactions of any month that count as spending and wait for a category.",
+              "value": {"text": "6", "style": "warn"}
+            },
+            {"label": "Files", "hint": "Every file given to an import, whatever state it is in now.", "value": "1"},
+            {
+              "label": "Files needing attention",
+              "hint": "Imported files that failed their checks, were not recognized, or wait for an account.",
+              "value": "0"
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "id": "import",
+          "label": "Import files",
+          "hint": "Reads bank exports you choose and adds their transactions.",
+          "role": "primary",
+          "key": "u",
+          "scope": "screen",
+          "call": {"method": "import.form", "params": {}}
+        },
+        {
+          "id": "budget",
+          "label": "Budget",
+          "hint": "Shows each category's budget for a month: what it may spend, has spent and has left.",
+          "role": "normal",
+          "key": "b",
+          "scope": "screen",
+          "call": {"method": "screen.budget", "params": {"month": "2026-03"}}
+        },
+        {
+          "id": "transactions",
+          "label": "All transactions",
+          "hint": "Lists every transaction of the period shown, over all accounts.",
+          "role": "normal",
+          "key": "t",
+          "scope": "screen",
+          "call": {"method": "screen.transactions", "params": {"from": "2026-03-01", "to": "2026-03-31"}}
+        },
+        {
+          "id": "range",
+          "label": "Period",
+          "hint": "Chooses which month, year or dates this screen is about.",
+          "role": "normal",
+          "key": "p",
+          "scope": "screen",
+          "call": {"method": "home.range.form", "params": {"from": "2026-03-01", "to": "2026-03-31"}}
+        },
+        {
+          "id": "spending",
+          "label": "Spending",
+          "hint": "Compares what each category spent, month beside month or year beside year.",
+          "role": "normal",
+          "key": "s",
+          "scope": "screen",
+          "call": {"method": "screen.spending", "params": {"month": "2026-03"}}
+        },
+        {
+          "id": "uncategorized",
+          "label": "Uncategorized",
+          "hint": "Lists the transactions of the period that have no category yet.",
+          "role": "normal",
+          "key": "z",
+          "scope": "screen",
+          "call": {
+            "method": "screen.transactions",
+            "params": {"uncategorized": true, "from": "2026-03-01", "to": "2026-03-31"}
+          }
+        },
+        {
+          "id": "search",
+          "label": "Search",
+          "hint": "Finds transactions by text, account, category, kind, amount or date.",
+          "role": "normal",
+          "key": "/",
+          "scope": "screen",
+          "call": {
+            "method": "txn.search.form",
+            "params": {"screen": {"from": "2026-03-01", "to": "2026-03-31", "sort": "date"}}
+          }
+        },
+        {
+          "id": "open",
+          "label": "Open",
+          "hint": "Lists the transactions that make up this row's figures.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.transactions", "params": {}}
+        },
+        {
+          "id": "ahead",
+          "label": "Look ahead",
+          "hint": "Shows what the next twelve months leave to spend if the budgets hold.",
+          "role": "normal",
+          "key": "a",
+          "scope": "screen",
+          "call": {"method": "screen.ahead", "params": {}}
+        },
+        {
+          "id": "spread_purchases",
+          "label": "Spread purchases",
+          "hint": "Lists the purchases counted in monthly parts that still have months to come.",
+          "role": "normal",
+          "key": "S",
+          "scope": "screen",
+          "call": {"method": "screen.spread", "params": {}}
+        },
+        {
+          "id": "imports",
+          "label": "Imports",
+          "hint": "Lists every file that was imported, and what was read from each.",
+          "role": "normal",
+          "key": "i",
+          "scope": "screen",
+          "call": {"method": "screen.imports", "params": {}}
+        },
+        {
+          "id": "rules",
+          "label": "Rules",
+          "hint": "Lists the rules that give transactions their category and merchant name.",
+          "role": "normal",
+          "key": "l",
+          "scope": "screen",
+          "call": {"method": "screen.rules", "params": {}}
+        },
+        {
+          "id": "patterns",
+          "label": "Patterns",
+          "hint": "Groups uncategorized transactions by merchant, so one rule can settle each group.",
+          "role": "normal",
+          "key": "P",
+          "scope": "screen",
+          "call": {"method": "screen.patterns", "params": {}}
+        },
+        {
+          "id": "categories",
+          "label": "Categories",
+          "hint": "Lists the categories, to add one, rename it, change its kind or retire it.",
+          "role": "normal",
+          "key": "c",
+          "scope": "screen",
+          "call": {"method": "screen.categories", "params": {}}
+        },
+        {
+          "id": "accounts",
+          "label": "Accounts",
+          "hint": "Lists the accounts: how many transactions each has, and when it last imported.",
+          "role": "normal",
+          "key": "A",
+          "scope": "screen",
+          "call": {"method": "screen.accounts", "params": {}}
+        },
+        {
+          "id": "export",
+          "label": "Export",
+          "hint": "Saves rules, categories, budgets and decisions to a settings file; changes nothing.",
+          "role": "normal",
+          "key": "E",
+          "scope": "screen",
+          "call": {"method": "config.export", "params": {}}
+        },
+        {
+          "id": "apply",
+          "label": "Apply a file",
+          "hint": "Loads settings from a file Export saved; shows what would change before it does.",
+          "role": "normal",
+          "key": "F",
+          "scope": "screen",
+          "call": {"method": "config.apply.form", "params": {}}
+        }
+      ]
+    }
+  }
+}

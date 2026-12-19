@@ -1,0 +1,295 @@
+== 390 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Transactions"
+   p.subtitle "2023"
+  button.step.next type="button" data-do="action:3" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:4" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:11" title="Groups uncategorized transactions by merchant, so one rule can settle each group." "Patterns"
+  button.rest type="button" data-do="rest" "More"
+ main
+  section.list
+   div.records
+    div.record.data.opens data-row="tetpmffsc7hs6ds7gdh2u2hic"
+     div.first
+      span.title "Hosipafob 486"
+      span.value "-$52.78"
+     div.second
+      span.subtitle "Groceries"
+      span.status "Dec 31"
+     button.menu type="button" aria-label="Actions for Hosipafob 486" data-do="menu:tetpmffsc7hs6ds7gdh2u2hic" "…"
+    div.record.data.opens data-row="t7zrw3sxj66ljcnd3aukbqsnm"
+     div.first
+      span.title "Hosipafob 25647"
+      span.value "-$33.41"
+     div.second
+      span.subtitle "Groceries"
+      span.status "Dec 29"
+     button.menu type="button" aria-label="Actions for Hosipafob 25647" data-do="menu:t7zrw3sxj66ljcnd3aukbqsnm" "…"
+    div.record.data.opens data-row="tiax77volc6x4ir7mo5ulo7tx"
+     div.first
+      span.title "Fivop Ezihabe Ofahiseb"
+      span.value "-$66.08"
+     div.second
+      span.subtitle "Uncategorized"
+      span.status "Dec 27"
+     button.menu type="button" aria-label="Actions for Fivop Ezihabe Ofahiseb" data-do="menu:tiax77volc6x4ir7mo5ulo7tx" "…"
+    div.record.data.opens data-row="tqkclj4ob5dyrbzphwhobuprm"
+     div.first
+      span.title "Ukejo Evadejab"
+      span.value "-$38.77"
+     div.second
+      span.subtitle "Dining Out"
+      span.status "Dec 23"
+     button.menu type="button" aria-label="Actions for Ukejo Evadejab" data-do="menu:tqkclj4ob5dyrbzphwhobuprm" "…"
+    div.record.data.opens data-row="t7xra6jy4mpw5ef75wn4rae3p"
+     div.first
+      span.title "Daily Cash Adjustment"
+      span.value "-$9.49"
+     div.second
+      span.subtitle "Uncategorized"
+      span.status "Dec 23"
+     button.menu type="button" aria-label="Actions for Daily Cash Adjustment" data-do="menu:t7xra6jy4mpw5ef75wn4rae3p" "…"
+    div.foot
+     div.record.total
+      div.first
+       span.title.s-strong "Total"
+       span.value.s-strong "-$25,891.77"
+    div.record.total
+     div.first
+      span.title.s-payment "Card payments (not counted)"
+      span.value.s-payment "$37,649.50"
+   p.more
+    button type="button" data-do="more:0" "Load more rows"
+ footer
+  p.status
+   span.loaded "5 loaded so far"
+   span "175 transactions, newest first"
+== 800 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Transactions"
+   p.subtitle "2023"
+  button.step.next type="button" data-do="action:3" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:4" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:11" title="Groups uncategorized transactions by merchant, so one rule can settle each group." "Patterns"
+  button type="button" data-do="action:12" title="Narrows the period from this year to its latest month." "By month"
+  button type="button" data-do="action:13" title="Lists each transaction by the text the bank wrote instead of its merchant name." "Show statement text"
+  button type="button" data-do="action:14" title="Chooses the column the list is in the order of, and which way round." "Sort"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       button type="button" data-do="sort:0:0" title="Sorts the list by merchant, A to Z."
+        span.cut "Merchant"
+      th.right scope="col"
+       button type="button" data-do="sort:0:1" title="Sorts the list by amount, largest charge first." "Amount"
+      th scope="col"
+       button type="button" data-do="sort:0:2" title="Sorts the list by kind, spends first." "Kind"
+      th scope="col"
+       button type="button" data-do="sort:0:3" title="Sorts the list by category, A to Z." "Category"
+      th scope="col" aria-sort="descending"
+       button type="button" data-do="sort:0:4" title="Sorts the list by date, oldest first." "Date"
+      th.end
+    tbody
+     tr.data.opens data-row="tetpmffsc7hs6ds7gdh2u2hic"
+      td.elastic title="Hosipafob 486"
+       span.cut "Hosipafob 486"
+      td.right "-$52.78"
+      td "Spend"
+      td "Groceries"
+      td "Dec 31"
+      td.end
+       button.menu type="button" aria-label="Actions for Hosipafob 486" data-do="menu:tetpmffsc7hs6ds7gdh2u2hic" "…"
+     tr.data.opens data-row="t7zrw3sxj66ljcnd3aukbqsnm"
+      td.elastic title="Hosipafob 25647"
+       span.cut "Hosipafob 25647"
+      td.right "-$33.41"
+      td "Spend"
+      td "Groceries"
+      td "Dec 29"
+      td.end
+       button.menu type="button" aria-label="Actions for Hosipafob 25647" data-do="menu:t7zrw3sxj66ljcnd3aukbqsnm" "…"
+     tr.data.opens data-row="tiax77volc6x4ir7mo5ulo7tx"
+      td.elastic title="Fivop Ezihabe Ofahiseb"
+       span.cut "Fivop Ezihabe Ofahiseb"
+      td.right "-$66.08"
+      td "Spend"
+      td "Uncategorized"
+      td "Dec 27"
+      td.end
+       button.menu type="button" aria-label="Actions for Fivop Ezihabe Ofahiseb" data-do="menu:tiax77volc6x4ir7mo5ulo7tx" "…"
+     tr.data.opens data-row="tqkclj4ob5dyrbzphwhobuprm"
+      td.elastic title="Ukejo Evadejab"
+       span.cut "Ukejo Evadejab"
+      td.right "-$38.77"
+      td "Spend"
+      td "Dining Out"
+      td "Dec 23"
+      td.end
+       button.menu type="button" aria-label="Actions for Ukejo Evadejab" data-do="menu:tqkclj4ob5dyrbzphwhobuprm" "…"
+     tr.data.opens data-row="t7xra6jy4mpw5ef75wn4rae3p"
+      td.elastic title="Daily Cash Adjustment"
+       span.cut "Daily Cash Adjustment"
+      td.right "-$9.49"
+      td "Spend"
+      td "Uncategorized"
+      td "Dec 23"
+      td.end
+       button.menu type="button" aria-label="Actions for Daily Cash Adjustment" data-do="menu:t7xra6jy4mpw5ef75wn4rae3p" "…"
+    tfoot
+     tr.total
+      td.elastic.s-strong "Total"
+      td.right.s-strong "-$25,891.77"
+      td
+      td
+      td
+      td.end
+     tr.total
+      td.elastic.s-payment "Card payments (not counted)"
+      td.right.s-payment "$37,649.50"
+      td
+      td
+      td
+      td.end
+   p.more
+    button type="button" data-do="more:0" "Load more rows"
+ footer
+  p.status
+   span.loaded "5 loaded so far"
+   span "175 transactions, newest first"
+== 1280 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Transactions"
+   p.subtitle "2023"
+  button.step.next type="button" data-do="action:3" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:4" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:11" title="Groups uncategorized transactions by merchant, so one rule can settle each group." "Patterns"
+  button type="button" data-do="action:12" title="Narrows the period from this year to its latest month." "By month"
+  button type="button" data-do="action:13" title="Lists each transaction by the text the bank wrote instead of its merchant name." "Show statement text"
+  button type="button" data-do="action:14" title="Chooses the column the list is in the order of, and which way round." "Sort"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   table.elastic-2
+    thead
+     tr
+      th.elastic scope="col"
+       button type="button" data-do="sort:0:0" title="Sorts the list by merchant, A to Z."
+        span.cut "Merchant"
+      th.right scope="col"
+       button type="button" data-do="sort:0:1" title="Sorts the list by amount, largest charge first." "Amount"
+      th scope="col"
+       button type="button" data-do="sort:0:2" title="Sorts the list by kind, spends first." "Kind"
+      th scope="col"
+       button type="button" data-do="sort:0:3" title="Sorts the list by category, A to Z." "Category"
+      th scope="col" aria-sort="descending"
+       button type="button" data-do="sort:0:4" title="Sorts the list by date, oldest first." "Date"
+      th scope="col"
+       button type="button" data-do="sort:0:5" title="Sorts the list by account, A to Z." "Account"
+      th.elastic scope="col"
+       button type="button" data-do="sort:0:6" title="Sorts the list by description, A to Z."
+        span.cut "Description"
+      th.end
+    tbody
+     tr.data.opens data-row="tetpmffsc7hs6ds7gdh2u2hic"
+      td.elastic title="Hosipafob 486"
+       span.cut "Hosipafob 486"
+      td.right "-$52.78"
+      td "Spend"
+      td "Groceries"
+      td "Dec 31"
+      td "Apple Card"
+      td.elastic title="HOSIPAFOB 486 791 AGAKO CI ORAGOVALUGU 37328 DI USA"
+       span.cut "HOSIPAFOB 486 791 AGAKO CI ORAGOVALUGU 37328 DI USA"
+      td.end
+       button.menu type="button" aria-label="Actions for Hosipafob 486" data-do="menu:tetpmffsc7hs6ds7gdh2u2hic" "…"
+     tr.data.opens data-row="t7zrw3sxj66ljcnd3aukbqsnm"
+      td.elastic title="Hosipafob 25647"
+       span.cut "Hosipafob 25647"
+      td.right "-$33.41"
+      td "Spend"
+      td "Groceries"
+      td "Dec 29"
+      td "Apple Card"
+      td.elastic title="HOSIPAFOB 25647 IGOJ OZIR B-82 KAJOM RORA 5K TUVUGIZE 43 UGAJAVAB 15400 RO USA"
+       span.cut "HOSIPAFOB 25647 IGOJ OZIR B-82 KAJOM RORA 5K TUVUGIZE 43 UGAJAVAB 15400 RO USA"
+      td.end
+       button.menu type="button" aria-label="Actions for Hosipafob 25647" data-do="menu:t7zrw3sxj66ljcnd3aukbqsnm" "…"
+     tr.data.opens data-row="tiax77volc6x4ir7mo5ulo7tx"
+      td.elastic title="Fivop Ezihabe Ofahiseb"
+       span.cut "Fivop Ezihabe Ofahiseb"
+      td.right "-$66.08"
+      td "Spend"
+      td "Uncategorized"
+      td "Dec 27"
+      td "Apple Card"
+      td.elastic title="FIVOP EZIHABE OFAHISEB3 TURITIVU INUH ZUVAN GEFURIH11877 RO USA"
+       span.cut "FIVOP EZIHABE OFAHISEB3 TURITIVU INUH ZUVAN GEFURIH11877 RO USA"
+      td.end
+       button.menu type="button" aria-label="Actions for Fivop Ezihabe Ofahiseb" data-do="menu:tiax77volc6x4ir7mo5ulo7tx" "…"
+     tr.data.opens data-row="tqkclj4ob5dyrbzphwhobuprm"
+      td.elastic title="Ukejo Evadejab"
+       span.cut "Ukejo Evadejab"
+      td.right "-$38.77"
+      td "Spend"
+      td "Dining Out"
+      td "Dec 23"
+      td "Apple Card"
+      td.elastic title="UKEJO.JAK/ABAG JIF UKEJO RICA GUN 020-618-1678 90980 PU USA"
+       span.cut "UKEJO.JAK/ABAG JIF UKEJO RICA GUN 020-618-1678 90980 PU USA"
+      td.end
+       button.menu type="button" aria-label="Actions for Ukejo Evadejab" data-do="menu:tqkclj4ob5dyrbzphwhobuprm" "…"
+     tr.data.opens data-row="t7xra6jy4mpw5ef75wn4rae3p"
+      td.elastic title="Daily Cash Adjustment"
+       span.cut "Daily Cash Adjustment"
+      td.right "-$9.49"
+      td "Spend"
+      td "Uncategorized"
+      td "Dec 23"
+      td "Apple Card"
+      td.elastic title="DAILY CASH ADJUSTMENT"
+       span.cut "DAILY CASH ADJUSTMENT"
+      td.end
+       button.menu type="button" aria-label="Actions for Daily Cash Adjustment" data-do="menu:t7xra6jy4mpw5ef75wn4rae3p" "…"
+    tfoot
+     tr.total
+      td.elastic.s-strong "Total"
+      td.right.s-strong "-$25,891.77"
+      td
+      td
+      td
+      td
+      td.elastic
+      td.end
+     tr.total
+      td.elastic.s-payment "Card payments (not counted)"
+      td.right.s-payment "$37,649.50"
+      td
+      td
+      td
+      td
+      td.elastic
+      td.end
+   p.more
+    button type="button" data-do="more:0" "Load more rows"
+ footer
+  p.status
+   span.loaded "5 loaded so far"
+   span "175 transactions, newest first"

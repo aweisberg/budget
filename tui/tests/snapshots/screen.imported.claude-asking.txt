@@ -1,0 +1,29 @@
+golden: screen.imported.claude-asking.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Import of 2 files                                                                                                                           |
+|  Claude (opus, high) is looking at 97 transactions.                                                                                        |
+|                                                                                                                                            |
+|  Files imported 1 of 2   Added 122   Already known 0   Pending replaced 0   Superseded 0   Uncategorized 96                                |
+|                                                                                                                                            |
+|  File                                                                                  State      Account        Result                    |
+|> citi-card-csv-2-early.csv                                                             Accepted   Citi Card      122 added, 0 already known|
+|  bofa-checking-csv-1-early.csv                                                         Withdrawn  BofA Checking  —                         |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|X Stop Claude  enter Open  z Uncategorized  ? help                                                                                          |
+|1 of 2 files imported, 122 transactions added, 96 without a category                                                                        |
++--------------------------------------------------------------------------------------------------------------------------------------------+

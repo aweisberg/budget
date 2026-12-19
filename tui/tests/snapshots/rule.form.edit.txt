@@ -1,0 +1,29 @@
+golden: rule.form.edit.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ Edit rule 8                                                  │                                      |
+|                                      │                                                              │                                      |
+|                                      │ Every condition must match. Text is compared ignoring case,  │                                      |
+|                                      │ and a shorter text matches more.                             │                                      |
+|                                      │ A merchant name is optional: left empty, each transaction    │                                      |
+|                                      │ keeps the name it shows now.                                 │                                      |
+|                                      │ Nothing is saved until you have seen what the rule would     │                                      |
+|                                      │ change.                                                      │                                      |
+|                                      │                                                              │                                      |
+|                                      │ > Condition 1       ← → changes, type narrows                │                                      |
+|                                      │                  (none)                                      │                                      |
+|                                      │                  description  the statement's text           │                                      |
+|                                      │                  merchant  the source's merchant text        │                                      |
+|                                      │                  account  an account's id                    │                                      |
+|                                      │   Operator 1     starts with                                 │                                      |
+|                                      │   Value 1        AUTOPAY                                     │                                      |
+|                                      │   Condition 2    account  an account's id                    │                                      |
+|                                      │   Operator 2     equals                                      │                                      |
+|                                      │   Value 2        citi-card                                   │                                      |
+|                                      │   Condition 3    (none)                                      │                                      |
+|                                      │   Operator 3     contains                                    │                                      |
+|? help                                │   Value 3                                                    │                                      |
+|                                      └──────────────────────────────────────────────────────────────┘                                      |
++--------------------------------------------------------------------------------------------------------------------------------------------+

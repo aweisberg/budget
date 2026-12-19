@@ -1,0 +1,208 @@
+== 390 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Transactions"
+   p.subtitle "April 2025 · Account Transfers"
+  button.step.next type="button" data-do="action:3" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:4" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:11" title="Groups uncategorized transactions by merchant, so one rule can settle each group." "Patterns"
+  button.rest type="button" data-do="rest" "More"
+ main
+  section.list
+   div.records
+    div.record.data.opens data-row="tr4pem2z4eie62qsamhxeffrj"
+     div.first
+      span.title "Ukejo Payroll"
+      span.value.s-transfer "$4,777.40"
+     div.second
+      span.subtitle "Account Transfers"
+      span.status "Apr 25"
+     button.menu type="button" aria-label="Actions for Ukejo Payroll" data-do="menu:tr4pem2z4eie62qsamhxeffrj" "…"
+    div.record.data.opens data-row="tu44kvpeafaiocj4lt5xbxzwr"
+     div.first
+      span.title "Noba Autopay"
+      span.value.s-transfer "-$465.80"
+     div.second
+      span.subtitle "Account Transfers"
+      span.status "Apr 15"
+     button.menu type="button" aria-label="Actions for Noba Autopay" data-do="menu:tu44kvpeafaiocj4lt5xbxzwr" "…"
+    div.record.data.opens data-row="tuzazvp7oy2gmpmd2giuoecsj"
+     div.first
+      span.title "Ukejo Payroll"
+      span.value.s-transfer "$9,821.39"
+     div.second
+      span.subtitle "Account Transfers"
+      span.status "Apr 4"
+     button.menu type="button" aria-label="Actions for Ukejo Payroll" data-do="menu:tuzazvp7oy2gmpmd2giuoecsj" "…"
+    div.foot
+     div.record.total
+      div.first
+       span.title.s-strong "Total"
+       span.value.s-strong "$14,132.99"
+ footer
+  p.status
+   span "3 transactions, newest first"
+== 800 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Transactions"
+   p.subtitle "April 2025 · Account Transfers"
+  button.step.next type="button" data-do="action:3" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:4" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:11" title="Groups uncategorized transactions by merchant, so one rule can settle each group." "Patterns"
+  button type="button" data-do="action:12" title="Widens the period from this month to the whole year it is in." "By year"
+  button type="button" data-do="action:13" title="Lists each transaction by the text the bank wrote instead of its merchant name." "Show statement text"
+  button type="button" data-do="action:14" title="Chooses the column the list is in the order of, and which way round." "Sort"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       button type="button" data-do="sort:0:0" title="Sorts the list by merchant, A to Z."
+        span.cut "Merchant"
+      th.right scope="col"
+       button type="button" data-do="sort:0:1" title="Sorts the list by amount, largest charge first." "Amount"
+      th scope="col"
+       button type="button" data-do="sort:0:2" title="Sorts the list by kind, spends first." "Kind"
+      th scope="col"
+       button type="button" data-do="sort:0:3" title="Sorts the list by category, A to Z." "Category"
+      th scope="col" aria-sort="descending"
+       button type="button" data-do="sort:0:4" title="Sorts the list by date, oldest first." "Date"
+      th.end
+    tbody
+     tr.data.opens data-row="tr4pem2z4eie62qsamhxeffrj"
+      td.elastic title="Ukejo Payroll"
+       span.cut "Ukejo Payroll"
+      td.right.s-transfer "$4,777.40"
+      td.s-transfer "Transfer"
+      td "Account Transfers"
+      td "Apr 25"
+      td.end
+       button.menu type="button" aria-label="Actions for Ukejo Payroll" data-do="menu:tr4pem2z4eie62qsamhxeffrj" "…"
+     tr.data.opens data-row="tu44kvpeafaiocj4lt5xbxzwr"
+      td.elastic title="Noba Autopay"
+       span.cut "Noba Autopay"
+      td.right.s-transfer "-$465.80"
+      td.s-transfer "Transfer"
+      td "Account Transfers"
+      td "Apr 15"
+      td.end
+       button.menu type="button" aria-label="Actions for Noba Autopay" data-do="menu:tu44kvpeafaiocj4lt5xbxzwr" "…"
+     tr.data.opens data-row="tuzazvp7oy2gmpmd2giuoecsj"
+      td.elastic title="Ukejo Payroll"
+       span.cut "Ukejo Payroll"
+      td.right.s-transfer "$9,821.39"
+      td.s-transfer "Transfer"
+      td "Account Transfers"
+      td "Apr 4"
+      td.end
+       button.menu type="button" aria-label="Actions for Ukejo Payroll" data-do="menu:tuzazvp7oy2gmpmd2giuoecsj" "…"
+    tfoot
+     tr.total
+      td.elastic.s-strong "Total"
+      td.right.s-strong "$14,132.99"
+      td
+      td
+      td
+      td.end
+ footer
+  p.status
+   span "3 transactions, newest first"
+== 1280 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Transactions"
+   p.subtitle "April 2025 · Account Transfers"
+  button.step.next type="button" data-do="action:3" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:4" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:11" title="Groups uncategorized transactions by merchant, so one rule can settle each group." "Patterns"
+  button type="button" data-do="action:12" title="Widens the period from this month to the whole year it is in." "By year"
+  button type="button" data-do="action:13" title="Lists each transaction by the text the bank wrote instead of its merchant name." "Show statement text"
+  button type="button" data-do="action:14" title="Chooses the column the list is in the order of, and which way round." "Sort"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   table.elastic-2
+    thead
+     tr
+      th.elastic scope="col"
+       button type="button" data-do="sort:0:0" title="Sorts the list by merchant, A to Z."
+        span.cut "Merchant"
+      th.right scope="col"
+       button type="button" data-do="sort:0:1" title="Sorts the list by amount, largest charge first." "Amount"
+      th scope="col"
+       button type="button" data-do="sort:0:2" title="Sorts the list by kind, spends first." "Kind"
+      th scope="col"
+       button type="button" data-do="sort:0:3" title="Sorts the list by category, A to Z." "Category"
+      th scope="col" aria-sort="descending"
+       button type="button" data-do="sort:0:4" title="Sorts the list by date, oldest first." "Date"
+      th scope="col"
+       button type="button" data-do="sort:0:5" title="Sorts the list by account, A to Z." "Account"
+      th.elastic scope="col"
+       button type="button" data-do="sort:0:6" title="Sorts the list by description, A to Z."
+        span.cut "Description"
+      th.end
+    tbody
+     tr.data.opens data-row="tr4pem2z4eie62qsamhxeffrj"
+      td.elastic title="Ukejo Payroll"
+       span.cut "Ukejo Payroll"
+      td.right.s-transfer "$4,777.40"
+      td.s-transfer "Transfer"
+      td "Account Transfers"
+      td "Apr 25"
+      td "BofA Checking"
+      td.elastic title="UKEJO ISO. DES:UCOMUCI ID:145969 INDN:Ulesa B Lobefena CO ID:6079009704 PPD"
+       span.cut "UKEJO ISO. DES:UCOMUCI ID:145969 INDN:Ulesa B Lobefena CO ID:6079009704 PPD"
+      td.end
+       button.menu type="button" aria-label="Actions for Ukejo Payroll" data-do="menu:tr4pem2z4eie62qsamhxeffrj" "…"
+     tr.data.opens data-row="tu44kvpeafaiocj4lt5xbxzwr"
+      td.elastic title="Noba Autopay"
+       span.cut "Noba Autopay"
+      td.right.s-transfer "-$465.80"
+      td.s-transfer "Transfer"
+      td "Account Transfers"
+      td "Apr 15"
+      td "BofA Checking"
+      td.elastic title="NOBA AUTOPAY DES:PAYMENT ID:676875838754714 INDN:ULESA B LOBEFENA CO ID:BISUBINODO WEB"
+       span.cut "NOBA AUTOPAY DES:PAYMENT ID:676875838754714 INDN:ULESA B LOBEFENA CO ID:BISUBINODO WEB"
+      td.end
+       button.menu type="button" aria-label="Actions for Noba Autopay" data-do="menu:tu44kvpeafaiocj4lt5xbxzwr" "…"
+     tr.data.opens data-row="tuzazvp7oy2gmpmd2giuoecsj"
+      td.elastic title="Ukejo Payroll"
+       span.cut "Ukejo Payroll"
+      td.right.s-transfer "$9,821.39"
+      td.s-transfer "Transfer"
+      td "Account Transfers"
+      td "Apr 4"
+      td "BofA Checking"
+      td.elastic title="UKEJO ISO. DES:UCOMUCI ID:145969 INDN:Ulesa B Lobefena CO ID:6079009704 PPD"
+       span.cut "UKEJO ISO. DES:UCOMUCI ID:145969 INDN:Ulesa B Lobefena CO ID:6079009704 PPD"
+      td.end
+       button.menu type="button" aria-label="Actions for Ukejo Payroll" data-do="menu:tuzazvp7oy2gmpmd2giuoecsj" "…"
+    tfoot
+     tr.total
+      td.elastic.s-strong "Total"
+      td.right.s-strong "$14,132.99"
+      td
+      td
+      td
+      td
+      td.elastic
+      td.end
+ footer
+  p.status
+   span "3 transactions, newest first"

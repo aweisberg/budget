@@ -1,0 +1,105 @@
+{
+  "jsonrpc": "2.0",
+  "id": 171,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.import", "params": {"ref": {"file": 6}}},
+      "title": "notes.txt",
+      "subtitle": "Unrecognized",
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "label": "Rows",
+              "hint": "Rows of transactions the file holds, posted, pending and voided.",
+              "value": {"text": "—", "style": "muted"}
+            },
+            {
+              "label": "Added",
+              "hint": "Charges the import brought that no earlier file had.",
+              "value": {"text": "—", "style": "muted"}
+            },
+            {
+              "label": "Already known",
+              "hint": "Charges in the import that an earlier file had brought before.",
+              "value": {"text": "—", "style": "muted"}
+            },
+            {
+              "label": "Pending replaced",
+              "hint": "Pending charges that went when the import brought them posted.",
+              "value": {"text": "—", "style": "muted"}
+            },
+            {
+              "label": "Superseded",
+              "hint": "Earlier charges that went: a newer file covers their dates without them.",
+              "value": {"text": "—", "style": "muted"}
+            }
+          ]
+        },
+        {
+          "type": "detail",
+          "groups": [
+            {
+              "items": [
+                {"label": "File", "value": "notes.txt"},
+                {"label": "State", "value": {"text": "Unrecognized", "style": "warn"}},
+                {"label": "Format", "value": {"text": "Not recognized", "style": "warn"}},
+                {"label": "Account", "value": {"text": "—", "style": "muted"}},
+                {"label": "Dates", "value": {"text": "—", "style": "muted"}},
+                {"label": "Received", "value": "Nov 21, 2026, 9:00 AM"},
+                {"label": "Archived as", "value": "archive/2026-11/2d1ad84536e127de_notes.txt"},
+                {"label": "SHA-256", "value": "2d1ad84536e127de"}
+              ]
+            }
+          ]
+        },
+        {"type": "text", "lines": [{"text": "Checks", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {"name": "check", "title": "Check", "role": "title", "priority": 1, "align": "left"},
+            {"name": "result", "title": "Result", "role": "status", "priority": 2, "align": "left"},
+            {
+              "name": "message",
+              "title": "Message",
+              "role": "subtitle",
+              "priority": 3,
+              "align": "left",
+              "elastic": true
+            },
+            {"name": "line", "title": "Line", "role": "meta", "priority": 4, "align": "left"}
+          ],
+          "rows": [],
+          "select": "none",
+          "empty_text": "No checks ran: the file was not parsed."
+        },
+        {"type": "text", "lines": [{"text": "History", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {"name": "state", "title": "State", "role": "title", "priority": 1, "align": "left"},
+            {"name": "when", "title": "When", "role": "status", "priority": 2, "align": "left"},
+            {"name": "cause", "title": "Cause", "role": "subtitle", "priority": 3, "align": "left"},
+            {"name": "account", "title": "Account", "role": "meta", "priority": 4, "align": "left"}
+          ],
+          "rows": [
+            {
+              "id": "s1",
+              "kind": "data",
+              "cells": [
+                {"text": "Unrecognized", "style": "warn"},
+                "Nov 21, 2026, 9:00 AM",
+                "Import",
+                {"text": "—", "style": "muted"}
+              ]
+            }
+          ],
+          "select": "none"
+        }
+      ],
+      "actions": []
+    }
+  }
+}

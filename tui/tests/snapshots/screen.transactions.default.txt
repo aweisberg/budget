@@ -1,0 +1,29 @@
+golden: screen.transactions.default.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Transactions  May 2025                                                                                                                      |
+|  Merchant              Amount  Kind   Category       Date ▼  Account        Description                                                    |
+|> Racicibonile Oko     -$28.60  Spend  Uncategorized  May 9   BofA Checking  RACICIBONILE OKO DES:DIKOMO VOC ID:458740566306393 INDN:Ulesa …|
+|  Abikec-Cutamupep  -$4,475.75  Spend  Uncategorized  May 6   BofA Checking  ABIKEC-CUTAMUPEP DES:ACH PMT ID:2101790418 INDN:LOBEFENA ULESA…|
+|  Mirij86              -$54.74  Spend  Uncategorized  May 5   BofA Checking  MIRIJ86 DES:MIRIJ86 ID:6867219986970 INDN:ULESA LOBEFENA CO ID…|
+|  Total             -$4,559.09                                                                                                              |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|enter Open  p Period  [ Earlier  / Search  c Categorize  x Exclude  n Note  s Spread  w What if  + Rule from this  P Patterns  ? help       |
+|3 transactions, newest first                                                                                                                |
++--------------------------------------------------------------------------------------------------------------------------------------------+

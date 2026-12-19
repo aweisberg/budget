@@ -1,0 +1,135 @@
+== 390 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Spending"
+   p.subtitle "January 2023 – March 2023"
+  button.step.next type="button" data-do="action:3" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:4" title="Shows each category's budget for a month: what it may spend, has spent and has left." "Budget"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   div.records
+    div.record.group
+     div.first
+      span.title "Lifestyle"
+      span.value
+     div.second
+      span.status "$577.63"
+    div.record.data.opens data-row="c12"
+     div.first
+      span.title "Dining Out"
+      span.value.s-bad "-$127.63"
+     div.second
+      span.status "$577.63"
+    div.record.data.opens data-row="c23"
+     div.first
+      span.title "Film Club"
+      span.value "$20.00"
+     div.second
+      span.status.s-muted "$0.00"
+    div.record.group
+     div.first
+      span.title "Living"
+      span.value
+     div.second
+      span.status "$1,047.38"
+    div.record.data.opens data-row="c5"
+     div.first
+      span.title "Groceries"
+      span.value.s-bad "-$297.38"
+     div.second
+      span.status "$1,047.38"
+    div.record.data.opens data-row="c10"
+     div.first
+      span.title "Subscriptions"
+      span.value "$30.00"
+     div.second
+      span.status.s-muted "$0.00"
+    div.record.data.opens data-row="uncategorized"
+     div.first
+      span.title.s-warn "Uncategorized"
+      span.value
+     div.second
+      span.status "$2,663.53"
+    div.foot
+     div.record.total
+      div.first
+       span.title "Total"
+       span.value
+      div.second
+       span.status "$4,288.54"
+ footer
+  p.status
+   span "A row opens its transactions of January 2023 – March 2023."
+== 800 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Spending"
+   p.subtitle "January 2023 – March 2023"
+  button.step.next type="button" data-do="action:3" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:4" title="Shows each category's budget for a month: what it may spend, has spent and has left." "Budget"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Category"
+      th.right scope="col" "Budget"
+      th.right scope="col" "Spent"
+      th.right scope="col" "Left"
+    tbody
+     tr.group
+      td "Lifestyle"
+      td.right
+      td.right "$577.63"
+      td.right
+     tr.data.opens data-row="c12"
+      td "Dining Out"
+      td.right "$450.00"
+      td.right "$577.63"
+      td.right.s-bad "-$127.63"
+     tr.data.opens data-row="c23"
+      td "Film Club"
+      td.right "$20.00"
+      td.right.s-muted "$0.00"
+      td.right "$20.00"
+     tr.group
+      td "Living"
+      td.right
+      td.right "$1,047.38"
+      td.right
+     tr.data.opens data-row="c5"
+      td "Groceries"
+      td.right "$750.00"
+      td.right "$1,047.38"
+      td.right.s-bad "-$297.38"
+     tr.data.opens data-row="c10"
+      td "Subscriptions"
+      td.right "$30.00"
+      td.right.s-muted "$0.00"
+      td.right "$30.00"
+     tr.data.opens data-row="uncategorized"
+      td.s-warn "Uncategorized"
+      td.right
+      td.right "$2,663.53"
+      td.right
+    tfoot
+     tr.total
+      td "Total"
+      td.right
+      td.right "$4,288.54"
+      td.right
+ footer
+  p.status
+   span "A row opens its transactions of January 2023 – March 2023."
+== 1280 ==
+as at 800

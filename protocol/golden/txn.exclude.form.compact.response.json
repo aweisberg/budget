@@ -1,0 +1,27 @@
+{
+  "jsonrpc": "2.0",
+  "id": 121,
+  "result": {
+    "nav": "none",
+    "form": {
+      "title": "Exclude",
+      "text": [
+        {"text": "Zebumus*Sohafotep Oko Ujoc Zuhi Mu · Aug 5, 2024 · -$82.05", "style": "strong"},
+        "Its amount leaves spending and budgets. It keeps its category and stays in its lists, struck through.",
+        "A refunded purchase needs no excluding: its refund already counts against spending."
+      ],
+      "fields": [
+        {
+          "name": "reason",
+          "label": "Reason",
+          "type": "choice",
+          "options": [{"value": "21", "label": "Reimbursed"}, {"value": "22", "label": "Points"}],
+          "required": true
+        },
+        {"name": "note", "label": "Note", "type": "text", "value": "", "required": false}
+      ],
+      "submit": {"method": "txn.exclude", "params": {"ref": {"txn": "tnknfuph4utrto4sb7owq2k2h"}}},
+      "submit_label": "Exclude"
+    }
+  }
+}

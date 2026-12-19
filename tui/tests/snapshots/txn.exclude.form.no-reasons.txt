@@ -1,0 +1,29 @@
+golden: txn.exclude.form.no-reasons.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ Exclude                                                      │                                      |
+|                                      │                                                              │                                      |
+|                                      │ Gold Annual Subscription · Mar 16, 2026 · -$50.00            │                                      |
+|                                      │ There is no excluded category to give as the reason. Add one │                                      |
+|                                      │ on the categories screen, of kind excluded, then exclude     │                                      |
+|                                      │ this transaction.                                            │                                      |
+|                                      │                                                              │                                      |
+|                                      │ > Reason     ← → changes, type narrows                       │                                      |
+|                                      │           No option matches.                                 │                                      |
+|                                      │   Note                                                       │                                      |
+|                                      │                                                              │                                      |
+|                                      │  Exclude   Enter submits, Esc cancels.                       │                                      |
+|                                      └──────────────────────────────────────────────────────────────┘                                      |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|? help                                                                                                                                      |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

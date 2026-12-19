@@ -1,0 +1,29 @@
+golden: txn.search.form.refused.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ Search transactions                                          │                                      |
+|                                      │                                                              │                                      |
+|                                      │ Amounts are without a sign. All dates is from the first      │                                      |
+|                                      │ transaction to the last, whatever the two dates say.         │                                      |
+|                                      │                                                              │                                      |
+|                                      │   Text         market                                        │                                      |
+|                                      │   Account      Citi Card                                     │                                      |
+|                                      │   Category     Groceries  Living                             │                                      |
+|                                      │   Kind         Spend                                         │                                      |
+|                                      │ > Amount from  -10   0.00                                    │                                      |
+|                                      │                Type an amount without a sign, such as 12.50  │                                      |
+|                                      │                or 12.                                        │                                      |
+|                                      │   Amount to    5  0.00                                       │                                      |
+|                                      │   From date    August  YYYY-MM-DD                            │                                      |
+|                                      │                Type a date as YYYY-MM-DD, such as            │                                      |
+|                                      │                2026-03-09.                                   │                                      |
+|                                      │   To date      2024-07-01  YYYY-MM-DD                        │                                      |
+|                                      │   All dates    no  space changes                             │                                      |
+|                                      │   Show hidden  yes  space changes                            │                                      |
+|                                      │                                                              │                                      |
+|                                      │  Search   Enter submits, Esc cancels.                        │                                      |
+|? help                                └──────────────────────────────────────────────────────────────┘                                      |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

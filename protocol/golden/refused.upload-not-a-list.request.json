@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 181,
+  "method": "import.upload",
+  "params": {"values": {"files": "diner.csv"}, "client": {"protocol": 1, "kind": "tui", "size": "regular"}}
+}

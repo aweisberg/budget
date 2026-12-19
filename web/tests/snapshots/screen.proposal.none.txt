@@ -1,0 +1,16 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Suggested by Claude"
+ nav.actions aria-label="Actions"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-strong "No suggestions wait."
+   p.s-muted "Claude is asked after an import that leaves transactions without a category."
+ footer
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

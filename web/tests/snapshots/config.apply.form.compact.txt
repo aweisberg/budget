@@ -1,0 +1,18 @@
+== 390 ==
+div.layer
+ section.sheet.form role="dialog" aria-modal="true" aria-label="Apply a file" tabindex="-1" data-key="0"
+  h2 "Apply a file"
+  p.says "Choose a file that Export wrote, as it is or edited by hand."
+  p.says "Nothing changes yet: you are shown what the file would change first."
+  label.field
+   span.label
+    "File"
+    span.required "required"
+   input type="file" data-field="0" aria-required="true"
+  div.buttons
+   button.primary type="button" data-do="submit" "Show the changes"
+   button type="button" data-do="back" "Cancel"
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 119,
+  "method": "txn.categorize.form",
+  "params": {"ref": {"txn": "tipsbjc7l3pkjabnzrii3cvw4"}, "client": {"protocol": 1, "kind": "tui", "size": "regular"}}
+}

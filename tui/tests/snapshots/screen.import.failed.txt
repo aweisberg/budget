@@ -1,0 +1,29 @@
+golden: screen.import.failed.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|apple-broken.csv  Failed · Apple Card                                                                                                       |
+|  Rows 0   Added —   Already known —   Pending replaced —   Superseded —                                                                    |
+|                                                                                                                                            |
+|  File         apple-broken.csv                                                                                                             |
+|  State        Failed                                                                                                                       |
+|  Format       apple-card-csv, parser 1                                                                                                     |
+|  Account      Apple Card                                                                                                                   |
+|  Dates        —                                                                                                                            |
+|  Received     Nov 22, 2026, 9:00 AM                                                                                                        |
+|  Rows         0 posted, 0 pending, 0 void                                                                                                  |
+|  Archived as  archive/2026-11/f530c21b73f503a0_apple-broken.csv                                                                            |
+|  SHA-256      f530c21b73f503a0                                                                                                             |
+|                                                                                                                                            |
+|  apple.date (error, line 2): transaction date is not a valid MM/DD/YYYY                                                                    |
+|    1  Transaction Date,Clearing Date,Description,Merchant,Category,Type,Amount (USD),Purchased By                                          |
+|  > 2  13/45/2025,05/02/2025,"INVENTED SHOP","Invented Shop","Other","Purchase","12.00","Invented Person"                                   |
+|                                                                                                                                            |
+|  Checks                                                                                                                                    |
+|  Check                                                                           Result  Message                                     Line  |
+|  apple.date                                                                      Failed  transaction date is not a valid MM/DD/YYYY  Line 2|
+|  apple.csv                                                                       Passed  —                                           —     |
+|  apple.header                                                                    Passed  —                                           —     |
+|? help                                                                                                                                      |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

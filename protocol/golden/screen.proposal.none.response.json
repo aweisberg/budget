@@ -1,0 +1,21 @@
+{
+  "jsonrpc": "2.0",
+  "id": 452,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.proposal", "params": {}},
+      "title": "Suggested by Claude",
+      "blocks": [
+        {
+          "type": "text",
+          "lines": [
+            {"text": "No suggestions wait.", "style": "strong"},
+            {"text": "Claude is asked after an import that leaves transactions without a category.", "style": "muted"}
+          ]
+        }
+      ],
+      "actions": []
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 134,
+  "method": "import.form",
+  "params": {"client": {"protocol": 1, "kind": "tui", "size": "regular"}}
+}

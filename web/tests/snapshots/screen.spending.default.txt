@@ -1,0 +1,193 @@
+== 390 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Spending"
+   p.subtitle "December 2024 – May 2025"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:3" title="Widens the period from this month to the whole year it is in." "By year"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   div.records
+    div.record.group
+     div.first
+      span.title "Lifestyle"
+      span.value.s-muted "$0.00"
+    div.record.data.opens data-row="c12"
+     div.first
+      span.title "Dining Out"
+      span.value.s-muted "$0.00"
+    div.record.data.opens data-row="uncategorized"
+     div.first
+      span.title.s-warn "Uncategorized"
+      span.value "$4,559.09"
+    div.foot
+     div.record.total
+      div.first
+       span.title "Total"
+       span.value "$4,559.09"
+  section.list
+   div.records
+    div.record.data.opens data-row="transfer"
+     div.first
+      span.title.s-muted "Transfers (not counted)"
+      span.value.s-muted "$0.00"
+ footer
+  p.status
+   span "A row opens its transactions of May 2025."
+== 800 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Spending"
+   p.subtitle "December 2024 – May 2025"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:3" title="Widens the period from this month to the whole year it is in." "By year"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Category"
+      th.right scope="col" "Mar 2025"
+      th.right scope="col" "Apr 2025"
+      th.right scope="col" "May 2025"
+      th.right scope="col" "Total"
+    tbody
+     tr.group
+      td "Lifestyle"
+      td.right "$195,543.01"
+      td.right.s-muted "$0.00"
+      td.right.s-muted "$0.00"
+      td.right "$195,543.01"
+     tr.data.opens data-row="c12"
+      td "Dining Out"
+      td.right "$195,543.01"
+      td.right.s-muted "$0.00"
+      td.right.s-muted "$0.00"
+      td.right "$195,543.01"
+     tr.data.opens data-row="uncategorized"
+      td.s-warn "Uncategorized"
+      td.right "$28,317.45"
+      td.right "$14,864.78"
+      td.right "$4,559.09"
+      td.right "$107,433.39"
+    tfoot
+     tr.total
+      td "Total"
+      td.right "$223,860.46"
+      td.right "$14,864.78"
+      td.right "$4,559.09"
+      td.right "$302,976.40"
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Category"
+      th.right scope="col" "Mar 2025"
+      th.right scope="col" "Apr 2025"
+      th.right scope="col" "May 2025"
+      th.right scope="col" "Total"
+    tbody
+     tr.data.opens data-row="transfer"
+      td.s-muted "Transfers (not counted)"
+      td.right.s-muted "$37,755.49"
+      td.right.s-muted "$14,132.99"
+      td.right.s-muted "$0.00"
+      td.right.s-muted "$71,977.45"
+ footer
+  p.status
+   span "A row opens its transactions of May 2025."
+== 1280 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Spending"
+   p.subtitle "December 2024 – May 2025"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:3" title="Widens the period from this month to the whole year it is in." "By year"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Category"
+      th.right scope="col" "Dec 2024"
+      th.right scope="col" "Jan 2025"
+      th.right scope="col" "Feb 2025"
+      th.right scope="col" "Mar 2025"
+      th.right scope="col" "Apr 2025"
+      th.right scope="col" "May 2025"
+      th.right scope="col" "Total"
+    tbody
+     tr.group
+      td "Lifestyle"
+      td.right.s-muted "$0.00"
+      td.right.s-muted "$0.00"
+      td.right.s-muted "$0.00"
+      td.right "$195,543.01"
+      td.right.s-muted "$0.00"
+      td.right.s-muted "$0.00"
+      td.right "$195,543.01"
+     tr.data.opens data-row="c12"
+      td "Dining Out"
+      td.right.s-muted "$0.00"
+      td.right.s-muted "$0.00"
+      td.right.s-muted "$0.00"
+      td.right "$195,543.01"
+      td.right.s-muted "$0.00"
+      td.right.s-muted "$0.00"
+      td.right "$195,543.01"
+     tr.data.opens data-row="uncategorized"
+      td.s-warn "Uncategorized"
+      td.right "$25,298.49"
+      td.right "$19,041.34"
+      td.right "$15,352.24"
+      td.right "$28,317.45"
+      td.right "$14,864.78"
+      td.right "$4,559.09"
+      td.right "$107,433.39"
+    tfoot
+     tr.total
+      td "Total"
+      td.right "$25,298.49"
+      td.right "$19,041.34"
+      td.right "$15,352.24"
+      td.right "$223,860.46"
+      td.right "$14,864.78"
+      td.right "$4,559.09"
+      td.right "$302,976.40"
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Category"
+      th.right scope="col" "Dec 2024"
+      th.right scope="col" "Jan 2025"
+      th.right scope="col" "Feb 2025"
+      th.right scope="col" "Mar 2025"
+      th.right scope="col" "Apr 2025"
+      th.right scope="col" "May 2025"
+      th.right scope="col" "Total"
+    tbody
+     tr.data.opens data-row="transfer"
+      td.s-muted "Transfers (not counted)"
+      td.right.s-muted "$8,416.42"
+      td.right.s-muted "$6,889.49"
+      td.right.s-muted "$4,783.06"
+      td.right.s-muted "$37,755.49"
+      td.right.s-muted "$14,132.99"
+      td.right.s-muted "$0.00"
+      td.right.s-muted "$71,977.45"
+ footer
+  p.status
+   span "A row opens its transactions of May 2025."

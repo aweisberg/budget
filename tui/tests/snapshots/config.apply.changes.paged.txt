@@ -1,0 +1,29 @@
+golden: config.apply.changes.paged.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Apply a file  budget-config-edited.yaml                                                                                                     |
+|  What                                                                                                                          Would change|
+|  Categories                                                                                                            1 changed, 1 removed|
+|  Rules                                                                                                                              2 added|
+|  Totals                                                                                                                             1 added|
+|  Budget rows                                                                                                                        1 added|
+|  Decisions                                                                                                                          1 added|
+|                                                                                                                                            |
+|  What the file leaves out goes: a category is archived, a rule is removed, a total is removed, a budget ends from this month.              |
+|  2 decisions in the file are passed over: their transactions are not here, or not posted yet.                                              |
+|                                                                                                                                            |
+|  Transactions that change 3   Category changes 3   Name changes 1                                                                          |
+|                                                                                                                                            |
+|  The transactions that change                                                                                                              |
+|  Statement text                                                     Amount  Category                  Merchant name            Date        |
+|> Craftly                                                           -$18.25  Uncategorized → Shopping  Craftly → Craftly Beads  Mar 29, 2026|
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|enter Open  y Apply  ? help                                                                                                                 |
+|Not applied yet. Applying changes 3 transactions, after a snapshot is taken.                                                                |
++--------------------------------------------------------------------------------------------------------------------------------------------+

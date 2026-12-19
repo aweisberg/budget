@@ -1,0 +1,29 @@
+golden: screen.transactions.kinds.money-in.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Transactions  March 2026 · Money in                                                                                                         |
+|  Merchant            Amount  Kind      Category  Date ▼  Account        Description                                                        |
+|> Interest Earned      $0.15  Money in  Money in  Mar 27  BofA Checking  Interest Earned                                                    |
+|  Pinegate Mills   $2,510.00  Money in  Money in  Mar 13  BofA Checking  PINEGATE MILLS DES:PAYROLL ID:99812 INDN:JORDAN SAMPLE CO ID:55501…|
+|  Total            $2,510.15                                                                                                                |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|enter Open  p Period  / Search  c Categorize  x Exclude  n Note  s Spread  w What if  + Rule from this  P Patterns  y By year  ? help       |
+|2 transactions, newest first                                                                                                                |
++--------------------------------------------------------------------------------------------------------------------------------------------+

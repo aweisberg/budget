@@ -1,0 +1,296 @@
+== 390 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Transactions"
+   p.subtitle "Search · August 2024 · Citi Card · Spend · $25.00 or more"
+  button.step.next type="button" data-do="action:3" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:4" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:5" title="Drops what was searched for and lists the whole period again." "Clear search"
+  button.rest type="button" data-do="rest" "More"
+ main
+  section.list
+   div.records
+    div.record.data.opens data-row="tipsbjc7l3pkjabnzrii3cvw4"
+     div.first
+      span.title "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+      span.value "-$621.77"
+     div.second
+      span.subtitle "Uncategorized"
+      span.status "Aug 28"
+     button.menu type="button" aria-label="Actions for Kuteb Rote Of Kigakuze Zuvan Hotoren Ro" data-do="menu:tipsbjc7l3pkjabnzrii3cvw4" "…"
+    div.record.data.opens data-row="ttbnzgycedh3xuc4jdigdgr2y"
+     div.first
+      span.title "Gagehimeleru Agi Cazokubej Pu ×2"
+      span.value "-$98.36"
+     div.second
+      span.subtitle "Uncategorized"
+      span.status "Aug 20"
+     button.menu type="button" aria-label="Actions for Gagehimeleru Agi Cazokubej Pu ×2" data-do="menu:ttbnzgycedh3xuc4jdigdgr2y" "…"
+    div.record.data.opens data-row="t662lwqfymnpzd6aldm6lmzod"
+     div.first
+      span.title "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+      span.value "-$621.77"
+     div.second
+      span.subtitle "Housing"
+      span.status "Aug 14"
+     button.menu type="button" aria-label="Actions for Kuteb Rote Of Kigakuze Zuvan Hotoren Ro" data-do="menu:t662lwqfymnpzd6aldm6lmzod" "…"
+    div.record.data.opens data-row="tfxnsikghiacrgkhsisvx2cnb"
+     div.first
+      span.title "Gagehimeleru Agi Cazokubej Pu ×2"
+      span.value "-$98.36"
+     div.second
+      span.subtitle "Uncategorized"
+      span.status "Aug 13"
+     button.menu type="button" aria-label="Actions for Gagehimeleru Agi Cazokubej Pu ×2" data-do="menu:tfxnsikghiacrgkhsisvx2cnb" "…"
+    div.record.data.opens data-row="tigpovp2d4tmewllob2iu4qdk"
+     div.first
+      span.title "Gagehimeleru Market ×1 of 2 ✎"
+      span.value "-$49.18"
+     div.second
+      span.subtitle "Groceries"
+      span.status "Aug 6"
+     button.menu type="button" aria-label="Actions for Gagehimeleru Market ×1 of 2 ✎" data-do="menu:tigpovp2d4tmewllob2iu4qdk" "…"
+    div.record.data.opens data-row="tnknfuph4utrto4sb7owq2k2h"
+     div.first
+      span.title "Zebumus*Sohafotep Oko Ujoc Zuhi Mu"
+      span.value "-$82.05"
+     div.second
+      span.subtitle "Uncategorized"
+      span.status "Aug 5"
+     button.menu type="button" aria-label="Actions for Zebumus*Sohafotep Oko Ujoc Zuhi Mu" data-do="menu:tnknfuph4utrto4sb7owq2k2h" "…"
+    div.foot
+     div.record.total
+      div.first
+       span.title.s-strong "Total"
+       span.value.s-strong "-$1,571.49"
+ footer
+  p.status
+   span "6 transactions, newest first"
+== 800 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Transactions"
+   p.subtitle "Search · August 2024 · Citi Card · Spend · $25.00 or more"
+  button.step.next type="button" data-do="action:3" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:4" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:5" title="Drops what was searched for and lists the whole period again." "Clear search"
+  button type="button" data-do="action:12" title="Groups uncategorized transactions by merchant, so one rule can settle each group." "Patterns"
+  button type="button" data-do="action:13" title="Widens the period from this month to the whole year it is in." "By year"
+  button type="button" data-do="action:14" title="Lists each transaction by the text the bank wrote instead of its merchant name." "Show statement text"
+  button.rest type="button" data-do="rest" "More"
+ main
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       button type="button" data-do="sort:0:0" title="Sorts the list by merchant, A to Z."
+        span.cut "Merchant"
+      th.right scope="col"
+       button type="button" data-do="sort:0:1" title="Sorts the list by amount, largest charge first." "Amount"
+      th scope="col"
+       button type="button" data-do="sort:0:2" title="Sorts the list by kind, spends first." "Kind"
+      th scope="col"
+       button type="button" data-do="sort:0:3" title="Sorts the list by category, A to Z." "Category"
+      th scope="col" aria-sort="descending"
+       button type="button" data-do="sort:0:4" title="Sorts the list by date, oldest first." "Date"
+      th.end
+    tbody
+     tr.data.opens data-row="tipsbjc7l3pkjabnzrii3cvw4"
+      td.elastic title="Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+       span.cut "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+      td.right "-$621.77"
+      td "Spend"
+      td "Uncategorized"
+      td "Aug 28"
+      td.end
+       button.menu type="button" aria-label="Actions for Kuteb Rote Of Kigakuze Zuvan Hotoren Ro" data-do="menu:tipsbjc7l3pkjabnzrii3cvw4" "…"
+     tr.data.opens data-row="ttbnzgycedh3xuc4jdigdgr2y"
+      td.elastic title="Gagehimeleru Agi Cazokubej Pu ×2"
+       span.cut "Gagehimeleru Agi Cazokubej Pu ×2"
+      td.right "-$98.36"
+      td "Spend"
+      td "Uncategorized"
+      td "Aug 20"
+      td.end
+       button.menu type="button" aria-label="Actions for Gagehimeleru Agi Cazokubej Pu ×2" data-do="menu:ttbnzgycedh3xuc4jdigdgr2y" "…"
+     tr.data.opens data-row="t662lwqfymnpzd6aldm6lmzod"
+      td.elastic title="Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+       span.cut "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+      td.right "-$621.77"
+      td "Spend"
+      td "Housing"
+      td "Aug 14"
+      td.end
+       button.menu type="button" aria-label="Actions for Kuteb Rote Of Kigakuze Zuvan Hotoren Ro" data-do="menu:t662lwqfymnpzd6aldm6lmzod" "…"
+     tr.data.opens data-row="tfxnsikghiacrgkhsisvx2cnb"
+      td.elastic title="Gagehimeleru Agi Cazokubej Pu ×2"
+       span.cut "Gagehimeleru Agi Cazokubej Pu ×2"
+      td.right "-$98.36"
+      td "Spend"
+      td "Uncategorized"
+      td "Aug 13"
+      td.end
+       button.menu type="button" aria-label="Actions for Gagehimeleru Agi Cazokubej Pu ×2" data-do="menu:tfxnsikghiacrgkhsisvx2cnb" "…"
+     tr.data.opens data-row="tigpovp2d4tmewllob2iu4qdk"
+      td.elastic title="Gagehimeleru Market ×1 of 2 ✎"
+       span.cut "Gagehimeleru Market ×1 of 2 ✎"
+      td.right "-$49.18"
+      td "Spend"
+      td "Groceries"
+      td "Aug 6"
+      td.end
+       button.menu type="button" aria-label="Actions for Gagehimeleru Market ×1 of 2 ✎" data-do="menu:tigpovp2d4tmewllob2iu4qdk" "…"
+     tr.data.opens data-row="tnknfuph4utrto4sb7owq2k2h"
+      td.elastic title="Zebumus*Sohafotep Oko Ujoc Zuhi Mu"
+       span.cut "Zebumus*Sohafotep Oko Ujoc Zuhi Mu"
+      td.right "-$82.05"
+      td "Spend"
+      td "Uncategorized"
+      td "Aug 5"
+      td.end
+       button.menu type="button" aria-label="Actions for Zebumus*Sohafotep Oko Ujoc Zuhi Mu" data-do="menu:tnknfuph4utrto4sb7owq2k2h" "…"
+    tfoot
+     tr.total
+      td.elastic.s-strong "Total"
+      td.right.s-strong "-$1,571.49"
+      td
+      td
+      td
+      td.end
+ footer
+  p.status
+   span "6 transactions, newest first"
+== 1280 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Transactions"
+   p.subtitle "Search · August 2024 · Citi Card · Spend · $25.00 or more"
+  button.step.next type="button" data-do="action:3" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:4" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:5" title="Drops what was searched for and lists the whole period again." "Clear search"
+  button type="button" data-do="action:12" title="Groups uncategorized transactions by merchant, so one rule can settle each group." "Patterns"
+  button type="button" data-do="action:13" title="Widens the period from this month to the whole year it is in." "By year"
+  button type="button" data-do="action:14" title="Lists each transaction by the text the bank wrote instead of its merchant name." "Show statement text"
+  button type="button" data-do="action:15" title="Chooses the column the list is in the order of, and which way round." "Sort"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   table.elastic-2
+    thead
+     tr
+      th.elastic scope="col"
+       button type="button" data-do="sort:0:0" title="Sorts the list by merchant, A to Z."
+        span.cut "Merchant"
+      th.right scope="col"
+       button type="button" data-do="sort:0:1" title="Sorts the list by amount, largest charge first." "Amount"
+      th scope="col"
+       button type="button" data-do="sort:0:2" title="Sorts the list by kind, spends first." "Kind"
+      th scope="col"
+       button type="button" data-do="sort:0:3" title="Sorts the list by category, A to Z." "Category"
+      th scope="col" aria-sort="descending"
+       button type="button" data-do="sort:0:4" title="Sorts the list by date, oldest first." "Date"
+      th scope="col"
+       button type="button" data-do="sort:0:5" title="Sorts the list by account, A to Z." "Account"
+      th.elastic scope="col"
+       button type="button" data-do="sort:0:6" title="Sorts the list by description, A to Z."
+        span.cut "Description"
+      th.end
+    tbody
+     tr.data.opens data-row="tipsbjc7l3pkjabnzrii3cvw4"
+      td.elastic title="Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+       span.cut "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+      td.right "-$621.77"
+      td "Spend"
+      td "Uncategorized"
+      td "Aug 28"
+      td "Citi Card"
+      td.elastic title="KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+       span.cut "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      td.end
+       button.menu type="button" aria-label="Actions for Kuteb Rote Of Kigakuze Zuvan Hotoren Ro" data-do="menu:tipsbjc7l3pkjabnzrii3cvw4" "…"
+     tr.data.opens data-row="ttbnzgycedh3xuc4jdigdgr2y"
+      td.elastic title="Gagehimeleru Agi Cazokubej Pu ×2"
+       span.cut "Gagehimeleru Agi Cazokubej Pu ×2"
+      td.right "-$98.36"
+      td "Spend"
+      td "Uncategorized"
+      td "Aug 20"
+      td "Citi Card"
+      td.elastic title="GAGEHIMELERU AGI CAZOKUBEJ PU null XXXXXXXXXXXX7723"
+       span.cut "GAGEHIMELERU AGI CAZOKUBEJ PU null XXXXXXXXXXXX7723"
+      td.end
+       button.menu type="button" aria-label="Actions for Gagehimeleru Agi Cazokubej Pu ×2" data-do="menu:ttbnzgycedh3xuc4jdigdgr2y" "…"
+     tr.data.opens data-row="t662lwqfymnpzd6aldm6lmzod"
+      td.elastic title="Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+       span.cut "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+      td.right "-$621.77"
+      td "Spend"
+      td "Housing"
+      td "Aug 14"
+      td "Citi Card"
+      td.elastic title="KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+       span.cut "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      td.end
+       button.menu type="button" aria-label="Actions for Kuteb Rote Of Kigakuze Zuvan Hotoren Ro" data-do="menu:t662lwqfymnpzd6aldm6lmzod" "…"
+     tr.data.opens data-row="tfxnsikghiacrgkhsisvx2cnb"
+      td.elastic title="Gagehimeleru Agi Cazokubej Pu ×2"
+       span.cut "Gagehimeleru Agi Cazokubej Pu ×2"
+      td.right "-$98.36"
+      td "Spend"
+      td "Uncategorized"
+      td "Aug 13"
+      td "Citi Card"
+      td.elastic title="GAGEHIMELERU AGI CAZOKUBEJ PU null XXXXXXXXXXXX7723"
+       span.cut "GAGEHIMELERU AGI CAZOKUBEJ PU null XXXXXXXXXXXX7723"
+      td.end
+       button.menu type="button" aria-label="Actions for Gagehimeleru Agi Cazokubej Pu ×2" data-do="menu:tfxnsikghiacrgkhsisvx2cnb" "…"
+     tr.data.opens data-row="tigpovp2d4tmewllob2iu4qdk"
+      td.elastic title="Gagehimeleru Market ×1 of 2 ✎"
+       span.cut "Gagehimeleru Market ×1 of 2 ✎"
+      td.right "-$49.18"
+      td "Spend"
+      td "Groceries"
+      td "Aug 6"
+      td "Citi Card"
+      td.elastic title="GAGEHIMELERU AGI CAZOKUBEJ PU null XXXXXXXXXXXX7723"
+       span.cut "GAGEHIMELERU AGI CAZOKUBEJ PU null XXXXXXXXXXXX7723"
+      td.end
+       button.menu type="button" aria-label="Actions for Gagehimeleru Market ×1 of 2 ✎" data-do="menu:tigpovp2d4tmewllob2iu4qdk" "…"
+     tr.data.opens data-row="tnknfuph4utrto4sb7owq2k2h"
+      td.elastic title="Zebumus*Sohafotep Oko Ujoc Zuhi Mu"
+       span.cut "Zebumus*Sohafotep Oko Ujoc Zuhi Mu"
+      td.right "-$82.05"
+      td "Spend"
+      td "Uncategorized"
+      td "Aug 5"
+      td "Citi Card"
+      td.elastic title="ZEBUMUS*SOHAFOTEP OKO UJOC ZUHI MU null XXXXXXXXXXXX7563"
+       span.cut "ZEBUMUS*SOHAFOTEP OKO UJOC ZUHI MU null XXXXXXXXXXXX7563"
+      td.end
+       button.menu type="button" aria-label="Actions for Zebumus*Sohafotep Oko Ujoc Zuhi Mu" data-do="menu:tnknfuph4utrto4sb7owq2k2h" "…"
+    tfoot
+     tr.total
+      td.elastic.s-strong "Total"
+      td.right.s-strong "-$1,571.49"
+      td
+      td
+      td
+      td
+      td.elastic
+      td.end
+ footer
+  p.status
+   span "6 transactions, newest first"

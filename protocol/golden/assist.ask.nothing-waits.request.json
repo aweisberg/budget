@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 563,
+  "method": "assist.ask",
+  "params": {"client": {"protocol": 1, "kind": "tui", "size": "regular"}}
+}

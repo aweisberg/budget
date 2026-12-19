@@ -1,0 +1,14 @@
+{
+  "jsonrpc": "2.0",
+  "id": 459,
+  "result": {
+    "nav": "none",
+    "form": {
+      "title": "Close Claude's suggestions?",
+      "text": [{"text": "No accepted line is left to write.", "style": "strong"}],
+      "fields": [],
+      "submit": {"method": "proposal.apply", "params": {}},
+      "submit_label": "Close"
+    }
+  }
+}

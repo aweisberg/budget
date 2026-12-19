@@ -1,0 +1,18 @@
+{
+  "jsonrpc": "2.0",
+  "id": 161,
+  "result": {
+    "nav": "none",
+    "form": {
+      "title": "Include again?",
+      "text": [
+        {"text": "Gu Unolifif.jak Agi Cazokubej Pu · Aug 23, 2024 · -$99.43", "style": "strong"},
+        "Your decision excludes it as Reimbursed.",
+        "Including it again leaves it in Groceries, the category you gave it."
+      ],
+      "fields": [],
+      "submit": {"method": "txn.exclude", "params": {"ref": {"txn": "tiriwin5vkr22ojg4olup7htv"}, "include": true}},
+      "submit_label": "Include again"
+    }
+  }
+}

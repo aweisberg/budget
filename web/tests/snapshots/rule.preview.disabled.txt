@@ -1,0 +1,414 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Rule preview"
+   p.subtitle "Rule 12, as edited"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:1" title="Saves the rule, which makes the changes listed here." "Save rule"
+  button type="button" data-do="action:2" title="Changes the rule's conditions or what it sets; you see the effect before saving." "Edit"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.detail
+   dl
+    div.item
+     dt "When"
+     dd "description contains “zuvan”"
+   h2 "Sets"
+   dl
+    div.item
+     dt "Category"
+     dd "Housing"
+    div.item
+     dt "Merchant name"
+     dd.s-muted "Left as it is"
+    div.item
+     dt "Note"
+     dd "Too broad"
+  section.stats
+   dl.tiles
+    div.tile title="Transactions the rule's conditions fit, in all accounts and months."
+     dt "Matches"
+     dd "77"
+    div.tile title="Transactions that would move to another category, or to none."
+     dt "Category changes"
+     dd.s-muted "0"
+    div.tile title="Transactions whose merchant would be shown under another name."
+     dt "Name changes"
+     dd.s-muted "0"
+  section.text
+   p.s-warn "This rule is disabled: it changes nothing until it is enabled."
+   p "1 of the matches keeps what you decided by hand."
+  section.text
+   p.s-strong "The transactions it matches"
+  section.list
+   div.records
+    div.record.data.opens data-row="tvala5ia5xrzx7agolwsq3ajv"
+     div.first
+      span.title "Ajibetojot Orihome"
+      span.value "-$41.89"
+     div.second
+      span.subtitle.s-muted "Uncategorized"
+      span.status "Nov 23, 2024"
+    div.record.data.opens data-row="teg4dn7wtokvzpm6ik7sywdbe"
+     div.first
+      span.title "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      span.value "-$621.77"
+     div.second
+      span.subtitle.s-muted "Uncategorized"
+      span.status "Nov 20, 2024"
+    div.record.data.opens data-row="thgb2iorwfbvumxmiacl2epqd"
+     div.first
+      span.title "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      span.value "-$621.77"
+     div.second
+      span.subtitle.s-muted "Uncategorized"
+      span.status "Nov 6, 2024"
+    div.record.data.opens data-row="te5auixlkqvpagycs3yuhgv3f"
+     div.first
+      span.title "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      span.value "-$621.77"
+     div.second
+      span.subtitle.s-muted "Uncategorized"
+      span.status "Oct 23, 2024"
+    div.record.data.opens data-row="t7s43d6d7bk7icj6hvde4btil"
+     div.first
+      span.title "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      span.value "-$621.77"
+     div.second
+      span.subtitle.s-muted "Uncategorized"
+      span.status "Oct 9, 2024"
+    div.record.data.opens data-row="tetpe4mimwflkkn6a2yxvgeex"
+     div.first
+      span.title "FIVOP ARECA INAFEGEF - ZUVAN GEFURIH RO"
+      span.value "-$80.89"
+     div.second
+      span.subtitle.s-muted "Uncategorized"
+      span.status "Oct 8, 2024"
+    div.record.data.opens data-row="tbczelaorweyxb725osd5tfxl"
+     div.first
+      span.title "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      span.value "-$621.77"
+     div.second
+      span.subtitle.s-muted "Uncategorized"
+      span.status "Sep 11, 2024"
+    div.record.data.opens data-row="tipsbjc7l3pkjabnzrii3cvw4"
+     div.first
+      span.title "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      span.value "-$621.77"
+     div.second
+      span.subtitle.s-muted "Uncategorized"
+      span.status "Aug 28, 2024"
+    div.record.data.opens data-row="t662lwqfymnpzd6aldm6lmzod"
+     div.first
+      span.title "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      span.value "-$621.77"
+     div.second
+      span.subtitle.s-muted "Housing"
+      span.status "Aug 14, 2024"
+    div.record.data.opens data-row="tdgmjsi4ybvjeepm2rqoq7g7r"
+     div.first
+      span.title "Ajibetojot Orihome"
+      span.value "-$55.26"
+     div.second
+      span.subtitle.s-muted "Uncategorized"
+      span.status "Aug 2, 2024"
+    div.record.data.opens data-row="trauwwf6r7nm5tuagmigw36rh"
+     div.first
+      span.title "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      span.value "-$621.77"
+     div.second
+      span.subtitle.s-muted "Uncategorized"
+      span.status "Jul 31, 2024"
+    div.record.data.opens data-row="t5enrnuzi65dlytrn5vppwg7q"
+     div.first
+      span.title "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      span.value "-$621.77"
+     div.second
+      span.subtitle.s-muted "Uncategorized"
+      span.status "Jul 17, 2024"
+    div.record.data.opens data-row="tphtl7h2of5j555wpc6znytza"
+     div.first
+      span.title "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      span.value "-$621.77"
+     div.second
+      span.subtitle.s-muted "Uncategorized"
+      span.status "Jul 3, 2024"
+    div.record.data.opens data-row="tkdz46loh5bzuthdkvn2cjlbp"
+     div.first
+      span.title "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      span.value "-$621.77"
+     div.second
+      span.subtitle.s-muted "Uncategorized"
+      span.status "Jun 19, 2024"
+    div.record.data.opens data-row="tx3a3pt6aunldhrkikujeckdr"
+     div.first
+      span.title "Fivop Ezihabe Ofahiseb"
+      span.value "-$58.28"
+     div.second
+      span.subtitle.s-muted "Uncategorized"
+      span.status "Mar 28, 2024"
+    div.record.data.opens data-row="tmstowz34opqmjqfeuh7logbo"
+     div.first
+      span.title "Ajibetojot Orihome"
+      span.value "-$20.47"
+     div.second
+      span.subtitle.s-muted "Uncategorized"
+      span.status "Feb 9, 2024"
+    div.record.data.opens data-row="tyfdsanw6xoaig4l5k3jq4myf"
+     div.first
+      span.title "Ajibetojot Orihome"
+      span.value "-$20.47"
+     div.second
+      span.subtitle.s-muted "Uncategorized"
+      span.status "Feb 8, 2024"
+    div.record.data.opens data-row="t3a4qkoys6pjoy76gt5mj3wyj"
+     div.first
+      span.title "Ajibetojot Orihome"
+      span.value "-$70.84"
+     div.second
+      span.subtitle.s-muted "Uncategorized"
+      span.status "Feb 7, 2024"
+    div.record.data.opens data-row="tlidyooygxxthkxott6kvx3sy"
+     div.first
+      span.title "Ajibetojot Orihome"
+      span.value "-$67.30"
+     div.second
+      span.subtitle.s-muted "Uncategorized"
+      span.status "Feb 5, 2024"
+    div.record.data.opens data-row="tlg33ojajapiqjgon2kgkyrg4"
+     div.first
+      span.title "Fivop Ezihabe Ofahiseb"
+      span.value "-$23.16"
+     div.second
+      span.subtitle.s-muted "Uncategorized"
+      span.status "Jan 13, 2024"
+   p.more
+    button type="button" data-do="more:4" "Load more rows"
+ footer
+  p.status
+   span.loaded "20 loaded so far"
+   span "Not saved yet. Saving changes no transactions."
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "Rule preview"
+   p.subtitle "Rule 12, as edited"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:1" title="Saves the rule, which makes the changes listed here." "Save rule"
+  button type="button" data-do="action:2" title="Changes the rule's conditions or what it sets; you see the effect before saving." "Edit"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.detail
+   dl
+    div.item
+     dt "When"
+     dd "description contains “zuvan”"
+   h2 "Sets"
+   dl
+    div.item
+     dt "Category"
+     dd "Housing"
+    div.item
+     dt "Merchant name"
+     dd.s-muted "Left as it is"
+    div.item
+     dt "Note"
+     dd "Too broad"
+  section.stats
+   dl.tiles
+    div.tile title="Transactions the rule's conditions fit, in all accounts and months."
+     dt "Matches"
+     dd "77"
+    div.tile title="Transactions that would move to another category, or to none."
+     dt "Category changes"
+     dd.s-muted "0"
+    div.tile title="Transactions whose merchant would be shown under another name."
+     dt "Name changes"
+     dd.s-muted "0"
+  section.text
+   p.s-warn "This rule is disabled: it changes nothing until it is enabled."
+   p "1 of the matches keeps what you decided by hand."
+  section.text
+   p.s-strong "The transactions it matches"
+  section.list
+   table.elastic-2
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Statement text"
+      th.right scope="col" "Amount"
+      th scope="col" "Category"
+      th.elastic scope="col"
+       span.cut "Merchant name"
+      th scope="col" "Date"
+    tbody
+     tr.data.opens data-row="tvala5ia5xrzx7agolwsq3ajv"
+      td.elastic title="Ajibetojot Orihome"
+       span.cut "Ajibetojot Orihome"
+      td.right "-$41.89"
+      td.s-muted "Uncategorized"
+      td.elastic.s-muted title="Ajibetojot Orihome"
+       span.cut "Ajibetojot Orihome"
+      td "Nov 23, 2024"
+     tr.data.opens data-row="teg4dn7wtokvzpm6ik7sywdbe"
+      td.elastic title="KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+       span.cut "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      td.right "-$621.77"
+      td.s-muted "Uncategorized"
+      td.elastic.s-muted title="Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+       span.cut "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+      td "Nov 20, 2024"
+     tr.data.opens data-row="thgb2iorwfbvumxmiacl2epqd"
+      td.elastic title="KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+       span.cut "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      td.right "-$621.77"
+      td.s-muted "Uncategorized"
+      td.elastic.s-muted title="Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+       span.cut "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+      td "Nov 6, 2024"
+     tr.data.opens data-row="te5auixlkqvpagycs3yuhgv3f"
+      td.elastic title="KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+       span.cut "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      td.right "-$621.77"
+      td.s-muted "Uncategorized"
+      td.elastic.s-muted title="Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+       span.cut "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+      td "Oct 23, 2024"
+     tr.data.opens data-row="t7s43d6d7bk7icj6hvde4btil"
+      td.elastic title="KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+       span.cut "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      td.right "-$621.77"
+      td.s-muted "Uncategorized"
+      td.elastic.s-muted title="Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+       span.cut "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+      td "Oct 9, 2024"
+     tr.data.opens data-row="tetpe4mimwflkkn6a2yxvgeex"
+      td.elastic title="FIVOP ARECA INAFEGEF - ZUVAN GEFURIH RO"
+       span.cut "FIVOP ARECA INAFEGEF - ZUVAN GEFURIH RO"
+      td.right "-$80.89"
+      td.s-muted "Uncategorized"
+      td.elastic.s-muted title="Fivop Areca Inafegef - Zuvan Gefurih Ro"
+       span.cut "Fivop Areca Inafegef - Zuvan Gefurih Ro"
+      td "Oct 8, 2024"
+     tr.data.opens data-row="tbczelaorweyxb725osd5tfxl"
+      td.elastic title="KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+       span.cut "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      td.right "-$621.77"
+      td.s-muted "Uncategorized"
+      td.elastic.s-muted title="Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+       span.cut "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+      td "Sep 11, 2024"
+     tr.data.opens data-row="tipsbjc7l3pkjabnzrii3cvw4"
+      td.elastic title="KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+       span.cut "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      td.right "-$621.77"
+      td.s-muted "Uncategorized"
+      td.elastic.s-muted title="Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+       span.cut "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+      td "Aug 28, 2024"
+     tr.data.opens data-row="t662lwqfymnpzd6aldm6lmzod"
+      td.elastic title="KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+       span.cut "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      td.right "-$621.77"
+      td.s-muted "Housing"
+      td.elastic.s-muted title="Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+       span.cut "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+      td "Aug 14, 2024"
+     tr.data.opens data-row="tdgmjsi4ybvjeepm2rqoq7g7r"
+      td.elastic title="Ajibetojot Orihome"
+       span.cut "Ajibetojot Orihome"
+      td.right "-$55.26"
+      td.s-muted "Uncategorized"
+      td.elastic.s-muted title="Ajibetojot Orihome"
+       span.cut "Ajibetojot Orihome"
+      td "Aug 2, 2024"
+     tr.data.opens data-row="trauwwf6r7nm5tuagmigw36rh"
+      td.elastic title="KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+       span.cut "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      td.right "-$621.77"
+      td.s-muted "Uncategorized"
+      td.elastic.s-muted title="Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+       span.cut "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+      td "Jul 31, 2024"
+     tr.data.opens data-row="t5enrnuzi65dlytrn5vppwg7q"
+      td.elastic title="KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+       span.cut "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      td.right "-$621.77"
+      td.s-muted "Uncategorized"
+      td.elastic.s-muted title="Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+       span.cut "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+      td "Jul 17, 2024"
+     tr.data.opens data-row="tphtl7h2of5j555wpc6znytza"
+      td.elastic title="KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+       span.cut "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      td.right "-$621.77"
+      td.s-muted "Uncategorized"
+      td.elastic.s-muted title="Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+       span.cut "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+      td "Jul 3, 2024"
+     tr.data.opens data-row="tkdz46loh5bzuthdkvn2cjlbp"
+      td.elastic title="KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+       span.cut "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+      td.right "-$621.77"
+      td.s-muted "Uncategorized"
+      td.elastic.s-muted title="Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+       span.cut "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+      td "Jun 19, 2024"
+     tr.data.opens data-row="tx3a3pt6aunldhrkikujeckdr"
+      td.elastic title="Fivop Ezihabe Ofahiseb"
+       span.cut "Fivop Ezihabe Ofahiseb"
+      td.right "-$58.28"
+      td.s-muted "Uncategorized"
+      td.elastic.s-muted title="Fivop Ezihabe Ofahiseb"
+       span.cut "Fivop Ezihabe Ofahiseb"
+      td "Mar 28, 2024"
+     tr.data.opens data-row="tmstowz34opqmjqfeuh7logbo"
+      td.elastic title="Ajibetojot Orihome"
+       span.cut "Ajibetojot Orihome"
+      td.right "-$20.47"
+      td.s-muted "Uncategorized"
+      td.elastic.s-muted title="Ajibetojot Orihome"
+       span.cut "Ajibetojot Orihome"
+      td "Feb 9, 2024"
+     tr.data.opens data-row="tyfdsanw6xoaig4l5k3jq4myf"
+      td.elastic title="Ajibetojot Orihome"
+       span.cut "Ajibetojot Orihome"
+      td.right "-$20.47"
+      td.s-muted "Uncategorized"
+      td.elastic.s-muted title="Ajibetojot Orihome"
+       span.cut "Ajibetojot Orihome"
+      td "Feb 8, 2024"
+     tr.data.opens data-row="t3a4qkoys6pjoy76gt5mj3wyj"
+      td.elastic title="Ajibetojot Orihome"
+       span.cut "Ajibetojot Orihome"
+      td.right "-$70.84"
+      td.s-muted "Uncategorized"
+      td.elastic.s-muted title="Ajibetojot Orihome"
+       span.cut "Ajibetojot Orihome"
+      td "Feb 7, 2024"
+     tr.data.opens data-row="tlidyooygxxthkxott6kvx3sy"
+      td.elastic title="Ajibetojot Orihome"
+       span.cut "Ajibetojot Orihome"
+      td.right "-$67.30"
+      td.s-muted "Uncategorized"
+      td.elastic.s-muted title="Ajibetojot Orihome"
+       span.cut "Ajibetojot Orihome"
+      td "Feb 5, 2024"
+     tr.data.opens data-row="tlg33ojajapiqjgon2kgkyrg4"
+      td.elastic title="Fivop Ezihabe Ofahiseb"
+       span.cut "Fivop Ezihabe Ofahiseb"
+      td.right "-$23.16"
+      td.s-muted "Uncategorized"
+      td.elastic.s-muted title="Fivop Ezihabe Ofahiseb"
+       span.cut "Fivop Ezihabe Ofahiseb"
+      td "Jan 13, 2024"
+   p.more
+    button type="button" data-do="more:4" "Load more rows"
+ footer
+  p.status
+   span.loaded "20 loaded so far"
+   span "Not saved yet. Saving changes no transactions."
+== 1280 ==
+as at 800

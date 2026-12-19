@@ -1,0 +1,29 @@
+golden: proposal.categorize.form.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ Categorize                                                   │                                      |
+|                                      │                                                              │                                      |
+|                                      │ Okekefi*TY67X8ET1 · Nov 30, 2024 · -$4.36                    │                                      |
+|                                      │                                                              │                                      |
+|                                      │ > Category     ← → changes, type narrows                     │                                      |
+|                                      │             Miscellaneous  Lifestyle                         │                                      |
+|                                      │             Housing  Living                                  │                                      |
+|                                      │             Property Taxes  Living                           │                                      |
+|                                      │             Insurance  Living                                │                                      |
+|                                      │             Utilities  Living                                │                                      |
+|                                      │             Groceries  Living                                │                                      |
+|                                      │             Health  Living                                   │                                      |
+|                                      │             Home Care  Living                                │                                      |
+|                                      │             Home Services  Living                            │                                      |
+|                                      │             Car  Living                                      │                                      |
+|                                      │             Subscriptions  Living                            │                                      |
+|                                      │             Taxes  Living                                    │                                      |
+|                                      │             Account Transfers  Transfers                     │                                      |
+|                                      │             No decision (leave it to the rules)  no rule     │                                      |
+|                                      │               gives it a category                            │                                      |
+|                                      │                                                              │                                      |
+|? help                                │  Categorize   Enter submits, Esc cancels.                    │                                      |
+|                                      └──────────────────────────────────────────────────────────────┘                                      |
++--------------------------------------------------------------------------------------------------------------------------------------------+

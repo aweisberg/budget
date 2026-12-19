@@ -1,0 +1,30 @@
+{
+  "jsonrpc": "2.0",
+  "id": 131,
+  "result": {
+    "nav": "none",
+    "form": {
+      "title": "Hide copies",
+      "text": [
+        {"text": "Gagehimeleru Market · Aug 6, 2024 · -$49.18 ×2", "style": "strong"},
+        "Hidden copies leave every list and total. Nothing is deleted: they can be shown again here."
+      ],
+      "fields": [
+        {
+          "name": "hidden",
+          "label": "Copies",
+          "type": "choice",
+          "value": "1",
+          "options": [
+            {"value": "0", "label": "Hide none"},
+            {"value": "1", "label": "Hide 1 of 2"},
+            {"value": "2", "label": "Hide all 2"}
+          ],
+          "required": true
+        }
+      ],
+      "submit": {"method": "txn.hide", "params": {"ref": {"txn": "tigpovp2d4tmewllob2iu4qdk"}}},
+      "submit_label": "Save"
+    }
+  }
+}

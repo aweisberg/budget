@@ -1,0 +1,29 @@
+golden: screen.transactions.kinds.card.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Transactions  March 2026 · Citi Card                                                                                                        |
+|  Merchant                                   Amount  Kind                  Category       Date ▼  Account    Description                    |
+|> I̶n̶v̶e̶n̶t̶e̶d̶ D̶i̶n̶e̶r̶                            -̶$̶2̶1̶.̶5̶0̶  E̶x̶c̶l̶u̶d̶e̶d̶:̶ R̶e̶i̶m̶b̶u̶r̶s̶e̶d̶  U̶n̶c̶a̶t̶e̶g̶o̶r̶i̶z̶e̶d̶  M̶a̶r̶ 1̶8̶  C̶i̶t̶i̶ C̶a̶r̶d̶  I̶N̶V̶E̶N̶T̶E̶D̶ D̶I̶N̶E̶R̶                 |
+|  Invented Bookshop                          $30.00  Refund                Uncategorized  Mar 14  Citi Card  INVENTED BOOKSHOP              |
+|  Autopay 480922317745013rautopay Auto-PMT  $129.50  Card payment          Card payment   Mar 10  Citi Card  AUTOPAY 480922317745013RAUTOPA…|
+|  Invented Bookshop                         -$30.00  Spend                 Uncategorized  Mar 9   Citi Card  INVENTED BOOKSHOP              |
+|  Invented Cafe                              -$4.75  Spend                 Uncategorized  Mar 6   Citi Card  INVENTED CAFE                  |
+|  Invented Grocer                           -$64.20  Spend                 Uncategorized  Mar 3   Citi Card  INVENTED GROCER                |
+|  Total                                     -$68.95                                                                                         |
+|  Card payments (not counted)               $129.50                                                                                         |
+|  Excluded (not counted)                    -$21.50                                                                                         |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|enter Open  p Period  / Search  c Categorize  x Exclude  n Note  s Spread  w What if  + Rule from this  P Patterns  y By year  ? help       |
+|6 transactions, newest first                                                                                                                |
++--------------------------------------------------------------------------------------------------------------------------------------------+

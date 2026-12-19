@@ -1,0 +1,29 @@
+golden: screen.proposal.cannot-apply.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Suggested by Claude                                                                                                                         |
+|  Of the 97 transactions Claude was asked about, 1 is categorised once and 96 have no suggestion.                                           |
+|  Those 96 stay without a category; the patterns screen can ask about them again.                                                           |
+|  Nothing is written until you apply; a line you do not accept is dropped then.                                                             |
+|                                                                                                                                            |
+|  Rules                                                                                                                                     |
+|  Sets      State              When                           As                Of those asked  Others  Why                                 |
+|> Clothing  Cannot be applied  description contains “ZODUTE”  New, tested last               —  —       The category “Clothing” is archived…|
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|enter Open  o Accept or not  y Apply  D Dismiss  ? help                                                                                     |
+|1 to apply                                                                                                                                  |
++--------------------------------------------------------------------------------------------------------------------------------------------+

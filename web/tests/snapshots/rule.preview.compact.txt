@@ -1,0 +1,271 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Rule preview"
+   p.subtitle "A new rule, tested first"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:1" title="Saves the rule, which makes the changes listed here." "Save rule"
+  button type="button" data-do="action:2" title="Changes the rule's conditions or what it sets; you see the effect before saving." "Edit"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.detail
+   dl
+    div.item
+     dt "When"
+     dd "description contains “GAGEHIMELERU”"
+   h2 "Sets"
+   dl
+    div.item
+     dt "Category"
+     dd "Groceries"
+    div.item
+     dt "Merchant name"
+     dd "Gagehimeleru Market"
+    div.item
+     dt "Note"
+     dd "The weekly shop"
+  section.stats
+   dl.tiles
+    div.tile title="Transactions the rule's conditions fit, in all accounts and months."
+     dt "Matches"
+     dd "11"
+    div.tile title="Transactions that would move to another category, or to none."
+     dt "Category changes"
+     dd.s-accent "10"
+    div.tile title="Transactions whose merchant would be shown under another name."
+     dt "Name changes"
+     dd.s-accent "10"
+  section.text
+   p "1 of the matches keeps what you decided by hand."
+  section.text
+   p.s-strong "The transactions it matches"
+  section.list
+   div.records
+    div.record.data.opens data-row="tperfnee64q26ftuxp4rogk6i"
+     div.first
+      span.title "GAGEHIMELERU AGI CAZOKUBEJ PU"
+      span.value "-$49.18"
+     div.second
+      span.subtitle.s-accent "Uncategorized → Groceries"
+      span.status "Sep 17, 2024"
+    div.record.data.opens data-row="tler7f2kbtxhb6yetag3dappa"
+     div.first
+      span.title "GAGEHIMELERU AGI CAZOKUBEJ PU"
+      span.value "-$49.18"
+     div.second
+      span.subtitle.s-accent "Uncategorized → Groceries"
+      span.status "Sep 10, 2024"
+    div.record.data.opens data-row="ttbnzgycedh3xuc4jdigdgr2y"
+     div.first
+      span.title "GAGEHIMELERU AGI CAZOKUBEJ PU"
+      span.value "-$49.18"
+     div.second
+      span.subtitle.s-accent "Uncategorized → Groceries"
+      span.status "Aug 20, 2024"
+    div.record.data.opens data-row="tfxnsikghiacrgkhsisvx2cnb"
+     div.first
+      span.title "GAGEHIMELERU AGI CAZOKUBEJ PU"
+      span.value "-$49.18"
+     div.second
+      span.subtitle.s-accent "Uncategorized → Groceries"
+      span.status "Aug 13, 2024"
+    div.record.data.opens data-row="tigpovp2d4tmewllob2iu4qdk"
+     div.first
+      span.title "GAGEHIMELERU AGI CAZOKUBEJ PU"
+      span.value "-$49.18"
+     div.second
+      span.subtitle.s-muted "Groceries"
+      span.status "Aug 6, 2024"
+    div.record.data.opens data-row="tntswn62oo53q6vp6vry3tew2"
+     div.first
+      span.title "GAGEHIMELERU AGI CAZOKUBEJ PU"
+      span.value "-$49.18"
+     div.second
+      span.subtitle.s-accent "Uncategorized → Groceries"
+      span.status "Jul 30, 2024"
+    div.record.data.opens data-row="teithw5u2l7j7ziq3mitpf7nu"
+     div.first
+      span.title "GAGEHIMELERU AGI CAZOKUBEJ PU"
+      span.value "-$49.18"
+     div.second
+      span.subtitle.s-accent "Uncategorized → Groceries"
+      span.status "Jul 16, 2024"
+    div.record.data.opens data-row="tfe7chki5gmz4fkwmhposr3la"
+     div.first
+      span.title "GAGEHIMELERU AGI CAZOKUBEJ PU"
+      span.value "-$49.18"
+     div.second
+      span.subtitle.s-accent "Uncategorized → Groceries"
+      span.status "Jun 25, 2024"
+    div.record.data.opens data-row="ty2crbsno34a5syvkwsvy66yt"
+     div.first
+      span.title "GAGEHIMELERU AGI CAZOKUBEJ PU"
+      span.value "-$49.18"
+     div.second
+      span.subtitle.s-accent "Uncategorized → Groceries"
+      span.status "Jun 25, 2024"
+    div.record.data.opens data-row="tqijkef6iulzxydoospv4nslq"
+     div.first
+      span.title "GAGEHIMELERU AGI CAZOKUBEJ PU"
+      span.value "-$49.18"
+     div.second
+      span.subtitle.s-accent "Uncategorized → Groceries"
+      span.status "Jun 18, 2024"
+    div.record.data.opens data-row="tv2mpc6vxlehnm6e2nlypf6t4"
+     div.first
+      span.title "GAGEHIMELERU AGI CAZOKUBEJ PU"
+      span.value "-$49.18"
+     div.second
+      span.subtitle.s-accent "Uncategorized → Groceries"
+      span.status "Jun 11, 2024"
+ footer
+  p.status
+   span "Not saved yet. Saving changes 10 transactions."
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "Rule preview"
+   p.subtitle "A new rule, tested first"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:1" title="Saves the rule, which makes the changes listed here." "Save rule"
+  button type="button" data-do="action:2" title="Changes the rule's conditions or what it sets; you see the effect before saving." "Edit"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.detail
+   dl
+    div.item
+     dt "When"
+     dd "description contains “GAGEHIMELERU”"
+   h2 "Sets"
+   dl
+    div.item
+     dt "Category"
+     dd "Groceries"
+    div.item
+     dt "Merchant name"
+     dd "Gagehimeleru Market"
+    div.item
+     dt "Note"
+     dd "The weekly shop"
+  section.stats
+   dl.tiles
+    div.tile title="Transactions the rule's conditions fit, in all accounts and months."
+     dt "Matches"
+     dd "11"
+    div.tile title="Transactions that would move to another category, or to none."
+     dt "Category changes"
+     dd.s-accent "10"
+    div.tile title="Transactions whose merchant would be shown under another name."
+     dt "Name changes"
+     dd.s-accent "10"
+  section.text
+   p "1 of the matches keeps what you decided by hand."
+  section.text
+   p.s-strong "The transactions it matches"
+  section.list
+   table.elastic-2
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Statement text"
+      th.right scope="col" "Amount"
+      th scope="col" "Category"
+      th.elastic scope="col"
+       span.cut "Merchant name"
+      th scope="col" "Date"
+    tbody
+     tr.data.opens data-row="tperfnee64q26ftuxp4rogk6i"
+      td.elastic title="GAGEHIMELERU AGI CAZOKUBEJ PU"
+       span.cut "GAGEHIMELERU AGI CAZOKUBEJ PU"
+      td.right "-$49.18"
+      td.s-accent "Uncategorized → Groceries"
+      td.elastic.s-accent title="Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market"
+       span.cut "Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market"
+      td "Sep 17, 2024"
+     tr.data.opens data-row="tler7f2kbtxhb6yetag3dappa"
+      td.elastic title="GAGEHIMELERU AGI CAZOKUBEJ PU"
+       span.cut "GAGEHIMELERU AGI CAZOKUBEJ PU"
+      td.right "-$49.18"
+      td.s-accent "Uncategorized → Groceries"
+      td.elastic.s-accent title="Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market"
+       span.cut "Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market"
+      td "Sep 10, 2024"
+     tr.data.opens data-row="ttbnzgycedh3xuc4jdigdgr2y"
+      td.elastic title="GAGEHIMELERU AGI CAZOKUBEJ PU"
+       span.cut "GAGEHIMELERU AGI CAZOKUBEJ PU"
+      td.right "-$49.18"
+      td.s-accent "Uncategorized → Groceries"
+      td.elastic.s-accent title="Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market"
+       span.cut "Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market"
+      td "Aug 20, 2024"
+     tr.data.opens data-row="tfxnsikghiacrgkhsisvx2cnb"
+      td.elastic title="GAGEHIMELERU AGI CAZOKUBEJ PU"
+       span.cut "GAGEHIMELERU AGI CAZOKUBEJ PU"
+      td.right "-$49.18"
+      td.s-accent "Uncategorized → Groceries"
+      td.elastic.s-accent title="Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market"
+       span.cut "Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market"
+      td "Aug 13, 2024"
+     tr.data.opens data-row="tigpovp2d4tmewllob2iu4qdk"
+      td.elastic title="GAGEHIMELERU AGI CAZOKUBEJ PU"
+       span.cut "GAGEHIMELERU AGI CAZOKUBEJ PU"
+      td.right "-$49.18"
+      td.s-muted "Groceries"
+      td.elastic.s-muted title="Gagehimeleru Market"
+       span.cut "Gagehimeleru Market"
+      td "Aug 6, 2024"
+     tr.data.opens data-row="tntswn62oo53q6vp6vry3tew2"
+      td.elastic title="GAGEHIMELERU AGI CAZOKUBEJ PU"
+       span.cut "GAGEHIMELERU AGI CAZOKUBEJ PU"
+      td.right "-$49.18"
+      td.s-accent "Uncategorized → Groceries"
+      td.elastic.s-accent title="Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market"
+       span.cut "Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market"
+      td "Jul 30, 2024"
+     tr.data.opens data-row="teithw5u2l7j7ziq3mitpf7nu"
+      td.elastic title="GAGEHIMELERU AGI CAZOKUBEJ PU"
+       span.cut "GAGEHIMELERU AGI CAZOKUBEJ PU"
+      td.right "-$49.18"
+      td.s-accent "Uncategorized → Groceries"
+      td.elastic.s-accent title="Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market"
+       span.cut "Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market"
+      td "Jul 16, 2024"
+     tr.data.opens data-row="tfe7chki5gmz4fkwmhposr3la"
+      td.elastic title="GAGEHIMELERU AGI CAZOKUBEJ PU"
+       span.cut "GAGEHIMELERU AGI CAZOKUBEJ PU"
+      td.right "-$49.18"
+      td.s-accent "Uncategorized → Groceries"
+      td.elastic.s-accent title="Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market"
+       span.cut "Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market"
+      td "Jun 25, 2024"
+     tr.data.opens data-row="ty2crbsno34a5syvkwsvy66yt"
+      td.elastic title="GAGEHIMELERU AGI CAZOKUBEJ PU"
+       span.cut "GAGEHIMELERU AGI CAZOKUBEJ PU"
+      td.right "-$49.18"
+      td.s-accent "Uncategorized → Groceries"
+      td.elastic.s-accent title="Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market"
+       span.cut "Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market"
+      td "Jun 25, 2024"
+     tr.data.opens data-row="tqijkef6iulzxydoospv4nslq"
+      td.elastic title="GAGEHIMELERU AGI CAZOKUBEJ PU"
+       span.cut "GAGEHIMELERU AGI CAZOKUBEJ PU"
+      td.right "-$49.18"
+      td.s-accent "Uncategorized → Groceries"
+      td.elastic.s-accent title="Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market"
+       span.cut "Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market"
+      td "Jun 18, 2024"
+     tr.data.opens data-row="tv2mpc6vxlehnm6e2nlypf6t4"
+      td.elastic title="GAGEHIMELERU AGI CAZOKUBEJ PU"
+       span.cut "GAGEHIMELERU AGI CAZOKUBEJ PU"
+      td.right "-$49.18"
+      td.s-accent "Uncategorized → Groceries"
+      td.elastic.s-accent title="Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market"
+       span.cut "Gagehimeleru Agi Cazokubej Pu → Gagehimeleru Market"
+      td "Jun 11, 2024"
+ footer
+  p.status
+   span "Not saved yet. Saving changes 10 transactions."
+== 1280 ==
+as at 800

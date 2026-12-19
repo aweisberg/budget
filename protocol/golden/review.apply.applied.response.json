@@ -1,0 +1,8 @@
+{
+  "jsonrpc": "2.0",
+  "id": 546,
+  "result": {
+    "nav": "pop",
+    "message": {"level": "info", "text": "4 rules removed, 1 rule added. 23 transactions changed."}
+  }
+}

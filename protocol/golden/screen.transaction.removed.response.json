@@ -1,0 +1,110 @@
+{
+  "jsonrpc": "2.0",
+  "id": 156,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.transaction", "params": {"ref": {"txn": "t4keh63zrkv23yhnkkmoeqnqq"}}},
+      "title": "Ukejo Iso.",
+      "subtitle": "Jun 7, 2024 · BofA Checking · $5,015.50",
+      "blocks": [
+        {
+          "type": "text",
+          "lines": [
+            {"text": "This transaction was removed: no accepted file holds it any more.", "style": "warn"},
+            {
+              "text": "It takes no decisions while it is out of the ledger. Those made before apply again if it comes back.",
+              "style": "muted"
+            }
+          ]
+        },
+        {
+          "type": "detail",
+          "groups": [
+            {
+              "items": [
+                {"label": "Merchant", "value": "Ukejo Iso."},
+                {"label": "Amount", "value": {"text": "$5,015.50", "style": "money_in"}},
+                {"label": "Kind", "value": {"text": "Money in", "style": "money_in"}},
+                {"label": "Date", "value": "Jun 7, 2024"},
+                {"label": "Status", "value": {"text": "Removed", "style": "bad"}},
+                {"label": "Count", "value": "1"},
+                {"label": "Account", "value": "BofA Checking"}
+              ]
+            },
+            {
+              "title": "Merchant",
+              "items": [
+                {"label": "Statement text", "value": "UKEJO ISO."},
+                {
+                  "label": "Description",
+                  "value": "UKEJO ISO. DES:UCOMUCI ID:145969 INDN:Ulesa B Lobefena CO ID:6079009704 PPD"
+                }
+              ]
+            }
+          ]
+        },
+        {"type": "text", "lines": [{"text": "History", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {"name": "change", "title": "Change", "role": "title", "priority": 1, "align": "left"},
+            {"name": "when", "title": "When", "role": "status", "priority": 2, "align": "left"},
+            {"name": "cause", "title": "Cause", "role": "subtitle", "priority": 3, "align": "left"},
+            {"name": "file", "title": "File", "role": "meta", "priority": 4, "align": "left", "elastic": true}
+          ],
+          "rows": [
+            {
+              "id": "v1",
+              "kind": "data",
+              "cells": ["Added", "Nov 2, 2026, 9:00 AM", "Import", "bofa-checking-csv-1-early.csv"],
+              "ref": {"file": 1}
+            },
+            {
+              "id": "v2",
+              "kind": "data",
+              "cells": [
+                {"text": "Removed", "style": "bad"},
+                "Nov 25, 2026, 9:00 AM",
+                "Withdrawal",
+                "bofa-checking-csv-1-early.csv"
+              ],
+              "ref": {"file": 1}
+            }
+          ],
+          "select": "row"
+        },
+        {"type": "text", "lines": [{"text": "Source rows", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {"name": "file", "title": "File", "role": "title", "priority": 1, "align": "left", "elastic": true},
+            {"name": "line", "title": "Line", "role": "value", "priority": 2, "align": "right"},
+            {"name": "received", "title": "Received", "role": "status", "priority": 3, "align": "left"}
+          ],
+          "rows": [
+            {
+              "id": "s1",
+              "kind": "data",
+              "cells": ["bofa-checking-csv-1-early.csv", "Line 74", "Nov 2, 2026, 9:00 AM"],
+              "ref": {"file": 1}
+            }
+          ],
+          "select": "row",
+          "empty_text": "No source rows."
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Open import",
+          "hint": "Shows the imported file: what was read from it, its checks and its state.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.import", "params": {}}
+        }
+      ]
+    }
+  }
+}

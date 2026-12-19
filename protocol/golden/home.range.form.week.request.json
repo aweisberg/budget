@@ -1,0 +1,11 @@
+{
+  "jsonrpc": "2.0",
+  "id": 409,
+  "method": "home.range.form",
+  "params": {
+    "from": "2025-02-01",
+    "to": "2025-04-30",
+    "values": {"range": "custom", "from": "2024-08-12", "to": "2024-08-18"},
+    "client": {"protocol": 1, "kind": "tui", "size": "regular"}
+  }
+}

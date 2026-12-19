@@ -1,0 +1,57 @@
+#!/usr/bin/env bash
+# Copyright 2026 Ariel Weisberg
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
+# Scrubber runs over the real exports. check and census print to the terminal only;
+# write also writes the candidate samples/ folder (never committed until reviewed).
+# Usage: scripts/scrub-samples check|census|write [--replace]
+# The folder is $BUDGET_REAL_DATA, default ~/budget-data/exports.
+set -u
+
+root=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd -P)
+
+usage() {
+    echo "usage: scripts/scrub-samples check|census|write [--replace]" >&2
+    exit 2
+}
+case "$#:${1:-}" in
+    1:check|1:census|1:write) ;;
+    2:write) [ "$2" = --replace ] || usage ;;
+    *) usage ;;
+esac
+
+folder=${BUDGET_REAL_DATA:-$HOME/budget-data/exports}
+if [ ! -d "$folder" ]; then
+    echo "scrub-samples: no folder at $folder (set BUDGET_REAL_DATA)" >&2
+    exit 2
+fi
+
+. "$root/scripts/lib/java.sh"
+require_java scrub-samples || exit 2
+
+log=$(mktemp "${TMPDIR:-/tmp}/budget-scrub.XXXXXX")
+trap 'rm -f "$log"' EXIT
+if ! "$root/mvnw" -q -B -f "$root/pom.xml" -pl tools -am compile >"$log" 2>&1; then
+    echo "scrub-samples: build failed" >&2
+    maven_errors "$log" >&2
+    exit 2
+fi
+
+args=("$1" "$folder")
+if [ "$1" = write ]; then
+    args+=("$root/samples")
+    [ $# -eq 2 ] && args+=("$2")
+fi
+exec "$JAVA_HOME/bin/java" -cp "$root/tools/target/classes:$root/core/target/classes" \
+    budget.tools.scrub.ScrubSamples "${args[@]}"

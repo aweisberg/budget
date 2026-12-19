@@ -1,0 +1,50 @@
+{
+  "jsonrpc": "2.0",
+  "id": 296,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.spending", "params": {"month": "2026-03"}},
+      "title": "Spending",
+      "subtitle": "October 2025 – March 2026",
+      "blocks": [
+        {
+          "type": "text",
+          "lines": [
+            {"text": "Nothing is imported yet.", "style": "strong"},
+            "The report fills in once there are transactions."
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Transactions",
+          "hint": "Lists the transactions that make up this row's figures.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.transactions", "params": {}}
+        },
+        {
+          "id": "range",
+          "label": "Period",
+          "hint": "Chooses which month, year or dates this screen is about.",
+          "role": "normal",
+          "key": "p",
+          "scope": "screen",
+          "call": {"method": "spending.range.form", "params": {"from": "2026-03-01", "to": "2026-03-31"}}
+        },
+        {
+          "id": "by_year",
+          "label": "By year",
+          "hint": "Widens the period from this month to the whole year it is in.",
+          "role": "normal",
+          "key": "y",
+          "scope": "screen",
+          "call": {"method": "screen.spending", "params": {"by": "year", "year": 2026, "nav": "replace"}}
+        }
+      ]
+    }
+  }
+}

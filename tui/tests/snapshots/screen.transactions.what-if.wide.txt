@@ -1,0 +1,29 @@
+golden: screen.transactions.what-if.wide.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Transactions  March 2023                                                                                                                    |
+|  Merchant                                         Amount  Kind            Category       Date ▼  Account     Description                   |
+|> Fivop                                           -$93.32  Spend           Uncategorized  Mar 31  Apple Card  FIVOP EZIHABE OFAHISEB3 TURIT…|
+|  Ugudejof Kizilu                                 -$24.88  Spend           Groceries      Mar 31  Apple Card  UGUDEJOF KIZILU 158 OKULEBU I…|
+|  Ukejo                                           -$50.38  Spend           Dining Out     Mar 31  Apple Card  UKEJO.JAK/ABAG JIF UKEJO RICA…|
+|  Fivop Vemele Podet Tit                          -$84.45  Spend           Uncategorized  Mar 26  Apple Card  FIVOP VEMELE PODET TIT15 GUVU…|
+|  VoCitine'r ⊘                                    -$88.18  Spend, what if  Groceries      Mar 24  Apple Card  HOSIPAFOB 25647 IGOJ OZIR B-8…|
+|  Etezud'                                          -$8.32  Spend           Groceries      Mar 24  Apple Card  ETEZUD #716302 8 VEMELE PODET…|
+|  Fivop                                           -$56.90  Spend           Uncategorized  Mar 22  Apple Card  FIVOP EZIHABE OFAHISEB3 TURIT…|
+|  Tepi                                           -$406.24  Spend           Uncategorized  Mar 21  Apple Card  TEPI 885 AHEFU OJ, EJUKE 693 …|
+|  Ugudejof Ugehigu Loveg                          -$24.88  Spend           Groceries      Mar 20  Apple Card  UGUDEJOF KIZILU 158 OKULEBU I…|
+|  Ukejo Evadejab                                   -$4.39  Spend           Dining Out     Mar 20  Apple Card  UKEJO.JAK/ABAG JIF UKEJO RICA…|
+|  Ukejo Evadejab                                  -$80.78  Spend           Dining Out     Mar 19  Apple Card  UKEJO.JAK/ABAG JIF UKEJO RICA…|
+|  VoCitine'r                                       -$5.56  Spend           Groceries      Mar 18  Apple Card  HOSIPAFOB 1461 31 LECI CI REM…|
+|  Fivop Ezihabe Ofahiseb                          -$16.79  Spend           Uncategorized  Mar 18  Apple Card  FIVOP EZIHABE OFAHISEB3 TURIT…|
+|  Safojekiles                                     -$21.30  Spend           Groceries      Mar 16  Apple Card  SAFOJEKILES 408 TOKECANED INU…|
+|  Urim                                            -$87.48  Spend           Uncategorized  Mar 15  Apple Card  URIM *ZORI 518 BUHEZIP CI 600…|
+|  Ivar Use                                        -$42.13  Spend           Uncategorized  Mar 12  Apple Card  RANIDUP.JAK 1820 DAMI VER R A…|
+|  Urim                                            -$74.36  Spend           Uncategorized  Mar 12  Apple Card  URIM *ZORI 518 BUHEZIP CI 600…|
+|  Total                                        -$2,307.00                                                                                   |
+|  Card payments (not counted)                     $860.07                                                                                   |
+|  Without 3 what-ifs (-$264.97)                -$2,042.03                                                                                   |
+|enter Open  p Period  [ Earlier  ] Later  / Search  c Categorize  x Exclude  n Note  s Spread  w What if  W Clear what-ifs  ? help          |
+|25 transactions, newest first                                                                                                               |
++--------------------------------------------------------------------------------------------------------------------------------------------+

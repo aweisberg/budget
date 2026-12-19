@@ -1,0 +1,38 @@
+== 390 ==
+div.layer
+ section.sheet.form role="dialog" aria-modal="true" aria-label="Total" tabindex="-1" data-key="0"
+  h2 "Total"
+  p.says "Now $240,000.00 a month since January 2025."
+  p.says "The total is what may be spent in a month, over all accounts. What the budgets do not take of it is discretionary, and what a month leaves of that rolls over to the next."
+  p.says "The amount holds from From month on and replaces any change that started later. Earlier months keep the total they had."
+  p.says "Until month is its last month; later ones stay as they were."
+  p.says "Remove the total that starts in the month given, and the one before it runs on."
+  label.field
+   span.label "Amount"
+   input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" value="1000" inputmode="decimal" data-field="0"
+  label.field
+   span.label
+    "For each"
+    span.required "required"
+   select data-field="1" aria-required="true"
+    option value="0" selected="selected" "Month"
+    option value="1" "Year — a twelfth of it each month"
+  label.field
+   span.label
+    "From month"
+    span.required "required"
+   input type="month" placeholder="YYYY-MM" value="2024-10" data-field="2" aria-required="true"
+  label.field.invalid
+   span.label "Until month"
+   input type="month" placeholder="YYYY-MM" value="2024-11" data-field="3" aria-invalid="true"
+   span.error "2024-12, the month after, has no total to go back to. Set the total from 2024-12 first."
+  div.field role="group" aria-label="Remove the total"
+   span.label "Remove the total"
+   button.switch type="button" role="switch" aria-checked="false" aria-label="Remove the total" data-do="toggle:4" data-field="4" "No"
+  div.buttons
+   button.primary type="button" data-do="submit" "Save"
+   button type="button" data-do="back" "Cancel"
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

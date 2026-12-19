@@ -1,0 +1,9 @@
+{
+  "jsonrpc": "2.0",
+  "id": 246,
+  "method": "category.save",
+  "params": {
+    "values": {"name": "  ", "group": "Living", "kind": "expense", "sort_order": ""},
+    "client": {"protocol": 1, "kind": "tui", "size": "regular"}
+  }
+}

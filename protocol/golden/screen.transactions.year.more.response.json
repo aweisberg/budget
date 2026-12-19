@@ -1,0 +1,85 @@
+{
+  "jsonrpc": "2.0",
+  "id": 357,
+  "result": {
+    "nav": "none",
+    "rows": {
+      "rows": [
+        {
+          "id": "t5sscft5yg745lsjd2uoszlkx",
+          "kind": "data",
+          "cells": [
+            "Etelid * Ejub7n8t70 132 Hosihuf Ci 2992225615 21794 Pu Usa (return)",
+            {"text": "$942.22", "style": "good"},
+            {"text": "Refund", "style": "good"},
+            "Uncategorized",
+            "Dec 22",
+            "Apple Card",
+            "ETELID * EJUB7N8T70 132 HOSIHUF CI 2992225615 21794 PU USA (RETURN)"
+          ],
+          "ref": {"txn": "t5sscft5yg745lsjd2uoszlkx"}
+        },
+        {
+          "id": "tjsoaiflmzb3ehgube4cugjcw",
+          "kind": "data",
+          "cells": [
+            "Daily Cash Adjustment",
+            "-$8.81",
+            "Spend",
+            "Uncategorized",
+            "Dec 22",
+            "Apple Card",
+            "DAILY CASH ADJUSTMENT"
+          ],
+          "ref": {"txn": "tjsoaiflmzb3ehgube4cugjcw"}
+        },
+        {
+          "id": "t6td2ieq3edrmu7myeg3n5cme",
+          "kind": "data",
+          "cells": [
+            "Hosipafob 7354",
+            "-$11.72",
+            "Spend",
+            "Groceries",
+            "Dec 21",
+            "Apple Card",
+            "HOSIPAFOB 7354 7 AFONED INUH AFONED 88237 RO USA"
+          ],
+          "ref": {"txn": "t6td2ieq3edrmu7myeg3n5cme"}
+        },
+        {
+          "id": "tgnhgsbiaty66knfnhcilzmjd",
+          "kind": "data",
+          "cells": [
+            "Fivop Ezihabe Ofahiseb",
+            "-$78.54",
+            "Spend",
+            "Uncategorized",
+            "Dec 21",
+            "Apple Card",
+            "FIVOP EZIHABE OFAHISEB3 TURITIVU INUH ZUVAN GEFURIH11877 RO USA"
+          ],
+          "ref": {"txn": "tgnhgsbiaty66knfnhcilzmjd"}
+        },
+        {
+          "id": "t6oc6smxvecica7tgfvwbzkf6",
+          "kind": "data",
+          "cells": [
+            "Etelid * Ejub7n8t70 132 Hosihuf Ci 2992225615 21794 Pu Usa (return)",
+            {"text": "$17.77", "style": "good"},
+            {"text": "Refund", "style": "good"},
+            "Uncategorized",
+            "Dec 21",
+            "Apple Card",
+            "ETELID * EJUB7N8T70 132 HOSIHUF CI 2992225615 21794 PU USA (RETURN)"
+          ],
+          "ref": {"txn": "t6oc6smxvecica7tgfvwbzkf6"}
+        }
+      ],
+      "more": {
+        "method": "screen.transactions.more",
+        "params": {"from": "2023-01-01", "to": "2023-12-31", "sort": "date", "after": 10}
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "jsonrpc": "2.0",
+  "id": 430,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.spread", "params": {}},
+      "title": "Spread purchases",
+      "subtitle": "from May 2025",
+      "blocks": [
+        {
+          "type": "list",
+          "fields": [
+            {"name": "merchant", "title": "Merchant", "role": "title", "priority": 1, "align": "left", "elastic": true},
+            {"name": "month", "title": "This month", "role": "value", "priority": 2, "align": "right"},
+            {"name": "left", "title": "Months left", "role": "status", "priority": 3, "align": "right"},
+            {"name": "total", "title": "Total", "role": "meta", "priority": 4, "align": "right"},
+            {"name": "last", "title": "Last month", "role": "subtitle", "priority": 5, "align": "left"},
+            {"name": "category", "title": "Category", "role": "meta", "priority": 6, "align": "left"},
+            {"name": "bought", "title": "Bought", "role": "meta", "priority": 7, "align": "left"}
+          ],
+          "rows": [],
+          "select": "row",
+          "empty_text": "No purchase has a part in May 2025 or after it. To spread one over months, open it or select it in a list of transactions and choose Spread."
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Open",
+          "hint": "Shows the transaction in full: its source, its history and what can be changed.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.transaction", "params": {}}
+        },
+        {
+          "id": "spread",
+          "label": "Spread",
+          "hint": "Counts a purchase in equal monthly parts instead of all in the month it was bought.",
+          "role": "normal",
+          "key": "s",
+          "scope": "row",
+          "call": {"method": "txn.spread.form", "params": {}}
+        }
+      ]
+    }
+  }
+}

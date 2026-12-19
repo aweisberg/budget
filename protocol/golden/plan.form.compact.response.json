@@ -1,0 +1,36 @@
+{
+  "jsonrpc": "2.0",
+  "id": 361,
+  "result": {
+    "nav": "none",
+    "form": {
+      "title": "Total",
+      "text": [
+        "Now $240,000.00 a month since January 2025.",
+        "The total is what may be spent in a month, over all accounts. What the budgets do not take of it is discretionary, and what a month leaves of that rolls over to the next.",
+        "The amount holds from From month on and replaces any change that started later. Earlier months keep the total they had.",
+        "Until month is its last month; later ones stay as they were.",
+        "Remove the total that starts in the month given, and the one before it runs on."
+      ],
+      "fields": [
+        {"name": "amount", "label": "Amount", "type": "money", "value": "240000.00", "required": false},
+        {
+          "name": "per",
+          "label": "For each",
+          "type": "choice",
+          "value": "month",
+          "options": [
+            {"value": "month", "label": "Month"},
+            {"value": "year", "label": "Year", "hint": "a twelfth of it each month"}
+          ],
+          "required": true
+        },
+        {"name": "month", "label": "From month", "type": "month", "value": "2025-03", "required": true},
+        {"name": "until", "label": "Until month", "type": "month", "value": "", "required": false},
+        {"name": "remove", "label": "Remove the total", "type": "toggle", "value": false, "required": false}
+      ],
+      "submit": {"method": "plan.set", "params": {"month": "2025-03"}},
+      "submit_label": "Save"
+    }
+  }
+}

@@ -1,0 +1,277 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Ukejo"
+   p.subtitle "Jun 19, 2023 · Apple Card · -$80.78"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:1" title="Gives the transaction a category you choose, which then wins over the rules." "Categorize"
+  button type="button" data-do="action:2" title="Leaves the transaction out of spending and budgets, for a reason you choose." "Exclude"
+  button type="button" data-do="action:3" title="Names the merchant yourself for this transaction; blank returns to the rules' name." "Rename merchant"
+  button.rest type="button" data-do="rest" "More"
+ main
+  section.detail
+   dl
+    div.item
+     dt "Merchant"
+     dd "Ukejo"
+    div.item
+     dt "Amount"
+     dd "-$80.78"
+    div.item
+     dt "Kind"
+     dd "Spend"
+    div.item
+     dt "Date"
+     dd "Jun 19, 2023"
+    div.item
+     dt "Status"
+     dd "Posted"
+    div.item
+     dt "Count"
+     dd "1"
+    div.item
+     dt "Account"
+     dd "Apple Card"
+   h2 "Category"
+   dl
+    div.item
+     dt "Category"
+     dd "Dining Out"
+    div.item
+     dt "Decided by"
+     dd "Rule 11"
+   h2 "Merchant"
+   dl
+    div.item
+     dt "Name from"
+     dd "The statement text, cleaned up"
+    div.item
+     dt "Statement text"
+     dd "Ukejo"
+    div.item
+     dt "Description"
+     dd "UKEJO.JAK/ABAG JIF UKEJO RICA GUN 020-618-1678 90980 PU USA"
+  section.text
+   p.s-strong "History"
+  section.list
+   div.records
+    div.record.data.opens data-row="v1"
+     div.first
+      span.title "Added"
+     div.second
+      span.subtitle "Import"
+      span.status "Nov 3, 2026, 9:00 AM"
+  section.text
+   p.s-strong "Source rows"
+  section.list
+   div.records
+    div.record.data.opens data-row="s1"
+     div.first
+      span.title "apple-card-csv-1-early.csv"
+      span.value "Line 3"
+     div.second
+      span.status "Nov 3, 2026, 9:00 AM"
+    div.record.data.opens data-row="s2"
+     div.first
+      span.title "apple-card-csv-1-late.csv"
+      span.value "Line 133"
+     div.second
+      span.status "Nov 17, 2026, 9:00 AM"
+ footer
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "Ukejo"
+   p.subtitle "Jun 19, 2023 · Apple Card · -$80.78"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:1" title="Gives the transaction a category you choose, which then wins over the rules." "Categorize"
+  button type="button" data-do="action:2" title="Leaves the transaction out of spending and budgets, for a reason you choose." "Exclude"
+  button type="button" data-do="action:3" title="Names the merchant yourself for this transaction; blank returns to the rules' name." "Rename merchant"
+  button type="button" data-do="action:4" title="Writes a note of your own on the transaction, or clears the one it has." "Note"
+  button type="button" data-do="action:5" title="Takes the transaction out of every list and total; nothing is deleted." "Hide"
+  button type="button" data-do="action:6" title="Counts a purchase in equal monthly parts instead of all in the month it was bought." "Spread"
+  button.rest type="button" data-do="rest" "More"
+ main
+  section.detail
+   dl
+    div.item
+     dt "Merchant"
+     dd "Ukejo"
+    div.item
+     dt "Amount"
+     dd "-$80.78"
+    div.item
+     dt "Kind"
+     dd "Spend"
+    div.item
+     dt "Date"
+     dd "Jun 19, 2023"
+    div.item
+     dt "Status"
+     dd "Posted"
+    div.item
+     dt "Count"
+     dd "1"
+    div.item
+     dt "Account"
+     dd "Apple Card"
+   h2 "Category"
+   dl
+    div.item
+     dt "Category"
+     dd "Dining Out"
+    div.item
+     dt "Decided by"
+     dd "Rule 11"
+   h2 "Merchant"
+   dl
+    div.item
+     dt "Name from"
+     dd "The statement text, cleaned up"
+    div.item
+     dt "Statement text"
+     dd "Ukejo"
+    div.item
+     dt "Description"
+     dd "UKEJO.JAK/ABAG JIF UKEJO RICA GUN 020-618-1678 90980 PU USA"
+  section.text
+   p.s-strong "History"
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th scope="col" "Change"
+      th scope="col" "When"
+      th scope="col" "Cause"
+      th.elastic scope="col"
+       span.cut "File"
+    tbody
+     tr.data.opens data-row="v1"
+      td "Added"
+      td "Nov 3, 2026, 9:00 AM"
+      td "Import"
+      td.elastic title="apple-card-csv-1-early.csv"
+       span.cut "apple-card-csv-1-early.csv"
+  section.text
+   p.s-strong "Source rows"
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "File"
+      th.right scope="col" "Line"
+      th scope="col" "Received"
+    tbody
+     tr.data.opens data-row="s1"
+      td.elastic title="apple-card-csv-1-early.csv"
+       span.cut "apple-card-csv-1-early.csv"
+      td.right "Line 3"
+      td "Nov 3, 2026, 9:00 AM"
+     tr.data.opens data-row="s2"
+      td.elastic title="apple-card-csv-1-late.csv"
+       span.cut "apple-card-csv-1-late.csv"
+      td.right "Line 133"
+      td "Nov 17, 2026, 9:00 AM"
+ footer
+== 1280 ==
+div.app
+ header
+  div.titles
+   h1 "Ukejo"
+   p.subtitle "Jun 19, 2023 · Apple Card · -$80.78"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:1" title="Gives the transaction a category you choose, which then wins over the rules." "Categorize"
+  button type="button" data-do="action:2" title="Leaves the transaction out of spending and budgets, for a reason you choose." "Exclude"
+  button type="button" data-do="action:3" title="Names the merchant yourself for this transaction; blank returns to the rules' name." "Rename merchant"
+  button type="button" data-do="action:4" title="Writes a note of your own on the transaction, or clears the one it has." "Note"
+  button type="button" data-do="action:5" title="Takes the transaction out of every list and total; nothing is deleted." "Hide"
+  button type="button" data-do="action:6" title="Counts a purchase in equal monthly parts instead of all in the month it was bought." "Spread"
+  button type="button" data-do="action:7" title="Marks the transaction to see totals as if it were not spent; again to unmark." "What if"
+  button type="button" data-do="action:8" title="Starts a rule from this transaction's text; you see its effect before saving." "Rule from this"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.detail
+   dl
+    div.item
+     dt "Merchant"
+     dd "Ukejo"
+    div.item
+     dt "Amount"
+     dd "-$80.78"
+    div.item
+     dt "Kind"
+     dd "Spend"
+    div.item
+     dt "Date"
+     dd "Jun 19, 2023"
+    div.item
+     dt "Status"
+     dd "Posted"
+    div.item
+     dt "Count"
+     dd "1"
+    div.item
+     dt "Account"
+     dd "Apple Card"
+   h2 "Category"
+   dl
+    div.item
+     dt "Category"
+     dd "Dining Out"
+    div.item
+     dt "Decided by"
+     dd "Rule 11"
+   h2 "Merchant"
+   dl
+    div.item
+     dt "Name from"
+     dd "The statement text, cleaned up"
+    div.item
+     dt "Statement text"
+     dd "Ukejo"
+    div.item
+     dt "Description"
+     dd "UKEJO.JAK/ABAG JIF UKEJO RICA GUN 020-618-1678 90980 PU USA"
+  section.text
+   p.s-strong "History"
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th scope="col" "Change"
+      th scope="col" "When"
+      th scope="col" "Cause"
+      th.elastic scope="col"
+       span.cut "File"
+    tbody
+     tr.data.opens data-row="v1"
+      td "Added"
+      td "Nov 3, 2026, 9:00 AM"
+      td "Import"
+      td.elastic title="apple-card-csv-1-early.csv"
+       span.cut "apple-card-csv-1-early.csv"
+  section.text
+   p.s-strong "Source rows"
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "File"
+      th.right scope="col" "Line"
+      th scope="col" "Received"
+    tbody
+     tr.data.opens data-row="s1"
+      td.elastic title="apple-card-csv-1-early.csv"
+       span.cut "apple-card-csv-1-early.csv"
+      td.right "Line 3"
+      td "Nov 3, 2026, 9:00 AM"
+     tr.data.opens data-row="s2"
+      td.elastic title="apple-card-csv-1-late.csv"
+       span.cut "apple-card-csv-1-late.csv"
+      td.right "Line 133"
+      td "Nov 17, 2026, 9:00 AM"
+ footer

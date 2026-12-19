@@ -1,0 +1,29 @@
+golden: screen.import.needs-account.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|citi-invented.csv  Needs account                                                                                                            |
+|  Rows —   Added —   Already known —   Pending replaced —   Superseded —                                                                    |
+|                                                                                                                                            |
+|  File         citi-invented.csv                                                                                                            |
+|  State        Needs account                                                                                                                |
+|  Format       citi-card-csv, parser 1                                                                                                      |
+|  Account      —                                                                                                                            |
+|  Dates        —                                                                                                                            |
+|  Received     Nov 23, 2026, 9:00 AM                                                                                                        |
+|  Archived as  archive/2026-11/56d73538b93e9a44_citi-invented.csv                                                                           |
+|  SHA-256      56d73538b93e9a44                                                                                                             |
+|                                                                                                                                            |
+|  Checks                                                                                                                                    |
+|  No checks ran: the file was not parsed.                                                                                                   |
+|                                                                                                                                            |
+|  History                                                                                                                                   |
+|  State                                                                                               When                   Cause   Account|
+|  Needs account                                                                                       Nov 23, 2026, 9:00 AM  Import  —      |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|s Assign an account  ? help                                                                                                                 |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

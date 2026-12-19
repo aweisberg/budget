@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 160,
+  "method": "txn.exclude.form",
+  "params": {"ref": {"txn": "tiriwin5vkr22ojg4olup7htv"}, "client": {"protocol": 1, "kind": "tui", "size": "regular"}}
+}

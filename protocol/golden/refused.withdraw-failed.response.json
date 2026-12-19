@@ -1,0 +1,5 @@
+{
+  "jsonrpc": "2.0",
+  "id": 180,
+  "error": {"code": -32000, "message": "Only an accepted file can be withdrawn; this one is failed."}
+}

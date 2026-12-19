@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 245,
+  "method": "category.save",
+  "params": {"client": {"protocol": 1, "kind": "tui", "size": "regular"}}
+}

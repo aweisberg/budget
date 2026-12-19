@@ -1,0 +1,431 @@
+== 390 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Transactions"
+   p.subtitle "December 2024 · BofA Checking"
+  button.step.next type="button" data-do="action:3" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:4" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:11" title="Groups uncategorized transactions by merchant, so one rule can settle each group." "Patterns"
+  button.rest type="button" data-do="rest" "More"
+ main
+  section.list
+   div.records
+    div.record.data.opens data-row="tep2r2elzlfvb7duafbt6c44f"
+     div.first
+      span.title "Abikec-Cutamupep"
+      span.value "-$8,924.59"
+     div.second
+      span.subtitle "Uncategorized"
+      span.status "Dec 4"
+     button.menu type="button" aria-label="Actions for Abikec-Cutamupep" data-do="menu:tep2r2elzlfvb7duafbt6c44f" "…"
+    div.record.data.opens data-row="tcondthktrivsthr37lapco5d"
+     div.first
+      span.title "Itudinico Muzu"
+      span.value "-$8,529.65"
+     div.second
+      span.subtitle "Uncategorized"
+      span.status "Dec 26"
+     button.menu type="button" aria-label="Actions for Itudinico Muzu" data-do="menu:tcondthktrivsthr37lapco5d" "…"
+    div.record.data.opens data-row="t7eoy446y5wnw3g33wk47bovk"
+     div.first
+      span.title "Wire Type:Fona Liv Date:857922 Time:0358 Et TRN:8525165747275998 Related Ref:Sol03raga BNF:Iluma Avojosa Id:849206709641"
+      span.value "-$6,334.06"
+     div.second
+      span.subtitle "Uncategorized"
+      span.status "Dec 2"
+     button.menu type="button" aria-label="Actions for Wire Type:Fona Liv Date:857922 Time:0358 Et TRN:8525165747275998 Related Ref:Sol03raga BNF:Iluma Avojosa Id:849206709641" data-do="menu:t7eoy446y5wnw3g33wk47bovk" "…"
+    div.record.data.opens data-row="tkl7mrcj5zg5pynuovnldwyvg"
+     div.first
+      span.title "Check"
+      span.value "-$946.26"
+     div.second
+      span.subtitle "Uncategorized"
+      span.status "Dec 13"
+     button.menu type="button" aria-label="Actions for Check" data-do="menu:tkl7mrcj5zg5pynuovnldwyvg" "…"
+    div.record.data.opens data-row="tmpm7u73evfscacnnrj7sp7wk"
+     div.first
+      span.title "Noba Autopay"
+      span.value.s-transfer "-$547.17"
+     div.second
+      span.subtitle "Account Transfers"
+      span.status "Dec 13"
+     button.menu type="button" aria-label="Actions for Noba Autopay" data-do="menu:tmpm7u73evfscacnnrj7sp7wk" "…"
+    div.record.data.opens data-row="t2kgkyhe6taiy3vuunoomsfv7"
+     div.first
+      span.title "Cijon Ponacaniz"
+      span.value "-$443.42"
+     div.second
+      span.subtitle "Uncategorized"
+      span.status "Dec 10"
+     button.menu type="button" aria-label="Actions for Cijon Ponacaniz" data-do="menu:t2kgkyhe6taiy3vuunoomsfv7" "…"
+    div.record.data.opens data-row="tvlfsrd4elalombqbrmg2piuw"
+     div.first
+      span.title "Wire Transfer Fee"
+      span.value "-$68.85"
+     div.second
+      span.subtitle "Uncategorized"
+      span.status "Dec 2"
+     button.menu type="button" aria-label="Actions for Wire Transfer Fee" data-do="menu:tvlfsrd4elalombqbrmg2piuw" "…"
+    div.record.data.opens data-row="tmbtwwubcge7tt3pbp6iu57cs"
+     div.first
+      span.title "Mirij86"
+      span.value "-$51.66"
+     div.second
+      span.subtitle "Uncategorized"
+      span.status "Dec 3"
+     button.menu type="button" aria-label="Actions for Mirij86" data-do="menu:tmbtwwubcge7tt3pbp6iu57cs" "…"
+    div.record.data.opens data-row="t2iilh5wroofsqilhwkt6s43r"
+     div.first
+      span.title "Ukejo Payroll"
+      span.value.s-transfer "$1,740.33"
+     div.second
+      span.subtitle "Account Transfers"
+      span.status "Dec 20"
+     button.menu type="button" aria-label="Actions for Ukejo Payroll" data-do="menu:t2iilh5wroofsqilhwkt6s43r" "…"
+    div.record.data.opens data-row="t3b34cm2sfju3vlvhuhokdvji"
+     div.first
+      span.title "Ukejo Payroll"
+      span.value.s-transfer "$7,223.26"
+     div.second
+      span.subtitle "Account Transfers"
+      span.status "Dec 5"
+     button.menu type="button" aria-label="Actions for Ukejo Payroll" data-do="menu:t3b34cm2sfju3vlvhuhokdvji" "…"
+    div.foot
+     div.record.total
+      div.first
+       span.title.s-strong "Total"
+       span.value.s-strong "-$25,298.49"
+    div.record.total
+     div.first
+      span.title.s-transfer "Transfers (not counted)"
+      span.value.s-transfer "$8,416.42"
+ footer
+  p.status
+   span "10 transactions, by amount"
+== 800 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Transactions"
+   p.subtitle "December 2024 · BofA Checking"
+  button.step.next type="button" data-do="action:3" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:4" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:11" title="Groups uncategorized transactions by merchant, so one rule can settle each group." "Patterns"
+  button type="button" data-do="action:12" title="Widens the period from this month to the whole year it is in." "By year"
+  button type="button" data-do="action:13" title="Lists each transaction by the text the bank wrote instead of its merchant name." "Show statement text"
+  button type="button" data-do="action:14" title="Chooses the column the list is in the order of, and which way round." "Sort"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       button type="button" data-do="sort:0:0" title="Sorts the list by merchant, A to Z."
+        span.cut "Merchant"
+      th.right scope="col" aria-sort="ascending"
+       button type="button" data-do="sort:0:1" title="Sorts the list by amount, largest charge last." "Amount"
+      th scope="col"
+       button type="button" data-do="sort:0:2" title="Sorts the list by kind, spends first." "Kind"
+      th scope="col"
+       button type="button" data-do="sort:0:3" title="Sorts the list by category, A to Z." "Category"
+      th scope="col"
+       button type="button" data-do="sort:0:4" title="Sorts the list by date, newest first." "Date"
+      th.end
+    tbody
+     tr.data.opens data-row="tep2r2elzlfvb7duafbt6c44f"
+      td.elastic title="Abikec-Cutamupep"
+       span.cut "Abikec-Cutamupep"
+      td.right "-$8,924.59"
+      td "Spend"
+      td "Uncategorized"
+      td "Dec 4"
+      td.end
+       button.menu type="button" aria-label="Actions for Abikec-Cutamupep" data-do="menu:tep2r2elzlfvb7duafbt6c44f" "…"
+     tr.data.opens data-row="tcondthktrivsthr37lapco5d"
+      td.elastic title="Itudinico Muzu"
+       span.cut "Itudinico Muzu"
+      td.right "-$8,529.65"
+      td "Spend"
+      td "Uncategorized"
+      td "Dec 26"
+      td.end
+       button.menu type="button" aria-label="Actions for Itudinico Muzu" data-do="menu:tcondthktrivsthr37lapco5d" "…"
+     tr.data.opens data-row="t7eoy446y5wnw3g33wk47bovk"
+      td.elastic title="Wire Type:Fona Liv Date:857922 Time:0358 Et TRN:8525165747275998 Related Ref:Sol03raga BNF:Iluma Avojosa Id:849206709641"
+       span.cut "Wire Type:Fona Liv Date:857922 Time:0358 Et TRN:8525165747275998 Related Ref:Sol03raga BNF:Iluma Avojosa Id:849206709641"
+      td.right "-$6,334.06"
+      td "Spend"
+      td "Uncategorized"
+      td "Dec 2"
+      td.end
+       button.menu type="button" aria-label="Actions for Wire Type:Fona Liv Date:857922 Time:0358 Et TRN:8525165747275998 Related Ref:Sol03raga BNF:Iluma Avojosa Id:849206709641" data-do="menu:t7eoy446y5wnw3g33wk47bovk" "…"
+     tr.data.opens data-row="tkl7mrcj5zg5pynuovnldwyvg"
+      td.elastic title="Check"
+       span.cut "Check"
+      td.right "-$946.26"
+      td "Spend"
+      td "Uncategorized"
+      td "Dec 13"
+      td.end
+       button.menu type="button" aria-label="Actions for Check" data-do="menu:tkl7mrcj5zg5pynuovnldwyvg" "…"
+     tr.data.opens data-row="tmpm7u73evfscacnnrj7sp7wk"
+      td.elastic title="Noba Autopay"
+       span.cut "Noba Autopay"
+      td.right.s-transfer "-$547.17"
+      td.s-transfer "Transfer"
+      td "Account Transfers"
+      td "Dec 13"
+      td.end
+       button.menu type="button" aria-label="Actions for Noba Autopay" data-do="menu:tmpm7u73evfscacnnrj7sp7wk" "…"
+     tr.data.opens data-row="t2kgkyhe6taiy3vuunoomsfv7"
+      td.elastic title="Cijon Ponacaniz"
+       span.cut "Cijon Ponacaniz"
+      td.right "-$443.42"
+      td "Spend"
+      td "Uncategorized"
+      td "Dec 10"
+      td.end
+       button.menu type="button" aria-label="Actions for Cijon Ponacaniz" data-do="menu:t2kgkyhe6taiy3vuunoomsfv7" "…"
+     tr.data.opens data-row="tvlfsrd4elalombqbrmg2piuw"
+      td.elastic title="Wire Transfer Fee"
+       span.cut "Wire Transfer Fee"
+      td.right "-$68.85"
+      td "Spend"
+      td "Uncategorized"
+      td "Dec 2"
+      td.end
+       button.menu type="button" aria-label="Actions for Wire Transfer Fee" data-do="menu:tvlfsrd4elalombqbrmg2piuw" "…"
+     tr.data.opens data-row="tmbtwwubcge7tt3pbp6iu57cs"
+      td.elastic title="Mirij86"
+       span.cut "Mirij86"
+      td.right "-$51.66"
+      td "Spend"
+      td "Uncategorized"
+      td "Dec 3"
+      td.end
+       button.menu type="button" aria-label="Actions for Mirij86" data-do="menu:tmbtwwubcge7tt3pbp6iu57cs" "…"
+     tr.data.opens data-row="t2iilh5wroofsqilhwkt6s43r"
+      td.elastic title="Ukejo Payroll"
+       span.cut "Ukejo Payroll"
+      td.right.s-transfer "$1,740.33"
+      td.s-transfer "Transfer"
+      td "Account Transfers"
+      td "Dec 20"
+      td.end
+       button.menu type="button" aria-label="Actions for Ukejo Payroll" data-do="menu:t2iilh5wroofsqilhwkt6s43r" "…"
+     tr.data.opens data-row="t3b34cm2sfju3vlvhuhokdvji"
+      td.elastic title="Ukejo Payroll"
+       span.cut "Ukejo Payroll"
+      td.right.s-transfer "$7,223.26"
+      td.s-transfer "Transfer"
+      td "Account Transfers"
+      td "Dec 5"
+      td.end
+       button.menu type="button" aria-label="Actions for Ukejo Payroll" data-do="menu:t3b34cm2sfju3vlvhuhokdvji" "…"
+    tfoot
+     tr.total
+      td.elastic.s-strong "Total"
+      td.right.s-strong "-$25,298.49"
+      td
+      td
+      td
+      td.end
+     tr.total
+      td.elastic.s-transfer "Transfers (not counted)"
+      td.right.s-transfer "$8,416.42"
+      td
+      td
+      td
+      td.end
+ footer
+  p.status
+   span "10 transactions, by amount"
+== 1280 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Transactions"
+   p.subtitle "December 2024 · BofA Checking"
+  button.step.next type="button" data-do="action:3" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:4" title="Finds transactions by text, account, category, kind, amount or date." "Search"
+  button type="button" data-do="action:11" title="Groups uncategorized transactions by merchant, so one rule can settle each group." "Patterns"
+  button type="button" data-do="action:12" title="Widens the period from this month to the whole year it is in." "By year"
+  button type="button" data-do="action:13" title="Lists each transaction by the text the bank wrote instead of its merchant name." "Show statement text"
+  button type="button" data-do="action:14" title="Chooses the column the list is in the order of, and which way round." "Sort"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   table.elastic-2
+    thead
+     tr
+      th.elastic scope="col"
+       button type="button" data-do="sort:0:0" title="Sorts the list by merchant, A to Z."
+        span.cut "Merchant"
+      th.right scope="col" aria-sort="ascending"
+       button type="button" data-do="sort:0:1" title="Sorts the list by amount, largest charge last." "Amount"
+      th scope="col"
+       button type="button" data-do="sort:0:2" title="Sorts the list by kind, spends first." "Kind"
+      th scope="col"
+       button type="button" data-do="sort:0:3" title="Sorts the list by category, A to Z." "Category"
+      th scope="col"
+       button type="button" data-do="sort:0:4" title="Sorts the list by date, newest first." "Date"
+      th scope="col"
+       button type="button" data-do="sort:0:5" title="Sorts the list by account, A to Z." "Account"
+      th.elastic scope="col"
+       button type="button" data-do="sort:0:6" title="Sorts the list by description, A to Z."
+        span.cut "Description"
+      th.end
+    tbody
+     tr.data.opens data-row="tep2r2elzlfvb7duafbt6c44f"
+      td.elastic title="Abikec-Cutamupep"
+       span.cut "Abikec-Cutamupep"
+      td.right "-$8,924.59"
+      td "Spend"
+      td "Uncategorized"
+      td "Dec 4"
+      td "BofA Checking"
+      td.elastic title="ABIKEC-CUTAMUPEP DES:ACH PMT ID:2101790418 INDN:LOBEFENA ULESA CO ID:1171460081 PPD"
+       span.cut "ABIKEC-CUTAMUPEP DES:ACH PMT ID:2101790418 INDN:LOBEFENA ULESA CO ID:1171460081 PPD"
+      td.end
+       button.menu type="button" aria-label="Actions for Abikec-Cutamupep" data-do="menu:tep2r2elzlfvb7duafbt6c44f" "…"
+     tr.data.opens data-row="tcondthktrivsthr37lapco5d"
+      td.elastic title="Itudinico Muzu"
+       span.cut "Itudinico Muzu"
+      td.right "-$8,529.65"
+      td "Spend"
+      td "Uncategorized"
+      td "Dec 26"
+      td "BofA Checking"
+      td.elastic title="Itudinico Muzu DES:Payment ID: INDN:ULESA EDIKE LOBEFENA CO ID:7223810589 PPD"
+       span.cut "Itudinico Muzu DES:Payment ID: INDN:ULESA EDIKE LOBEFENA CO ID:7223810589 PPD"
+      td.end
+       button.menu type="button" aria-label="Actions for Itudinico Muzu" data-do="menu:tcondthktrivsthr37lapco5d" "…"
+     tr.data.opens data-row="t7eoy446y5wnw3g33wk47bovk"
+      td.elastic title="Wire Type:Fona Liv Date:857922 Time:0358 Et TRN:8525165747275998 Related Ref:Sol03raga BNF:Iluma Avojosa Id:849206709641"
+       span.cut "Wire Type:Fona Liv Date:857922 Time:0358 Et TRN:8525165747275998 Related Ref:Sol03raga BNF:Iluma Avojosa Id:849206709641"
+      td.right "-$6,334.06"
+      td "Spend"
+      td "Uncategorized"
+      td "Dec 2"
+      td "BofA Checking"
+      td.elastic title="WIRE TYPE:FONA LIV DATE:857922 TIME:0358 ET TRN:8525165747275998 RELATED REF:SOL03RAGA BNF:ILUMA AVOJOSA ID:849206709641"
+       span.cut "WIRE TYPE:FONA LIV DATE:857922 TIME:0358 ET TRN:8525165747275998 RELATED REF:SOL03RAGA BNF:ILUMA AVOJOSA ID:849206709641"
+      td.end
+       button.menu type="button" aria-label="Actions for Wire Type:Fona Liv Date:857922 Time:0358 Et TRN:8525165747275998 Related Ref:Sol03raga BNF:Iluma Avojosa Id:849206709641" data-do="menu:t7eoy446y5wnw3g33wk47bovk" "…"
+     tr.data.opens data-row="tkl7mrcj5zg5pynuovnldwyvg"
+      td.elastic title="Check"
+       span.cut "Check"
+      td.right "-$946.26"
+      td "Spend"
+      td "Uncategorized"
+      td "Dec 13"
+      td "BofA Checking"
+      td.elastic title="Check 733"
+       span.cut "Check 733"
+      td.end
+       button.menu type="button" aria-label="Actions for Check" data-do="menu:tkl7mrcj5zg5pynuovnldwyvg" "…"
+     tr.data.opens data-row="tmpm7u73evfscacnnrj7sp7wk"
+      td.elastic title="Noba Autopay"
+       span.cut "Noba Autopay"
+      td.right.s-transfer "-$547.17"
+      td.s-transfer "Transfer"
+      td "Account Transfers"
+      td "Dec 13"
+      td "BofA Checking"
+      td.elastic title="NOBA AUTOPAY DES:PAYMENT ID:576674352234076 INDN:ULESA B LOBEFENA CO ID:BISUBINODO WEB"
+       span.cut "NOBA AUTOPAY DES:PAYMENT ID:576674352234076 INDN:ULESA B LOBEFENA CO ID:BISUBINODO WEB"
+      td.end
+       button.menu type="button" aria-label="Actions for Noba Autopay" data-do="menu:tmpm7u73evfscacnnrj7sp7wk" "…"
+     tr.data.opens data-row="t2kgkyhe6taiy3vuunoomsfv7"
+      td.elastic title="Cijon Ponacaniz"
+       span.cut "Cijon Ponacaniz"
+      td.right "-$443.42"
+      td "Spend"
+      td "Uncategorized"
+      td "Dec 10"
+      td "BofA Checking"
+      td.elastic title="CIJON PONACANIZ DES:dufuzeba ID:#645084371 INDN:Ulesa B Lobefena CO ID:1173426476 PPD"
+       span.cut "CIJON PONACANIZ DES:dufuzeba ID:#645084371 INDN:Ulesa B Lobefena CO ID:1173426476 PPD"
+      td.end
+       button.menu type="button" aria-label="Actions for Cijon Ponacaniz" data-do="menu:t2kgkyhe6taiy3vuunoomsfv7" "…"
+     tr.data.opens data-row="tvlfsrd4elalombqbrmg2piuw"
+      td.elastic title="Wire Transfer Fee"
+       span.cut "Wire Transfer Fee"
+      td.right "-$68.85"
+      td "Spend"
+      td "Uncategorized"
+      td "Dec 2"
+      td "BofA Checking"
+      td.elastic title="Wire Transfer Fee"
+       span.cut "Wire Transfer Fee"
+      td.end
+       button.menu type="button" aria-label="Actions for Wire Transfer Fee" data-do="menu:tvlfsrd4elalombqbrmg2piuw" "…"
+     tr.data.opens data-row="tmbtwwubcge7tt3pbp6iu57cs"
+      td.elastic title="Mirij86"
+       span.cut "Mirij86"
+      td.right "-$51.66"
+      td "Spend"
+      td "Uncategorized"
+      td "Dec 3"
+      td "BofA Checking"
+      td.elastic title="MIRIJ86 DES:MIRIJ86 ID:6867219986970 INDN:ULESA LOBEFENA CO ID:0001356127 PPD"
+       span.cut "MIRIJ86 DES:MIRIJ86 ID:6867219986970 INDN:ULESA LOBEFENA CO ID:0001356127 PPD"
+      td.end
+       button.menu type="button" aria-label="Actions for Mirij86" data-do="menu:tmbtwwubcge7tt3pbp6iu57cs" "…"
+     tr.data.opens data-row="t2iilh5wroofsqilhwkt6s43r"
+      td.elastic title="Ukejo Payroll"
+       span.cut "Ukejo Payroll"
+      td.right.s-transfer "$1,740.33"
+      td.s-transfer "Transfer"
+      td "Account Transfers"
+      td "Dec 20"
+      td "BofA Checking"
+      td.elastic title="UKEJO ISO. DES:UCOMUCI ID:145969 INDN:Ulesa B Lobefena CO ID:6079009704 PPD"
+       span.cut "UKEJO ISO. DES:UCOMUCI ID:145969 INDN:Ulesa B Lobefena CO ID:6079009704 PPD"
+      td.end
+       button.menu type="button" aria-label="Actions for Ukejo Payroll" data-do="menu:t2iilh5wroofsqilhwkt6s43r" "…"
+     tr.data.opens data-row="t3b34cm2sfju3vlvhuhokdvji"
+      td.elastic title="Ukejo Payroll"
+       span.cut "Ukejo Payroll"
+      td.right.s-transfer "$7,223.26"
+      td.s-transfer "Transfer"
+      td "Account Transfers"
+      td "Dec 5"
+      td "BofA Checking"
+      td.elastic title="UKEJO ISO. DES:UCOMUCI ID:145969 INDN:Ulesa B Lobefena CO ID:6079009704 PPD"
+       span.cut "UKEJO ISO. DES:UCOMUCI ID:145969 INDN:Ulesa B Lobefena CO ID:6079009704 PPD"
+      td.end
+       button.menu type="button" aria-label="Actions for Ukejo Payroll" data-do="menu:t3b34cm2sfju3vlvhuhokdvji" "…"
+    tfoot
+     tr.total
+      td.elastic.s-strong "Total"
+      td.right.s-strong "-$25,298.49"
+      td
+      td
+      td
+      td
+      td.elastic
+      td.end
+     tr.total
+      td.elastic.s-transfer "Transfers (not counted)"
+      td.right.s-transfer "$8,416.42"
+      td
+      td
+      td
+      td
+      td.elastic
+      td.end
+ footer
+  p.status
+   span "10 transactions, by amount"

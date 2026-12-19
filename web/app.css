@@ -1,0 +1,981 @@
+/*
+ * Copyright 2026 Ariel Weisberg
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+/* The look of the page (10 §4): the system's font, light and dark from the system's setting, and the semantic
+   styles of 05 §5.1. A colour never says something alone: the cell's text always says it too. */
+
+:root {
+    color-scheme: light dark;
+    --ink: light-dark(#1c1c1e, #f2f2f7);
+    --quiet: light-dark(#6c6c70, #aeaeb2);
+    --paper: light-dark(#ffffff, #000000);
+    --raised: light-dark(#f2f2f7, #1c1c1e);
+    --line: light-dark(#d1d1d6, #38383a);
+    --accent: light-dark(#0a60c8, #4da3ff);
+    --good: light-dark(#1d7a35, #32d158);
+    --warn: light-dark(#a35a00, #ffb340);
+    --bad: light-dark(#c4221b, #ff6961);
+    --payment: light-dark(#0b7285, #64d2e0);
+    --transfer: light-dark(#8a3ea6, #da8fff);
+    --money-in: light-dark(#1f55c2, #7aa7ff);
+    --excluded: light-dark(#8a6d00, #e6c547);
+    /* How high the title's line is from 640 pixels, where it is one line: a button, the padding, the border.
+       A list's header stays under it. */
+    --head: calc(3.95rem + 1px);
+    font: -apple-system-body;
+    font-family: system-ui, -apple-system, sans-serif;
+    -webkit-text-size-adjust: 100%;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.35;
+}
+
+.app, #app > .loading {
+    max-width: 90rem;
+    margin: 0 auto;
+    padding: env(safe-area-inset-top) max(1rem, env(safe-area-inset-right)) calc(1rem + env(safe-area-inset-bottom))
+        max(1rem, env(safe-area-inset-left));
+}
+
+.loading, .empty, footer .status, .titles .subtitle, .note, dt, .s-muted {
+    color: var(--quiet);
+}
+
+/* The screen under a sheet does not move: a finger on the sheet or beside it scrolls nothing else. The page
+   says on the root element that a sheet is drawn, and takes that away with the sheet (dom.js). */
+html[data-sheet] {
+    overflow: hidden;
+}
+
+/* A call that takes a while shows as a line across the top, and one that is quick does not show at all. */
+.app.busy::before {
+    content: "";
+    position: fixed;
+    inset: 0 0 auto 0;
+    height: 3px;
+    background: var(--accent);
+    animation: busy 1.2s ease-in-out 0.3s infinite both;
+}
+
+@keyframes busy {
+    from { opacity: 0; transform: translateX(-100%); }
+    50% { opacity: 1; }
+    to { opacity: 0; transform: translateX(100%); }
+}
+
+/* The title, with the steps beside it and the way back before it */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.6rem 0;
+    background: var(--paper);
+    border-bottom: 1px solid var(--line);
+}
+
+.titles {
+    flex: 1;
+    min-width: 0;
+}
+
+h1, h2, h3, p, dl, dd {
+    margin: 0;
+}
+
+h1 {
+    font-size: 1.25rem;
+}
+
+h2, h3.group, tr.group th {
+    font-size: 1rem;
+    font-weight: 600;
+    text-align: left;
+    padding: 0.9rem 0 0.3rem;
+}
+
+footer .status, .titles .subtitle, .note, dt, thead th {
+    font-size: 0.875rem;
+}
+
+button {
+    font: inherit;
+    color: var(--accent);
+    background: var(--raised);
+    border: 1px solid var(--line);
+    border-radius: 0.6rem;
+    min-height: 2.75rem;
+    padding: 0.4rem 0.9rem;
+    touch-action: manipulation;
+}
+
+button:active {
+    opacity: 0.6;
+}
+
+button.primary {
+    color: var(--paper);
+    background: var(--accent);
+    border-color: var(--accent);
+    font-weight: 600;
+}
+
+button.destructive {
+    color: var(--bad);
+}
+
+button.step {
+    min-width: 2.75rem;
+    padding: 0;
+    font-size: 1.5rem;
+    line-height: 1;
+}
+
+/* The toolbar: as many of the screen's actions as the size allows (layout.js), then More or Help at its end. */
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding: 0.75rem 0 0;
+}
+
+.actions .rest, .actions .help {
+    margin-left: auto;
+    color: var(--quiet);
+}
+
+/* Messages */
+
+.banner {
+    display: flex;
+    align-items: start;
+    gap: 0.5rem;
+    margin: 0.75rem 0 0;
+    padding: 0.7rem 0.9rem;
+    border-radius: 0.6rem;
+    border-left: 0.3rem solid var(--accent);
+    background: var(--raised);
+}
+
+.banner .dismiss {
+    margin: -0.5rem -0.6rem -0.5rem auto;
+    border: 0;
+    background: none;
+    color: var(--quiet);
+    font-size: 1.25rem;
+    line-height: 1;
+}
+
+.banner.warn {
+    border-color: var(--warn);
+}
+
+.banner.error {
+    border-color: var(--bad);
+}
+
+.banner.warn::before {
+    content: "Note: ";
+    font-weight: 600;
+}
+
+.banner.error::before {
+    content: "Error: ";
+    font-weight: 600;
+}
+
+/* Blocks */
+
+section {
+    margin-top: 1rem;
+}
+
+.text p {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.text p.blank {
+    height: 0.7rem;
+}
+
+.tiles {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
+    gap: 0.5rem;
+}
+
+.tile {
+    padding: 0.6rem 0.8rem;
+    border-radius: 0.6rem;
+    background: var(--raised);
+}
+
+.tile dd:not(.note) {
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.item {
+    display: grid;
+    grid-template-columns: minmax(6rem, 30%) 1fr;
+    gap: 0.75rem;
+    padding: 0.45rem 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.item dd {
+    overflow-wrap: anywhere;
+}
+
+progress.meter {
+    appearance: none;
+    display: block;
+    width: 100%;
+    max-width: 12rem;
+    height: 0.4rem;
+    margin-top: 0.3rem;
+    border: 0;
+    border-radius: 0.2rem;
+    overflow: hidden;
+    background: var(--line);
+}
+
+progress.meter::-webkit-progress-bar {
+    background: var(--line);
+}
+
+progress.meter::-webkit-progress-value {
+    background: currentColor;
+}
+
+progress.meter.overspent::-webkit-progress-value {
+    background: var(--bad);
+}
+
+/* Lists: columns, and under 640 pixels two-line records. A table's header stays under the title while its
+   list is scrolled, and the foot of a list, which is its total rows, at the lower edge of the window (07 §3).
+   Their lines are shadows: the border of a cell that stays does not stay with it. */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* A column is as wide as its longest text, header included, and a row is one line: nothing in a cell wraps.
+   A table whose columns need more than the window has is wider than its box, which then scrolls sideways and
+   the window does not. Only then: a box that scrolls would keep the header and the foot from staying in
+   view, so dom.js says which box it is. */
+th, td {
+    padding: 0.45rem 0.5rem;
+    text-align: left;
+    vertical-align: top;
+    white-space: nowrap;
+}
+
+.list[data-wide] {
+    overflow-x: auto;
+}
+
+/* What runs across the columns wraps as text does: a group's heading, the bar of marks. */
+th[colspan], td[colspan] {
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+/* A header that sorts its list (05 §5.2) is a button that looks as a header does and is as tall as its cell:
+   its title is underlined under a pointer, and the ring of the focus is inside it, where no box that scrolls
+   cuts the ring. The header of the column the list is sorted by is in the text's own colour, and an arrow
+   beside its title says which way its values run. The button is a row that starts at the side its column is
+   aligned to: the arrow is after the title, and before the title of a right-aligned column, so that the
+   title stays over the column's text. */
+thead th button {
+    display: flex;
+    align-items: baseline;
+    gap: 0.3em;
+    width: 100%;
+    min-height: 0;
+    margin: -0.45rem 0;
+    padding: 0.45rem 0;
+    border: 0;
+    border-radius: 0;
+    background: none;
+    color: inherit;
+    font-weight: inherit;
+    line-height: inherit;
+    text-align: inherit;
+    cursor: pointer;
+}
+
+thead th.right button {
+    flex-direction: row-reverse;
+}
+
+thead th button:focus-visible {
+    outline-offset: -2px;
+}
+
+@media (hover: hover) {
+    thead th button:hover {
+        text-decoration: underline;
+        text-underline-offset: 0.2em;
+    }
+}
+
+th[aria-sort] {
+    color: var(--ink);
+}
+
+th[aria-sort] button::after {
+    flex: none;
+    content: "▲";
+    font-size: 0.8em;
+}
+
+th[aria-sort="descending"] button::after {
+    content: "▼";
+}
+
+/* The columns the core calls elastic (05 §5.2) share the width the others leave, in equal parts: the table
+   says how many they are, and each asks for its part of the whole width, of which the columns shown whole
+   leave it less. What such a cell says takes no width of its own, so the column can be narrower than its
+   text, and is cut with an ellipsis to the width the column has. It is never narrower than some ten letters:
+   a table that has not that much left for it is wider than its box. */
+.elastic {
+    min-width: 6rem;
+}
+
+.elastic-1 .elastic { width: 100%; }
+.elastic-2 .elastic { width: 50%; }
+.elastic-3 .elastic { width: 34%; }
+.elastic-4 .elastic { width: 25%; }
+.elastic-5 .elastic { width: 20%; }
+.elastic-6 .elastic { width: 17%; }
+
+.cut {
+    display: block;
+    width: 0;
+    min-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* In a header that sorts, the button is what takes no width of its own, and the title in it is as wide as
+   its text or as the button leaves it: the title is cut, and the arrow beside it never is. */
+thead .elastic button {
+    width: 0;
+    min-width: 100%;
+}
+
+thead .elastic button .cut {
+    width: auto;
+    min-width: 0;
+}
+
+/* A group's and a total's label has no screen that shows it whole: it wraps in its column, at words. */
+tr.group .elastic, tr.total .elastic {
+    white-space: normal;
+}
+
+/* Two columns that are neighbours stand a whole rem apart, whichever way each is aligned: half of it is each
+   cell's own. The table's outer edges are flush. */
+tr > :first-child {
+    padding-left: 0;
+}
+
+tr > :last-child {
+    padding-right: 0;
+}
+
+thead {
+    position: sticky;
+    top: var(--head);
+    z-index: 1;
+}
+
+thead th {
+    color: var(--quiet);
+    font-weight: 500;
+    background: var(--paper);
+    box-shadow: inset 0 -1px 0 var(--line);
+}
+
+tfoot, .foot {
+    position: sticky;
+    bottom: 0;
+}
+
+tfoot td, .foot {
+    background: var(--paper);
+}
+
+tfoot tr:first-child td {
+    box-shadow: inset 0 1px 0 var(--line);
+}
+
+tfoot tr:last-child td {
+    padding-bottom: calc(0.45rem + env(safe-area-inset-bottom));
+}
+
+.foot {
+    padding-bottom: env(safe-area-inset-bottom);
+    box-shadow: 0 -1px 0 var(--line);
+}
+
+tbody tr.data, .record {
+    border-bottom: 1px solid var(--line);
+}
+
+.right {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+/* A record's two lines lie between its checkbox and the control of its menu, where it has them. */
+.record {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    column-gap: 0.5rem;
+    align-items: center;
+    padding: 0.55rem 0;
+}
+
+.record > div {
+    grid-column: 2;
+    display: flex;
+    justify-content: space-between;
+    gap: 0.75rem;
+    min-width: 0;
+}
+
+.record > .mark {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+}
+
+.record > .menu {
+    grid-column: 3;
+    grid-row: 1 / span 2;
+}
+
+/* The cells of the checkbox and of the menu's control stand half a rem from their neighbours. */
+td.check, th.check, td.end, th.end {
+    width: 1%;
+    padding: 0.1rem 0.5rem 0.1rem 0;
+    vertical-align: middle;
+}
+
+td.end, th.end {
+    padding: 0.1rem 0;
+}
+
+.check + th, .check + td {
+    padding-left: 0;
+}
+
+/* A checkbox that the page draws: what it says is in aria-checked, which is all that changes it. */
+.mark {
+    min-width: 2.75rem;
+    padding: 0;
+    border: 0;
+    background: none;
+}
+
+.mark::before {
+    content: "";
+    display: inline-block;
+    width: 1.3rem;
+    height: 1.3rem;
+    border: 2px solid var(--quiet);
+    border-radius: 0.35rem;
+    vertical-align: middle;
+}
+
+.mark[aria-checked="true"]::before {
+    content: "\2713";
+    border-color: var(--accent);
+    background: var(--accent);
+    color: var(--paper);
+    font-weight: 700;
+    line-height: 1.1rem;
+}
+
+.marked {
+    background: var(--raised);
+}
+
+button.menu {
+    min-width: 2.75rem;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--quiet);
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+/* While rows are marked: how many and what can be done with them, in the foot of their list above its total. */
+.marks {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0.5rem 0;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid var(--line);
+    border-radius: 0.8rem;
+    background: var(--raised);
+}
+
+.marks span {
+    margin-right: auto;
+    font-weight: 600;
+}
+
+.record .title, .record .subtitle {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.record .value, .record .status {
+    margin-left: auto;
+    text-align: right;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}
+
+.record .second {
+    font-size: 0.875rem;
+    color: var(--quiet);
+}
+
+.total, .group {
+    font-weight: 600;
+}
+
+.opens {
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* A finger that rests on a row opens the row's menu (input.js), not the system's own for a long press. */
+@media (pointer: coarse) {
+    .opens {
+        -webkit-touch-callout: none;
+        -webkit-user-select: none;
+        user-select: none;
+    }
+}
+
+.opens:active {
+    background: var(--raised);
+}
+
+/* The cursor's row, which is shown once a key has used it (main.js). Brought into view it stops clear of what
+   stays at the edges: the title and its list's header above, the foot of its list below. */
+[aria-current="true"] {
+    background: color-mix(in srgb, var(--accent) 16%, var(--paper));
+    scroll-margin: calc(var(--head) + 3rem) 0 9rem;
+}
+
+.record.opens .first::after {
+    content: "\203A";
+    color: var(--quiet);
+    margin-left: -0.35rem;
+}
+
+:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
+.more {
+    padding: 0.75rem 0;
+    text-align: center;
+}
+
+footer {
+    padding: 1rem 0 0;
+}
+
+footer .status span + span::before {
+    content: " \00B7 ";
+}
+
+/* What lies over the screen: a form or a row's menu, as a sheet that rises from the lower edge of a phone and
+   stands in the middle of a wider window. It scrolls by itself, and the screen under it does not. */
+
+.layer {
+    position: fixed;
+    inset: 0;
+    z-index: 2;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    background: rgb(0 0 0 / 0.4);
+    overscroll-behavior: contain;
+}
+
+/* What is seen of the screen beside a row's menu, More or the help: a tap there puts the sheet away
+   (views.js). The sheet lies above it. Safari on a phone tells a tap only of what it takes for something to
+   tap, which the pointer's shape says. */
+.beside {
+    position: absolute;
+    inset: 0;
+    -webkit-tap-highlight-color: transparent;
+}
+
+@media (pointer: coarse) {
+    .beside {
+        cursor: pointer;
+    }
+}
+
+.sheet {
+    position: relative;
+    width: 100%;
+    max-width: 36rem;
+    max-height: 92dvh;
+    margin: 0;
+    padding: 1rem max(1rem, env(safe-area-inset-right)) calc(1rem + env(safe-area-inset-bottom))
+        max(1rem, env(safe-area-inset-left));
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    border-radius: 1rem 1rem 0 0;
+    background: var(--paper);
+    outline: none;
+}
+
+.sheet > * + * {
+    margin-top: 0.75rem;
+}
+
+.sheet h2 {
+    padding: 0;
+    font-size: 1.15rem;
+}
+
+.sheet.destructive h2 {
+    color: var(--bad);
+}
+
+.says {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.says.blank {
+    height: 0.4rem;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.label {
+    font-size: 0.875rem;
+    color: var(--quiet);
+}
+
+.required {
+    margin-left: 0.4rem;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+.field .error, .field.invalid .label {
+    color: var(--bad);
+}
+
+.field .error {
+    font-weight: 600;
+}
+
+.chosen, .hint {
+    color: var(--quiet);
+    font-size: 0.875rem;
+}
+
+input, select {
+    font: inherit;
+    font-size: max(1rem, 16px); /* under 16 pixels Safari on a phone zooms into a field that takes the focus */
+    color: var(--ink);
+    background: var(--raised);
+    border: 1px solid var(--line);
+    border-radius: 0.6rem;
+    min-height: 2.75rem;
+    width: 100%;
+    padding: 0.4rem 0.7rem;
+}
+
+input[type="file"] {
+    padding: 0.5rem 0.7rem;
+}
+
+[aria-invalid="true"] {
+    border-color: var(--bad);
+}
+
+/* A switch that the page draws: Yes or No in words, and a knob that says the same. */
+.switch {
+    align-self: start;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    color: var(--ink);
+}
+
+.switch::before {
+    content: "";
+    width: 2.6rem;
+    height: 1.5rem;
+    border-radius: 0.75rem;
+    background: radial-gradient(circle at 0.75rem 50%, var(--paper) 0.55rem, transparent 0.6rem) var(--quiet);
+}
+
+.switch[aria-checked="true"]::before {
+    background: radial-gradient(circle at 1.85rem 50%, var(--paper) 0.55rem, transparent 0.6rem) var(--good);
+}
+
+/* A choice of many: what is picked, and under it, when asked for, a field that narrows and the options. */
+.picked, .option {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.75rem;
+    width: 100%;
+    text-align: left;
+    color: var(--ink);
+}
+
+.picked::after {
+    content: "\25BE";
+    color: var(--quiet);
+}
+
+.picked .hint, .option .hint {
+    margin-left: auto;
+    text-align: right;
+}
+
+.options {
+    display: flex;
+    flex-direction: column;
+    max-height: 40dvh;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    border: 1px solid var(--line);
+    border-radius: 0.6rem;
+}
+
+.option {
+    border: 0;
+    border-bottom: 1px solid var(--line);
+    border-radius: 0;
+    background: none;
+}
+
+.option.on {
+    background: var(--raised);
+    font-weight: 600;
+}
+
+/* The option that Enter in the field above would pick. */
+.option.first {
+    box-shadow: inset 0.25rem 0 0 var(--accent);
+}
+
+.option.on::before {
+    content: "\2713";
+    color: var(--accent);
+}
+
+.buttons, .choices {
+    display: flex;
+    gap: 0.5rem;
+}
+
+/* What an action does, as the core says it, under its label: in a row's menu, in More and in the help. */
+.does {
+    display: block;
+    color: var(--quiet);
+    font-size: 0.875rem;
+    font-weight: 400;
+}
+
+button.primary .does {
+    color: inherit;
+    opacity: 0.85;
+}
+
+/* The help: what can be done, each with its key, then the page's own keys and the versions. */
+.sheet h3 {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--quiet);
+}
+
+.keys .item {
+    grid-template-columns: 1fr auto;
+    row-gap: 0.1rem;
+    padding: 0.3rem 0;
+}
+
+.keys dt {
+    font-size: 1rem;
+    color: var(--ink);
+}
+
+.keys dd {
+    text-align: right;
+}
+
+.keys dd.does {
+    grid-column: 1 / -1;
+    text-align: left;
+}
+
+kbd {
+    margin-left: 0.3rem;
+    padding: 0.1rem 0.4rem;
+    border: 1px solid var(--line);
+    border-radius: 0.3rem;
+    background: var(--raised);
+    font: inherit;
+    font-size: 0.875rem;
+    white-space: nowrap;
+}
+
+.keyboard > * + * {
+    margin-top: 0.75rem;
+}
+
+.about {
+    color: var(--quiet);
+    font-size: 0.875rem;
+}
+
+/* The keys are said where a pointer is as fine as a Mac's, which is where there is a keyboard. */
+@media not all and (any-pointer: fine) {
+    .keyboard {
+        display: none;
+    }
+}
+
+.buttons {
+    flex-direction: row-reverse;
+    justify-content: start;
+    padding-top: 0.25rem;
+}
+
+.choices {
+    flex-direction: column;
+}
+
+.choices button {
+    text-align: left;
+}
+
+button.primary.destructive {
+    color: var(--paper);
+    background: var(--bad);
+    border-color: var(--bad);
+}
+
+button:disabled {
+    opacity: 0.45;
+}
+
+.unknown {
+    color: var(--warn);
+}
+
+/* The semantic styles of 05 §5.1 and the kinds of a transaction */
+
+.s-strong { font-weight: 600; }
+.s-accent { color: var(--accent); font-weight: 600; }
+.s-good { color: var(--good); }
+.s-warn { color: var(--warn); font-weight: 600; }
+.s-bad { color: var(--bad); font-weight: 600; }
+.s-payment { color: var(--payment); }
+.s-transfer { color: var(--transfer); }
+.s-money_in { color: var(--money-in); }
+.s-excluded { color: var(--excluded); }
+.s-struck { color: var(--quiet); text-decoration: line-through; }
+
+@media (min-width: 640px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    /* The title and what is said beside it are one line, cut where the window is too narrow for both, so
+       that the title's line is as high as --head says. */
+    header {
+        height: var(--head);
+    }
+
+    .titles {
+        display: flex;
+        align-items: baseline;
+        gap: 0.75rem;
+        white-space: nowrap;
+        overflow: hidden;
+    }
+
+    .titles h1, .titles .subtitle {
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .titles h1 {
+        flex: none;
+        max-width: 100%;
+    }
+
+    .titles .subtitle {
+        min-width: 0;
+    }
+
+    .layer {
+        align-items: center;
+    }
+
+    .sheet {
+        border-radius: 1rem;
+        max-height: 86dvh;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .app.busy::before {
+        animation: none;
+    }
+}

@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 208,
+  "method": "screen.rule",
+  "params": {"ref": {"rule": 12}, "client": {"protocol": 1, "kind": "tui", "size": "regular"}}
+}

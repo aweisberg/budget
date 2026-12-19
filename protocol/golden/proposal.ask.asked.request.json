@@ -1,0 +1,9 @@
+{
+  "jsonrpc": "2.0",
+  "id": 510,
+  "method": "proposal.ask",
+  "params": {
+    "values": {"model": "sonnet", "effort": "medium"},
+    "client": {"protocol": 1, "kind": "tui", "size": "regular"}
+  }
+}

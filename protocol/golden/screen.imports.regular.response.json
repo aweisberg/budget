@@ -1,0 +1,162 @@
+{
+  "jsonrpc": "2.0",
+  "id": 110,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.imports", "params": {}},
+      "title": "Imports",
+      "blocks": [
+        {
+          "type": "list",
+          "fields": [
+            {"name": "file", "title": "File", "role": "title", "priority": 1, "align": "left", "elastic": true},
+            {"name": "state", "title": "State", "role": "status", "priority": 2, "align": "left"},
+            {"name": "account", "title": "Account", "role": "subtitle", "priority": 3, "align": "left"},
+            {"name": "received", "title": "Received", "role": "meta", "priority": 4, "align": "left"},
+            {"name": "rows", "title": "Rows", "role": "meta", "priority": 5, "align": "right"},
+            {"name": "format", "title": "Format", "role": "meta", "priority": 6, "align": "left"}
+          ],
+          "rows": [
+            {
+              "id": "f8",
+              "kind": "data",
+              "cells": [
+                "citi-invented.csv",
+                {"text": "Needs account", "style": "warn"},
+                {"text": "—", "style": "muted"},
+                "Nov 23, 2026, 9:00 AM",
+                {"text": "—", "style": "muted"},
+                "citi-card-csv"
+              ],
+              "ref": {"file": 8}
+            },
+            {
+              "id": "f7",
+              "kind": "data",
+              "cells": [
+                "apple-broken.csv",
+                {"text": "Failed", "style": "bad"},
+                "Apple Card",
+                "Nov 22, 2026, 9:00 AM",
+                "0",
+                "apple-card-csv"
+              ],
+              "ref": {"file": 7}
+            },
+            {
+              "id": "f6",
+              "kind": "data",
+              "cells": [
+                "notes.txt",
+                {"text": "Unrecognized", "style": "warn"},
+                {"text": "—", "style": "muted"},
+                "Nov 21, 2026, 9:00 AM",
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ],
+              "ref": {"file": 6}
+            },
+            {
+              "id": "f5",
+              "kind": "data",
+              "cells": [
+                "citi-card-csv-2-early.csv",
+                {"text": "Accepted", "style": "good"},
+                "Citi Card",
+                "Nov 20, 2026, 9:00 AM",
+                "122",
+                "citi-card-csv"
+              ],
+              "ref": {"file": 5}
+            },
+            {
+              "id": "f4",
+              "kind": "data",
+              "cells": [
+                "apple-card-csv-1-late.csv",
+                {"text": "Accepted", "style": "good"},
+                "Apple Card",
+                "Nov 17, 2026, 9:00 AM",
+                "261",
+                "apple-card-csv"
+              ],
+              "ref": {"file": 4}
+            },
+            {
+              "id": "f3",
+              "kind": "data",
+              "cells": [
+                "bofa-checking-csv-1-late.csv",
+                {"text": "Accepted", "style": "good"},
+                "BofA Checking",
+                "Nov 16, 2026, 9:00 AM",
+                "136",
+                "bofa-checking-csv"
+              ],
+              "ref": {"file": 3}
+            },
+            {
+              "id": "f2",
+              "kind": "data",
+              "cells": [
+                "apple-card-csv-1-early.csv",
+                {"text": "Accepted", "style": "good"},
+                "Apple Card",
+                "Nov 3, 2026, 9:00 AM",
+                "261",
+                "apple-card-csv"
+              ],
+              "ref": {"file": 2}
+            },
+            {
+              "id": "f1",
+              "kind": "data",
+              "cells": [
+                "bofa-checking-csv-1-early.csv",
+                {"text": "Withdrawn", "style": "muted"},
+                "BofA Checking",
+                "Nov 2, 2026, 9:00 AM",
+                "137",
+                "bofa-checking-csv"
+              ],
+              "ref": {"file": 1}
+            }
+          ],
+          "select": "row",
+          "empty_text": "No files are imported yet."
+        }
+      ],
+      "actions": [
+        {
+          "id": "import",
+          "label": "Import files",
+          "hint": "Reads bank exports you choose and adds their transactions.",
+          "role": "primary",
+          "key": "u",
+          "scope": "screen",
+          "call": {"method": "import.form", "params": {}}
+        },
+        {
+          "id": "open",
+          "label": "Open",
+          "hint": "Shows the imported file: what was read from it, its checks and its state.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.import", "params": {}}
+        },
+        {
+          "id": "reparse",
+          "label": "Reparse",
+          "hint": "Reads every imported file again with today's parsers; shows what changes first.",
+          "role": "normal",
+          "key": "R",
+          "scope": "screen",
+          "call": {"method": "import.reparse", "params": {}}
+        }
+      ],
+      "status": "8 files"
+    }
+  }
+}

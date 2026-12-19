@@ -1,0 +1,441 @@
+== 390 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Budget"
+   p.subtitle "August 2024"
+  button.step.next type="button" data-do="action:3" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:5" title="Gives a category without a budget an amount to spend each month or year." "New budget"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:6" title="Sets what may be spent in a month in all; what budgets leave of it is discretionary." "Set total"
+  button.rest type="button" data-do="rest" "More"
+ main
+  section.stats
+   dl.tiles
+    div.tile title="What the categories' budgets allow in the period shown, added up."
+     dt "Budgeted"
+     dd "$1,035.00"
+    div.tile title="Spends less refunds in the categories that have a budget."
+     dt "Spent"
+     dd "$670.95"
+    div.tile title="What the budgets still allow: budgeted and rolled over, less what was spent."
+     dt "Left"
+     dd "$3,350.10"
+     dd.note "$2,986.05 rolled over"
+    div.tile title="What was spent in the period shown without a category."
+     dt "Uncategorized"
+     dd.s-warn "$21,051.95"
+     dd.note "19 transactions"
+    div.tile title="Spends less refunds in the categories without a budget this month."
+     dt "Unbudgeted"
+     dd "$0.00"
+  section.text
+   p "August 2024 has no total. Choose Set total to say what may be spent in a month: what the budgets do not take of it is discretionary."
+  section.list
+   div.records
+    div.record.group
+     div.first
+      span.title "Lifestyle"
+      span.value "$20.00"
+     div.second
+      span.subtitle
+       "0%"
+       progress.meter max="1" value="0" aria-hidden="true"
+      span.status.s-muted "$0.00"
+    div.record.data.opens data-row="c23"
+     div.first
+      span.title.s-warn "Film Club (archived)"
+      span.value.s-muted "$20.00"
+     div.second
+      span.subtitle.s-muted
+       "0%"
+       progress.meter max="1" value="0" aria-hidden="true"
+      span.status.s-muted "$0.00"
+     button.menu type="button" aria-label="Actions for Film Club (archived)" data-do="menu:c23" "…"
+    div.record.group
+     div.first
+      span.title "Living"
+      span.value "$3,330.10"
+     div.second
+      span.subtitle
+       "17%"
+       progress.meter max="1" value="0.168" aria-hidden="true"
+      span.status "$670.95"
+    div.record.data.opens data-row="c1"
+     div.first
+      span.title "Housing"
+      span.value "$78.23"
+     div.second
+      span.subtitle
+       "89%"
+       progress.meter max="1" value="0.888" aria-hidden="true"
+      span.status "$621.77"
+     button.menu type="button" aria-label="Actions for Housing" data-do="menu:c1" "…"
+    div.record.data.opens data-row="c5"
+     div.first
+      span.title "Groceries"
+      span.value "$2,975.11"
+     div.second
+      span.subtitle
+       "2%"
+       progress.meter max="1" value="0.016" aria-hidden="true"
+      span.status "$49.18"
+     button.menu type="button" aria-label="Actions for Groceries" data-do="menu:c5" "…"
+    div.record.data.opens data-row="c10"
+     div.first
+      span.title.s-muted "Subscriptions"
+      span.value.s-muted "$276.76"
+     div.second
+      span.subtitle.s-muted
+       "0%"
+       progress.meter max="1" value="0" aria-hidden="true"
+      span.status.s-muted "$0.00"
+     button.menu type="button" aria-label="Actions for Subscriptions" data-do="menu:c10" "…"
+    div.foot
+     div.record.total
+      div.first
+       span.title "Total"
+       span.value "$3,350.10"
+      div.second
+       span.subtitle
+        "17%"
+        progress.meter max="1" value="0.167" aria-hidden="true"
+       span.status "$670.95"
+  section.text
+   p.s-warn "Film Club is archived and still has a budget. Choose Set budget on its row to end it."
+  section.text
+   p.s-strong "Not budgeted"
+  section.list
+   div.records
+    div.record.data.opens data-row="uncategorized"
+     div.first
+      span.title.s-warn "Uncategorized"
+      span.value "$21,051.95"
+     button.menu type="button" aria-label="Actions for Uncategorized" data-do="menu:uncategorized" "…"
+  section.list
+   div.records
+    div.record.data.opens data-row="transfer"
+     div.first
+      span.title.s-muted "Transfers (not counted)"
+      span.value.s-muted "$10,083.02"
+     button.menu type="button" aria-label="Actions for Transfers (not counted)" data-do="menu:transfer" "…"
+    div.record.data.opens data-row="excluded"
+     div.first
+      span.title.s-muted "Excluded (not counted)"
+      span.value.s-muted "$386.42"
+     button.menu type="button" aria-label="Actions for Excluded (not counted)" data-do="menu:excluded" "…"
+ footer
+  p.status
+   span "4 budgets"
+== 800 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Budget"
+   p.subtitle "August 2024"
+  button.step.next type="button" data-do="action:3" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:5" title="Gives a category without a budget an amount to spend each month or year." "New budget"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:6" title="Sets what may be spent in a month in all; what budgets leave of it is discretionary." "Set total"
+  button type="button" data-do="action:7" title="Shows what the next twelve months leave to spend if the budgets hold." "Look ahead"
+  button type="button" data-do="action:8" title="Lists the purchases counted in monthly parts that still have months to come." "Spread purchases"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.stats
+   dl.tiles
+    div.tile title="What the categories' budgets allow in the period shown, added up."
+     dt "Budgeted"
+     dd "$1,035.00"
+    div.tile title="Spends less refunds in the categories that have a budget."
+     dt "Spent"
+     dd "$670.95"
+    div.tile title="What the budgets still allow: budgeted and rolled over, less what was spent."
+     dt "Left"
+     dd "$3,350.10"
+     dd.note "$2,986.05 rolled over"
+    div.tile title="What was spent in the period shown without a category."
+     dt "Uncategorized"
+     dd.s-warn "$21,051.95"
+     dd.note "19 transactions"
+    div.tile title="Spends less refunds in the categories without a budget this month."
+     dt "Unbudgeted"
+     dd "$0.00"
+  section.text
+   p "August 2024 has no total. Choose Set total to say what may be spent in a month: what the budgets do not take of it is discretionary."
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Category"
+      th.right scope="col" "Budget"
+      th.right scope="col" "Rolled over"
+      th.right scope="col" "Spent"
+      th.right scope="col" "Left"
+      th.end
+    tbody
+     tr.group
+      td "Lifestyle"
+      td.right "$20.00"
+      td.right.s-muted "$0.00"
+      td.right.s-muted "$0.00"
+      td.right "$20.00"
+      td.end
+     tr.data.opens data-row="c23"
+      td.s-warn "Film Club (archived)"
+      td.right.s-muted "$20.00"
+      td.right.s-muted "$0.00"
+      td.right.s-muted "$0.00"
+      td.right.s-muted "$20.00"
+      td.end
+       button.menu type="button" aria-label="Actions for Film Club (archived)" data-do="menu:c23" "…"
+     tr.group
+      td "Living"
+      td.right "$1,015.00"
+      td.right "$2,986.05"
+      td.right "$670.95"
+      td.right "$3,330.10"
+      td.end
+     tr.data.opens data-row="c1"
+      td "Housing"
+      td.right "$700.00"
+      td.right.s-muted "$0.00"
+      td.right "$621.77"
+      td.right "$78.23"
+      td.end
+       button.menu type="button" aria-label="Actions for Housing" data-do="menu:c1" "…"
+     tr.data.opens data-row="c5"
+      td "Groceries"
+      td.right "$300.00"
+      td.right "$2,724.29"
+      td.right "$49.18"
+      td.right "$2,975.11"
+      td.end
+       button.menu type="button" aria-label="Actions for Groceries" data-do="menu:c5" "…"
+     tr.data.opens data-row="c10"
+      td.s-muted "Subscriptions"
+      td.right.s-muted "$15.00"
+      td.right.s-muted "$261.76"
+      td.right.s-muted "$0.00"
+      td.right.s-muted "$276.76"
+      td.end
+       button.menu type="button" aria-label="Actions for Subscriptions" data-do="menu:c10" "…"
+    tfoot
+     tr.total
+      td "Total"
+      td.right "$1,035.00"
+      td.right "$2,986.05"
+      td.right "$670.95"
+      td.right "$3,350.10"
+      td.end
+  section.text
+   p.s-warn "Film Club is archived and still has a budget. Choose Set budget on its row to end it."
+  section.text
+   p.s-strong "Not budgeted"
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Category"
+      th.right scope="col" "Spent"
+      th.end
+    tbody
+     tr.data.opens data-row="uncategorized"
+      td.s-warn "Uncategorized"
+      td.right "$21,051.95"
+      td.end
+       button.menu type="button" aria-label="Actions for Uncategorized" data-do="menu:uncategorized" "…"
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Category"
+      th.right scope="col" "This month"
+      th.end
+    tbody
+     tr.data.opens data-row="transfer"
+      td.s-muted "Transfers (not counted)"
+      td.right.s-muted "$10,083.02"
+      td.end
+       button.menu type="button" aria-label="Actions for Transfers (not counted)" data-do="menu:transfer" "…"
+     tr.data.opens data-row="excluded"
+      td.s-muted "Excluded (not counted)"
+      td.right.s-muted "$386.42"
+      td.end
+       button.menu type="button" aria-label="Actions for Excluded (not counted)" data-do="menu:excluded" "…"
+ footer
+  p.status
+   span "4 budgets"
+== 1280 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Budget"
+   p.subtitle "August 2024"
+  button.step.next type="button" data-do="action:3" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:5" title="Gives a category without a budget an amount to spend each month or year." "New budget"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:6" title="Sets what may be spent in a month in all; what budgets leave of it is discretionary." "Set total"
+  button type="button" data-do="action:7" title="Shows what the next twelve months leave to spend if the budgets hold." "Look ahead"
+  button type="button" data-do="action:8" title="Lists the purchases counted in monthly parts that still have months to come." "Spread purchases"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.stats
+   dl.tiles
+    div.tile title="What the categories' budgets allow in the period shown, added up."
+     dt "Budgeted"
+     dd "$1,035.00"
+    div.tile title="Spends less refunds in the categories that have a budget."
+     dt "Spent"
+     dd "$670.95"
+    div.tile title="What the budgets still allow: budgeted and rolled over, less what was spent."
+     dt "Left"
+     dd "$3,350.10"
+     dd.note "$2,986.05 rolled over"
+    div.tile title="What was spent in the period shown without a category."
+     dt "Uncategorized"
+     dd.s-warn "$21,051.95"
+     dd.note "19 transactions"
+    div.tile title="Spends less refunds in the categories without a budget this month."
+     dt "Unbudgeted"
+     dd "$0.00"
+  section.text
+   p "August 2024 has no total. Choose Set total to say what may be spent in a month: what the budgets do not take of it is discretionary."
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Category"
+      th.right scope="col" "Budget"
+      th.right scope="col" "Rolled over"
+      th.right scope="col" "Available"
+      th.right scope="col" "Spent"
+      th.right scope="col" "Left"
+      th.right scope="col" "Used"
+      th.end
+    tbody
+     tr.group
+      td "Lifestyle"
+      td.right "$20.00"
+      td.right.s-muted "$0.00"
+      td.right "$20.00"
+      td.right.s-muted "$0.00"
+      td.right "$20.00"
+      td.right
+       "0%"
+       progress.meter max="1" value="0" aria-hidden="true"
+      td.end
+     tr.data.opens data-row="c23"
+      td.s-warn "Film Club (archived)"
+      td.right.s-muted "$20.00"
+      td.right.s-muted "$0.00"
+      td.right.s-muted "$20.00"
+      td.right.s-muted "$0.00"
+      td.right.s-muted "$20.00"
+      td.right.s-muted
+       "0%"
+       progress.meter max="1" value="0" aria-hidden="true"
+      td.end
+       button.menu type="button" aria-label="Actions for Film Club (archived)" data-do="menu:c23" "…"
+     tr.group
+      td "Living"
+      td.right "$1,015.00"
+      td.right "$2,986.05"
+      td.right "$4,001.05"
+      td.right "$670.95"
+      td.right "$3,330.10"
+      td.right
+       "17%"
+       progress.meter max="1" value="0.168" aria-hidden="true"
+      td.end
+     tr.data.opens data-row="c1"
+      td "Housing"
+      td.right "$700.00"
+      td.right.s-muted "$0.00"
+      td.right "$700.00"
+      td.right "$621.77"
+      td.right "$78.23"
+      td.right
+       "89%"
+       progress.meter max="1" value="0.888" aria-hidden="true"
+      td.end
+       button.menu type="button" aria-label="Actions for Housing" data-do="menu:c1" "…"
+     tr.data.opens data-row="c5"
+      td "Groceries"
+      td.right "$300.00"
+      td.right "$2,724.29"
+      td.right "$3,024.29"
+      td.right "$49.18"
+      td.right "$2,975.11"
+      td.right
+       "2%"
+       progress.meter max="1" value="0.016" aria-hidden="true"
+      td.end
+       button.menu type="button" aria-label="Actions for Groceries" data-do="menu:c5" "…"
+     tr.data.opens data-row="c10"
+      td.s-muted "Subscriptions"
+      td.right.s-muted "$15.00"
+      td.right.s-muted "$261.76"
+      td.right.s-muted "$276.76"
+      td.right.s-muted "$0.00"
+      td.right.s-muted "$276.76"
+      td.right.s-muted
+       "0%"
+       progress.meter max="1" value="0" aria-hidden="true"
+      td.end
+       button.menu type="button" aria-label="Actions for Subscriptions" data-do="menu:c10" "…"
+    tfoot
+     tr.total
+      td "Total"
+      td.right "$1,035.00"
+      td.right "$2,986.05"
+      td.right "$4,021.05"
+      td.right "$670.95"
+      td.right "$3,350.10"
+      td.right
+       "17%"
+       progress.meter max="1" value="0.167" aria-hidden="true"
+      td.end
+  section.text
+   p.s-warn "Film Club is archived and still has a budget. Choose Set budget on its row to end it."
+  section.text
+   p.s-strong "Not budgeted"
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Category"
+      th.right scope="col" "Spent"
+      th.end
+    tbody
+     tr.data.opens data-row="uncategorized"
+      td.s-warn "Uncategorized"
+      td.right "$21,051.95"
+      td.end
+       button.menu type="button" aria-label="Actions for Uncategorized" data-do="menu:uncategorized" "…"
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Category"
+      th.right scope="col" "This month"
+      th.end
+    tbody
+     tr.data.opens data-row="transfer"
+      td.s-muted "Transfers (not counted)"
+      td.right.s-muted "$10,083.02"
+      td.end
+       button.menu type="button" aria-label="Actions for Transfers (not counted)" data-do="menu:transfer" "…"
+     tr.data.opens data-row="excluded"
+      td.s-muted "Excluded (not counted)"
+      td.right.s-muted "$386.42"
+      td.end
+       button.menu type="button" aria-label="Actions for Excluded (not counted)" data-do="menu:excluded" "…"
+ footer
+  p.status
+   span "4 budgets"

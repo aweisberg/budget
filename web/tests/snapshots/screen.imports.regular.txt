@@ -1,0 +1,232 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Imports"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:0" title="Reads bank exports you choose and adds their transactions." "Import files"
+  button type="button" data-do="action:2" title="Reads every imported file again with today's parsers; shows what changes first." "Reparse"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   div.records
+    div.record.data.opens data-row="f8"
+     div.first
+      span.title "citi-invented.csv"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-warn "Needs account"
+    div.record.data.opens data-row="f7"
+     div.first
+      span.title "apple-broken.csv"
+     div.second
+      span.subtitle "Apple Card"
+      span.status.s-bad "Failed"
+    div.record.data.opens data-row="f6"
+     div.first
+      span.title "notes.txt"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-warn "Unrecognized"
+    div.record.data.opens data-row="f5"
+     div.first
+      span.title "citi-card-csv-2-early.csv"
+     div.second
+      span.subtitle "Citi Card"
+      span.status.s-good "Accepted"
+    div.record.data.opens data-row="f4"
+     div.first
+      span.title "apple-card-csv-1-late.csv"
+     div.second
+      span.subtitle "Apple Card"
+      span.status.s-good "Accepted"
+    div.record.data.opens data-row="f3"
+     div.first
+      span.title "bofa-checking-csv-1-late.csv"
+     div.second
+      span.subtitle "BofA Checking"
+      span.status.s-good "Accepted"
+    div.record.data.opens data-row="f2"
+     div.first
+      span.title "apple-card-csv-1-early.csv"
+     div.second
+      span.subtitle "Apple Card"
+      span.status.s-good "Accepted"
+    div.record.data.opens data-row="f1"
+     div.first
+      span.title "bofa-checking-csv-1-early.csv"
+     div.second
+      span.subtitle "BofA Checking"
+      span.status.s-muted "Withdrawn"
+ footer
+  p.status
+   span "8 files"
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "Imports"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:0" title="Reads bank exports you choose and adds their transactions." "Import files"
+  button type="button" data-do="action:2" title="Reads every imported file again with today's parsers; shows what changes first." "Reparse"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "File"
+      th scope="col" "State"
+      th scope="col" "Account"
+      th scope="col" "Received"
+      th.right scope="col" "Rows"
+    tbody
+     tr.data.opens data-row="f8"
+      td.elastic title="citi-invented.csv"
+       span.cut "citi-invented.csv"
+      td.s-warn "Needs account"
+      td.s-muted "—"
+      td "Nov 23, 2026, 9:00 AM"
+      td.right.s-muted "—"
+     tr.data.opens data-row="f7"
+      td.elastic title="apple-broken.csv"
+       span.cut "apple-broken.csv"
+      td.s-bad "Failed"
+      td "Apple Card"
+      td "Nov 22, 2026, 9:00 AM"
+      td.right "0"
+     tr.data.opens data-row="f6"
+      td.elastic title="notes.txt"
+       span.cut "notes.txt"
+      td.s-warn "Unrecognized"
+      td.s-muted "—"
+      td "Nov 21, 2026, 9:00 AM"
+      td.right.s-muted "—"
+     tr.data.opens data-row="f5"
+      td.elastic title="citi-card-csv-2-early.csv"
+       span.cut "citi-card-csv-2-early.csv"
+      td.s-good "Accepted"
+      td "Citi Card"
+      td "Nov 20, 2026, 9:00 AM"
+      td.right "122"
+     tr.data.opens data-row="f4"
+      td.elastic title="apple-card-csv-1-late.csv"
+       span.cut "apple-card-csv-1-late.csv"
+      td.s-good "Accepted"
+      td "Apple Card"
+      td "Nov 17, 2026, 9:00 AM"
+      td.right "261"
+     tr.data.opens data-row="f3"
+      td.elastic title="bofa-checking-csv-1-late.csv"
+       span.cut "bofa-checking-csv-1-late.csv"
+      td.s-good "Accepted"
+      td "BofA Checking"
+      td "Nov 16, 2026, 9:00 AM"
+      td.right "136"
+     tr.data.opens data-row="f2"
+      td.elastic title="apple-card-csv-1-early.csv"
+       span.cut "apple-card-csv-1-early.csv"
+      td.s-good "Accepted"
+      td "Apple Card"
+      td "Nov 3, 2026, 9:00 AM"
+      td.right "261"
+     tr.data.opens data-row="f1"
+      td.elastic title="bofa-checking-csv-1-early.csv"
+       span.cut "bofa-checking-csv-1-early.csv"
+      td.s-muted "Withdrawn"
+      td "BofA Checking"
+      td "Nov 2, 2026, 9:00 AM"
+      td.right "137"
+ footer
+  p.status
+   span "8 files"
+== 1280 ==
+div.app
+ header
+  div.titles
+   h1 "Imports"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:0" title="Reads bank exports you choose and adds their transactions." "Import files"
+  button type="button" data-do="action:2" title="Reads every imported file again with today's parsers; shows what changes first." "Reparse"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "File"
+      th scope="col" "State"
+      th scope="col" "Account"
+      th scope="col" "Received"
+      th.right scope="col" "Rows"
+      th scope="col" "Format"
+    tbody
+     tr.data.opens data-row="f8"
+      td.elastic title="citi-invented.csv"
+       span.cut "citi-invented.csv"
+      td.s-warn "Needs account"
+      td.s-muted "—"
+      td "Nov 23, 2026, 9:00 AM"
+      td.right.s-muted "—"
+      td "citi-card-csv"
+     tr.data.opens data-row="f7"
+      td.elastic title="apple-broken.csv"
+       span.cut "apple-broken.csv"
+      td.s-bad "Failed"
+      td "Apple Card"
+      td "Nov 22, 2026, 9:00 AM"
+      td.right "0"
+      td "apple-card-csv"
+     tr.data.opens data-row="f6"
+      td.elastic title="notes.txt"
+       span.cut "notes.txt"
+      td.s-warn "Unrecognized"
+      td.s-muted "—"
+      td "Nov 21, 2026, 9:00 AM"
+      td.right.s-muted "—"
+      td.s-muted "—"
+     tr.data.opens data-row="f5"
+      td.elastic title="citi-card-csv-2-early.csv"
+       span.cut "citi-card-csv-2-early.csv"
+      td.s-good "Accepted"
+      td "Citi Card"
+      td "Nov 20, 2026, 9:00 AM"
+      td.right "122"
+      td "citi-card-csv"
+     tr.data.opens data-row="f4"
+      td.elastic title="apple-card-csv-1-late.csv"
+       span.cut "apple-card-csv-1-late.csv"
+      td.s-good "Accepted"
+      td "Apple Card"
+      td "Nov 17, 2026, 9:00 AM"
+      td.right "261"
+      td "apple-card-csv"
+     tr.data.opens data-row="f3"
+      td.elastic title="bofa-checking-csv-1-late.csv"
+       span.cut "bofa-checking-csv-1-late.csv"
+      td.s-good "Accepted"
+      td "BofA Checking"
+      td "Nov 16, 2026, 9:00 AM"
+      td.right "136"
+      td "bofa-checking-csv"
+     tr.data.opens data-row="f2"
+      td.elastic title="apple-card-csv-1-early.csv"
+       span.cut "apple-card-csv-1-early.csv"
+      td.s-good "Accepted"
+      td "Apple Card"
+      td "Nov 3, 2026, 9:00 AM"
+      td.right "261"
+      td "apple-card-csv"
+     tr.data.opens data-row="f1"
+      td.elastic title="bofa-checking-csv-1-early.csv"
+       span.cut "bofa-checking-csv-1-early.csv"
+      td.s-muted "Withdrawn"
+      td "BofA Checking"
+      td "Nov 2, 2026, 9:00 AM"
+      td.right "137"
+      td "bofa-checking-csv"
+ footer
+  p.status
+   span "8 files"

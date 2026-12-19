@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 299,
+  "method": "config.apply.form",
+  "params": {"client": {"protocol": 1, "kind": "tui", "size": "compact"}}
+}

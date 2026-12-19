@@ -1,0 +1,5 @@
+{
+  "jsonrpc": "2.0",
+  "id": 460,
+  "result": {"nav": "pop", "message": {"level": "info", "text": "Wrote 3 rules and 3 categories."}}
+}

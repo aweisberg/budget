@@ -1,0 +1,29 @@
+golden: rule.preview.nothing.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Rule preview  A new rule, tested first                                                                                                      |
+|  When  merchant equals “No Such Shop”                                                                                                      |
+|                                                                                                                                            |
+|  Sets                                                                                                                                      |
+|  Category       Left as it is                                                                                                              |
+|  Merchant name  Nowhere                                                                                                                    |
+|                                                                                                                                            |
+|  Matches 0   Category changes 0   Name changes 0                                                                                           |
+|                                                                                                                                            |
+|  It matches no transactions now. It can still be saved for those to come.                                                                  |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|enter Open  y Save rule  e Edit  ? help                                                                                                     |
+|Not saved yet. Saving changes no transactions.                                                                                              |
++--------------------------------------------------------------------------------------------------------------------------------------------+

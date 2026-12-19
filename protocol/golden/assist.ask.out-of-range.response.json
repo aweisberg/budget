@@ -1,0 +1,60 @@
+{
+  "jsonrpc": "2.0",
+  "id": 576,
+  "result": {
+    "nav": "none",
+    "form": {
+      "title": "Ask Claude?",
+      "text": [
+        "Asks Claude about the transactions without a category, in every account: 353 now, the newest first, as many as Transactions at most says."
+      ],
+      "fields": [
+        {
+          "name": "model",
+          "label": "Model",
+          "type": "choice",
+          "value": "opus",
+          "options": [
+            {"value": "opus", "label": "opus"},
+            {"value": "sonnet", "label": "sonnet"},
+            {"value": "haiku", "label": "haiku"},
+            {"value": "fable", "label": "fable"}
+          ],
+          "required": false
+        },
+        {
+          "name": "effort",
+          "label": "Effort",
+          "type": "choice",
+          "value": "high",
+          "options": [
+            {"value": "low", "label": "low"},
+            {"value": "medium", "label": "medium"},
+            {"value": "high", "label": "high"},
+            {"value": "xhigh", "label": "xhigh"},
+            {"value": "max", "label": "max"}
+          ],
+          "required": false
+        },
+        {
+          "name": "timeout_seconds",
+          "label": "Time limit (seconds)",
+          "type": "text",
+          "value": "0",
+          "required": false,
+          "error": "Type a whole number of seconds, from 1 to 3600."
+        },
+        {
+          "name": "max_transactions",
+          "label": "Transactions at most",
+          "type": "text",
+          "value": "1001",
+          "required": false,
+          "error": "Type a whole number of transactions, from 1 to 1000."
+        }
+      ],
+      "submit": {"method": "assist.ask", "params": {}},
+      "submit_label": "Ask"
+    }
+  }
+}

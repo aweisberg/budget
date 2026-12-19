@@ -1,0 +1,23 @@
+{
+  "jsonrpc": "2.0",
+  "id": 177,
+  "result": {
+    "nav": "none",
+    "form": {
+      "title": "Assign an account",
+      "text": ["More than one account reads citi-card-csv. Choose the one citi-invented.csv belongs to."],
+      "fields": [
+        {
+          "name": "account",
+          "label": "Account",
+          "type": "choice",
+          "options": [{"value": "citi-card", "label": "Citi Card"}, {"value": "citi-card-2", "label": "Citi Card 2"}],
+          "required": true,
+          "error": "Choose an account."
+        }
+      ],
+      "submit": {"method": "import.assign", "params": {"ref": {"file": 8}}},
+      "submit_label": "Assign"
+    }
+  }
+}

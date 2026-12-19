@@ -1,0 +1,29 @@
+golden: rule.preview.unknown-field.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ New rule                                                     │                                      |
+|                                      │                                                              │                                      |
+|                                      │ Every condition must match. Text is compared ignoring case,  │                                      |
+|                                      │ and a shorter text matches more.                             │                                      |
+|                                      │ A merchant name is optional: left empty, each transaction    │                                      |
+|                                      │ keeps the name it shows now.                                 │                                      |
+|                                      │ Nothing is saved until you have seen what the rule would     │                                      |
+|                                      │ change.                                                      │                                      |
+|                                      │                                                              │                                      |
+|                                      │ > Condition 1       ← → changes, type narrows                │                                      |
+|                                      │                  (none)                                      │                                      |
+|                                      │                  description  the statement's text           │                                      |
+|                                      │                  merchant  the source's merchant text        │                                      |
+|                                      │                  account  an account's id                    │                                      |
+|                                      │                  There is no field “amount”: a condition     │                                      |
+|                                      │                  tests description, merchant or account.     │                                      |
+|                                      │   Operator 1     contains                                    │                                      |
+|                                      │   Value 1        -50.00                                      │                                      |
+|                                      │   Condition 2    (none)                                      │                                      |
+|                                      │                  There is no field “attr:type”: a condition  │                                      |
+|                                      │                  tests description, merchant or account.     │                                      |
+|? help                                │   Operator 2     equals                                      │                                      |
+|                                      └──────────────────────────────────────────────────────────────┘                                      |
++--------------------------------------------------------------------------------------------------------------------------------------------+

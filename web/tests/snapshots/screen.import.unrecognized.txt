@@ -1,0 +1,142 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "notes.txt"
+   p.subtitle "Unrecognized"
+ nav.actions aria-label="Actions"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.stats
+   dl.tiles
+    div.tile title="Rows of transactions the file holds, posted, pending and voided."
+     dt "Rows"
+     dd.s-muted "—"
+    div.tile title="Charges the import brought that no earlier file had."
+     dt "Added"
+     dd.s-muted "—"
+    div.tile title="Charges in the import that an earlier file had brought before."
+     dt "Already known"
+     dd.s-muted "—"
+    div.tile title="Pending charges that went when the import brought them posted."
+     dt "Pending replaced"
+     dd.s-muted "—"
+    div.tile title="Earlier charges that went: a newer file covers their dates without them."
+     dt "Superseded"
+     dd.s-muted "—"
+  section.detail
+   dl
+    div.item
+     dt "File"
+     dd "notes.txt"
+    div.item
+     dt "State"
+     dd.s-warn "Unrecognized"
+    div.item
+     dt "Format"
+     dd.s-warn "Not recognized"
+    div.item
+     dt "Account"
+     dd.s-muted "—"
+    div.item
+     dt "Dates"
+     dd.s-muted "—"
+    div.item
+     dt "Received"
+     dd "Nov 21, 2026, 9:00 AM"
+    div.item
+     dt "Archived as"
+     dd "archive/2026-11/2d1ad84536e127de_notes.txt"
+    div.item
+     dt "SHA-256"
+     dd "2d1ad84536e127de"
+  section.text
+   p.s-strong "Checks"
+  section.list
+   p.empty "No checks ran: the file was not parsed."
+  section.text
+   p.s-strong "History"
+  section.list
+   div.records
+    div.record.data
+     div.first
+      span.title.s-warn "Unrecognized"
+     div.second
+      span.subtitle "Import"
+      span.status "Nov 21, 2026, 9:00 AM"
+ footer
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "notes.txt"
+   p.subtitle "Unrecognized"
+ nav.actions aria-label="Actions"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.stats
+   dl.tiles
+    div.tile title="Rows of transactions the file holds, posted, pending and voided."
+     dt "Rows"
+     dd.s-muted "—"
+    div.tile title="Charges the import brought that no earlier file had."
+     dt "Added"
+     dd.s-muted "—"
+    div.tile title="Charges in the import that an earlier file had brought before."
+     dt "Already known"
+     dd.s-muted "—"
+    div.tile title="Pending charges that went when the import brought them posted."
+     dt "Pending replaced"
+     dd.s-muted "—"
+    div.tile title="Earlier charges that went: a newer file covers their dates without them."
+     dt "Superseded"
+     dd.s-muted "—"
+  section.detail
+   dl
+    div.item
+     dt "File"
+     dd "notes.txt"
+    div.item
+     dt "State"
+     dd.s-warn "Unrecognized"
+    div.item
+     dt "Format"
+     dd.s-warn "Not recognized"
+    div.item
+     dt "Account"
+     dd.s-muted "—"
+    div.item
+     dt "Dates"
+     dd.s-muted "—"
+    div.item
+     dt "Received"
+     dd "Nov 21, 2026, 9:00 AM"
+    div.item
+     dt "Archived as"
+     dd "archive/2026-11/2d1ad84536e127de_notes.txt"
+    div.item
+     dt "SHA-256"
+     dd "2d1ad84536e127de"
+  section.text
+   p.s-strong "Checks"
+  section.list
+   p.empty "No checks ran: the file was not parsed."
+  section.text
+   p.s-strong "History"
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "State"
+      th scope="col" "When"
+      th scope="col" "Cause"
+      th scope="col" "Account"
+    tbody
+     tr.data
+      td.s-warn "Unrecognized"
+      td "Nov 21, 2026, 9:00 AM"
+      td "Import"
+      td.s-muted "—"
+ footer
+== 1280 ==
+as at 800

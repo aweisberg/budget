@@ -1,0 +1,29 @@
+golden: screen.ahead.no-plan.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Looking ahead  from March 2026                                                                                                              |
+|  No month has a total yet. Open Budget and choose Set total to say what may be spent in a month: what the budgets do not take of it is     |
+|  discretionary, and this screen shows what it comes to in the months ahead.                                                                |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|b Budget  ? help                                                                                                                            |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

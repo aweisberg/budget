@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 547,
+  "method": "review.dismiss",
+  "params": {"client": {"protocol": 1, "kind": "tui", "size": "regular"}}
+}

@@ -1,0 +1,21 @@
+{
+  "jsonrpc": "2.0",
+  "id": 543,
+  "result": {
+    "nav": "none",
+    "form": {
+      "title": "Apply Claude's review?",
+      "text": [
+        {"text": "Makes 2 suggestions as rule edits, together.", "style": "strong"},
+        "23 transactions would change: 0 the category, 23 the merchant name.",
+        {
+          "text": "Each is an ordinary edit: a rule can be changed, added again or deleted afterwards. The suggestions you did not accept are dropped.",
+          "style": "muted"
+        }
+      ],
+      "fields": [],
+      "submit": {"method": "review.apply", "params": {}},
+      "submit_label": "Apply"
+    }
+  }
+}

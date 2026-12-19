@@ -1,0 +1,29 @@
+golden: screen.transactions.spread.wide.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Transactions  May 2025                                                                                                                      |
+|  Merchant                                                      Amount  Kind                  Category       Date ▼            Account      |
+|> Itudinico Muzu                                              -$231.92  Spend, part 2 of 24   Uncategorized  May 28, 2 of 24   BofA Checking|
+|  Kuteb Rote Of Kigakuze Zuvan Hotoren Ro                      -$51.81  Spend, part 10 of 12  Housing        May 14, 10 of 12  Citi Card    |
+|  Racicibonile Oko                                             -$28.60  Spend                 Uncategorized  May 9             BofA Checking|
+|  Abikec-Cutamupep                                          -$1,491.91  Spend, part 1 of 3    Uncategorized  May 6, 1 of 3     BofA Checking|
+|  Mirij86                                                      -$54.74  Spend                 Uncategorized  May 5             BofA Checking|
+|  Total                                                     -$1,858.98                                                                      |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|enter Open  p Period  [ Earlier  / Search  c Categorize  x Exclude  n Note  s Spread  w What if  + Rule from this  P Patterns  ? help       |
+|5 transactions, newest first                                                                                                                |
++--------------------------------------------------------------------------------------------------------------------------------------------+

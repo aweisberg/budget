@@ -1,0 +1,19 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Patterns"
+ nav.actions aria-label="Actions"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-muted "Uncategorized spending by merchant, over every account, the largest first. Open one to make its rule: say once what it is, and the list gets shorter."
+  section.list
+   p.empty "No uncategorized transactions: nothing is left to find."
+ footer
+  p.status
+   span "0 uncategorized transactions, 0 patterns"
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

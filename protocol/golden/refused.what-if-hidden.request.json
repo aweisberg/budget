@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 399,
+  "method": "txn.whatif",
+  "params": {"ref": {"txn": "tfvk7cduzat4bfoexep6hb5ck"}, "client": {"protocol": 1, "kind": "tui", "size": "regular"}}
+}

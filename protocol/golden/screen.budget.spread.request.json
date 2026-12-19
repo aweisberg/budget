@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 427,
+  "method": "screen.budget",
+  "params": {"client": {"protocol": 1, "kind": "tui", "size": "regular"}}
+}

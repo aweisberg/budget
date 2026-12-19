@@ -1,0 +1,31 @@
+== 390 ==
+div.layer
+ section.sheet.form role="dialog" aria-modal="true" aria-label="Answer Claude's question" tabindex="-1" data-key="0"
+  h2 "Answer Claude's question"
+  p.says.s-strong "Charges I cannot place. What are they?"
+  p.says "Nov 30, 2024  -$4.36  Okekefi*TY67X8ET1 8985811382 OK"
+  p.says "Nov 22, 2024  -$4.35  Ijofodi* Amavaponut Agi Cazokubej PU"
+  p.says "Nov 16, 2024  -$19.96  ZODUTE *VijUvahErelebo NURILESE TAMU PU"
+  p.says "Nov 10, 2024  -$34.04  VAPUBOJONUM AGI ZUGIJ PU"
+  p.says "Nov 5, 2024  -$530.03  ROZE & LIBO DIKOMO AGI CAZOKUBEJ PU"
+  p.says "and 2 more"
+  p.says.s-muted "An answer in words waits until you ask again. It is sent to Claude as you write it, numbers included."
+  div.field role="group" aria-label="Category"
+   span.label "Category"
+   button.picked type="button" aria-expanded="false" data-do="list:0" data-field="0" "(none: answer in words)"
+  label.field
+   span.label "As"
+   select data-field="1"
+    option value="0" selected="selected" "These 7 transactions, once — with a category"
+    option value="1" "A rule — with a category: the rule form, filled in from the first of them"
+  label.field.invalid
+   span.label "Answer"
+   input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" data-field="2" aria-invalid="true"
+   span.error "Choose a category, or write an answer."
+  div.buttons
+   button.primary type="button" data-do="submit" "Answer"
+   button type="button" data-do="back" "Cancel"
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

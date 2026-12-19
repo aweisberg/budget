@@ -1,0 +1,393 @@
+{
+  "jsonrpc": "2.0",
+  "id": 355,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.transactions", "params": {"from": "2023-01-01", "to": "2023-12-31", "sort": "date"}},
+      "title": "Transactions",
+      "subtitle": "2023",
+      "blocks": [
+        {
+          "type": "list",
+          "fields": [
+            {
+              "name": "merchant",
+              "title": "Merchant",
+              "role": "title",
+              "priority": 1,
+              "align": "left",
+              "elastic": true,
+              "sort": {
+                "hint": "Sorts the list by merchant, A to Z.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {"from": "2023-01-01", "to": "2023-12-31", "sort": "merchant", "nav": "replace"}
+                }
+              }
+            },
+            {
+              "name": "amount",
+              "title": "Amount",
+              "role": "value",
+              "priority": 2,
+              "align": "right",
+              "sort": {
+                "hint": "Sorts the list by amount, largest charge first.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {"from": "2023-01-01", "to": "2023-12-31", "sort": "amount", "nav": "replace"}
+                }
+              }
+            },
+            {
+              "name": "kind",
+              "title": "Kind",
+              "role": "meta",
+              "priority": 5,
+              "align": "left",
+              "sort": {
+                "hint": "Sorts the list by kind, spends first.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {"from": "2023-01-01", "to": "2023-12-31", "sort": "kind", "nav": "replace"}
+                }
+              }
+            },
+            {
+              "name": "category",
+              "title": "Category",
+              "role": "subtitle",
+              "priority": 3,
+              "align": "left",
+              "sort": {
+                "hint": "Sorts the list by category, A to Z.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {"from": "2023-01-01", "to": "2023-12-31", "sort": "category", "nav": "replace"}
+                }
+              }
+            },
+            {
+              "name": "date",
+              "title": "Date",
+              "role": "status",
+              "priority": 4,
+              "align": "left",
+              "sort": {
+                "hint": "Sorts the list by date, oldest first.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {
+                    "from": "2023-01-01",
+                    "to": "2023-12-31",
+                    "sort": "date",
+                    "reversed": true,
+                    "nav": "replace"
+                  }
+                }
+              },
+              "sorted": "descending"
+            },
+            {
+              "name": "account",
+              "title": "Account",
+              "role": "meta",
+              "priority": 6,
+              "align": "left",
+              "sort": {
+                "hint": "Sorts the list by account, A to Z.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {"from": "2023-01-01", "to": "2023-12-31", "sort": "account", "nav": "replace"}
+                }
+              }
+            },
+            {
+              "name": "description",
+              "title": "Description",
+              "role": "meta",
+              "priority": 7,
+              "align": "left",
+              "elastic": true,
+              "sort": {
+                "hint": "Sorts the list by description, A to Z.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {"from": "2023-01-01", "to": "2023-12-31", "sort": "description", "nav": "replace"}
+                }
+              }
+            }
+          ],
+          "rows": [
+            {
+              "id": "tetpmffsc7hs6ds7gdh2u2hic",
+              "kind": "data",
+              "cells": [
+                "Hosipafob 486",
+                "-$52.78",
+                "Spend",
+                "Groceries",
+                "Dec 31",
+                "Apple Card",
+                "HOSIPAFOB 486 791 AGAKO CI ORAGOVALUGU 37328 DI USA"
+              ],
+              "ref": {"txn": "tetpmffsc7hs6ds7gdh2u2hic"}
+            },
+            {
+              "id": "t7zrw3sxj66ljcnd3aukbqsnm",
+              "kind": "data",
+              "cells": [
+                "Hosipafob 25647",
+                "-$33.41",
+                "Spend",
+                "Groceries",
+                "Dec 29",
+                "Apple Card",
+                "HOSIPAFOB 25647 IGOJ OZIR B-82 KAJOM RORA 5K TUVUGIZE 43 UGAJAVAB 15400 RO USA"
+              ],
+              "ref": {"txn": "t7zrw3sxj66ljcnd3aukbqsnm"}
+            },
+            {
+              "id": "tiax77volc6x4ir7mo5ulo7tx",
+              "kind": "data",
+              "cells": [
+                "Fivop Ezihabe Ofahiseb",
+                "-$66.08",
+                "Spend",
+                "Uncategorized",
+                "Dec 27",
+                "Apple Card",
+                "FIVOP EZIHABE OFAHISEB3 TURITIVU INUH ZUVAN GEFURIH11877 RO USA"
+              ],
+              "ref": {"txn": "tiax77volc6x4ir7mo5ulo7tx"}
+            },
+            {
+              "id": "tqkclj4ob5dyrbzphwhobuprm",
+              "kind": "data",
+              "cells": [
+                "Ukejo Evadejab",
+                "-$38.77",
+                "Spend",
+                "Dining Out",
+                "Dec 23",
+                "Apple Card",
+                "UKEJO.JAK/ABAG JIF UKEJO RICA GUN 020-618-1678 90980 PU USA"
+              ],
+              "ref": {"txn": "tqkclj4ob5dyrbzphwhobuprm"}
+            },
+            {
+              "id": "t7xra6jy4mpw5ef75wn4rae3p",
+              "kind": "data",
+              "cells": [
+                "Daily Cash Adjustment",
+                "-$9.49",
+                "Spend",
+                "Uncategorized",
+                "Dec 23",
+                "Apple Card",
+                "DAILY CASH ADJUSTMENT"
+              ],
+              "ref": {"txn": "t7xra6jy4mpw5ef75wn4rae3p"}
+            },
+            {
+              "kind": "total",
+              "cells": [
+                {"text": "Total", "style": "strong"},
+                {"text": "-$25,891.77", "style": "strong"},
+                "",
+                "",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "kind": "total",
+              "cells": [
+                {"text": "Card payments (not counted)", "style": "payment"},
+                {"text": "$37,649.50", "style": "payment"},
+                "",
+                "",
+                "",
+                "",
+                ""
+              ]
+            }
+          ],
+          "select": "row",
+          "empty_text": "No transactions in 2023.",
+          "more": {
+            "method": "screen.transactions.more",
+            "params": {"from": "2023-01-01", "to": "2023-12-31", "sort": "date", "after": 5}
+          }
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Open",
+          "hint": "Shows the transaction in full: its source, its history and what can be changed.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.transaction", "params": {}}
+        },
+        {
+          "id": "range",
+          "label": "Period",
+          "hint": "Chooses which month, year or dates this screen is about.",
+          "role": "normal",
+          "key": "p",
+          "scope": "screen",
+          "call": {
+            "method": "txn.range.form",
+            "params": {"screen": {"from": "2023-01-01", "to": "2023-12-31", "sort": "date"}}
+          }
+        },
+        {
+          "id": "previous",
+          "label": "Earlier",
+          "hint": "Goes to the period just before the one shown.",
+          "role": "previous",
+          "key": "[",
+          "scope": "screen",
+          "call": {
+            "method": "screen.transactions",
+            "params": {"from": "2022-01-01", "to": "2022-12-31", "sort": "date", "nav": "replace"}
+          }
+        },
+        {
+          "id": "next",
+          "label": "Later",
+          "hint": "Goes to the period just after the one shown.",
+          "role": "next",
+          "key": "]",
+          "scope": "screen",
+          "call": {
+            "method": "screen.transactions",
+            "params": {"from": "2024-01-01", "to": "2024-12-31", "sort": "date", "nav": "replace"}
+          }
+        },
+        {
+          "id": "search",
+          "label": "Search",
+          "hint": "Finds transactions by text, account, category, kind, amount or date.",
+          "role": "normal",
+          "key": "/",
+          "scope": "screen",
+          "call": {
+            "method": "txn.search.form",
+            "params": {"screen": {"from": "2023-01-01", "to": "2023-12-31", "sort": "date", "nav": "replace"}}
+          }
+        },
+        {
+          "id": "categorize",
+          "label": "Categorize",
+          "hint": "Gives the transaction a category you choose, which then wins over the rules.",
+          "role": "normal",
+          "key": "c",
+          "scope": "row",
+          "call": {"method": "txn.categorize.form", "params": {}}
+        },
+        {
+          "id": "exclude",
+          "label": "Exclude",
+          "hint": "Leaves the transaction out of spending and budgets, for a reason you choose.",
+          "role": "normal",
+          "key": "x",
+          "scope": "row",
+          "call": {"method": "txn.exclude.form", "params": {}}
+        },
+        {
+          "id": "note",
+          "label": "Note",
+          "hint": "Writes a note of your own on the transaction, or clears the one it has.",
+          "role": "normal",
+          "key": "n",
+          "scope": "row",
+          "call": {"method": "txn.note.form", "params": {}}
+        },
+        {
+          "id": "spread",
+          "label": "Spread",
+          "hint": "Counts a purchase in equal monthly parts instead of all in the month it was bought.",
+          "role": "normal",
+          "key": "s",
+          "scope": "row",
+          "call": {"method": "txn.spread.form", "params": {}}
+        },
+        {
+          "id": "what_if",
+          "label": "What if",
+          "hint": "Marks the transaction to see totals as if it were not spent; again to unmark.",
+          "role": "normal",
+          "key": "w",
+          "scope": "row",
+          "call": {"method": "txn.whatif", "params": {}}
+        },
+        {
+          "id": "rule",
+          "label": "Rule from this",
+          "hint": "Starts a rule from this transaction's text; you see its effect before saving.",
+          "role": "normal",
+          "key": "+",
+          "scope": "row",
+          "call": {"method": "rule.form", "params": {}}
+        },
+        {
+          "id": "patterns",
+          "label": "Patterns",
+          "hint": "Groups uncategorized transactions by merchant, so one rule can settle each group.",
+          "role": "normal",
+          "key": "P",
+          "scope": "screen",
+          "call": {"method": "screen.patterns", "params": {}}
+        },
+        {
+          "id": "by_month",
+          "label": "By month",
+          "hint": "Narrows the period from this year to its latest month.",
+          "role": "normal",
+          "key": "y",
+          "scope": "screen",
+          "call": {
+            "method": "screen.transactions",
+            "params": {"from": "2023-12-01", "to": "2023-12-31", "sort": "date", "nav": "replace"}
+          }
+        },
+        {
+          "id": "merchant_text",
+          "label": "Show statement text",
+          "hint": "Lists each transaction by the text the bank wrote instead of its merchant name.",
+          "role": "normal",
+          "key": "v",
+          "scope": "screen",
+          "call": {
+            "method": "screen.transactions",
+            "params": {
+              "from": "2023-01-01",
+              "to": "2023-12-31",
+              "sort": "date",
+              "statement_text": true,
+              "nav": "replace"
+            }
+          }
+        },
+        {
+          "id": "sort",
+          "label": "Sort",
+          "hint": "Chooses the column the list is in the order of, and which way round.",
+          "role": "normal",
+          "key": "o",
+          "scope": "screen",
+          "call": {
+            "method": "txn.sort.form",
+            "params": {"screen": {"from": "2023-01-01", "to": "2023-12-31", "sort": "date"}}
+          }
+        }
+      ],
+      "status": "175 transactions, newest first"
+    }
+  }
+}

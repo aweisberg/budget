@@ -1,0 +1,12 @@
+== 390 ==
+div.layer
+ section.sheet.form.destructive role="dialog" aria-modal="true" aria-label="Dismiss Claude's review?" tabindex="-1" data-key="0"
+  h2 "Dismiss Claude's review?"
+  p.says "No rule is changed, and the suggestions are gone."
+  div.buttons
+   button.primary.destructive type="button" data-do="submit" "Dismiss"
+   button type="button" data-do="back" "Cancel"
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

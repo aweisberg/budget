@@ -1,0 +1,29 @@
+golden: review.apply.wide.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ Apply Claude's review?                                       │                                      |
+|                                      │                                                              │                                      |
+|                                      │ Makes 2 suggestions as rule edits, together.                 │                                      |
+|                                      │ 23 transactions would change: 0 the category, 23 the         │                                      |
+|                                      │ merchant name.                                               │                                      |
+|                                      │ Each is an ordinary edit: a rule can be changed, added again │                                      |
+|                                      │ or deleted afterwards. The suggestions you did not accept    │                                      |
+|                                      │ are dropped.                                                 │                                      |
+|                                      │                                                              │                                      |
+|                                      │  Apply   Enter confirms, Esc cancels.                        │                                      |
+|                                      └──────────────────────────────────────────────────────────────┘                                      |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|? help                                                                                                                                      |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

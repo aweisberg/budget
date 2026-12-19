@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 183,
+  "method": "screen.import",
+  "params": {"ref": {"file": 99}, "client": {"protocol": 1, "kind": "tui", "size": "regular"}}
+}

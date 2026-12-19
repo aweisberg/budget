@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 175,
+  "method": "import.upload",
+  "params": {"values": {"files": []}, "client": {"protocol": 1, "kind": "tui", "size": "regular"}}
+}

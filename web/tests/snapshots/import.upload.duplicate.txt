@@ -1,0 +1,252 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "apple-broken.csv"
+   p.subtitle "Failed · Apple Card"
+ p.banner.warn role="status"
+  "This file was sent before, on Nov 22, 2026, 9:00 AM, and is not imported: it failed a check."
+  button.dismiss type="button" aria-label="Dismiss" data-do="dismiss" "×"
+ nav.actions aria-label="Actions"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.stats
+   dl.tiles
+    div.tile title="Rows of transactions the file holds, posted, pending and voided."
+     dt "Rows"
+     dd "0"
+    div.tile title="Charges the import brought that no earlier file had."
+     dt "Added"
+     dd.s-muted "—"
+    div.tile title="Charges in the import that an earlier file had brought before."
+     dt "Already known"
+     dd.s-muted "—"
+    div.tile title="Pending charges that went when the import brought them posted."
+     dt "Pending replaced"
+     dd.s-muted "—"
+    div.tile title="Earlier charges that went: a newer file covers their dates without them."
+     dt "Superseded"
+     dd.s-muted "—"
+  section.detail
+   dl
+    div.item
+     dt "File"
+     dd "apple-broken.csv"
+    div.item
+     dt "State"
+     dd.s-bad "Failed"
+    div.item
+     dt "Format"
+     dd "apple-card-csv, parser 1"
+    div.item
+     dt "Account"
+     dd "Apple Card"
+    div.item
+     dt "Dates"
+     dd.s-muted "—"
+    div.item
+     dt "Received"
+     dd "Nov 22, 2026, 9:00 AM"
+    div.item
+     dt "Rows"
+     dd "0 posted, 0 pending, 0 void"
+    div.item
+     dt "Archived as"
+     dd "archive/2026-11/f530c21b73f503a0_apple-broken.csv"
+    div.item
+     dt "SHA-256"
+     dd "f530c21b73f503a0"
+  section.detail
+   h2 "apple.date (error, line 2): transaction date is not a valid MM/DD/YYYY"
+   dl
+    div.item
+     dt "  1"
+     dd "Transaction Date,Clearing Date,Description,Merchant,Category,Type,Amount (USD),Purchased By"
+    div.item
+     dt "> 2"
+     dd.s-strong "13/45/2025,05/02/2025,\"INVENTED SHOP\",\"Invented Shop\",\"Other\",\"Purchase\",\"12.00\",\"Invented Person\""
+  section.text
+   p.s-strong "Checks"
+  section.list
+   div.records
+    div.record.data
+     div.first
+      span.title "apple.date"
+     div.second
+      span.subtitle "transaction date is not a valid MM/DD/YYYY"
+      span.status.s-bad "Failed"
+    div.record.data
+     div.first
+      span.title "apple.csv"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "apple.header"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "apple.field-count"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "apple.amount"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+    div.record.data
+     div.first
+      span.title "apple.text"
+     div.second
+      span.subtitle.s-muted "—"
+      span.status.s-good "Passed"
+  section.text
+   p.s-strong "History"
+  section.list
+   div.records
+    div.record.data
+     div.first
+      span.title.s-bad "Failed"
+     div.second
+      span.subtitle "Import"
+      span.status "Nov 22, 2026, 9:00 AM"
+ footer
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "apple-broken.csv"
+   p.subtitle "Failed · Apple Card"
+ p.banner.warn role="status"
+  "This file was sent before, on Nov 22, 2026, 9:00 AM, and is not imported: it failed a check."
+  button.dismiss type="button" aria-label="Dismiss" data-do="dismiss" "×"
+ nav.actions aria-label="Actions"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.stats
+   dl.tiles
+    div.tile title="Rows of transactions the file holds, posted, pending and voided."
+     dt "Rows"
+     dd "0"
+    div.tile title="Charges the import brought that no earlier file had."
+     dt "Added"
+     dd.s-muted "—"
+    div.tile title="Charges in the import that an earlier file had brought before."
+     dt "Already known"
+     dd.s-muted "—"
+    div.tile title="Pending charges that went when the import brought them posted."
+     dt "Pending replaced"
+     dd.s-muted "—"
+    div.tile title="Earlier charges that went: a newer file covers their dates without them."
+     dt "Superseded"
+     dd.s-muted "—"
+  section.detail
+   dl
+    div.item
+     dt "File"
+     dd "apple-broken.csv"
+    div.item
+     dt "State"
+     dd.s-bad "Failed"
+    div.item
+     dt "Format"
+     dd "apple-card-csv, parser 1"
+    div.item
+     dt "Account"
+     dd "Apple Card"
+    div.item
+     dt "Dates"
+     dd.s-muted "—"
+    div.item
+     dt "Received"
+     dd "Nov 22, 2026, 9:00 AM"
+    div.item
+     dt "Rows"
+     dd "0 posted, 0 pending, 0 void"
+    div.item
+     dt "Archived as"
+     dd "archive/2026-11/f530c21b73f503a0_apple-broken.csv"
+    div.item
+     dt "SHA-256"
+     dd "f530c21b73f503a0"
+  section.detail
+   h2 "apple.date (error, line 2): transaction date is not a valid MM/DD/YYYY"
+   dl
+    div.item
+     dt "  1"
+     dd "Transaction Date,Clearing Date,Description,Merchant,Category,Type,Amount (USD),Purchased By"
+    div.item
+     dt "> 2"
+     dd.s-strong "13/45/2025,05/02/2025,\"INVENTED SHOP\",\"Invented Shop\",\"Other\",\"Purchase\",\"12.00\",\"Invented Person\""
+  section.text
+   p.s-strong "Checks"
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th scope="col" "Check"
+      th scope="col" "Result"
+      th.elastic scope="col"
+       span.cut "Message"
+      th scope="col" "Line"
+    tbody
+     tr.data
+      td "apple.date"
+      td.s-bad "Failed"
+      td.elastic title="transaction date is not a valid MM/DD/YYYY"
+       span.cut "transaction date is not a valid MM/DD/YYYY"
+      td "Line 2"
+     tr.data
+      td "apple.csv"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "apple.header"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "apple.field-count"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "apple.amount"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+     tr.data
+      td "apple.text"
+      td.s-good "Passed"
+      td.elastic.s-muted title="—"
+       span.cut "—"
+      td.s-muted "—"
+  section.text
+   p.s-strong "History"
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "State"
+      th scope="col" "When"
+      th scope="col" "Cause"
+      th scope="col" "Account"
+    tbody
+     tr.data
+      td.s-bad "Failed"
+      td "Nov 22, 2026, 9:00 AM"
+      td "Import"
+      td "Apple Card"
+ footer
+== 1280 ==
+as at 800

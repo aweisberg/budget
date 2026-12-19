@@ -1,0 +1,29 @@
+golden: screen.spending.week.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Spending  Aug 12, 2024 – Aug 18, 2024                                                                                                       |
+|  Category                                                                                                                             Spent|
+|  Living                                                                                                                             $621.77|
+|> Housing                                                                                                                            $621.77|
+|  Uncategorized                                                                                                                      $812.98|
+|  Total                                                                                                                            $1,434.75|
+|                                                                                                                                            |
+|  Category                                                                                                                             Spent|
+|  Transfers (not counted)                                                                                                          $1,977.58|
+|                                                                                                                                            |
+|  The budget is by the month: a period of whole months is shown against it.                                                                 |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|enter Transactions  p Period  [ Earlier  ] Later  b Budget  ? help                                                                          |
+|A row opens its transactions of Aug 12, 2024 – Aug 18, 2024.                                                                                |
++--------------------------------------------------------------------------------------------------------------------------------------------+

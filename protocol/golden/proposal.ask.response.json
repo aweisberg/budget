@@ -1,0 +1,46 @@
+{
+  "jsonrpc": "2.0",
+  "id": 499,
+  "result": {
+    "nav": "none",
+    "form": {
+      "title": "Ask Claude again?",
+      "text": [
+        "Sends 1 answer of yours to Claude, with the transactions its question is about.",
+        {"text": "1 question without an answer stays as it is.", "style": "muted"}
+      ],
+      "fields": [
+        {
+          "name": "model",
+          "label": "Model",
+          "type": "choice",
+          "value": "opus",
+          "options": [
+            {"value": "opus", "label": "opus"},
+            {"value": "sonnet", "label": "sonnet"},
+            {"value": "haiku", "label": "haiku"},
+            {"value": "fable", "label": "fable"}
+          ],
+          "required": false
+        },
+        {
+          "name": "effort",
+          "label": "Effort",
+          "type": "choice",
+          "value": "high",
+          "options": [
+            {"value": "low", "label": "low"},
+            {"value": "medium", "label": "medium"},
+            {"value": "high", "label": "high"},
+            {"value": "xhigh", "label": "xhigh"},
+            {"value": "max", "label": "max"}
+          ],
+          "required": false
+        },
+        {"name": "timeout_seconds", "label": "Time limit (seconds)", "type": "text", "value": "600", "required": false}
+      ],
+      "submit": {"method": "proposal.ask", "params": {}},
+      "submit_label": "Ask again"
+    }
+  }
+}

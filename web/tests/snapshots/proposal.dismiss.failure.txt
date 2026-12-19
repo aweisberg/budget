@@ -1,0 +1,12 @@
+== 390 ==
+div.layer
+ section.sheet.form role="dialog" aria-modal="true" aria-label="Clear Claude's failure?" tabindex="-1" data-key="0"
+  h2 "Clear Claude's failure?"
+  p.says "The line that says Claude could not be asked goes; its log keeps what happened."
+  div.buttons
+   button.primary type="button" data-do="submit" "Clear"
+   button type="button" data-do="back" "Cancel"
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

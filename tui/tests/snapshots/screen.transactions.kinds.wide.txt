@@ -1,0 +1,29 @@
+golden: screen.transactions.kinds.wide.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Transactions  March 2026 · BofA Checking                                                                                                    |
+|  Merchant                      Amount  Kind          Category                 Date ▼  Account        Description                           |
+|> Interest Earned                $0.15  Money in      Money in                 Mar 27  BofA Checking  Interest Earned                       |
+|  Invented Hardware Return      $45.00  Refund        Home Care                Mar 20  BofA Checking  INVENTED HARDWARE RETURN              |
+|  Fernway Brokerage         -$1,000.00  Transfer      Account Transfers        Mar 17  BofA Checking  FERNWAY BROKERAGE DES:TRANSFER ID:998…|
+|  Pinegate Mills             $2,510.00  Money in      Money in                 Mar 13  BofA Checking  PINEGATE MILLS DES:PAYROLL ID:99812 I…|
+|  Invented Card               -$129.50  Card payment  Card payment: Citi Card  Mar 12  BofA Checking  INVENTED CARD DES:AUTOPAY ID:99812 IN…|
+|  Harbor Property             -$800.00  Spend         Uncategorized            Mar 2   BofA Checking  HARBOR PROPERTY DES:RENT ID:99812 IND…|
+|  Total                       -$884.50                                                                                                      |
+|  Transfers (not counted)   -$1,000.00                                                                                                      |
+|  Money in (not counted)     $2,510.15                                                                                                      |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|enter Open  p Period  / Search  c Categorize  x Exclude  n Note  s Spread  w What if  + Rule from this  P Patterns  y By year  ? help       |
+|6 transactions, newest first                                                                                                                |
++--------------------------------------------------------------------------------------------------------------------------------------------+

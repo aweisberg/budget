@@ -1,0 +1,29 @@
+golden: screen.import.lines.wide.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|citi-mistyped.csv  Failed · Citi Card                                                                                                       |
+|  Rows 8   Added —   Already known —   Pending replaced —   Superseded —                                                                    |
+|                                                                                                                                            |
+|  File         citi-mistyped.csv                                                                                                            |
+|  State        Failed                                                                                                                       |
+|  Format       citi-card-csv, parser 1                                                                                                      |
+|  Account      Citi Card                                                                                                                    |
+|  Dates        —                                                                                                                            |
+|  Received     Nov 2, 2026, 9:00 AM                                                                                                         |
+|  Rows         0 posted, 0 pending, 0 void                                                                                                  |
+|  Archived as  archive/2026-11/9c9a1a902796adbd_citi-mistyped.csv                                                                           |
+|  SHA-256      9c9a1a902796adbd                                                                                                             |
+|                                                                                                                                            |
+|  citi.date (error, line 10): date is not a valid MM/DD/YYYY                                                                                |
+|     7  Cleared,05/13/2025,"INVENTED BAKERY",6.00,                                                                                          |
+|     8  Cleared,05/12/2025,"INVENTED HARDWARE AND GARDEN SUPPLY OF THE NORTH SHORE 0042",118.40,                                            |
+|     9  Cleared,05/09/2025,"INVENTED FUEL STOP",41.00,                                                                                      |
+|  > 10  Cleared,13/45/2025,"INVENTED TEA ROOM",9.25,                                                                                        |
+|    11  Cleared,05/06/2025,"INVENTED   CAFE",4.75,                                                                                          |
+|    12  Cleared,05/05/2025,"INVENTED GROCER",64.20,                                                                                         |
+|    13  Cleared,05/03/2025,"INVENTED DINER",21.50,                                                                                          |
+|                                                                                                                                            |
+|? help                                                                                                                                      |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

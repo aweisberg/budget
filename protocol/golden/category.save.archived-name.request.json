@@ -1,0 +1,9 @@
+{
+  "jsonrpc": "2.0",
+  "id": 248,
+  "method": "category.save",
+  "params": {
+    "values": {"name": "Film Club", "group": "Lifestyle", "kind": "expense", "sort_order": ""},
+    "client": {"protocol": 1, "kind": "tui", "size": "regular"}
+  }
+}

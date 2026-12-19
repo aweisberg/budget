@@ -1,0 +1,29 @@
+golden: screen.spread.wide.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Spread purchases  from May 2025                                                                                                             |
+|  Merchant                                                       This month  Months left      Total  Last month  Category       Bought      |
+|> Itudinico Muzu                                                    $231.92           22  $5,566.23  Mar 2027    Uncategorized  Apr 28, 2025|
+|  Kuteb Rote Of Kigakuze Zuvan Hotoren Ro                            $51.81            2    $621.77  Jul 2025    Housing        Aug 14, 2024|
+|  Abikec-Cutamupep                                                $1,491.91            2  $4,475.75  Jul 2025    Uncategorized  May 6, 2025 |
+|  Total                                                           $1,775.64                                                                 |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|enter Open  s Spread  ? help                                                                                                                |
+|3 purchases                                                                                                                                 |
++--------------------------------------------------------------------------------------------------------------------------------------------+

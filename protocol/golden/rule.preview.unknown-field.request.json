@@ -1,0 +1,25 @@
+{
+  "jsonrpc": "2.0",
+  "id": 223,
+  "method": "rule.preview",
+  "params": {
+    "values": {
+      "field1": "amount",
+      "op1": "lt",
+      "value1": "-50.00",
+      "field2": "attr:type",
+      "op2": "equals",
+      "value2": "Payment",
+      "field3": "",
+      "op3": "contains",
+      "value3": "",
+      "field4": "",
+      "op4": "contains",
+      "value4": "",
+      "category": "5",
+      "merchant": "",
+      "note": ""
+    },
+    "client": {"protocol": 1, "kind": "tui", "size": "regular"}
+  }
+}

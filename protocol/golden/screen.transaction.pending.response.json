@@ -1,0 +1,111 @@
+{
+  "jsonrpc": "2.0",
+  "id": 157,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.transaction", "params": {"ref": {"txn": "trloyxn5h4zbwlpkwwqhcgui2"}}},
+      "title": "Orchard",
+      "subtitle": "Mar 30, 2026 · Robinhood Card · -$6.49",
+      "blocks": [
+        {
+          "type": "text",
+          "lines": [
+            {
+              "text": "This transaction has not posted yet, so it takes no decisions: a new one replaces it when it posts.",
+              "style": "muted"
+            }
+          ]
+        },
+        {
+          "type": "detail",
+          "groups": [
+            {
+              "items": [
+                {"label": "Merchant", "value": "Orchard"},
+                {"label": "Amount", "value": "-$6.49"},
+                {"label": "Kind", "value": "Spend"},
+                {"label": "Date", "value": "Mar 30, 2026"},
+                {"label": "Status", "value": {"text": "Pending", "style": "muted"}},
+                {"label": "Count", "value": "1"},
+                {"label": "Account", "value": "Robinhood Card"}
+              ]
+            },
+            {
+              "title": "Category",
+              "items": [
+                {"label": "Category", "value": {"text": "Uncategorized", "style": "warn"}},
+                {"label": "Decided by", "value": {"text": "Nothing: no rule gives it a category", "style": "muted"}}
+              ]
+            },
+            {
+              "title": "Merchant",
+              "items": [
+                {"label": "Name from", "value": "The statement text, cleaned up"},
+                {"label": "Description", "value": "Orchard"}
+              ]
+            }
+          ]
+        },
+        {"type": "text", "lines": [{"text": "History", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {"name": "change", "title": "Change", "role": "title", "priority": 1, "align": "left"},
+            {"name": "when", "title": "When", "role": "status", "priority": 2, "align": "left"},
+            {"name": "cause", "title": "Cause", "role": "subtitle", "priority": 3, "align": "left"},
+            {"name": "file", "title": "File", "role": "meta", "priority": 4, "align": "left", "elastic": true}
+          ],
+          "rows": [
+            {
+              "id": "v1",
+              "kind": "data",
+              "cells": ["Added", "Nov 2, 2026, 9:00 AM", "Import", "robinhood-invented.csv"],
+              "ref": {"file": 1}
+            }
+          ],
+          "select": "row"
+        },
+        {"type": "text", "lines": [{"text": "Source rows", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {"name": "file", "title": "File", "role": "title", "priority": 1, "align": "left", "elastic": true},
+            {"name": "line", "title": "Line", "role": "value", "priority": 2, "align": "right"},
+            {"name": "received", "title": "Received", "role": "status", "priority": 3, "align": "left"}
+          ],
+          "rows": [
+            {
+              "id": "s1",
+              "kind": "data",
+              "cells": ["robinhood-invented.csv", "Line 2", "Nov 2, 2026, 9:00 AM"],
+              "ref": {"file": 1}
+            }
+          ],
+          "select": "row",
+          "empty_text": "No source rows."
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Open import",
+          "hint": "Shows the imported file: what was read from it, its checks and its state.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.import", "params": {}}
+        },
+        {
+          "id": "what_if",
+          "label": "What if",
+          "hint": "Marks the transaction to see totals as if it were not spent; again to unmark.",
+          "role": "normal",
+          "key": "w",
+          "scope": "screen",
+          "call": {"method": "txn.whatif", "params": {"ref": {"txn": "trloyxn5h4zbwlpkwwqhcgui2"}}}
+        }
+      ]
+    }
+  }
+}

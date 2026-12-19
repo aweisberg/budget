@@ -1,0 +1,18 @@
+{
+  "jsonrpc": "2.0",
+  "id": 313,
+  "result": {
+    "nav": "none",
+    "form": {
+      "title": "Reparse the imported files?",
+      "text": [
+        "Every file that is not withdrawn is read again from the archive with the parsers of this version. What reads differently is added to the history; nothing is deleted.",
+        {"text": "Nothing would change: all 7 files read as before.", "style": "strong"},
+        "A snapshot of the database is taken first."
+      ],
+      "fields": [],
+      "submit": {"method": "import.reparse", "params": {}},
+      "submit_label": "Reparse"
+    }
+  }
+}

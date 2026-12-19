@@ -1,0 +1,450 @@
+{
+  "jsonrpc": "2.0",
+  "id": 343,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {
+        "method": "screen.transactions",
+        "params": {"from": "2026-03-01", "to": "2026-03-31", "account": "bofa-checking", "sort": "date"}
+      },
+      "title": "Transactions",
+      "subtitle": "March 2026 · BofA Checking",
+      "blocks": [
+        {
+          "type": "list",
+          "fields": [
+            {
+              "name": "merchant",
+              "title": "Merchant",
+              "role": "title",
+              "priority": 1,
+              "align": "left",
+              "elastic": true,
+              "sort": {
+                "hint": "Sorts the list by merchant, A to Z.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {
+                    "from": "2026-03-01",
+                    "to": "2026-03-31",
+                    "account": "bofa-checking",
+                    "sort": "merchant",
+                    "nav": "replace"
+                  }
+                }
+              }
+            },
+            {
+              "name": "amount",
+              "title": "Amount",
+              "role": "value",
+              "priority": 2,
+              "align": "right",
+              "sort": {
+                "hint": "Sorts the list by amount, largest charge first.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {
+                    "from": "2026-03-01",
+                    "to": "2026-03-31",
+                    "account": "bofa-checking",
+                    "sort": "amount",
+                    "nav": "replace"
+                  }
+                }
+              }
+            },
+            {
+              "name": "kind",
+              "title": "Kind",
+              "role": "meta",
+              "priority": 5,
+              "align": "left",
+              "sort": {
+                "hint": "Sorts the list by kind, spends first.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {
+                    "from": "2026-03-01",
+                    "to": "2026-03-31",
+                    "account": "bofa-checking",
+                    "sort": "kind",
+                    "nav": "replace"
+                  }
+                }
+              }
+            },
+            {
+              "name": "category",
+              "title": "Category",
+              "role": "subtitle",
+              "priority": 3,
+              "align": "left",
+              "sort": {
+                "hint": "Sorts the list by category, A to Z.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {
+                    "from": "2026-03-01",
+                    "to": "2026-03-31",
+                    "account": "bofa-checking",
+                    "sort": "category",
+                    "nav": "replace"
+                  }
+                }
+              }
+            },
+            {
+              "name": "date",
+              "title": "Date",
+              "role": "status",
+              "priority": 4,
+              "align": "left",
+              "sort": {
+                "hint": "Sorts the list by date, oldest first.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {
+                    "from": "2026-03-01",
+                    "to": "2026-03-31",
+                    "account": "bofa-checking",
+                    "sort": "date",
+                    "reversed": true,
+                    "nav": "replace"
+                  }
+                }
+              },
+              "sorted": "descending"
+            },
+            {
+              "name": "account",
+              "title": "Account",
+              "role": "meta",
+              "priority": 6,
+              "align": "left",
+              "sort": {
+                "hint": "Sorts the list by account, A to Z.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {
+                    "from": "2026-03-01",
+                    "to": "2026-03-31",
+                    "account": "bofa-checking",
+                    "sort": "account",
+                    "nav": "replace"
+                  }
+                }
+              }
+            },
+            {
+              "name": "description",
+              "title": "Description",
+              "role": "meta",
+              "priority": 7,
+              "align": "left",
+              "elastic": true,
+              "sort": {
+                "hint": "Sorts the list by description, A to Z.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {
+                    "from": "2026-03-01",
+                    "to": "2026-03-31",
+                    "account": "bofa-checking",
+                    "sort": "description",
+                    "nav": "replace"
+                  }
+                }
+              }
+            }
+          ],
+          "rows": [
+            {
+              "id": "t5pvnlr6r4yzgrcpfag7n3vg6",
+              "kind": "data",
+              "cells": [
+                "Interest Earned",
+                {"text": "$0.15", "style": "money_in"},
+                {"text": "Money in", "style": "money_in"},
+                "Money in",
+                "Mar 27",
+                "BofA Checking",
+                "Interest Earned"
+              ],
+              "ref": {"txn": "t5pvnlr6r4yzgrcpfag7n3vg6"}
+            },
+            {
+              "id": "tjn7xyr2jt4fnnmggqketmnn6",
+              "kind": "data",
+              "cells": [
+                "Invented Hardware Return",
+                {"text": "$45.00", "style": "good"},
+                {"text": "Refund", "style": "good"},
+                "Home Care",
+                "Mar 20",
+                "BofA Checking",
+                "INVENTED HARDWARE RETURN"
+              ],
+              "ref": {"txn": "tjn7xyr2jt4fnnmggqketmnn6"}
+            },
+            {
+              "id": "ti673fmgc5csn4ilyawidcrqq",
+              "kind": "data",
+              "cells": [
+                "Fernway Brokerage",
+                {"text": "-$1,000.00", "style": "transfer"},
+                {"text": "Transfer", "style": "transfer"},
+                "Account Transfers",
+                "Mar 17",
+                "BofA Checking",
+                "FERNWAY BROKERAGE DES:TRANSFER ID:99812 INDN:JORDAN SAMPLE CO ID:5550142 PPD"
+              ],
+              "ref": {"txn": "ti673fmgc5csn4ilyawidcrqq"}
+            },
+            {
+              "id": "t5sejjbugj6e7qrwmz55ladid",
+              "kind": "data",
+              "cells": [
+                "Pinegate Mills",
+                {"text": "$2,510.00", "style": "money_in"},
+                {"text": "Money in", "style": "money_in"},
+                "Money in",
+                "Mar 13",
+                "BofA Checking",
+                "PINEGATE MILLS DES:PAYROLL ID:99812 INDN:JORDAN SAMPLE CO ID:5550142 PPD"
+              ],
+              "ref": {"txn": "t5sejjbugj6e7qrwmz55ladid"}
+            },
+            {
+              "id": "tqcrst7p2662pf3p5pplpn4lp",
+              "kind": "data",
+              "cells": [
+                "Invented Card",
+                {"text": "-$129.50", "style": "payment"},
+                {"text": "Card payment", "style": "payment"},
+                "Card payment: Citi Card",
+                "Mar 12",
+                "BofA Checking",
+                "INVENTED CARD DES:AUTOPAY ID:99812 INDN:JORDAN SAMPLE CO ID:5550142 PPD"
+              ],
+              "ref": {"txn": "tqcrst7p2662pf3p5pplpn4lp"}
+            },
+            {
+              "id": "tznobxixe2wpsjlhoslsztegp",
+              "kind": "data",
+              "cells": [
+                "Harbor Property",
+                "-$800.00",
+                "Spend",
+                "Uncategorized",
+                "Mar 2",
+                "BofA Checking",
+                "HARBOR PROPERTY DES:RENT ID:99812 INDN:JORDAN SAMPLE CO ID:5550142 PPD"
+              ],
+              "ref": {"txn": "tznobxixe2wpsjlhoslsztegp"}
+            },
+            {
+              "kind": "total",
+              "cells": [
+                {"text": "Total", "style": "strong"},
+                {"text": "-$884.50", "style": "strong"},
+                "",
+                "",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "kind": "total",
+              "cells": [
+                {"text": "Transfers (not counted)", "style": "transfer"},
+                {"text": "-$1,000.00", "style": "transfer"},
+                "",
+                "",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "kind": "total",
+              "cells": [
+                {"text": "Money in (not counted)", "style": "money_in"},
+                {"text": "$2,510.15", "style": "money_in"},
+                "",
+                "",
+                "",
+                "",
+                ""
+              ]
+            }
+          ],
+          "select": "row",
+          "empty_text": "No transactions in March 2026."
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Open",
+          "hint": "Shows the transaction in full: its source, its history and what can be changed.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.transaction", "params": {}}
+        },
+        {
+          "id": "range",
+          "label": "Period",
+          "hint": "Chooses which month, year or dates this screen is about.",
+          "role": "normal",
+          "key": "p",
+          "scope": "screen",
+          "call": {
+            "method": "txn.range.form",
+            "params": {
+              "screen": {"from": "2026-03-01", "to": "2026-03-31", "account": "bofa-checking", "sort": "date"}
+            }
+          }
+        },
+        {
+          "id": "search",
+          "label": "Search",
+          "hint": "Finds transactions by text, account, category, kind, amount or date.",
+          "role": "normal",
+          "key": "/",
+          "scope": "screen",
+          "call": {
+            "method": "txn.search.form",
+            "params": {
+              "screen": {
+                "from": "2026-03-01",
+                "to": "2026-03-31",
+                "account": "bofa-checking",
+                "sort": "date",
+                "nav": "replace"
+              }
+            }
+          }
+        },
+        {
+          "id": "categorize",
+          "label": "Categorize",
+          "hint": "Gives the transaction a category you choose, which then wins over the rules.",
+          "role": "normal",
+          "key": "c",
+          "scope": "row",
+          "call": {"method": "txn.categorize.form", "params": {}}
+        },
+        {
+          "id": "exclude",
+          "label": "Exclude",
+          "hint": "Leaves the transaction out of spending and budgets, for a reason you choose.",
+          "role": "normal",
+          "key": "x",
+          "scope": "row",
+          "call": {"method": "txn.exclude.form", "params": {}}
+        },
+        {
+          "id": "note",
+          "label": "Note",
+          "hint": "Writes a note of your own on the transaction, or clears the one it has.",
+          "role": "normal",
+          "key": "n",
+          "scope": "row",
+          "call": {"method": "txn.note.form", "params": {}}
+        },
+        {
+          "id": "spread",
+          "label": "Spread",
+          "hint": "Counts a purchase in equal monthly parts instead of all in the month it was bought.",
+          "role": "normal",
+          "key": "s",
+          "scope": "row",
+          "call": {"method": "txn.spread.form", "params": {}}
+        },
+        {
+          "id": "what_if",
+          "label": "What if",
+          "hint": "Marks the transaction to see totals as if it were not spent; again to unmark.",
+          "role": "normal",
+          "key": "w",
+          "scope": "row",
+          "call": {"method": "txn.whatif", "params": {}}
+        },
+        {
+          "id": "rule",
+          "label": "Rule from this",
+          "hint": "Starts a rule from this transaction's text; you see its effect before saving.",
+          "role": "normal",
+          "key": "+",
+          "scope": "row",
+          "call": {"method": "rule.form", "params": {}}
+        },
+        {
+          "id": "patterns",
+          "label": "Patterns",
+          "hint": "Groups uncategorized transactions by merchant, so one rule can settle each group.",
+          "role": "normal",
+          "key": "P",
+          "scope": "screen",
+          "call": {"method": "screen.patterns", "params": {}}
+        },
+        {
+          "id": "by_year",
+          "label": "By year",
+          "hint": "Widens the period from this month to the whole year it is in.",
+          "role": "normal",
+          "key": "y",
+          "scope": "screen",
+          "call": {
+            "method": "screen.transactions",
+            "params": {
+              "from": "2026-01-01",
+              "to": "2026-12-31",
+              "account": "bofa-checking",
+              "sort": "date",
+              "nav": "replace"
+            }
+          }
+        },
+        {
+          "id": "merchant_text",
+          "label": "Show statement text",
+          "hint": "Lists each transaction by the text the bank wrote instead of its merchant name.",
+          "role": "normal",
+          "key": "v",
+          "scope": "screen",
+          "call": {
+            "method": "screen.transactions",
+            "params": {
+              "from": "2026-03-01",
+              "to": "2026-03-31",
+              "account": "bofa-checking",
+              "sort": "date",
+              "statement_text": true,
+              "nav": "replace"
+            }
+          }
+        },
+        {
+          "id": "sort",
+          "label": "Sort",
+          "hint": "Chooses the column the list is in the order of, and which way round.",
+          "role": "normal",
+          "key": "o",
+          "scope": "screen",
+          "call": {
+            "method": "txn.sort.form",
+            "params": {
+              "screen": {"from": "2026-03-01", "to": "2026-03-31", "account": "bofa-checking", "sort": "date"}
+            }
+          }
+        }
+      ],
+      "status": "6 transactions, newest first"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+golden: screen.proposal.nothing-left.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Suggested by Claude                                                                                                                         |
+|  Of the 97 transactions Claude was asked about, 1 is categorised once and 96 have no suggestion.                                           |
+|  Those 96 stay without a category; the patterns screen can ask about them again.                                                           |
+|  Nothing is written until you apply; a line you do not accept is dropped then.                                                             |
+|                                                                                                                                            |
+|  Rules                                                                                                                                     |
+|  Sets                                      State  When                                As                  Of those asked  Others  Why      |
+|> named “Safojekiles”                       Saved  description contains “SAFOJEKILES”  In place of rule 3               —  —       As it is.|
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|enter Open  o Accept or not  y Close  D Dismiss  ? help                                                                                     |
+|0 to apply, 1 saved                                                                                                                         |
++--------------------------------------------------------------------------------------------------------------------------------------------+

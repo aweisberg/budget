@@ -1,0 +1,8 @@
+{
+  "jsonrpc": "2.0",
+  "id": 554,
+  "error": {
+    "code": -32000,
+    "message": "A rule it names is gone or was changed since Claude was asked. It cannot be accepted."
+  }
+}

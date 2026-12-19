@@ -1,0 +1,279 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Rule 11"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Changes the rule's conditions or what it sets; you see the effect before saving." "Edit"
+  button type="button" data-do="action:2" title="Switches the rule off without deleting it, or on again." "Enable or disable"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.detail
+   dl
+    div.item
+     dt "When"
+     dd "merchant starts with “Ukejo”"
+   h2 "Sets"
+   dl
+    div.item
+     dt "Category"
+     dd "Dining Out"
+    div.item
+     dt "Merchant name"
+     dd.s-muted "Left as it is"
+   h2 "Now"
+   dl
+    div.item
+     dt "State"
+     dd "Enabled"
+    div.item
+     dt "Position"
+     dd "11 of 12"
+    div.item
+     dt "Decides"
+     dd "111 transactions"
+    div.item
+     dt "Added"
+     dd "Nov 1, 2026, 7:00 AM"
+  section.text
+   p.s-strong "Transactions it decides now"
+  section.list
+   div.records
+    div.record.data.opens data-row="tbszk7zpxqfpoxcswds6ynmyt"
+     div.first
+      span.title "Ukejo Um Orovuta"
+      span.value "-$2,382.45"
+     div.second
+      span.subtitle "Dining Out"
+      span.status "Mar 26, 2025"
+    div.record.data.opens data-row="tcshtawe2lw6suwuwbr34wjqh"
+     div.first
+      span.title "Ukejo Um Orovuta"
+      span.value "-$193,160.56"
+     div.second
+      span.subtitle "Dining Out"
+      span.status "Mar 26, 2025"
+    div.record.data.opens data-row="tbermz3rl6l7j73lf3cfkt6gw"
+     div.first
+      span.title "Ukejo Evadejab"
+      span.value "-$8.24"
+     div.second
+      span.subtitle "Dining Out"
+      span.status "Mar 30, 2024"
+    div.record.data.opens data-row="tzlctegueg3hdxeduseuxr37g"
+     div.first
+      span.title "Ukejo Evadejab"
+      span.value "-$18.42"
+     div.second
+      span.subtitle "Dining Out"
+      span.status "Mar 25, 2024"
+    div.record.data.opens data-row="tkoygjo7tmtf2bkjizrwqs2y2"
+     div.first
+      span.title "Ukejo Evadejab"
+      span.value "-$4.39"
+     div.second
+      span.subtitle "Dining Out"
+      span.status "Mar 19, 2024"
+   p.more
+    button type="button" data-do="more:2" "Load more rows"
+ footer
+  p.status
+   span.loaded "5 loaded so far"
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "Rule 11"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Changes the rule's conditions or what it sets; you see the effect before saving." "Edit"
+  button type="button" data-do="action:2" title="Switches the rule off without deleting it, or on again." "Enable or disable"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.detail
+   dl
+    div.item
+     dt "When"
+     dd "merchant starts with “Ukejo”"
+   h2 "Sets"
+   dl
+    div.item
+     dt "Category"
+     dd "Dining Out"
+    div.item
+     dt "Merchant name"
+     dd.s-muted "Left as it is"
+   h2 "Now"
+   dl
+    div.item
+     dt "State"
+     dd "Enabled"
+    div.item
+     dt "Position"
+     dd "11 of 12"
+    div.item
+     dt "Decides"
+     dd "111 transactions"
+    div.item
+     dt "Added"
+     dd "Nov 1, 2026, 7:00 AM"
+  section.text
+   p.s-strong "Transactions it decides now"
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Merchant"
+      th.right scope="col" "Amount"
+      th scope="col" "Category"
+      th scope="col" "Date"
+      th scope="col" "The rule gives"
+    tbody
+     tr.data.opens data-row="tbszk7zpxqfpoxcswds6ynmyt"
+      td.elastic title="Ukejo Um Orovuta"
+       span.cut "Ukejo Um Orovuta"
+      td.right "-$2,382.45"
+      td "Dining Out"
+      td "Mar 26, 2025"
+      td "Category"
+     tr.data.opens data-row="tcshtawe2lw6suwuwbr34wjqh"
+      td.elastic title="Ukejo Um Orovuta"
+       span.cut "Ukejo Um Orovuta"
+      td.right "-$193,160.56"
+      td "Dining Out"
+      td "Mar 26, 2025"
+      td "Category"
+     tr.data.opens data-row="tbermz3rl6l7j73lf3cfkt6gw"
+      td.elastic title="Ukejo Evadejab"
+       span.cut "Ukejo Evadejab"
+      td.right "-$8.24"
+      td "Dining Out"
+      td "Mar 30, 2024"
+      td "Category"
+     tr.data.opens data-row="tzlctegueg3hdxeduseuxr37g"
+      td.elastic title="Ukejo Evadejab"
+       span.cut "Ukejo Evadejab"
+      td.right "-$18.42"
+      td "Dining Out"
+      td "Mar 25, 2024"
+      td "Category"
+     tr.data.opens data-row="tkoygjo7tmtf2bkjizrwqs2y2"
+      td.elastic title="Ukejo Evadejab"
+       span.cut "Ukejo Evadejab"
+      td.right "-$4.39"
+      td "Dining Out"
+      td "Mar 19, 2024"
+      td "Category"
+   p.more
+    button type="button" data-do="more:2" "Load more rows"
+ footer
+  p.status
+   span.loaded "5 loaded so far"
+== 1280 ==
+div.app
+ header
+  div.titles
+   h1 "Rule 11"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Changes the rule's conditions or what it sets; you see the effect before saving." "Edit"
+  button type="button" data-do="action:2" title="Switches the rule off without deleting it, or on again." "Enable or disable"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.detail
+   dl
+    div.item
+     dt "When"
+     dd "merchant starts with “Ukejo”"
+   h2 "Sets"
+   dl
+    div.item
+     dt "Category"
+     dd "Dining Out"
+    div.item
+     dt "Merchant name"
+     dd.s-muted "Left as it is"
+   h2 "Now"
+   dl
+    div.item
+     dt "State"
+     dd "Enabled"
+    div.item
+     dt "Position"
+     dd "11 of 12"
+    div.item
+     dt "Decides"
+     dd "111 transactions"
+    div.item
+     dt "Added"
+     dd "Nov 1, 2026, 7:00 AM"
+  section.text
+   p.s-strong "Transactions it decides now"
+  section.list
+   table.elastic-2
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Merchant"
+      th.right scope="col" "Amount"
+      th scope="col" "Category"
+      th scope="col" "Date"
+      th scope="col" "The rule gives"
+      th scope="col" "Account"
+      th.elastic scope="col"
+       span.cut "Statement text"
+    tbody
+     tr.data.opens data-row="tbszk7zpxqfpoxcswds6ynmyt"
+      td.elastic title="Ukejo Um Orovuta"
+       span.cut "Ukejo Um Orovuta"
+      td.right "-$2,382.45"
+      td "Dining Out"
+      td "Mar 26, 2025"
+      td "Category"
+      td "BofA Checking"
+      td.elastic title="UKEJO UM OROVUTA"
+       span.cut "UKEJO UM OROVUTA"
+     tr.data.opens data-row="tcshtawe2lw6suwuwbr34wjqh"
+      td.elastic title="Ukejo Um Orovuta"
+       span.cut "Ukejo Um Orovuta"
+      td.right "-$193,160.56"
+      td "Dining Out"
+      td "Mar 26, 2025"
+      td "Category"
+      td "BofA Checking"
+      td.elastic title="UKEJO UM OROVUTA"
+       span.cut "UKEJO UM OROVUTA"
+     tr.data.opens data-row="tbermz3rl6l7j73lf3cfkt6gw"
+      td.elastic title="Ukejo Evadejab"
+       span.cut "Ukejo Evadejab"
+      td.right "-$8.24"
+      td "Dining Out"
+      td "Mar 30, 2024"
+      td "Category"
+      td "Apple Card"
+      td.elastic title="Ukejo Evadejab"
+       span.cut "Ukejo Evadejab"
+     tr.data.opens data-row="tzlctegueg3hdxeduseuxr37g"
+      td.elastic title="Ukejo Evadejab"
+       span.cut "Ukejo Evadejab"
+      td.right "-$18.42"
+      td "Dining Out"
+      td "Mar 25, 2024"
+      td "Category"
+      td "Apple Card"
+      td.elastic title="Ukejo Evadejab"
+       span.cut "Ukejo Evadejab"
+     tr.data.opens data-row="tkoygjo7tmtf2bkjizrwqs2y2"
+      td.elastic title="Ukejo Evadejab"
+       span.cut "Ukejo Evadejab"
+      td.right "-$4.39"
+      td "Dining Out"
+      td "Mar 19, 2024"
+      td "Category"
+      td "Apple Card"
+      td.elastic title="Ukejo Evadejab"
+       span.cut "Ukejo Evadejab"
+   p.more
+    button type="button" data-do="more:2" "Load more rows"
+ footer
+  p.status
+   span.loaded "5 loaded so far"

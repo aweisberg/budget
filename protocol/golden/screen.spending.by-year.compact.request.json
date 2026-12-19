@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 350,
+  "method": "screen.spending",
+  "params": {"by": "year", "client": {"protocol": 1, "kind": "tui", "size": "compact"}}
+}

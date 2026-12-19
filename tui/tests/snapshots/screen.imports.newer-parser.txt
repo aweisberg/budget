@@ -1,0 +1,29 @@
+golden: screen.imports.newer-parser.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Imports                                                                                                                                     |
+|  This version reads citi-card-csv with a newer parser (version 2) than 1 file was read with.                                               |
+|  Reparse shows what reading the files again would change.                                                                                  |
+|                                                                                                                                            |
+|  File                                                              State     Account         Received              Rows  Format            |
+|> robinhood-invented.csv                                            Accepted  Robinhood Card  Nov 3, 2026, 9:00 AM     9  robinhood-card-csv|
+|  citi-invented.csv                                                 Accepted  Citi Card       Nov 2, 2026, 9:00 AM     3  citi-card-csv     |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|u Import files  enter Open  R Reparse  ? help                                                                                               |
+|2 files                                                                                                                                     |
++--------------------------------------------------------------------------------------------------------------------------------------------+

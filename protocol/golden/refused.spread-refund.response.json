@@ -1,0 +1,5 @@
+{
+  "jsonrpc": "2.0",
+  "id": 431,
+  "error": {"code": -32000, "message": "Only a spend can be spread over months, and this transaction is a refund."}
+}

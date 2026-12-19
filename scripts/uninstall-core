@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+# Copyright 2026 Ariel Weisberg
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
+# Removes the core that scripts/install-core installed (docs/design/09-build-deploy.md §5).
+# Usage: scripts/uninstall-core [--prefix <folder>] [--home <folder>] [--agents-dir <folder>] [--no-launchctl]
+#
+# Stops the core (launchctl bootout) and removes the agent's file, the program folder and the previous version
+# kept beside it. The home is left as it is: it holds the data, and the script says where it is. The folders are
+# the ones install-core was given, with the same defaults. --no-launchctl prints the launchctl command instead
+# of running it; $BUDGET_LAUNCHCTL, when set, is run in place of launchctl (scripts/e2e-dist's stand-in).
+set -u
+
+root=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd -P)
+. "$root/scripts/lib/python.sh"
+require_python || exit 2
+PYTHONDONTWRITEBYTECODE=1 exec "$PYTHON" "$root/scripts/lib/uninstall_core.py" "$@"

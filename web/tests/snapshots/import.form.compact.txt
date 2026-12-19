@@ -1,0 +1,17 @@
+== 390 ==
+div.layer
+ section.sheet.form role="dialog" aria-modal="true" aria-label="Import files" tabindex="-1" data-key="0"
+  h2 "Import files"
+  p.says "One or more bank exports. Each file's format decides its account."
+  label.field
+   span.label
+    "Files"
+    span.required "required"
+   input type="file" multiple="multiple" data-field="0" aria-required="true"
+  div.buttons
+   button.primary type="button" data-do="submit" "Import"
+   button type="button" data-do="back" "Cancel"
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

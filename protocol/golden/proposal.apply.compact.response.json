@@ -1,0 +1,22 @@
+{
+  "jsonrpc": "2.0",
+  "id": 443,
+  "result": {
+    "nav": "none",
+    "form": {
+      "title": "Apply Claude's suggestions?",
+      "text": [
+        {"text": "Writes 2 new rules, 1 rule changed, 2 transactions given a category.", "style": "strong"},
+        {
+          "text": "2 of these rules also change transactions Claude was not asked about. Opening a rule shows which.",
+          "style": "warn"
+        },
+        "Each is an ordinary edit: a rule can be changed or deleted afterwards, and a category set again.",
+        {"text": "3 other lines are dropped: not accepted, or refused.", "style": "muted"}
+      ],
+      "fields": [],
+      "submit": {"method": "proposal.apply", "params": {}},
+      "submit_label": "Apply"
+    }
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "jsonrpc": "2.0",
+  "id": 527,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.review", "params": {}},
+      "title": "Claude's review of the rules",
+      "blocks": [
+        {
+          "type": "text",
+          "lines": [
+            {
+              "text": "Claude read 12 rules against 628 transactions, all there are. Nothing changes until you accept a suggestion and apply. What a suggestion would change is counted over every transaction, not only those.",
+              "style": "muted"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "fields": [
+            {"name": "change", "title": "Suggestion", "role": "title", "priority": 1, "align": "left"},
+            {"name": "state", "title": "State", "role": "status", "priority": 2, "align": "left"},
+            {"name": "why", "title": "Why", "role": "subtitle", "priority": 5, "align": "left", "elastic": true},
+            {"name": "categories", "title": "Category changes", "role": "meta", "priority": 3, "align": "right"},
+            {"name": "names", "title": "Name changes", "role": "meta", "priority": 4, "align": "right"},
+            {"name": "goes", "title": "Goes", "role": "meta", "priority": 6, "align": "left", "elastic": true},
+            {"name": "comes", "title": "Comes", "role": "meta", "priority": 7, "align": "left", "elastic": true}
+          ],
+          "rows": [
+            {
+              "id": "1",
+              "kind": "data",
+              "cells": [
+                "Merge 2 rules into one",
+                {"text": "Not accepted", "style": "muted"},
+                "Both are transfers; one rule can say so.",
+                {"text": "0", "style": "muted"},
+                {"text": "23", "style": "accent"},
+                "Account Transfers, when merchant matches “^(payment|ach deposit)”; Account Transfers, named “Ukejo Payroll”, when merchant equals “UKEJO ISO.”",
+                "Account Transfers, when merchant matches “^(payment|ach deposit|ukejo iso\\.)”"
+              ],
+              "ref": {"suggestion": 1}
+            },
+            {
+              "id": "2",
+              "kind": "data",
+              "cells": [
+                "Replace 1 rule with 1",
+                {"text": "Not accepted, changes categories", "style": "warn"},
+                "Ukejo sells food to cook, not meals.",
+                {"text": "111", "style": "warn"},
+                {"text": "0", "style": "muted"},
+                "Dining Out, when merchant starts with “Ukejo”",
+                "Groceries, when merchant starts with “Ukejo”"
+              ],
+              "ref": {"suggestion": 2}
+            },
+            {
+              "id": "3",
+              "kind": "data",
+              "cells": [
+                "Remove 2 rules",
+                {"text": "Not accepted", "style": "muted"},
+                "Neither has matched a transaction.",
+                {"text": "0", "style": "muted"},
+                {"text": "0", "style": "muted"},
+                "Shopping, named “Edanoc”, when merchant contains “edanoc”; Groceries, named “Ezageh Hunaza”, when merchant matches “^ezageh\\s+hunaza\\b”",
+                {"text": "—", "style": "muted"}
+              ],
+              "ref": {"suggestion": 3}
+            },
+            {
+              "id": "4",
+              "kind": "data",
+              "cells": [
+                "Add 1 rule",
+                {"text": "Not accepted, changes categories", "style": "warn"},
+                "Paid every two weeks, as rent is, and no rule names it.",
+                {"text": "10", "style": "warn"},
+                {"text": "11", "style": "accent"},
+                {"text": "—", "style": "muted"},
+                "Housing, named “Kuteb Rote”, when description contains “KUTEB ROTE”"
+              ],
+              "ref": {"suggestion": 4}
+            },
+            {
+              "id": "5",
+              "kind": "data",
+              "cells": [
+                "Remove 1 rule",
+                {"text": "No longer fits", "style": "bad"},
+                {"text": "A rule it names is gone or was changed since Claude was asked.", "style": "bad"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"},
+                "Housing, when description contains “zuv” (disabled)",
+                {"text": "—", "style": "muted"}
+              ],
+              "ref": {"suggestion": 5}
+            },
+            {
+              "id": "6",
+              "kind": "data",
+              "cells": [
+                "Remove 1 rule",
+                {"text": "Refused", "style": "bad"},
+                {"text": "There is no rule 99: the rules are numbered from 1 to 12.", "style": "bad"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"},
+                "1 rule, by a number",
+                {"text": "—", "style": "muted"}
+              ],
+              "ref": {"suggestion": 6}
+            },
+            {
+              "id": "7",
+              "kind": "data",
+              "cells": [
+                "Add 1 rule",
+                {"text": "Refused", "style": "bad"},
+                {"text": "“Pets” is not a category that can be given.", "style": "bad"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"},
+                "Pets, when description contains “ZODUTE”"
+              ],
+              "ref": {"suggestion": 7}
+            }
+          ],
+          "select": "row"
+        },
+        {
+          "type": "text",
+          "lines": [
+            {"text": "Claude's notes", "style": "strong"},
+            "The long rule for groceries is right as it is.",
+            "I could not tell what Vapubojonum is."
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "What it changes",
+          "hint": "Lists the transactions this suggestion would give another category or name.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "review.open", "params": {}}
+        },
+        {
+          "id": "accept",
+          "label": "Accept or not",
+          "hint": "Switches this suggestion between accepted and not; only accepted ones are applied.",
+          "role": "normal",
+          "key": "o",
+          "scope": "row",
+          "call": {"method": "review.toggle", "params": {}}
+        },
+        {
+          "id": "dismiss",
+          "label": "Dismiss",
+          "hint": "Throws the review away once you confirm; no rule is changed.",
+          "role": "destructive",
+          "key": "D",
+          "scope": "screen",
+          "call": {"method": "review.dismiss", "params": {}}
+        }
+      ],
+      "status": "0 accepted of 7, 2 refused, 1 no longer fits"
+    }
+  }
+}

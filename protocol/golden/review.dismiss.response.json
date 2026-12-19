@@ -1,0 +1,15 @@
+{
+  "jsonrpc": "2.0",
+  "id": 547,
+  "result": {
+    "nav": "none",
+    "form": {
+      "title": "Dismiss Claude's review?",
+      "text": ["No rule is changed, and the suggestions are gone."],
+      "fields": [],
+      "submit": {"method": "review.dismiss", "params": {}},
+      "submit_label": "Dismiss",
+      "destructive": true
+    }
+  }
+}

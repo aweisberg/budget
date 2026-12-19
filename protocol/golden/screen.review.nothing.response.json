@@ -1,0 +1,36 @@
+{
+  "jsonrpc": "2.0",
+  "id": 532,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.review", "params": {}},
+      "title": "Claude's review of the rules",
+      "blocks": [
+        {
+          "type": "text",
+          "lines": [
+            {
+              "text": "Claude read 12 rules against 628 transactions, all there are. Nothing changes until you accept a suggestion and apply. What a suggestion would change is counted over every transaction, not only those.",
+              "style": "muted"
+            }
+          ]
+        },
+        {"type": "text", "lines": [{"text": "Claude suggests no change.", "style": "strong"}]},
+        {"type": "text", "lines": [{"text": "Claude's notes", "style": "strong"}, "The rules are in good order."]}
+      ],
+      "actions": [
+        {
+          "id": "dismiss",
+          "label": "Dismiss",
+          "hint": "Throws the review away once you confirm; no rule is changed.",
+          "role": "destructive",
+          "key": "D",
+          "scope": "screen",
+          "call": {"method": "review.dismiss", "params": {}}
+        }
+      ],
+      "status": "0 accepted of 0"
+    }
+  }
+}

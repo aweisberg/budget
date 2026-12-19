@@ -1,0 +1,31 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Apply a file"
+   p.subtitle "budget-config-wrong.yaml"
+ nav.actions aria-label="Actions"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-bad "This file cannot be applied as it is."
+   p "11 things are wrong with it:"
+  section.text
+   p "colour: There is no key “colour” here. The keys are version, categories, rules, plan, budgets, decisions."
+   p "version: This core reads version 1 of this file, and the file says version 2."
+   p "categories[1].name: Two categories are named “Groceries”. Names must differ by more than capitals."
+   p "categories[1].kind: A category's kind is expense, transfer or excluded."
+   p "rules[0].conditions[0].op: There is no operator “resembles”. The field description takes contains, equals, starts_with, ends_with, regex."
+   p "rules[0].category: The file has no category “Dining Out”. Every category that is referred to is listed under categories."
+   p "rules[1].enabled: This is true or false."
+   p "rules[1].conditions: A rule needs at least one condition."
+   p "plan[0].total: A total cannot be less than zero."
+   p "budgets[0].start: A month is written as a year and a month in quotes, such as \"2026-03\"."
+   p "budgets[1].category: Only an expense category can have a budget, and “Account Transfers” is not one."
+ footer
+  p.status
+   span "Nothing was applied. Correct the file and apply it again."
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

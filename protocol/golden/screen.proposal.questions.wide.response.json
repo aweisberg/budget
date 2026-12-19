@@ -1,0 +1,316 @@
+{
+  "jsonrpc": "2.0",
+  "id": 488,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.proposal", "params": {}},
+      "title": "Suggested by Claude",
+      "blocks": [
+        {
+          "type": "text",
+          "lines": [
+            {
+              "text": "Of the 97 transactions Claude was asked about, the suggested rules would decide 10, 2 are categorised once, the questions are about 7 and 78 have no suggestion.",
+              "style": "muted"
+            },
+            {
+              "text": "Those 78 stay without a category; the patterns screen can ask about them again.",
+              "style": "muted"
+            },
+            {"text": "Nothing is written until you apply; a line you do not accept is dropped then.", "style": "muted"}
+          ]
+        },
+        {"type": "text", "lines": [{"text": "Rules", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {"name": "sets", "title": "Sets", "role": "title", "priority": 1, "align": "left", "elastic": true},
+            {"name": "state", "title": "State", "role": "status", "priority": 2, "align": "left"},
+            {"name": "when", "title": "When", "role": "subtitle", "priority": 3, "align": "left", "elastic": true},
+            {"name": "place", "title": "As", "role": "meta", "priority": 4, "align": "left"},
+            {"name": "decides", "title": "Of those asked", "role": "meta", "priority": 5, "align": "right"},
+            {"name": "others", "title": "Others", "role": "meta", "priority": 6, "align": "left"},
+            {"name": "why", "title": "Why", "role": "meta", "priority": 7, "align": "left", "elastic": true}
+          ],
+          "rows": [
+            {
+              "id": "1",
+              "kind": "data",
+              "cells": [
+                "Housing, named “Kuteb Rote”",
+                "Accepted",
+                "description contains “KUTEB ROTE”",
+                "New, tested last",
+                "10",
+                {"text": "1 would change", "style": "warn"},
+                "Paid every two weeks, as rent is."
+              ],
+              "ref": {"line": 1}
+            }
+          ],
+          "select": "row"
+        },
+        {"type": "text", "lines": [{"text": "Categorised once", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {"name": "text", "title": "Transaction", "role": "title", "priority": 1, "align": "left", "elastic": true},
+            {"name": "state", "title": "State", "role": "status", "priority": 2, "align": "left"},
+            {"name": "category", "title": "Category", "role": "subtitle", "priority": 3, "align": "left"},
+            {"name": "amount", "title": "Amount", "role": "value", "priority": 4, "align": "right"},
+            {"name": "date", "title": "Date", "role": "meta", "priority": 5, "align": "left"},
+            {"name": "account", "title": "Account", "role": "meta", "priority": 7, "align": "left"},
+            {"name": "why", "title": "Why", "role": "meta", "priority": 6, "align": "left", "elastic": true}
+          ],
+          "rows": [
+            {
+              "id": "2",
+              "kind": "data",
+              "cells": [
+                "I-ATERA RO JOGOPOV RO",
+                "Accepted",
+                "Travel",
+                "-$68.85",
+                "Oct 3, 2024",
+                "Citi Card",
+                "A fare, by its amount."
+              ],
+              "ref": {"line": 2}
+            }
+          ],
+          "select": "row"
+        },
+        {
+          "type": "text",
+          "lines": [
+            {"text": "Questions", "style": "strong"},
+            {
+              "text": "Answer a question opens the next one: give its transactions a category, the listed and the rest alike, or answer in words, which Ask again sends to Claude.",
+              "style": "muted"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "lines": [
+            {"text": "Charges I cannot place. What are they?", "style": "strong"},
+            {"text": "Not answered.", "style": "muted"}
+          ]
+        },
+        {
+          "type": "list",
+          "fields": [
+            {"name": "text", "title": "Transaction", "role": "title", "priority": 1, "align": "left", "elastic": true},
+            {"name": "category", "title": "Category", "role": "subtitle", "priority": 2, "align": "left"},
+            {"name": "amount", "title": "Amount", "role": "value", "priority": 3, "align": "right"},
+            {"name": "date", "title": "Date", "role": "meta", "priority": 4, "align": "left"},
+            {"name": "account", "title": "Account", "role": "meta", "priority": 5, "align": "left"}
+          ],
+          "rows": [
+            {
+              "id": "q1.1",
+              "kind": "data",
+              "cells": [
+                "Okekefi*TY67X8ET1 8985811382 OK",
+                {"text": "—", "style": "muted"},
+                "-$4.36",
+                "Nov 30, 2024",
+                "Citi Card"
+              ],
+              "ref": {"question": 1, "txn": "towagh2ybdxvxe325yod46wkz"}
+            },
+            {
+              "id": "q1.2",
+              "kind": "data",
+              "cells": [
+                "Ijofodi* Amavaponut Agi Cazokubej PU",
+                {"text": "—", "style": "muted"},
+                "-$4.35",
+                "Nov 22, 2024",
+                "Citi Card"
+              ],
+              "ref": {"question": 1, "txn": "t7ymo2yoboligvzdeebdrbypk"}
+            },
+            {
+              "id": "q1.3",
+              "kind": "data",
+              "cells": [
+                "ZODUTE *VijUvahErelebo NURILESE TAMU PU",
+                {"text": "—", "style": "muted"},
+                "-$19.96",
+                "Nov 16, 2024",
+                "Citi Card"
+              ],
+              "ref": {"question": 1, "txn": "tjq5mkwouanrc2mfxrzngcfib"}
+            },
+            {
+              "id": "q1.4",
+              "kind": "data",
+              "cells": [
+                "VAPUBOJONUM AGI ZUGIJ PU",
+                {"text": "—", "style": "muted"},
+                "-$34.04",
+                "Nov 10, 2024",
+                "Citi Card"
+              ],
+              "ref": {"question": 1, "txn": "tvifgep63wsch4ivfnwhoygkh"}
+            },
+            {
+              "id": "q1.5",
+              "kind": "data",
+              "cells": [
+                "ROZE & LIBO DIKOMO AGI CAZOKUBEJ PU",
+                {"text": "—", "style": "muted"},
+                "-$530.03",
+                "Nov 5, 2024",
+                "Citi Card"
+              ],
+              "ref": {"question": 1, "txn": "tnuvu2nr6tl7ynhmcjpxsijba"}
+            },
+            {"kind": "group", "cells": ["and 2 more of the 7 this question is about", "", "", "", ""]}
+          ],
+          "select": "row"
+        },
+        {
+          "type": "text",
+          "lines": [
+            {"text": "Is this a membership, or a single visit?", "style": "strong"},
+            "Your answer, sent when you ask again: A gym, 2 visits a week."
+          ]
+        },
+        {
+          "type": "list",
+          "fields": [
+            {"name": "text", "title": "Transaction", "role": "title", "priority": 1, "align": "left", "elastic": true},
+            {"name": "category", "title": "Category", "role": "subtitle", "priority": 2, "align": "left"},
+            {"name": "amount", "title": "Amount", "role": "value", "priority": 3, "align": "right"},
+            {"name": "date", "title": "Date", "role": "meta", "priority": 4, "align": "left"},
+            {"name": "account", "title": "Account", "role": "meta", "priority": 5, "align": "left"}
+          ],
+          "rows": [
+            {
+              "id": "q2.1",
+              "kind": "data",
+              "cells": [
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO",
+                {"text": "—", "style": "muted"},
+                "-$621.77",
+                "Nov 20, 2024",
+                "Citi Card"
+              ],
+              "ref": {"question": 2, "txn": "teg4dn7wtokvzpm6ik7sywdbe"}
+            }
+          ],
+          "select": "row"
+        },
+        {
+          "type": "text",
+          "lines": [
+            {"text": "Was this a repair of the house or of the car?", "style": "strong"},
+            {"text": "Answered: its transaction has a category.", "style": "good"}
+          ]
+        },
+        {
+          "type": "list",
+          "fields": [
+            {"name": "text", "title": "Transaction", "role": "title", "priority": 1, "align": "left", "elastic": true},
+            {"name": "category", "title": "Category", "role": "subtitle", "priority": 2, "align": "left"},
+            {"name": "amount", "title": "Amount", "role": "value", "priority": 3, "align": "right"},
+            {"name": "date", "title": "Date", "role": "meta", "priority": 4, "align": "left"},
+            {"name": "account", "title": "Account", "role": "meta", "priority": 5, "align": "left"}
+          ],
+          "rows": [
+            {
+              "id": "q3.1",
+              "kind": "data",
+              "cells": ["ZERESOCA AL 7597858995 PU", "Home Care", "-$908.52", "Oct 6, 2024", "Citi Card"],
+              "ref": {"question": 3, "txn": "tbt7htfy2lquveq6drewwhyno"}
+            }
+          ],
+          "select": "row"
+        },
+        {
+          "type": "text",
+          "lines": [
+            {"text": "And this one?", "style": "strong"},
+            {
+              "text": "Refused: There is no transaction 999: those asked about are numbered from 1 to 97.",
+              "style": "bad"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "lines": [{"text": "Claude's notes", "style": "strong"}, "I asked where a category would have been a guess."]
+        }
+      ],
+      "actions": [
+        {
+          "id": "answer",
+          "label": "Answer a question",
+          "hint": "Answers what Claude asked: with a category, once or as a rule, or in your own words.",
+          "role": "normal",
+          "key": "N",
+          "scope": "screen",
+          "call": {"method": "proposal.answer.form", "params": {"ref": {"question": 1}}}
+        },
+        {
+          "id": "open",
+          "label": "Open",
+          "hint": "Opens what the row is about: the suggested rule, the transaction, or the question.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "proposal.open", "params": {}}
+        },
+        {
+          "id": "accept",
+          "label": "Accept or not",
+          "hint": "Switches this suggestion between accepted and not; only accepted ones are applied.",
+          "role": "normal",
+          "key": "o",
+          "scope": "row",
+          "call": {"method": "proposal.toggle", "params": {}}
+        },
+        {
+          "id": "ask",
+          "label": "Ask again",
+          "hint": "Sends your answers to Claude; the suggestions give way to what comes back.",
+          "role": "normal",
+          "key": "T",
+          "scope": "screen",
+          "call": {"method": "proposal.ask", "params": {}}
+        },
+        {
+          "id": "apply",
+          "label": "Apply",
+          "hint": "Writes the accepted suggestions as rules and categories, once you confirm.",
+          "role": "primary",
+          "key": "y",
+          "scope": "screen",
+          "call": {"method": "proposal.apply", "params": {}}
+        },
+        {
+          "id": "categorize",
+          "label": "Categorize",
+          "hint": "Gives the transaction a category you choose, which then wins over the rules.",
+          "role": "normal",
+          "key": "c",
+          "scope": "row",
+          "call": {"method": "proposal.categorize.form", "params": {}}
+        },
+        {
+          "id": "dismiss",
+          "label": "Dismiss",
+          "hint": "Throws the suggestions away once you confirm; nothing of them is written.",
+          "role": "destructive",
+          "key": "D",
+          "scope": "screen",
+          "call": {"method": "proposal.dismiss", "params": {}}
+        }
+      ],
+      "status": "2 to apply, 2 questions open"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+golden: screen.ahead.young-plan.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Looking ahead  from January 2025                                                                                                            |
+|  Discretionary left $219,923.66 (in January 2025)                                                                                          |
+|                                                                                                                                            |
+|  Adds is the month's total less its budgets. At most is what discretionary would have left by the end of the month if nothing more were    |
+|  spent from it and each budget were spent in full; a budget already overspent in January 2025 counts against it.                           |
+|  The plan began in January 2025. Once a whole month of it is behind, a column says what is likely to be left at the rate discretionary is  |
+|  spent.                                                                                                                                    |
+|                                                                                                                                            |
+|  Month                                                                                         Total   Budgeted         Adds        At most|
+|  February 2025                                                                           $240,000.00  $1,035.00  $238,965.00    $458,888.66|
+|  March 2025                                                                              $240,000.00  $1,035.00  $238,965.00    $697,853.66|
+|  April 2025                                                                              $240,000.00  $1,035.00  $238,965.00    $936,818.66|
+|  May 2025                                                                                $240,000.00  $1,035.00  $238,965.00  $1,175,783.66|
+|  June 2025                                                                               $240,000.00  $1,035.00  $238,965.00  $1,414,748.66|
+|  July 2025                                                                               $240,000.00  $1,035.00  $238,965.00  $1,653,713.66|
+|  August 2025                                                                             $240,000.00  $1,035.00  $238,965.00  $1,892,678.66|
+|  September 2025                                                                          $240,000.00  $1,035.00  $238,965.00  $2,131,643.66|
+|  October 2025                                                                            $240,000.00  $1,035.00  $238,965.00  $2,370,608.66|
+|  November 2025                                                                           $240,000.00  $1,035.00  $238,965.00  $2,609,573.66|
+|  December 2025                                                                           $240,000.00  $1,035.00  $238,965.00  $2,848,538.66|
+|  January 2026                                                                            $240,000.00  $1,035.00  $238,965.00  $3,087,518.66|
+|                                                                                                                                            |
+|b Budget  ? help                                                                                                                            |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

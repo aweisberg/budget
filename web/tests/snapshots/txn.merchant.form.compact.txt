@@ -1,0 +1,16 @@
+== 390 ==
+div.layer
+ section.sheet.form role="dialog" aria-modal="true" aria-label="Rename merchant" tabindex="-1" data-key="0"
+  h2 "Rename merchant"
+  p.says.s-strong "Zebumus*Sohafotep Oko Ujoc Zuhi Mu · Aug 5, 2024 · -$82.05"
+  p.says "Leave it blank to go back to the name the rules or the statement text give."
+  label.field
+   span.label "Name"
+   input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" value="Zebumus*Sohafotep Oko Ujoc Zuhi Mu" data-field="0"
+  div.buttons
+   button.primary type="button" data-do="submit" "Rename"
+   button type="button" data-do="back" "Cancel"
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

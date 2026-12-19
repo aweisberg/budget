@@ -1,0 +1,55 @@
+{
+  "jsonrpc": "2.0",
+  "id": 329,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.patterns", "params": {}},
+      "title": "Patterns",
+      "blocks": [
+        {
+          "type": "text",
+          "lines": [
+            {
+              "text": "Uncategorized spending by merchant, over every account, the largest first. Open one to make its rule: say once what it is, and the list gets shorter.",
+              "style": "muted"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "fields": [
+            {"name": "pattern", "title": "Pattern", "role": "title", "priority": 1, "align": "left", "elastic": true},
+            {"name": "count", "title": "Count", "role": "value", "priority": 2, "align": "right"},
+            {"name": "total", "title": "Total", "role": "status", "priority": 3, "align": "right"},
+            {
+              "name": "accounts",
+              "title": "Accounts",
+              "role": "subtitle",
+              "priority": 4,
+              "align": "left",
+              "elastic": true
+            },
+            {"name": "first", "title": "First", "role": "meta", "priority": 5, "align": "left"},
+            {"name": "last", "title": "Last", "role": "meta", "priority": 6, "align": "left"}
+          ],
+          "rows": [],
+          "select": "row",
+          "empty_text": "No uncategorized transactions: nothing is left to find."
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Make a rule",
+          "hint": "Starts a rule for this pattern's transactions; you see its effect before saving.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "rule.form", "params": {}}
+        }
+      ],
+      "status": "0 uncategorized transactions, 0 patterns"
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "jsonrpc": "2.0",
+  "id": 240,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.categories", "params": {}},
+      "title": "Categories",
+      "blocks": [
+        {
+          "type": "list",
+          "fields": [
+            {"name": "category", "title": "Category", "role": "title", "priority": 1, "align": "left"},
+            {"name": "transactions", "title": "Transactions", "role": "value", "priority": 2, "align": "right"},
+            {"name": "kind", "title": "Kind", "role": "subtitle", "priority": 3, "align": "left"},
+            {"name": "state", "title": "State", "role": "status", "priority": 4, "align": "left"}
+          ],
+          "rows": [
+            {"kind": "group", "cells": ["Excluded", "", "", ""]},
+            {
+              "id": "21",
+              "kind": "data",
+              "cells": ["Reimbursed", "1", {"text": "Excluded", "style": "muted"}, ""],
+              "ref": {"category": 21}
+            },
+            {
+              "id": "22",
+              "kind": "data",
+              "cells": ["Points", "1", {"text": "Excluded", "style": "muted"}, ""],
+              "ref": {"category": 22}
+            },
+            {"kind": "group", "cells": ["Lifestyle", "", "", ""]},
+            {"id": "12", "kind": "data", "cells": ["Dining Out", "111", "Expense", ""], "ref": {"category": 12}},
+            {"id": "13", "kind": "data", "cells": ["Entertainment", "0", "Expense", ""], "ref": {"category": 13}},
+            {"id": "14", "kind": "data", "cells": ["Travel", "0", "Expense", ""], "ref": {"category": 14}},
+            {"id": "15", "kind": "data", "cells": ["Shopping", "0", "Expense", ""], "ref": {"category": 15}},
+            {"id": "16", "kind": "data", "cells": ["Clothing", "0", "Expense", ""], "ref": {"category": 16}},
+            {
+              "id": "17",
+              "kind": "data",
+              "cells": ["Electronics and Software", "0", "Expense", ""],
+              "ref": {"category": 17}
+            },
+            {"id": "18", "kind": "data", "cells": ["Gifts and Donations", "0", "Expense", ""], "ref": {"category": 18}},
+            {"id": "19", "kind": "data", "cells": ["Miscellaneous", "0", "Expense", ""], "ref": {"category": 19}},
+            {
+              "id": "23",
+              "kind": "data",
+              "cells": [
+                {"text": "Film Club", "style": "muted"},
+                {"text": "0", "style": "muted"},
+                {"text": "Expense", "style": "muted"},
+                {"text": "Archived", "style": "muted"}
+              ],
+              "ref": {"category": 23}
+            },
+            {"kind": "group", "cells": ["Living", "", "", ""]},
+            {"id": "1", "kind": "data", "cells": ["Housing", "1", "Expense", ""], "ref": {"category": 1}},
+            {"id": "2", "kind": "data", "cells": ["Property Taxes", "0", "Expense", ""], "ref": {"category": 2}},
+            {"id": "3", "kind": "data", "cells": ["Insurance", "0", "Expense", ""], "ref": {"category": 3}},
+            {"id": "4", "kind": "data", "cells": ["Utilities", "0", "Expense", ""], "ref": {"category": 4}},
+            {"id": "5", "kind": "data", "cells": ["Groceries", "88", "Expense", ""], "ref": {"category": 5}},
+            {"id": "6", "kind": "data", "cells": ["Health", "0", "Expense", ""], "ref": {"category": 6}},
+            {"id": "7", "kind": "data", "cells": ["Home Care", "0", "Expense", ""], "ref": {"category": 7}},
+            {"id": "8", "kind": "data", "cells": ["Home Services", "0", "Expense", ""], "ref": {"category": 8}},
+            {"id": "9", "kind": "data", "cells": ["Car", "0", "Expense", ""], "ref": {"category": 9}},
+            {"id": "10", "kind": "data", "cells": ["Subscriptions", "2", "Expense", ""], "ref": {"category": 10}},
+            {"id": "11", "kind": "data", "cells": ["Taxes", "0", "Expense", ""], "ref": {"category": 11}},
+            {"kind": "group", "cells": ["Transfers", "", "", ""]},
+            {
+              "id": "20",
+              "kind": "data",
+              "cells": ["Account Transfers", "28", {"text": "Transfer", "style": "muted"}, ""],
+              "ref": {"category": 20}
+            }
+          ],
+          "select": "row",
+          "empty_text": "No categories yet. Add one."
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Transactions",
+          "hint": "Lists the transactions that make up this row's figures.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.transactions", "params": {}}
+        },
+        {
+          "id": "new",
+          "label": "New category",
+          "hint": "Adds a category: for spending, for transfers, or as a reason to exclude.",
+          "role": "primary",
+          "key": "+",
+          "scope": "screen",
+          "call": {"method": "category.form", "params": {}}
+        },
+        {
+          "id": "edit",
+          "label": "Edit",
+          "hint": "Changes the category's name, its kind, its group or its place in the group.",
+          "role": "normal",
+          "key": "e",
+          "scope": "row",
+          "call": {"method": "category.form", "params": {}}
+        },
+        {
+          "id": "archive",
+          "label": "Archive or bring back",
+          "hint": "Retires the category from the choices and keeps its transactions, or brings it back.",
+          "role": "normal",
+          "key": "o",
+          "scope": "row",
+          "call": {"method": "category.archive", "params": {}}
+        }
+      ],
+      "status": "23 categories, 1 archived"
+    }
+  }
+}

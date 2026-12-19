@@ -1,0 +1,73 @@
+{
+  "jsonrpc": "2.0",
+  "id": 281,
+  "result": {
+    "nav": "none",
+    "form": {
+      "title": "New budget",
+      "text": [
+        "For an expense category that has no budget in March 2023.",
+        "Beside each category: what it spent in Dec 2022, Jan 2023, Feb 2023.",
+        "The amount holds from From month on and replaces any change that started later. Earlier months keep the budget they had.",
+        "Until month is its last month; later ones stay as they were.",
+        "What is left is what a month does not spend of its budget, or overspends."
+      ],
+      "fields": [
+        {
+          "name": "category",
+          "label": "Category",
+          "type": "choice",
+          "value": "20",
+          "options": [
+            {"value": "13", "label": "Entertainment", "hint": "nothing spent"},
+            {"value": "14", "label": "Travel", "hint": "nothing spent"},
+            {"value": "15", "label": "Shopping", "hint": "nothing spent"},
+            {"value": "16", "label": "Clothing", "hint": "nothing spent"},
+            {"value": "17", "label": "Electronics and Software", "hint": "nothing spent"},
+            {"value": "18", "label": "Gifts and Donations", "hint": "nothing spent"},
+            {"value": "19", "label": "Miscellaneous", "hint": "nothing spent"},
+            {"value": "1", "label": "Housing", "hint": "nothing spent"},
+            {"value": "2", "label": "Property Taxes", "hint": "nothing spent"},
+            {"value": "3", "label": "Insurance", "hint": "nothing spent"},
+            {"value": "4", "label": "Utilities", "hint": "nothing spent"},
+            {"value": "6", "label": "Health", "hint": "nothing spent"},
+            {"value": "7", "label": "Home Care", "hint": "nothing spent"},
+            {"value": "8", "label": "Home Services", "hint": "nothing spent"},
+            {"value": "9", "label": "Car", "hint": "nothing spent"},
+            {"value": "11", "label": "Taxes", "hint": "nothing spent"}
+          ],
+          "required": true,
+          "error": "Only an expense category can have a budget, and “Account Transfers” is not one."
+        },
+        {"name": "amount", "label": "Amount", "type": "money", "value": "100.00", "required": true},
+        {
+          "name": "per",
+          "label": "For each",
+          "type": "choice",
+          "value": "month",
+          "options": [
+            {"value": "month", "label": "Month"},
+            {"value": "year", "label": "Year", "hint": "a twelfth of it each month"}
+          ],
+          "required": true
+        },
+        {"name": "month", "label": "From month", "type": "month", "value": "2023-03", "required": true},
+        {"name": "until", "label": "Until month", "type": "month", "value": "", "required": false},
+        {
+          "name": "keeps",
+          "label": "Keeps what is left",
+          "type": "choice",
+          "value": "month",
+          "options": [
+            {"value": "month", "label": "No: each month it goes back to discretionary"},
+            {"value": "year", "label": "Until the end of the year"},
+            {"value": "always", "label": "For good"}
+          ],
+          "required": true
+        }
+      ],
+      "submit": {"method": "budget.set", "params": {"month": "2023-03"}},
+      "submit_label": "Save"
+    }
+  }
+}

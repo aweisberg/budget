@@ -1,0 +1,54 @@
+== 390 ==
+div.layer
+ section.sheet.form role="dialog" aria-modal="true" aria-label="New budget" tabindex="-1" data-key="0"
+  h2 "New budget"
+  p.says "For an expense category that has no budget in March 2023."
+  p.says "Beside each category: what it spent in Dec 2022, Jan 2023, Feb 2023."
+  p.says "The amount holds from From month on and replaces any change that started later. Earlier months keep the budget they had."
+  p.says "Until month is its last month; later ones stay as they were."
+  p.says "What is left is what a month does not spend of its budget, or overspends."
+  div.field.invalid role="group" aria-label="Category"
+   span.label
+    "Category"
+    span.required "required"
+   button.picked type="button" aria-expanded="false" data-do="list:0" data-field="0" aria-invalid="true" aria-required="true"
+    "Entertainment"
+    span.hint "nothing spent"
+   span.error "Choose a category."
+  label.field.invalid
+   span.label
+    "Amount"
+    span.required "required"
+   input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" inputmode="decimal" data-field="1" aria-invalid="true" aria-required="true"
+   span.error "Type an amount, such as 250.00."
+  label.field
+   span.label
+    "For each"
+    span.required "required"
+   select data-field="2" aria-required="true"
+    option value="0" selected="selected" "Month"
+    option value="1" "Year — a twelfth of it each month"
+  label.field.invalid
+   span.label
+    "From month"
+    span.required "required"
+   input type="month" placeholder="YYYY-MM" data-field="3" aria-invalid="true" aria-required="true"
+   span.error "Type a month as YYYY-MM, such as 2026-03."
+  label.field
+   span.label "Until month"
+   input type="month" placeholder="YYYY-MM" data-field="4"
+  label.field
+   span.label
+    "Keeps what is left"
+    span.required "required"
+   select data-field="5" aria-required="true"
+    option value="0" selected="selected" "No: each month it goes back to discretionary"
+    option value="1" "Until the end of the year"
+    option value="2" "For good"
+  div.buttons
+   button.primary type="button" data-do="submit" "Save"
+   button type="button" data-do="back" "Cancel"
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

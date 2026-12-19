@@ -1,0 +1,163 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Apply a file"
+   p.subtitle "budget-config-edited.yaml"
+ nav.actions aria-label="Actions"
+  button.destructive type="button" data-do="action:1" title="Makes the changes listed here; until then the file has changed nothing." "Apply"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   div.records
+    div.record.data
+     div.first
+      span.title "Categories"
+      span.value.s-warn "1 changed, 1 removed"
+    div.record.data
+     div.first
+      span.title "Rules"
+      span.value.s-accent "2 added"
+    div.record.data
+     div.first
+      span.title "Totals"
+      span.value.s-accent "1 added"
+    div.record.data
+     div.first
+      span.title "Budget rows"
+      span.value.s-accent "1 added"
+    div.record.data
+     div.first
+      span.title "Decisions"
+      span.value.s-accent "1 added"
+  section.text
+   p.s-warn "What the file leaves out goes: a category is archived, a rule is removed, a total is removed, a budget ends from this month."
+   p "2 decisions in the file are passed over: their transactions are not here, or not posted yet."
+  section.stats
+   dl.tiles
+    div.tile title="Transactions that would get another category or name."
+     dt "Transactions that change"
+     dd.s-accent "3"
+    div.tile title="Transactions that would move to another category, or to none."
+     dt "Category changes"
+     dd.s-accent "3"
+    div.tile title="Transactions whose merchant would be shown under another name."
+     dt "Name changes"
+     dd.s-accent "1"
+  section.text
+   p.s-strong "The transactions that change"
+  section.list
+   div.records
+    div.record.data.opens data-row="tewexsklbt4rhvegzrfzg53ra"
+     div.first
+      span.title "Craftly"
+      span.value "-$18.25"
+     div.second
+      span.subtitle.s-accent "Uncategorized → Shopping"
+      span.status "Mar 29, 2026"
+    div.record.data.opens data-row="tms6ci3jnafwu4q7bxh25yhma"
+     div.first
+      span.title "Fenn’s Bakery"
+      span.value "-$24.10"
+     div.second
+      span.subtitle.s-accent "Uncategorized → Restaurants"
+      span.status "Mar 24, 2026"
+    div.record.data.opens data-row="txi43n42qlajyajufevh542af"
+     div.first
+      span.title "Gold Annual Subscription"
+      span.value "-$50.00"
+     div.second
+      span.subtitle.s-accent "Uncategorized → Subscriptions"
+      span.status "Mar 16, 2026"
+ footer
+  p.status
+   span "Not applied yet. Applying changes 3 transactions, after a snapshot is taken."
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "Apply a file"
+   p.subtitle "budget-config-edited.yaml"
+ nav.actions aria-label="Actions"
+  button.destructive type="button" data-do="action:1" title="Makes the changes listed here; until then the file has changed nothing." "Apply"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "What"
+      th.right scope="col" "Would change"
+    tbody
+     tr.data
+      td "Categories"
+      td.right.s-warn "1 changed, 1 removed"
+     tr.data
+      td "Rules"
+      td.right.s-accent "2 added"
+     tr.data
+      td "Totals"
+      td.right.s-accent "1 added"
+     tr.data
+      td "Budget rows"
+      td.right.s-accent "1 added"
+     tr.data
+      td "Decisions"
+      td.right.s-accent "1 added"
+  section.text
+   p.s-warn "What the file leaves out goes: a category is archived, a rule is removed, a total is removed, a budget ends from this month."
+   p "2 decisions in the file are passed over: their transactions are not here, or not posted yet."
+  section.stats
+   dl.tiles
+    div.tile title="Transactions that would get another category or name."
+     dt "Transactions that change"
+     dd.s-accent "3"
+    div.tile title="Transactions that would move to another category, or to none."
+     dt "Category changes"
+     dd.s-accent "3"
+    div.tile title="Transactions whose merchant would be shown under another name."
+     dt "Name changes"
+     dd.s-accent "1"
+  section.text
+   p.s-strong "The transactions that change"
+  section.list
+   table.elastic-2
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Statement text"
+      th.right scope="col" "Amount"
+      th scope="col" "Category"
+      th.elastic scope="col"
+       span.cut "Merchant name"
+      th scope="col" "Date"
+    tbody
+     tr.data.opens data-row="tewexsklbt4rhvegzrfzg53ra"
+      td.elastic title="Craftly"
+       span.cut "Craftly"
+      td.right "-$18.25"
+      td.s-accent "Uncategorized → Shopping"
+      td.elastic.s-accent title="Craftly → Craftly Beads"
+       span.cut "Craftly → Craftly Beads"
+      td "Mar 29, 2026"
+     tr.data.opens data-row="tms6ci3jnafwu4q7bxh25yhma"
+      td.elastic title="Fenn’s Bakery"
+       span.cut "Fenn’s Bakery"
+      td.right "-$24.10"
+      td.s-accent "Uncategorized → Restaurants"
+      td.elastic.s-muted title="Fenn’s Bakery"
+       span.cut "Fenn’s Bakery"
+      td "Mar 24, 2026"
+     tr.data.opens data-row="txi43n42qlajyajufevh542af"
+      td.elastic title="Gold Annual Subscription"
+       span.cut "Gold Annual Subscription"
+      td.right "-$50.00"
+      td.s-accent "Uncategorized → Subscriptions"
+      td.elastic.s-muted title="Gold Annual Subscription"
+       span.cut "Gold Annual Subscription"
+      td "Mar 16, 2026"
+ footer
+  p.status
+   span "Not applied yet. Applying changes 3 transactions, after a snapshot is taken."
+== 1280 ==
+as at 800

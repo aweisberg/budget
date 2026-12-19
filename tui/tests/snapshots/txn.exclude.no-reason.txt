@@ -1,0 +1,29 @@
+golden: txn.exclude.no-reason.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ Exclude                                                      │                                      |
+|                                      │                                                              │                                      |
+|                                      │ Zebumus*Sohafotep Oko Ujoc Zuhi Mu · Aug 5, 2024 · -$82.05   │                                      |
+|                                      │ Its amount leaves spending and budgets. It keeps its         │                                      |
+|                                      │ category and stays in its lists, struck through.             │                                      |
+|                                      │ A refunded purchase needs no excluding: its refund already   │                                      |
+|                                      │ counts against spending.                                     │                                      |
+|                                      │                                                              │                                      |
+|                                      │ > Reason     ← → changes, type narrows                       │                                      |
+|                                      │           Reimbursed                                         │                                      |
+|                                      │           Points                                             │                                      |
+|                                      │           Choose a reason.                                   │                                      |
+|                                      │   Note    Split with Dana                                    │                                      |
+|                                      │                                                              │                                      |
+|                                      │  Exclude   Enter submits, Esc cancels.                       │                                      |
+|                                      └──────────────────────────────────────────────────────────────┘                                      |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|? help                                                                                                                                      |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

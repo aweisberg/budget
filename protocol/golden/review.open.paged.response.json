@@ -1,0 +1,325 @@
+{
+  "jsonrpc": "2.0",
+  "id": 538,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "review.open", "params": {"ref": {"suggestion": 2}}},
+      "title": "What the suggestion changes",
+      "blocks": [
+        {
+          "type": "text",
+          "lines": [
+            {"text": "Replace 1 rule with 1", "style": "strong"},
+            "Goes: Dining Out, when merchant starts with “Ukejo”",
+            "Comes: Groceries, when merchant starts with “Ukejo”",
+            "Ukejo sells food to cook, not meals."
+          ]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "label": "Transactions that change",
+              "hint": "Transactions that would get another category or name.",
+              "value": {"text": "111", "style": "accent"}
+            },
+            {
+              "label": "Category changes",
+              "hint": "Transactions that would move to another category, or to none.",
+              "value": {"text": "111", "style": "warn"}
+            },
+            {
+              "label": "Name changes",
+              "hint": "Transactions whose merchant would be shown under another name.",
+              "value": {"text": "0", "style": "muted"}
+            }
+          ]
+        },
+        {"type": "text", "lines": [{"text": "The transactions that change", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {
+              "name": "statement",
+              "title": "Statement text",
+              "role": "title",
+              "priority": 1,
+              "align": "left",
+              "elastic": true
+            },
+            {"name": "amount", "title": "Amount", "role": "value", "priority": 4, "align": "right"},
+            {"name": "category", "title": "Category", "role": "subtitle", "priority": 2, "align": "left"},
+            {"name": "name", "title": "Merchant name", "role": "meta", "priority": 5, "align": "left", "elastic": true},
+            {"name": "date", "title": "Date", "role": "status", "priority": 3, "align": "left"}
+          ],
+          "rows": [
+            {
+              "id": "tbszk7zpxqfpoxcswds6ynmyt",
+              "kind": "data",
+              "cells": [
+                "UKEJO UM OROVUTA",
+                "-$2,382.45",
+                {"text": "Dining Out → Groceries", "style": "accent"},
+                {"text": "Ukejo Um Orovuta", "style": "muted"},
+                "Mar 26, 2025"
+              ],
+              "ref": {"txn": "tbszk7zpxqfpoxcswds6ynmyt"}
+            },
+            {
+              "id": "tcshtawe2lw6suwuwbr34wjqh",
+              "kind": "data",
+              "cells": [
+                "UKEJO UM OROVUTA",
+                "-$193,160.56",
+                {"text": "Dining Out → Groceries", "style": "accent"},
+                {"text": "Ukejo Um Orovuta", "style": "muted"},
+                "Mar 26, 2025"
+              ],
+              "ref": {"txn": "tcshtawe2lw6suwuwbr34wjqh"}
+            },
+            {
+              "id": "tbermz3rl6l7j73lf3cfkt6gw",
+              "kind": "data",
+              "cells": [
+                "Ukejo Evadejab",
+                "-$8.24",
+                {"text": "Dining Out → Groceries", "style": "accent"},
+                {"text": "Ukejo Evadejab", "style": "muted"},
+                "Mar 30, 2024"
+              ],
+              "ref": {"txn": "tbermz3rl6l7j73lf3cfkt6gw"}
+            },
+            {
+              "id": "tzlctegueg3hdxeduseuxr37g",
+              "kind": "data",
+              "cells": [
+                "Ukejo Evadejab",
+                "-$18.42",
+                {"text": "Dining Out → Groceries", "style": "accent"},
+                {"text": "Ukejo Evadejab", "style": "muted"},
+                "Mar 25, 2024"
+              ],
+              "ref": {"txn": "tzlctegueg3hdxeduseuxr37g"}
+            },
+            {
+              "id": "tkoygjo7tmtf2bkjizrwqs2y2",
+              "kind": "data",
+              "cells": [
+                "Ukejo Evadejab",
+                "-$4.39",
+                {"text": "Dining Out → Groceries", "style": "accent"},
+                {"text": "Ukejo Evadejab", "style": "muted"},
+                "Mar 19, 2024"
+              ],
+              "ref": {"txn": "tkoygjo7tmtf2bkjizrwqs2y2"}
+            },
+            {
+              "id": "tbaqyuenlua43dveavntspnp6",
+              "kind": "data",
+              "cells": [
+                "Ukejo Evadejab",
+                "-$8.24",
+                {"text": "Dining Out → Groceries", "style": "accent"},
+                {"text": "Ukejo Evadejab", "style": "muted"},
+                "Feb 29, 2024"
+              ],
+              "ref": {"txn": "tbaqyuenlua43dveavntspnp6"}
+            },
+            {
+              "id": "tvp7eapmybcvpug2utms4jfas",
+              "kind": "data",
+              "cells": [
+                "Ukejo Evadejab",
+                "-$4.39",
+                {"text": "Dining Out → Groceries", "style": "accent"},
+                {"text": "Ukejo Evadejab", "style": "muted"},
+                "Feb 18, 2024"
+              ],
+              "ref": {"txn": "tvp7eapmybcvpug2utms4jfas"}
+            },
+            {
+              "id": "tan53vvqbzfpsdowq2q5wk7em",
+              "kind": "data",
+              "cells": [
+                "Ukejo Evadejab",
+                "-$6.67",
+                {"text": "Dining Out → Groceries", "style": "accent"},
+                {"text": "Ukejo Evadejab", "style": "muted"},
+                "Feb 8, 2024"
+              ],
+              "ref": {"txn": "tan53vvqbzfpsdowq2q5wk7em"}
+            },
+            {
+              "id": "thbdbx7j2mracvlr7dkn723y2",
+              "kind": "data",
+              "cells": [
+                "Ukejo Evadejab",
+                "-$75.34",
+                {"text": "Dining Out → Groceries", "style": "accent"},
+                {"text": "Ukejo Evadejab", "style": "muted"},
+                "Jan 29, 2024"
+              ],
+              "ref": {"txn": "thbdbx7j2mracvlr7dkn723y2"}
+            },
+            {
+              "id": "tfsq6hfimgwzetdgy6ki774gs",
+              "kind": "data",
+              "cells": [
+                "Ukejo Evadejab",
+                "-$4.39",
+                {"text": "Dining Out → Groceries", "style": "accent"},
+                {"text": "Ukejo Evadejab", "style": "muted"},
+                "Jan 18, 2024"
+              ],
+              "ref": {"txn": "tfsq6hfimgwzetdgy6ki774gs"}
+            },
+            {
+              "id": "tn53n3jd7ya7p5ty3crrbiegn",
+              "kind": "data",
+              "cells": [
+                "Ukejo Evadejab",
+                "-$19.04",
+                {"text": "Dining Out → Groceries", "style": "accent"},
+                {"text": "Ukejo Evadejab", "style": "muted"},
+                "Jan 8, 2024"
+              ],
+              "ref": {"txn": "tn53n3jd7ya7p5ty3crrbiegn"}
+            },
+            {
+              "id": "tqkclj4ob5dyrbzphwhobuprm",
+              "kind": "data",
+              "cells": [
+                "Ukejo Evadejab",
+                "-$38.77",
+                {"text": "Dining Out → Groceries", "style": "accent"},
+                {"text": "Ukejo Evadejab", "style": "muted"},
+                "Dec 23, 2023"
+              ],
+              "ref": {"txn": "tqkclj4ob5dyrbzphwhobuprm"}
+            },
+            {
+              "id": "tqric3zvuyevonoknhqidhj2a",
+              "kind": "data",
+              "cells": [
+                "Ukejo Evadejab",
+                "-$4.39",
+                {"text": "Dining Out → Groceries", "style": "accent"},
+                {"text": "Ukejo Evadejab", "style": "muted"},
+                "Dec 18, 2023"
+              ],
+              "ref": {"txn": "tqric3zvuyevonoknhqidhj2a"}
+            },
+            {
+              "id": "tv7wj5mu63ysh7de72pgyluon",
+              "kind": "data",
+              "cells": [
+                "Ukejo Evadejab",
+                "-$8.24",
+                {"text": "Dining Out → Groceries", "style": "accent"},
+                {"text": "Ukejo Evadejab", "style": "muted"},
+                "Dec 9, 2023"
+              ],
+              "ref": {"txn": "tv7wj5mu63ysh7de72pgyluon"}
+            },
+            {
+              "id": "t4md4ue3cjb4zgr4alfn3m2jc",
+              "kind": "data",
+              "cells": [
+                "Ukejo Evadejab",
+                "-$64.24",
+                {"text": "Dining Out → Groceries", "style": "accent"},
+                {"text": "Ukejo Evadejab", "style": "muted"},
+                "Nov 18, 2023"
+              ],
+              "ref": {"txn": "t4md4ue3cjb4zgr4alfn3m2jc"}
+            },
+            {
+              "id": "tij22zxxmxhcjkx42o77qf3m2",
+              "kind": "data",
+              "cells": [
+                "Ukejo Evadejab",
+                "-$4.39",
+                {"text": "Dining Out → Groceries", "style": "accent"},
+                {"text": "Ukejo Evadejab", "style": "muted"},
+                "Nov 18, 2023"
+              ],
+              "ref": {"txn": "tij22zxxmxhcjkx42o77qf3m2"}
+            },
+            {
+              "id": "tfkvukrjispk6kkep4bfixyb7",
+              "kind": "data",
+              "cells": [
+                "Ukejo Evadejab",
+                "-$8.24",
+                {"text": "Dining Out → Groceries", "style": "accent"},
+                {"text": "Ukejo Evadejab", "style": "muted"},
+                "Nov 8, 2023"
+              ],
+              "ref": {"txn": "tfkvukrjispk6kkep4bfixyb7"}
+            },
+            {
+              "id": "tv4fno55lfokur5hmlbtopbzg",
+              "kind": "data",
+              "cells": [
+                "Ukejo Evadejab",
+                "-$99.28",
+                {"text": "Dining Out → Groceries", "style": "accent"},
+                {"text": "Ukejo Evadejab", "style": "muted"},
+                "Oct 21, 2023"
+              ],
+              "ref": {"txn": "tv4fno55lfokur5hmlbtopbzg"}
+            },
+            {
+              "id": "th3hsuw57zkeqya2xphx4bzcp",
+              "kind": "data",
+              "cells": [
+                "Ukejo Evadejab",
+                "-$4.39",
+                {"text": "Dining Out → Groceries", "style": "accent"},
+                {"text": "Ukejo Evadejab", "style": "muted"},
+                "Oct 18, 2023"
+              ],
+              "ref": {"txn": "th3hsuw57zkeqya2xphx4bzcp"}
+            },
+            {
+              "id": "tmpwpcilolwj42f7zb5sykh63",
+              "kind": "data",
+              "cells": [
+                "Ukejo Evadejab",
+                "-$8.24",
+                {"text": "Dining Out → Groceries", "style": "accent"},
+                {"text": "Ukejo Evadejab", "style": "muted"},
+                "Oct 9, 2023"
+              ],
+              "ref": {"txn": "tmpwpcilolwj42f7zb5sykh63"}
+            }
+          ],
+          "select": "row",
+          "more": {"method": "review.open.more", "params": {"ref": {"suggestion": 2}, "after": 20}}
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Open",
+          "hint": "Shows the transaction in full: its source, its history and what can be changed.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.transaction", "params": {}}
+        },
+        {
+          "id": "accept",
+          "label": "Accept or not",
+          "hint": "Switches this suggestion between accepted and not; only accepted ones are applied.",
+          "role": "normal",
+          "key": "o",
+          "scope": "screen",
+          "call": {"method": "review.toggle", "params": {"ref": {"suggestion": 2}}}
+        }
+      ],
+      "status": "Not accepted"
+    }
+  }
+}

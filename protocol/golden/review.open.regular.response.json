@@ -1,0 +1,215 @@
+{
+  "jsonrpc": "2.0",
+  "id": 536,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "review.open", "params": {"ref": {"suggestion": 4}}},
+      "title": "What the suggestion changes",
+      "blocks": [
+        {
+          "type": "text",
+          "lines": [
+            {"text": "Add 1 rule", "style": "strong"},
+            "Comes: Housing, named “Kuteb Rote”, when description contains “KUTEB ROTE”",
+            "Paid every two weeks, as rent is, and no rule names it."
+          ]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "label": "Transactions that change",
+              "hint": "Transactions that would get another category or name.",
+              "value": {"text": "11", "style": "accent"}
+            },
+            {
+              "label": "Category changes",
+              "hint": "Transactions that would move to another category, or to none.",
+              "value": {"text": "10", "style": "warn"}
+            },
+            {
+              "label": "Name changes",
+              "hint": "Transactions whose merchant would be shown under another name.",
+              "value": {"text": "11", "style": "accent"}
+            }
+          ]
+        },
+        {"type": "text", "lines": [{"text": "The transactions that change", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {
+              "name": "statement",
+              "title": "Statement text",
+              "role": "title",
+              "priority": 1,
+              "align": "left",
+              "elastic": true
+            },
+            {"name": "amount", "title": "Amount", "role": "value", "priority": 4, "align": "right"},
+            {"name": "category", "title": "Category", "role": "subtitle", "priority": 2, "align": "left"},
+            {"name": "name", "title": "Merchant name", "role": "meta", "priority": 5, "align": "left", "elastic": true},
+            {"name": "date", "title": "Date", "role": "status", "priority": 3, "align": "left"}
+          ],
+          "rows": [
+            {
+              "id": "teg4dn7wtokvzpm6ik7sywdbe",
+              "kind": "data",
+              "cells": [
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO",
+                "-$621.77",
+                {"text": "Uncategorized → Housing", "style": "accent"},
+                {"text": "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb Rote", "style": "accent"},
+                "Nov 20, 2024"
+              ],
+              "ref": {"txn": "teg4dn7wtokvzpm6ik7sywdbe"}
+            },
+            {
+              "id": "thgb2iorwfbvumxmiacl2epqd",
+              "kind": "data",
+              "cells": [
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO",
+                "-$621.77",
+                {"text": "Uncategorized → Housing", "style": "accent"},
+                {"text": "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb Rote", "style": "accent"},
+                "Nov 6, 2024"
+              ],
+              "ref": {"txn": "thgb2iorwfbvumxmiacl2epqd"}
+            },
+            {
+              "id": "te5auixlkqvpagycs3yuhgv3f",
+              "kind": "data",
+              "cells": [
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO",
+                "-$621.77",
+                {"text": "Uncategorized → Housing", "style": "accent"},
+                {"text": "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb Rote", "style": "accent"},
+                "Oct 23, 2024"
+              ],
+              "ref": {"txn": "te5auixlkqvpagycs3yuhgv3f"}
+            },
+            {
+              "id": "t7s43d6d7bk7icj6hvde4btil",
+              "kind": "data",
+              "cells": [
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO",
+                "-$621.77",
+                {"text": "Uncategorized → Housing", "style": "accent"},
+                {"text": "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb Rote", "style": "accent"},
+                "Oct 9, 2024"
+              ],
+              "ref": {"txn": "t7s43d6d7bk7icj6hvde4btil"}
+            },
+            {
+              "id": "tbczelaorweyxb725osd5tfxl",
+              "kind": "data",
+              "cells": [
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO",
+                "-$621.77",
+                {"text": "Uncategorized → Housing", "style": "accent"},
+                {"text": "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb Rote", "style": "accent"},
+                "Sep 11, 2024"
+              ],
+              "ref": {"txn": "tbczelaorweyxb725osd5tfxl"}
+            },
+            {
+              "id": "tipsbjc7l3pkjabnzrii3cvw4",
+              "kind": "data",
+              "cells": [
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO",
+                "-$621.77",
+                {"text": "Uncategorized → Housing", "style": "accent"},
+                {"text": "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb Rote", "style": "accent"},
+                "Aug 28, 2024"
+              ],
+              "ref": {"txn": "tipsbjc7l3pkjabnzrii3cvw4"}
+            },
+            {
+              "id": "t662lwqfymnpzd6aldm6lmzod",
+              "kind": "data",
+              "cells": [
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO",
+                "-$621.77",
+                {"text": "Housing", "style": "muted"},
+                {"text": "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb Rote", "style": "accent"},
+                "Aug 14, 2024"
+              ],
+              "ref": {"txn": "t662lwqfymnpzd6aldm6lmzod"}
+            },
+            {
+              "id": "trauwwf6r7nm5tuagmigw36rh",
+              "kind": "data",
+              "cells": [
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO",
+                "-$621.77",
+                {"text": "Uncategorized → Housing", "style": "accent"},
+                {"text": "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb Rote", "style": "accent"},
+                "Jul 31, 2024"
+              ],
+              "ref": {"txn": "trauwwf6r7nm5tuagmigw36rh"}
+            },
+            {
+              "id": "t5enrnuzi65dlytrn5vppwg7q",
+              "kind": "data",
+              "cells": [
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO",
+                "-$621.77",
+                {"text": "Uncategorized → Housing", "style": "accent"},
+                {"text": "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb Rote", "style": "accent"},
+                "Jul 17, 2024"
+              ],
+              "ref": {"txn": "t5enrnuzi65dlytrn5vppwg7q"}
+            },
+            {
+              "id": "tphtl7h2of5j555wpc6znytza",
+              "kind": "data",
+              "cells": [
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO",
+                "-$621.77",
+                {"text": "Uncategorized → Housing", "style": "accent"},
+                {"text": "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb Rote", "style": "accent"},
+                "Jul 3, 2024"
+              ],
+              "ref": {"txn": "tphtl7h2of5j555wpc6znytza"}
+            },
+            {
+              "id": "tkdz46loh5bzuthdkvn2cjlbp",
+              "kind": "data",
+              "cells": [
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO",
+                "-$621.77",
+                {"text": "Uncategorized → Housing", "style": "accent"},
+                {"text": "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb Rote", "style": "accent"},
+                "Jun 19, 2024"
+              ],
+              "ref": {"txn": "tkdz46loh5bzuthdkvn2cjlbp"}
+            }
+          ],
+          "select": "row"
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Open",
+          "hint": "Shows the transaction in full: its source, its history and what can be changed.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.transaction", "params": {}}
+        },
+        {
+          "id": "accept",
+          "label": "Accept or not",
+          "hint": "Switches this suggestion between accepted and not; only accepted ones are applied.",
+          "role": "normal",
+          "key": "o",
+          "scope": "screen",
+          "call": {"method": "review.toggle", "params": {"ref": {"suggestion": 4}}}
+        }
+      ],
+      "status": "Not accepted"
+    }
+  }
+}

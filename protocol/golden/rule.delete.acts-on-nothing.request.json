@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 232,
+  "method": "rule.delete",
+  "params": {"ref": {"rule": 12}, "client": {"protocol": 1, "kind": "tui", "size": "regular"}}
+}

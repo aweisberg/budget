@@ -1,0 +1,58 @@
+{
+  "jsonrpc": "2.0",
+  "id": 540,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "review.open", "params": {"ref": {"suggestion": 3}}},
+      "title": "What the suggestion changes",
+      "blocks": [
+        {
+          "type": "text",
+          "lines": [
+            {"text": "Remove 2 rules", "style": "strong"},
+            "Goes: Shopping, named “Edanoc”, when merchant contains “edanoc”",
+            "Goes: Groceries, named “Ezageh Hunaza”, when merchant matches “^ezageh\\s+hunaza\\b”",
+            "Neither has matched a transaction."
+          ]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "label": "Transactions that change",
+              "hint": "Transactions that would get another category or name.",
+              "value": {"text": "0", "style": "muted"}
+            },
+            {
+              "label": "Category changes",
+              "hint": "Transactions that would move to another category, or to none.",
+              "value": {"text": "0", "style": "muted"}
+            },
+            {
+              "label": "Name changes",
+              "hint": "Transactions whose merchant would be shown under another name.",
+              "value": {"text": "0", "style": "muted"}
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "lines": [{"text": "No transaction changes: the rules decide the same as before.", "style": "muted"}]
+        }
+      ],
+      "actions": [
+        {
+          "id": "accept",
+          "label": "Accept or not",
+          "hint": "Switches this suggestion between accepted and not; only accepted ones are applied.",
+          "role": "normal",
+          "key": "o",
+          "scope": "screen",
+          "call": {"method": "review.toggle", "params": {"ref": {"suggestion": 3}}}
+        }
+      ],
+      "status": "Not accepted"
+    }
+  }
+}

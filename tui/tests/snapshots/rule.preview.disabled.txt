@@ -1,0 +1,29 @@
+golden: rule.preview.disabled.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Rule preview  Rule 12, as edited                                                                                                            |
+|  When  description contains “zuvan”                                                                                                        |
+|                                                                                                                                            |
+|  Sets                                                                                                                                      |
+|  Category       Housing                                                                                                                    |
+|  Merchant name  Left as it is                                                                                                              |
+|  Note           Too broad                                                                                                                  |
+|                                                                                                                                            |
+|  Matches 77   Category changes 0   Name changes 0                                                                                          |
+|                                                                                                                                            |
+|  This rule is disabled: it changes nothing until it is enabled.                                                                            |
+|  1 of the matches keeps what you decided by hand.                                                                                          |
+|                                                                                                                                            |
+|  The transactions it matches                                                                                                               |
+|  Statement text                                                Amount  Category       Merchant name                            Date        |
+|> Ajibetojot Orihome                                           -$41.89  Uncategorized  Ajibetojot Orihome                       Nov 23, 2024|
+|  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO                     -$621.77  Uncategorized  Kuteb Rote Of Kigakuze Zuvan Hotoren Ro  Nov 20, 2024|
+|  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO                     -$621.77  Uncategorized  Kuteb Rote Of Kigakuze Zuvan Hotoren Ro  Nov 6, 2024 |
+|  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO                     -$621.77  Uncategorized  Kuteb Rote Of Kigakuze Zuvan Hotoren Ro  Oct 23, 2024|
+|  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO                     -$621.77  Uncategorized  Kuteb Rote Of Kigakuze Zuvan Hotoren Ro  Oct 9, 2024 |
+|  FIVOP ARECA INAFEGEF - ZUVAN GEFURIH RO                      -$80.89  Uncategorized  Fivop Areca Inafegef - Zuvan Gefurih Ro  Oct 8, 2024 |
+|  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO                     -$621.77  Uncategorized  Kuteb Rote Of Kigakuze Zuvan Hotoren Ro  Sep 11, 2024|
+|enter Open  y Save rule  e Edit  ? help                                                                                                     |
+|Not saved yet. Saving changes no transactions.                                                                                              |
++--------------------------------------------------------------------------------------------------------------------------------------------+

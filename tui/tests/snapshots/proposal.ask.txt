@@ -1,0 +1,29 @@
+golden: proposal.ask.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ Ask Claude again?                                            │                                      |
+|                                      │                                                              │                                      |
+|                                      │ Sends 1 answer of yours to Claude, with the transactions its │                                      |
+|                                      │ question is about.                                           │                                      |
+|                                      │ 1 question without an answer stays as it is.                 │                                      |
+|                                      │                                                              │                                      |
+|                                      │ > Model                    ← → changes, type narrows         │                                      |
+|                                      │                         opus                                 │                                      |
+|                                      │                         sonnet                               │                                      |
+|                                      │                         haiku                                │                                      |
+|                                      │                         fable                                │                                      |
+|                                      │   Effort                high                                 │                                      |
+|                                      │   Time limit (seconds)  600                                  │                                      |
+|                                      │                                                              │                                      |
+|                                      │  Ask again   Enter submits, Esc cancels.                     │                                      |
+|                                      └──────────────────────────────────────────────────────────────┘                                      |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|? help                                                                                                                                      |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

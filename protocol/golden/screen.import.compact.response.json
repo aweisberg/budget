@@ -1,0 +1,208 @@
+{
+  "jsonrpc": "2.0",
+  "id": 112,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.import", "params": {"ref": {"file": 4}}},
+      "title": "apple-card-csv-1-late.csv",
+      "subtitle": "Accepted · Apple Card",
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "label": "Rows",
+              "hint": "Rows of transactions the file holds, posted, pending and voided.",
+              "value": "261"
+            },
+            {"label": "Added", "hint": "Charges the import brought that no earlier file had.", "value": "130"},
+            {
+              "label": "Already known",
+              "hint": "Charges in the import that an earlier file had brought before.",
+              "value": "131"
+            },
+            {
+              "label": "Pending replaced",
+              "hint": "Pending charges that went when the import brought them posted.",
+              "value": "0"
+            },
+            {
+              "label": "Superseded",
+              "hint": "Earlier charges that went: a newer file covers their dates without them.",
+              "value": "0"
+            }
+          ]
+        },
+        {
+          "type": "detail",
+          "groups": [
+            {
+              "items": [
+                {"label": "File", "value": "apple-card-csv-1-late.csv"},
+                {"label": "State", "value": {"text": "Accepted", "style": "good"}},
+                {"label": "Format", "value": "apple-card-csv, parser 1"},
+                {"label": "Account", "value": "Apple Card"},
+                {"label": "Dates", "value": "Nov 28, 2022 – Jan 3, 2025"},
+                {"label": "Received", "value": "Nov 17, 2026, 9:00 AM"},
+                {"label": "Rows", "value": "261 posted, 0 pending, 0 void"},
+                {"label": "Archived as", "value": "archive/2026-11/8f4e4e55516373b1_apple-card-csv-1-late.csv"},
+                {"label": "SHA-256", "value": "8f4e4e55516373b1"}
+              ]
+            }
+          ]
+        },
+        {"type": "text", "lines": [{"text": "Checks", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {"name": "check", "title": "Check", "role": "title", "priority": 1, "align": "left"},
+            {"name": "result", "title": "Result", "role": "status", "priority": 2, "align": "left"},
+            {
+              "name": "message",
+              "title": "Message",
+              "role": "subtitle",
+              "priority": 3,
+              "align": "left",
+              "elastic": true
+            },
+            {"name": "line", "title": "Line", "role": "meta", "priority": 4, "align": "left"}
+          ],
+          "rows": [
+            {
+              "id": "apple.csv",
+              "kind": "data",
+              "cells": [
+                "apple.csv",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "apple.header",
+              "kind": "data",
+              "cells": [
+                "apple.header",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "apple.field-count",
+              "kind": "data",
+              "cells": [
+                "apple.field-count",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "apple.date",
+              "kind": "data",
+              "cells": [
+                "apple.date",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "apple.amount",
+              "kind": "data",
+              "cells": [
+                "apple.amount",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "apple.text",
+              "kind": "data",
+              "cells": [
+                "apple.text",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "apple.clearing-date",
+              "kind": "data",
+              "cells": [
+                "apple.clearing-date",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "apple.sign",
+              "kind": "data",
+              "cells": [
+                "apple.sign",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "apple.date-order",
+              "kind": "data",
+              "cells": [
+                "apple.date-order",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "apple.type",
+              "kind": "data",
+              "cells": [
+                "apple.type",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            }
+          ],
+          "select": "none",
+          "empty_text": "No checks ran: the file was not parsed."
+        },
+        {"type": "text", "lines": [{"text": "History", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {"name": "state", "title": "State", "role": "title", "priority": 1, "align": "left"},
+            {"name": "when", "title": "When", "role": "status", "priority": 2, "align": "left"},
+            {"name": "cause", "title": "Cause", "role": "subtitle", "priority": 3, "align": "left"},
+            {"name": "account", "title": "Account", "role": "meta", "priority": 4, "align": "left"}
+          ],
+          "rows": [
+            {
+              "id": "s1",
+              "kind": "data",
+              "cells": [{"text": "Accepted", "style": "good"}, "Nov 17, 2026, 9:00 AM", "Import", "Apple Card"]
+            }
+          ],
+          "select": "none"
+        }
+      ],
+      "actions": [
+        {
+          "id": "withdraw",
+          "label": "Withdraw",
+          "hint": "Removes this file's transactions; the file stays archived and can be imported again.",
+          "role": "destructive",
+          "key": "w",
+          "scope": "screen",
+          "call": {"method": "import.withdraw", "params": {"ref": {"file": 4}}}
+        }
+      ]
+    }
+  }
+}

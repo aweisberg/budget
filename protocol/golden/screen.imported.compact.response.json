@@ -1,0 +1,146 @@
+{
+  "jsonrpc": "2.0",
+  "id": 435,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.imported", "params": {"files": [2, 1, 3, 4, 5, 6]}},
+      "title": "Import of 6 files",
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "label": "Files imported",
+              "hint": "How many of the files chosen were read, checked and taken in.",
+              "value": "2 of 6"
+            },
+            {"label": "Added", "hint": "Charges the import brought that no earlier file had.", "value": "19"},
+            {
+              "label": "Already known",
+              "hint": "Charges in the import that an earlier file had brought before.",
+              "value": "0"
+            },
+            {
+              "label": "Pending replaced",
+              "hint": "Pending charges that went when the import brought them posted.",
+              "value": "0"
+            },
+            {
+              "label": "Superseded",
+              "hint": "Earlier charges that went: a newer file covers their dates without them.",
+              "value": "0"
+            },
+            {
+              "label": "Uncategorized",
+              "hint": "Transactions these files added that wait for a category.",
+              "value": {"text": "11", "style": "warn"}
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "fields": [
+            {"name": "file", "title": "File", "role": "title", "priority": 1, "align": "left", "elastic": true},
+            {"name": "state", "title": "State", "role": "status", "priority": 2, "align": "left"},
+            {"name": "account", "title": "Account", "role": "meta", "priority": 4, "align": "left"},
+            {"name": "result", "title": "Result", "role": "subtitle", "priority": 3, "align": "left", "elastic": true}
+          ],
+          "rows": [
+            {
+              "id": "i1",
+              "kind": "data",
+              "cells": [
+                "checking-invented.csv",
+                {"text": "Accepted", "style": "good"},
+                "BofA Checking",
+                "15 added, 0 already known"
+              ],
+              "ref": {"file": 2}
+            },
+            {
+              "id": "i2",
+              "kind": "data",
+              "cells": [
+                "robinhood-invented.csv",
+                {"text": "Duplicate", "style": "muted"},
+                "Robinhood Card",
+                "Imported before, on Nov 2, 2026, 9:00 AM"
+              ],
+              "ref": {"file": 1}
+            },
+            {
+              "id": "i3",
+              "kind": "data",
+              "cells": [
+                "apple-broken.csv",
+                {"text": "Failed", "style": "bad"},
+                "Apple Card",
+                "transaction date is not a valid MM/DD/YYYY"
+              ],
+              "ref": {"file": 3}
+            },
+            {
+              "id": "i4",
+              "kind": "data",
+              "cells": [
+                "notes.txt",
+                {"text": "Unrecognized", "style": "warn"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ],
+              "ref": {"file": 4}
+            },
+            {
+              "id": "i5",
+              "kind": "data",
+              "cells": [
+                "citi-invented.csv",
+                {"text": "Needs account", "style": "warn"},
+                {"text": "—", "style": "muted"},
+                "Open it to assign its account"
+              ],
+              "ref": {"file": 5}
+            },
+            {
+              "id": "i6",
+              "kind": "data",
+              "cells": [
+                "apple-invented.csv",
+                {"text": "Accepted", "style": "good"},
+                "Apple Card",
+                "4 added, 0 already known"
+              ],
+              "ref": {"file": 6}
+            }
+          ],
+          "select": "row"
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Open",
+          "hint": "Shows the imported file: what was read from it, its checks and its state.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.import", "params": {}}
+        },
+        {
+          "id": "uncategorized",
+          "label": "Uncategorized",
+          "hint": "Lists the transactions of the period that have no category yet.",
+          "role": "normal",
+          "key": "z",
+          "scope": "screen",
+          "call": {
+            "method": "screen.transactions",
+            "params": {"uncategorized": true, "from": "2026-01-05", "to": "2026-04-20"}
+          }
+        }
+      ],
+      "status": "2 of 6 files imported, 19 transactions added, 11 without a category"
+    }
+  }
+}

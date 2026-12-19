@@ -1,0 +1,5 @@
+{
+  "jsonrpc": "2.0",
+  "id": 394,
+  "result": {"nav": "reload", "message": {"level": "info", "text": "Marked as a what-if."}}
+}

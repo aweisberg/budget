@@ -1,0 +1,29 @@
+golden: ui.home.certificate-ending.wide.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Budget  March 2023                                                                                                                          |
+|  Server certificate ends in 59 days (May 18, 2023). Guide, "Renewing the server's certificate": scripts/pki issue-server on the core's Mac.|
+|                                                                                                                                            |
+|  Budgeted $435.00   Spent $599.30   Left -$327.96   Uncategorized $1,707.70 (10 transactions)                                              |
+|                                                                                                                                            |
+|  To give the uncategorized a category, open Uncategorized or Patterns.                                                                     |
+|                                                                                                                                            |
+|  Budgets, the most overspent first                                                                                                         |
+|  Category                                                                                                          Spent   Budget      Left|
+|> Groceries                                                                                                       $368.72  $250.00  -$297.38|
+|  Dining Out                                                                                                      $230.58  $150.00   -$80.58|
+|  Film Club                                                                                                         $0.00   $20.00    $20.00|
+|  Subscriptions                                                                                                     $0.00   $15.00    $30.00|
+|                                                                                                                                            |
+|  Accounts                                                                                                                                  |
+|  Account                                            Transactions  Dates                       Last import            Files                 |
+|  BofA Checking                                               136  Jun 11, 2024 – May 9, 2025  Nov 16, 2026, 9:00 AM                        |
+|  Citi Card                                                   106  Jun 6, 2024 – Nov 30, 2024  Nov 20, 2026, 9:00 AM                        |
+|  Robinhood Card                                                0  No transactions             —                                            |
+|  Apple Card                                                  386  Jun 7, 2022 – Jan 3, 2025   Nov 17, 2026, 9:00 AM  1 file needs attention|
+|  Citi Card 2                                                   0  No transactions             —                                            |
+|                                                                                                                                            |
+|u Import files  b Budget  t All transactions  p Period  [ Earlier  ] Later  s Spending  z Uncategorized  / Search  enter Open  ? help       |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

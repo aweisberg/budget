@@ -1,0 +1,29 @@
+golden: plan.form.first.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                                                                                                                            |
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ Total                                                        │                                      |
+|                                      │                                                              │                                      |
+|                                      │ No total in March 2026.                                      │                                      |
+|                                      │ The total is what may be spent in a month, over all          │                                      |
+|                                      │ accounts. What the budgets do not take of it is              │                                      |
+|                                      │ discretionary, and what a month leaves of that rolls over to │                                      |
+|                                      │ the next.                                                    │                                      |
+|                                      │ The amount holds from From month on and replaces any change  │                                      |
+|                                      │ that started later. Earlier months keep the total they had.  │                                      |
+|                                      │ Until month is its last month; later ones stay as they were. │                                      |
+|                                      │ The plan begins in that month: nothing rolls over into it,   │                                      |
+|                                      │ so every budget starts there from its amount, whatever it    │                                      |
+|                                      │ had left before.                                             │                                      |
+|                                      │                                                              │                                      |
+|                                      │ > Amount          0.00                                       │                                      |
+|                                      │   For each     Month                                         │                                      |
+|                                      │   From month   2026-03  YYYY-MM                              │                                      |
+|                                      │   Until month    YYYY-MM                                     │                                      |
+|                                      │                                                              │                                      |
+|                                      │  Save   Enter submits, Esc cancels.                          │                                      |
+|? help                                └──────────────────────────────────────────────────────────────┘                                      |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

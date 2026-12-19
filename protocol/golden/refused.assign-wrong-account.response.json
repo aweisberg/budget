@@ -1,0 +1,8 @@
+{
+  "jsonrpc": "2.0",
+  "id": 179,
+  "error": {
+    "code": -32000,
+    "message": "Account apple-card reads apple-card-csv files, but this file is citi-card-csv."
+  }
+}

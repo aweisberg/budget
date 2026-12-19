@@ -1,0 +1,158 @@
+== 390 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Spending"
+   p.subtitle "2024 – 2025"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:3" title="Narrows the period from this year to its latest month." "By month"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   div.records
+    div.record.group
+     div.first
+      span.title "Lifestyle"
+      span.value "$195,543.01"
+    div.record.data.opens data-row="c12"
+     div.first
+      span.title "Dining Out"
+      span.value "$195,543.01"
+    div.record.group
+     div.first
+      span.title "Living"
+      span.value.s-muted "$0.00"
+    div.record.data.opens data-row="c1"
+     div.first
+      span.title "Housing"
+      span.value.s-muted "$0.00"
+    div.record.data.opens data-row="c5"
+     div.first
+      span.title "Groceries"
+      span.value.s-muted "$0.00"
+    div.record.data.opens data-row="c10"
+     div.first
+      span.title "Subscriptions"
+      span.value.s-muted "$0.00"
+    div.record.data.opens data-row="uncategorized"
+     div.first
+      span.title.s-warn "Uncategorized"
+      span.value "$82,134.90"
+    div.foot
+     div.record.total
+      div.first
+       span.title "Total"
+       span.value "$277,677.91"
+  section.list
+   div.records
+    div.record.data.opens data-row="transfer"
+     div.first
+      span.title.s-muted "Transfers (not counted)"
+      span.value.s-muted "$63,561.03"
+    div.record.data.opens data-row="excluded"
+     div.first
+      span.title.s-muted "Excluded (not counted)"
+      span.value.s-muted "$0.00"
+ footer
+  p.status
+   span "A row opens its transactions of 2025."
+== 800 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Spending"
+   p.subtitle "2024 – 2025"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:3" title="Narrows the period from this year to its latest month." "By month"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Category"
+      th.right scope="col" "2024"
+      th.right scope="col" "2025 Jan–May"
+      th.right scope="col" "Total"
+      th.right scope="col" "Per month"
+    tbody
+     tr.group
+      td "Lifestyle"
+      td.right "$149.12"
+      td.right "$195,543.01"
+      td.right "$195,692.13"
+      td.right "$11,511.30"
+     tr.data.opens data-row="c12"
+      td "Dining Out"
+      td.right "$149.12"
+      td.right "$195,543.01"
+      td.right "$195,692.13"
+      td.right "$11,511.30"
+     tr.group
+      td "Living"
+      td.right "$1,297.38"
+      td.right.s-muted "$0.00"
+      td.right "$1,297.38"
+      td.right "$76.32"
+     tr.data.opens data-row="c1"
+      td "Housing"
+      td.right "$621.77"
+      td.right.s-muted "$0.00"
+      td.right "$621.77"
+      td.right "$36.57"
+     tr.data.opens data-row="c5"
+      td "Groceries"
+      td.right "$667.37"
+      td.right.s-muted "$0.00"
+      td.right "$667.37"
+      td.right "$39.26"
+     tr.data.opens data-row="c10"
+      td "Subscriptions"
+      td.right "$8.24"
+      td.right.s-muted "$0.00"
+      td.right "$8.24"
+      td.right "$0.48"
+     tr.data.opens data-row="uncategorized"
+      td.s-warn "Uncategorized"
+      td.right "$252,411.49"
+      td.right "$82,134.90"
+      td.right "$334,546.39"
+      td.right "$19,679.20"
+    tfoot
+     tr.total
+      td "Total"
+      td.right "$253,857.99"
+      td.right "$277,677.91"
+      td.right "$531,535.90"
+      td.right "$31,266.82"
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Category"
+      th.right scope="col" "2024"
+      th.right scope="col" "2025 Jan–May"
+      th.right scope="col" "Total"
+      th.right scope="col" "Per month"
+    tbody
+     tr.data.opens data-row="transfer"
+      td.s-muted "Transfers (not counted)"
+      td.right.s-muted "$55,956.93"
+      td.right.s-muted "$63,561.03"
+      td.right.s-muted "$119,517.96"
+      td.right.s-muted "$7,030.47"
+     tr.data.opens data-row="excluded"
+      td.s-muted "Excluded (not counted)"
+      td.right.s-muted "$386.42"
+      td.right.s-muted "$0.00"
+      td.right.s-muted "$386.42"
+      td.right.s-muted "$22.73"
+ footer
+  p.status
+   span "A row opens its transactions of 2025."
+== 1280 ==
+as at 800

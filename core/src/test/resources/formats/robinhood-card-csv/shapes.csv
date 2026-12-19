@@ -1,0 +1,8 @@
+Date,Time,Cardholder,Amount,Points,Balance,Status,Type,Merchant,Description
+2026-04-05,"11:02 AM","Riley Sample",3.50,10,27.30,Posted,Purchase,"Willow Kettle","WILLOW KETTLE CAFE BRAMBLETON OH"
+2026-04-05,"11:01 AM","Riley Sample",3.50,10,23.80,Posted,Purchase,"Willow Kettle","WILLOW KETTLE CAFE BRAMBLETON OH"
+2026-04-03,"9:15 AM","Riley Sample",5.00,15,20.30,Posted,Purchase,"Willow Kettle","WILLOW KETTLE CAFE BRAMBLETON OH"
+2026-04-03,"9:15 AM","Riley Sample",5.00,15,15.30,Posted,Purchase,"Willow Kettle","WILLOW KETTLE CAFE BRAMBLETON OH"
+2026-04-03,"9:15 AM","Riley Sample",5.00,15,10.30,Posted,Purchase,"Willow Kettle","WILLOW KETTLE CAFE BRAMBLETON OH"
+2026-04-03,"9:15 AM","Riley Sample",5.00,15,5.30,Posted,Purchase,"Willow Kettle","WILLOW KETTLE CAFE BRAMBLETON OH"
+2026-04-01,"12:00 PM","Riley Sample",0.30,1,0.30,Posted,Purchase,Trailhead,"TRAILHEAD GEAR"

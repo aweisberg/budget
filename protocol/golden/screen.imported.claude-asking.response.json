@@ -1,0 +1,113 @@
+{
+  "jsonrpc": "2.0",
+  "id": 479,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.imported", "params": {"files": [5, 1]}},
+      "title": "Import of 2 files",
+      "blocks": [
+        {"type": "text", "lines": [{"text": "Claude (opus, high) is looking at 97 transactions.", "style": "strong"}]},
+        {
+          "type": "stats",
+          "items": [
+            {
+              "label": "Files imported",
+              "hint": "How many of the files chosen were read, checked and taken in.",
+              "value": "1 of 2"
+            },
+            {"label": "Added", "hint": "Charges the import brought that no earlier file had.", "value": "122"},
+            {
+              "label": "Already known",
+              "hint": "Charges in the import that an earlier file had brought before.",
+              "value": "0"
+            },
+            {
+              "label": "Pending replaced",
+              "hint": "Pending charges that went when the import brought them posted.",
+              "value": "0"
+            },
+            {
+              "label": "Superseded",
+              "hint": "Earlier charges that went: a newer file covers their dates without them.",
+              "value": "0"
+            },
+            {
+              "label": "Uncategorized",
+              "hint": "Transactions these files added that wait for a category.",
+              "value": {"text": "96", "style": "warn"}
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "fields": [
+            {"name": "file", "title": "File", "role": "title", "priority": 1, "align": "left", "elastic": true},
+            {"name": "state", "title": "State", "role": "status", "priority": 2, "align": "left"},
+            {"name": "account", "title": "Account", "role": "meta", "priority": 4, "align": "left"},
+            {"name": "result", "title": "Result", "role": "subtitle", "priority": 3, "align": "left", "elastic": true}
+          ],
+          "rows": [
+            {
+              "id": "i1",
+              "kind": "data",
+              "cells": [
+                "citi-card-csv-2-early.csv",
+                {"text": "Accepted", "style": "good"},
+                "Citi Card",
+                "122 added, 0 already known"
+              ],
+              "ref": {"file": 5}
+            },
+            {
+              "id": "i2",
+              "kind": "data",
+              "cells": [
+                "bofa-checking-csv-1-early.csv",
+                {"text": "Withdrawn", "style": "muted"},
+                "BofA Checking",
+                {"text": "—", "style": "muted"}
+              ],
+              "ref": {"file": 1}
+            }
+          ],
+          "select": "row"
+        }
+      ],
+      "actions": [
+        {
+          "id": "stop",
+          "label": "Stop Claude",
+          "hint": "Stops the question Claude is working on; what it had found so far is dropped.",
+          "role": "normal",
+          "key": "X",
+          "scope": "screen",
+          "call": {"method": "assist.cancel", "params": {}}
+        },
+        {
+          "id": "open",
+          "label": "Open",
+          "hint": "Shows the imported file: what was read from it, its checks and its state.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.import", "params": {}}
+        },
+        {
+          "id": "uncategorized",
+          "label": "Uncategorized",
+          "hint": "Lists the transactions of the period that have no category yet.",
+          "role": "normal",
+          "key": "z",
+          "scope": "screen",
+          "call": {
+            "method": "screen.transactions",
+            "params": {"uncategorized": true, "from": "2024-06-06", "to": "2024-11-30"}
+          }
+        }
+      ],
+      "status": "1 of 2 files imported, 122 transactions added, 96 without a category",
+      "refresh": {"after": 2, "call": {"method": "assist.poll", "params": {}}}
+    }
+  }
+}

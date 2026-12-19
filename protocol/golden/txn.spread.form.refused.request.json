@@ -1,0 +1,10 @@
+{
+  "jsonrpc": "2.0",
+  "id": 417,
+  "method": "txn.spread",
+  "params": {
+    "ref": {"txn": "tnknfuph4utrto4sb7owq2k2h"},
+    "values": {"months": "1"},
+    "client": {"protocol": 1, "kind": "tui", "size": "regular"}
+  }
+}

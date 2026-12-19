@@ -1,0 +1,20 @@
+{
+  "jsonrpc": "2.0",
+  "id": 205,
+  "result": {
+    "nav": "none",
+    "form": {
+      "title": "Delete rule 8?",
+      "text": [
+        {"text": "description starts with “AUTOPAY ” and account equals “citi-card”", "style": "strong"},
+        "Sets: Account Transfers, named “Citi autopay”",
+        "Now it decides the category of no transactions and names 5 transactions. They go back to what the other rules say.",
+        {"text": "A deleted rule is gone. Disabling it stops it just the same and can be undone.", "style": "muted"}
+      ],
+      "fields": [],
+      "submit": {"method": "rule.delete", "params": {"ref": {"rule": 4}}},
+      "submit_label": "Delete",
+      "destructive": true
+    }
+  }
+}

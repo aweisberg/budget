@@ -1,0 +1,395 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Categories"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:1" title="Adds a category: for spending, for transfers, or as a reason to exclude." "New category"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   div.records
+    h3.group "Excluded"
+    div.record.data.opens data-row="21"
+     div.first
+      span.title "Reimbursed"
+      span.value "1"
+     div.second
+      span.subtitle.s-muted "Excluded"
+      span.status
+     button.menu type="button" aria-label="Actions for Reimbursed" data-do="menu:21" "…"
+    div.record.data.opens data-row="22"
+     div.first
+      span.title "Points"
+      span.value "1"
+     div.second
+      span.subtitle.s-muted "Excluded"
+      span.status
+     button.menu type="button" aria-label="Actions for Points" data-do="menu:22" "…"
+    h3.group "Lifestyle"
+    div.record.data.opens data-row="12"
+     div.first
+      span.title "Dining Out"
+      span.value "111"
+     div.second
+      span.subtitle "Expense"
+      span.status
+     button.menu type="button" aria-label="Actions for Dining Out" data-do="menu:12" "…"
+    div.record.data.opens data-row="13"
+     div.first
+      span.title "Entertainment"
+      span.value "0"
+     div.second
+      span.subtitle "Expense"
+      span.status
+     button.menu type="button" aria-label="Actions for Entertainment" data-do="menu:13" "…"
+    div.record.data.opens data-row="14"
+     div.first
+      span.title "Travel"
+      span.value "0"
+     div.second
+      span.subtitle "Expense"
+      span.status
+     button.menu type="button" aria-label="Actions for Travel" data-do="menu:14" "…"
+    div.record.data.opens data-row="15"
+     div.first
+      span.title "Shopping"
+      span.value "0"
+     div.second
+      span.subtitle "Expense"
+      span.status
+     button.menu type="button" aria-label="Actions for Shopping" data-do="menu:15" "…"
+    div.record.data.opens data-row="16"
+     div.first
+      span.title "Clothing"
+      span.value "0"
+     div.second
+      span.subtitle "Expense"
+      span.status
+     button.menu type="button" aria-label="Actions for Clothing" data-do="menu:16" "…"
+    div.record.data.opens data-row="17"
+     div.first
+      span.title "Electronics and Software"
+      span.value "0"
+     div.second
+      span.subtitle "Expense"
+      span.status
+     button.menu type="button" aria-label="Actions for Electronics and Software" data-do="menu:17" "…"
+    div.record.data.opens data-row="18"
+     div.first
+      span.title "Gifts and Donations"
+      span.value "0"
+     div.second
+      span.subtitle "Expense"
+      span.status
+     button.menu type="button" aria-label="Actions for Gifts and Donations" data-do="menu:18" "…"
+    div.record.data.opens data-row="19"
+     div.first
+      span.title "Miscellaneous"
+      span.value "0"
+     div.second
+      span.subtitle "Expense"
+      span.status
+     button.menu type="button" aria-label="Actions for Miscellaneous" data-do="menu:19" "…"
+    div.record.data.opens data-row="23"
+     div.first
+      span.title.s-muted "Film Club"
+      span.value.s-muted "0"
+     div.second
+      span.subtitle.s-muted "Expense"
+      span.status.s-muted "Archived"
+     button.menu type="button" aria-label="Actions for Film Club" data-do="menu:23" "…"
+    h3.group "Living"
+    div.record.data.opens data-row="1"
+     div.first
+      span.title "Housing"
+      span.value "1"
+     div.second
+      span.subtitle "Expense"
+      span.status
+     button.menu type="button" aria-label="Actions for Housing" data-do="menu:1" "…"
+    div.record.data.opens data-row="2"
+     div.first
+      span.title "Property Taxes"
+      span.value "0"
+     div.second
+      span.subtitle "Expense"
+      span.status
+     button.menu type="button" aria-label="Actions for Property Taxes" data-do="menu:2" "…"
+    div.record.data.opens data-row="3"
+     div.first
+      span.title "Insurance"
+      span.value "0"
+     div.second
+      span.subtitle "Expense"
+      span.status
+     button.menu type="button" aria-label="Actions for Insurance" data-do="menu:3" "…"
+    div.record.data.opens data-row="4"
+     div.first
+      span.title "Utilities"
+      span.value "0"
+     div.second
+      span.subtitle "Expense"
+      span.status
+     button.menu type="button" aria-label="Actions for Utilities" data-do="menu:4" "…"
+    div.record.data.opens data-row="5"
+     div.first
+      span.title "Groceries"
+      span.value "88"
+     div.second
+      span.subtitle "Expense"
+      span.status
+     button.menu type="button" aria-label="Actions for Groceries" data-do="menu:5" "…"
+    div.record.data.opens data-row="6"
+     div.first
+      span.title "Health"
+      span.value "0"
+     div.second
+      span.subtitle "Expense"
+      span.status
+     button.menu type="button" aria-label="Actions for Health" data-do="menu:6" "…"
+    div.record.data.opens data-row="7"
+     div.first
+      span.title "Home Care"
+      span.value "0"
+     div.second
+      span.subtitle "Expense"
+      span.status
+     button.menu type="button" aria-label="Actions for Home Care" data-do="menu:7" "…"
+    div.record.data.opens data-row="8"
+     div.first
+      span.title "Home Services"
+      span.value "0"
+     div.second
+      span.subtitle "Expense"
+      span.status
+     button.menu type="button" aria-label="Actions for Home Services" data-do="menu:8" "…"
+    div.record.data.opens data-row="9"
+     div.first
+      span.title "Car"
+      span.value "0"
+     div.second
+      span.subtitle "Expense"
+      span.status
+     button.menu type="button" aria-label="Actions for Car" data-do="menu:9" "…"
+    div.record.data.opens data-row="10"
+     div.first
+      span.title "Subscriptions"
+      span.value "2"
+     div.second
+      span.subtitle "Expense"
+      span.status
+     button.menu type="button" aria-label="Actions for Subscriptions" data-do="menu:10" "…"
+    div.record.data.opens data-row="11"
+     div.first
+      span.title "Taxes"
+      span.value "0"
+     div.second
+      span.subtitle "Expense"
+      span.status
+     button.menu type="button" aria-label="Actions for Taxes" data-do="menu:11" "…"
+    h3.group "Transfers"
+    div.record.data.opens data-row="20"
+     div.first
+      span.title "Account Transfers"
+      span.value "28"
+     div.second
+      span.subtitle.s-muted "Transfer"
+      span.status
+     button.menu type="button" aria-label="Actions for Account Transfers" data-do="menu:20" "…"
+ footer
+  p.status
+   span "23 categories, 1 archived"
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "Categories"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:1" title="Adds a category: for spending, for transfers, or as a reason to exclude." "New category"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Category"
+      th.right scope="col" "Transactions"
+      th scope="col" "Kind"
+      th scope="col" "State"
+      th.end
+    tbody
+     tr.group
+      th colspan="5" scope="colgroup" "Excluded"
+     tr.data.opens data-row="21"
+      td "Reimbursed"
+      td.right "1"
+      td.s-muted "Excluded"
+      td
+      td.end
+       button.menu type="button" aria-label="Actions for Reimbursed" data-do="menu:21" "…"
+     tr.data.opens data-row="22"
+      td "Points"
+      td.right "1"
+      td.s-muted "Excluded"
+      td
+      td.end
+       button.menu type="button" aria-label="Actions for Points" data-do="menu:22" "…"
+     tr.group
+      th colspan="5" scope="colgroup" "Lifestyle"
+     tr.data.opens data-row="12"
+      td "Dining Out"
+      td.right "111"
+      td "Expense"
+      td
+      td.end
+       button.menu type="button" aria-label="Actions for Dining Out" data-do="menu:12" "…"
+     tr.data.opens data-row="13"
+      td "Entertainment"
+      td.right "0"
+      td "Expense"
+      td
+      td.end
+       button.menu type="button" aria-label="Actions for Entertainment" data-do="menu:13" "…"
+     tr.data.opens data-row="14"
+      td "Travel"
+      td.right "0"
+      td "Expense"
+      td
+      td.end
+       button.menu type="button" aria-label="Actions for Travel" data-do="menu:14" "…"
+     tr.data.opens data-row="15"
+      td "Shopping"
+      td.right "0"
+      td "Expense"
+      td
+      td.end
+       button.menu type="button" aria-label="Actions for Shopping" data-do="menu:15" "…"
+     tr.data.opens data-row="16"
+      td "Clothing"
+      td.right "0"
+      td "Expense"
+      td
+      td.end
+       button.menu type="button" aria-label="Actions for Clothing" data-do="menu:16" "…"
+     tr.data.opens data-row="17"
+      td "Electronics and Software"
+      td.right "0"
+      td "Expense"
+      td
+      td.end
+       button.menu type="button" aria-label="Actions for Electronics and Software" data-do="menu:17" "…"
+     tr.data.opens data-row="18"
+      td "Gifts and Donations"
+      td.right "0"
+      td "Expense"
+      td
+      td.end
+       button.menu type="button" aria-label="Actions for Gifts and Donations" data-do="menu:18" "…"
+     tr.data.opens data-row="19"
+      td "Miscellaneous"
+      td.right "0"
+      td "Expense"
+      td
+      td.end
+       button.menu type="button" aria-label="Actions for Miscellaneous" data-do="menu:19" "…"
+     tr.data.opens data-row="23"
+      td.s-muted "Film Club"
+      td.right.s-muted "0"
+      td.s-muted "Expense"
+      td.s-muted "Archived"
+      td.end
+       button.menu type="button" aria-label="Actions for Film Club" data-do="menu:23" "…"
+     tr.group
+      th colspan="5" scope="colgroup" "Living"
+     tr.data.opens data-row="1"
+      td "Housing"
+      td.right "1"
+      td "Expense"
+      td
+      td.end
+       button.menu type="button" aria-label="Actions for Housing" data-do="menu:1" "…"
+     tr.data.opens data-row="2"
+      td "Property Taxes"
+      td.right "0"
+      td "Expense"
+      td
+      td.end
+       button.menu type="button" aria-label="Actions for Property Taxes" data-do="menu:2" "…"
+     tr.data.opens data-row="3"
+      td "Insurance"
+      td.right "0"
+      td "Expense"
+      td
+      td.end
+       button.menu type="button" aria-label="Actions for Insurance" data-do="menu:3" "…"
+     tr.data.opens data-row="4"
+      td "Utilities"
+      td.right "0"
+      td "Expense"
+      td
+      td.end
+       button.menu type="button" aria-label="Actions for Utilities" data-do="menu:4" "…"
+     tr.data.opens data-row="5"
+      td "Groceries"
+      td.right "88"
+      td "Expense"
+      td
+      td.end
+       button.menu type="button" aria-label="Actions for Groceries" data-do="menu:5" "…"
+     tr.data.opens data-row="6"
+      td "Health"
+      td.right "0"
+      td "Expense"
+      td
+      td.end
+       button.menu type="button" aria-label="Actions for Health" data-do="menu:6" "…"
+     tr.data.opens data-row="7"
+      td "Home Care"
+      td.right "0"
+      td "Expense"
+      td
+      td.end
+       button.menu type="button" aria-label="Actions for Home Care" data-do="menu:7" "…"
+     tr.data.opens data-row="8"
+      td "Home Services"
+      td.right "0"
+      td "Expense"
+      td
+      td.end
+       button.menu type="button" aria-label="Actions for Home Services" data-do="menu:8" "…"
+     tr.data.opens data-row="9"
+      td "Car"
+      td.right "0"
+      td "Expense"
+      td
+      td.end
+       button.menu type="button" aria-label="Actions for Car" data-do="menu:9" "…"
+     tr.data.opens data-row="10"
+      td "Subscriptions"
+      td.right "2"
+      td "Expense"
+      td
+      td.end
+       button.menu type="button" aria-label="Actions for Subscriptions" data-do="menu:10" "…"
+     tr.data.opens data-row="11"
+      td "Taxes"
+      td.right "0"
+      td "Expense"
+      td
+      td.end
+       button.menu type="button" aria-label="Actions for Taxes" data-do="menu:11" "…"
+     tr.group
+      th colspan="5" scope="colgroup" "Transfers"
+     tr.data.opens data-row="20"
+      td "Account Transfers"
+      td.right "28"
+      td.s-muted "Transfer"
+      td
+      td.end
+       button.menu type="button" aria-label="Actions for Account Transfers" data-do="menu:20" "…"
+ footer
+  p.status
+   span "23 categories, 1 archived"
+== 1280 ==
+as at 800

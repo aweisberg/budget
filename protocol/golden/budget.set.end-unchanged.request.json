@@ -1,0 +1,11 @@
+{
+  "jsonrpc": "2.0",
+  "id": 286,
+  "method": "budget.set",
+  "params": {
+    "month": "2023-03",
+    "ref": {"category": 12},
+    "values": {"amount": "", "per": "month", "month": "2023-07", "keeps": "month", "end": true},
+    "client": {"protocol": 1, "kind": "tui", "size": "regular"}
+  }
+}

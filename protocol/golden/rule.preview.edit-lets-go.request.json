@@ -1,0 +1,26 @@
+{
+  "jsonrpc": "2.0",
+  "id": 217,
+  "method": "rule.preview",
+  "params": {
+    "ref": {"rule": 5},
+    "values": {
+      "field1": "merchant",
+      "op1": "ends_with",
+      "value1": " AUTOPAY",
+      "field2": "account",
+      "op2": "equals",
+      "value2": "bofa-checking",
+      "field3": "description",
+      "op3": "contains",
+      "value3": "ID:4",
+      "field4": "",
+      "op4": "contains",
+      "value4": "",
+      "category": "20",
+      "merchant": "",
+      "note": ""
+    },
+    "client": {"protocol": 1, "kind": "tui", "size": "regular"}
+  }
+}

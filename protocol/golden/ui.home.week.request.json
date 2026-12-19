@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 406,
+  "method": "ui.home",
+  "params": {"from": "2024-08-12", "to": "2024-08-18", "client": {"protocol": 1, "kind": "tui", "size": "regular"}}
+}

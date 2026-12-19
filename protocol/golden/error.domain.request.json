@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 25,
+  "method": "demo.fail",
+  "params": {"kind": "domain", "client": {"protocol": 1, "kind": "tui", "size": "regular"}}
+}

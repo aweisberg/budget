@@ -1,0 +1,29 @@
+golden: ui.home.nothing-categorized.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Budget  March 2026                                                                                                                          |
+|  Spending $119.44   Uncategorized $119.44 (6 transactions)                                                                                 |
+|                                                                                                                                            |
+|  To give the uncategorized a category, open Uncategorized or Patterns.                                                                     |
+|                                                                                                                                            |
+|  No budget is set for March 2026. To set one, open Budget and choose New budget.                                                           |
+|                                                                                                                                            |
+|  Accounts                                                                                                                                  |
+|  Account                                                             Transactions  Dates                        Last import           Files|
+|> BofA Checking                                                                  0  No transactions              —                          |
+|  Citi Card                                                                      0  No transactions              —                          |
+|  Robinhood Card                                                                 7  Mar 16, 2026 – Mar 30, 2026  Nov 2, 2026, 9:00 AM       |
+|  Apple Card                                                                     0  No transactions              —                          |
+|  Citi Card 2                                                                    0  No transactions              —                          |
+|                                                                                                                                            |
+|  Transactions 7   Uncategorized, all months 6   Files 1   Files needing attention 0                                                        |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|u Import files  b Budget  t All transactions  p Period  s Spending  z Uncategorized  / Search  enter Open  a Look ahead  ? help             |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

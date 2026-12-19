@@ -1,0 +1,38 @@
+{
+  "jsonrpc": "2.0",
+  "id": 5,
+  "result": {
+    "nav": "none",
+    "form": {
+      "title": "Categorize",
+      "text": ["Corner Bakery -$12.50"],
+      "fields": [
+        {"name": "note", "label": "Note", "type": "text", "value": "", "required": false},
+        {
+          "name": "category",
+          "label": "Category",
+          "type": "choice",
+          "value": "food",
+          "options": [{"value": "food", "label": "Food", "hint": "most likely"}, {"value": "fun", "label": "Fun"}],
+          "required": true
+        },
+        {"name": "all", "label": "Apply to similar", "type": "toggle", "value": true, "required": true},
+        {"name": "amount", "label": "Amount", "type": "money", "value": "12.50", "required": true},
+        {"name": "month", "label": "Month", "type": "month", "value": "2026-03", "required": true},
+        {
+          "name": "date",
+          "label": "Date",
+          "type": "date",
+          "value": "2026-02-30",
+          "required": true,
+          "error": "Not a date."
+        },
+        {"name": "file", "label": "File", "type": "file", "required": false}
+      ],
+      "submit": {"method": "txn.categorize", "params": {"ref": {"txn": "t1"}}},
+      "submit_label": "Save",
+      "destructive": true
+    },
+    "message": {"level": "info", "text": "Pick a category."}
+  }
+}

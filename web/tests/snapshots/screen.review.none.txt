@@ -1,0 +1,16 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Claude's review of the rules"
+ nav.actions aria-label="Actions"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-strong "No review waits."
+   p.s-muted "Claude reviews the rules when you ask it to, from the rules screen."
+ footer
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

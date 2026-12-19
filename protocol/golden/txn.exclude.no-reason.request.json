@@ -1,0 +1,10 @@
+{
+  "jsonrpc": "2.0",
+  "id": 164,
+  "method": "txn.exclude",
+  "params": {
+    "ref": {"txn": "tnknfuph4utrto4sb7owq2k2h"},
+    "values": {"reason": "", "note": "Split with Dana"},
+    "client": {"protocol": 1, "kind": "tui", "size": "regular"}
+  }
+}

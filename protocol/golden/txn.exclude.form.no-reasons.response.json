@@ -1,0 +1,23 @@
+{
+  "jsonrpc": "2.0",
+  "id": 163,
+  "result": {
+    "nav": "none",
+    "form": {
+      "title": "Exclude",
+      "text": [
+        {"text": "Gold Annual Subscription · Mar 16, 2026 · -$50.00", "style": "strong"},
+        {
+          "text": "There is no excluded category to give as the reason. Add one on the categories screen, of kind excluded, then exclude this transaction.",
+          "style": "warn"
+        }
+      ],
+      "fields": [
+        {"name": "reason", "label": "Reason", "type": "choice", "options": [], "required": true},
+        {"name": "note", "label": "Note", "type": "text", "value": "", "required": false}
+      ],
+      "submit": {"method": "txn.exclude", "params": {"ref": {"txn": "txi43n42qlajyajufevh542af"}}},
+      "submit_label": "Exclude"
+    }
+  }
+}

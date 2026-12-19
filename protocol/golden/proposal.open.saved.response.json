@@ -1,0 +1,160 @@
+{
+  "jsonrpc": "2.0",
+  "id": 456,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.rule", "params": {"ref": {"rule": 9}}},
+      "title": "Rule 3",
+      "blocks": [
+        {
+          "type": "detail",
+          "groups": [
+            {"items": [{"label": "When", "value": "description contains “SAFOJEKILES”"}]},
+            {
+              "title": "Sets",
+              "items": [
+                {"label": "Category", "value": {"text": "Left as it is", "style": "muted"}},
+                {"label": "Merchant name", "value": "Safojekiles"}
+              ]
+            },
+            {
+              "title": "Now",
+              "items": [
+                {"label": "State", "value": "Enabled"},
+                {"label": "Position", "value": "3 of 12"},
+                {"label": "Names", "value": "12 transactions"},
+                {"label": "Added", "value": "Nov 1, 2026, 7:00 AM"}
+              ]
+            }
+          ]
+        },
+        {"type": "text", "lines": [{"text": "Transactions it decides now", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {"name": "merchant", "title": "Merchant", "role": "title", "priority": 1, "align": "left", "elastic": true},
+            {"name": "amount", "title": "Amount", "role": "value", "priority": 2, "align": "right"},
+            {"name": "category", "title": "Category", "role": "subtitle", "priority": 3, "align": "left"},
+            {"name": "date", "title": "Date", "role": "status", "priority": 4, "align": "left"},
+            {"name": "gives", "title": "The rule gives", "role": "meta", "priority": 5, "align": "left"},
+            {"name": "account", "title": "Account", "role": "meta", "priority": 6, "align": "left"},
+            {
+              "name": "statement",
+              "title": "Statement text",
+              "role": "meta",
+              "priority": 7,
+              "align": "left",
+              "elastic": true
+            }
+          ],
+          "rows": [
+            {
+              "id": "turvtpovcfjpz2d55wqogdkvr",
+              "kind": "data",
+              "cells": ["Safojekiles", "-$32.35", "Groceries", "Sep 22, 2023", "Name", "Apple Card", "Safojekiles"],
+              "ref": {"txn": "turvtpovcfjpz2d55wqogdkvr"}
+            },
+            {
+              "id": "t2lkpgmkctzzjmv47bsqplt7t",
+              "kind": "data",
+              "cells": ["Safojekiles", "-$73.58", "Groceries", "Sep 21, 2023", "Name", "Apple Card", "Safojekiles"],
+              "ref": {"txn": "t2lkpgmkctzzjmv47bsqplt7t"}
+            },
+            {
+              "id": "tsqdtbisu4o6ngab4rw6t4qdw",
+              "kind": "data",
+              "cells": ["Safojekiles", "-$92.25", "Groceries", "Jul 28, 2023", "Name", "Apple Card", "Safojekiles"],
+              "ref": {"txn": "tsqdtbisu4o6ngab4rw6t4qdw"}
+            },
+            {
+              "id": "tk5ymu66xeqacvhelgu6qdwou",
+              "kind": "data",
+              "cells": ["Safojekiles", "-$47.52", "Groceries", "Jul 20, 2023", "Name", "Apple Card", "Safojekiles"],
+              "ref": {"txn": "tk5ymu66xeqacvhelgu6qdwou"}
+            },
+            {
+              "id": "tikpcgd5kegsunojvxbzmbn4s",
+              "kind": "data",
+              "cells": ["Safojekiles", "-$61.13", "Groceries", "Jul 7, 2023", "Name", "Apple Card", "Safojekiles"],
+              "ref": {"txn": "tikpcgd5kegsunojvxbzmbn4s"}
+            },
+            {
+              "id": "triedyd57i4ks7rnrmuzpueqo",
+              "kind": "data",
+              "cells": ["Safojekiles", "-$69.45", "Groceries", "Jun 24, 2023", "Name", "Apple Card", "Safojekiles"],
+              "ref": {"txn": "triedyd57i4ks7rnrmuzpueqo"}
+            },
+            {
+              "id": "t2miacus2xfhpm377uoz2jjfz",
+              "kind": "data",
+              "cells": ["Safojekiles", "-$17.99", "Groceries", "Jun 18, 2023", "Name", "Apple Card", "Safojekiles"],
+              "ref": {"txn": "t2miacus2xfhpm377uoz2jjfz"}
+            },
+            {
+              "id": "tjs6a54kmqls4z4ohj7zqcxlx",
+              "kind": "data",
+              "cells": ["Safojekiles", "-$84.36", "Groceries", "Jun 10, 2023", "Name", "Apple Card", "Safojekiles"],
+              "ref": {"txn": "tjs6a54kmqls4z4ohj7zqcxlx"}
+            },
+            {
+              "id": "t4v4lfatbnn3uuyfjjk3ioift",
+              "kind": "data",
+              "cells": ["Safojekiles", "-$18.66", "Groceries", "May 21, 2023", "Name", "Apple Card", "Safojekiles"],
+              "ref": {"txn": "t4v4lfatbnn3uuyfjjk3ioift"}
+            },
+            {
+              "id": "tdo57qqz6fxztru6ida2gbu4a",
+              "kind": "data",
+              "cells": ["Safojekiles", "-$98.07", "Groceries", "Apr 8, 2023", "Name", "Apple Card", "Safojekiles"],
+              "ref": {"txn": "tdo57qqz6fxztru6ida2gbu4a"}
+            },
+            {
+              "id": "t4bt7zfddwwwz7ypoegbta36e",
+              "kind": "data",
+              "cells": ["Safojekiles", "-$21.30", "Groceries", "Mar 16, 2023", "Name", "Apple Card", "Safojekiles"],
+              "ref": {"txn": "t4bt7zfddwwwz7ypoegbta36e"}
+            },
+            {
+              "id": "tbvci2bnxlakuxgsnqqitsxem",
+              "kind": "data",
+              "cells": ["Safojekiles", "-$25.34", "Groceries", "Mar 5, 2023", "Name", "Apple Card", "Safojekiles"],
+              "ref": {"txn": "tbvci2bnxlakuxgsnqqitsxem"}
+            }
+          ],
+          "select": "row",
+          "empty_text": "No transaction, as things stand."
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Open",
+          "hint": "Shows the transaction in full: its source, its history and what can be changed.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.transaction", "params": {}}
+        },
+        {
+          "id": "edit",
+          "label": "Edit",
+          "hint": "Changes the rule's conditions or what it sets; you see the effect before saving.",
+          "role": "normal",
+          "key": "e",
+          "scope": "screen",
+          "call": {"method": "rule.form", "params": {"ref": {"rule": 9}}}
+        },
+        {
+          "id": "toggle",
+          "label": "Enable or disable",
+          "hint": "Switches the rule off without deleting it, or on again.",
+          "role": "normal",
+          "key": "o",
+          "scope": "screen",
+          "call": {"method": "rule.toggle", "params": {"ref": {"rule": 9}}}
+        }
+      ]
+    }
+  }
+}

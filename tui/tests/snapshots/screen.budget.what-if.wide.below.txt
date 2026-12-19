@@ -1,0 +1,19 @@
+golden: screen.budget.what-if.wide.response.json, keys: end end
+
+140 x 14
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Budget  March 2023                                                                                                                          |
+|  Category                                                                           Budget  Rolled over  Available    Spent      Left  Used|
+|> Subscriptions                                                                      $15.00       $15.00     $30.00    $0.00    $30.00    0%|
+|  Total                                                                             $435.00     -$163.66    $271.34  $599.30  -$327.96  221%|
+|                                                                                                                                            |
+|  Film Club is archived and still has a budget. Choose Set budget on its row to end it.                                                     |
+|                                                                                                                                            |
+|  Without 3 what-ifs ($264.97)                                                                                                              |
+|  Category                                                                                                                Left  Without them|
+|  Dining Out                                                                                                           -$80.58         $6.21|
+|  Groceries                                                                                                           -$297.38      -$119.20|
+|  Total                                                                                                               -$327.96       -$62.99|
+|enter Transactions  p Period  [ Earlier  ] Later  e Set budget  + New budget  t Set total  a Look ahead  S Spread purchases  ? help         |
+|4 budgets, 2 overspent                                                                                                                      |
++--------------------------------------------------------------------------------------------------------------------------------------------+

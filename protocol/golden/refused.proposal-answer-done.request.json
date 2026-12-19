@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 502,
+  "method": "proposal.answer.form",
+  "params": {"ref": {"question": 3}, "client": {"protocol": 1, "kind": "tui", "size": "regular"}}
+}

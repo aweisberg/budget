@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": 357,
+  "method": "screen.transactions.more",
+  "params": {
+    "from": "2023-01-01",
+    "to": "2023-12-31",
+    "sort": "date",
+    "after": 5,
+    "client": {"protocol": 1, "kind": "tui", "size": "regular"}
+  }
+}

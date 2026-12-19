@@ -1,0 +1,1089 @@
+{
+  "jsonrpc": "2.0",
+  "id": 145,
+  "result": {
+    "nav": "replace",
+    "screen": {
+      "source": {
+        "method": "screen.transactions",
+        "params": {
+          "from": "2024-06-06",
+          "to": "2024-11-30",
+          "account": "citi-card",
+          "search": true,
+          "kind": "spend",
+          "amount_from": 2500,
+          "sort": "amount",
+          "statement_text": true
+        }
+      },
+      "title": "Transactions",
+      "subtitle": "Search · Jun 6, 2024 – Nov 30, 2024 · Citi Card · Spend · $25.00 or more · statement text",
+      "blocks": [
+        {
+          "type": "list",
+          "fields": [
+            {
+              "name": "merchant",
+              "title": "Statement text",
+              "role": "title",
+              "priority": 1,
+              "align": "left",
+              "elastic": true,
+              "sort": {
+                "hint": "Sorts the list by statement text, A to Z.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {
+                    "from": "2024-06-06",
+                    "to": "2024-11-30",
+                    "account": "citi-card",
+                    "search": true,
+                    "kind": "spend",
+                    "amount_from": 2500,
+                    "sort": "merchant",
+                    "statement_text": true,
+                    "nav": "replace"
+                  }
+                }
+              }
+            },
+            {
+              "name": "amount",
+              "title": "Amount",
+              "role": "value",
+              "priority": 2,
+              "align": "right",
+              "sort": {
+                "hint": "Sorts the list by amount, largest charge last.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {
+                    "from": "2024-06-06",
+                    "to": "2024-11-30",
+                    "account": "citi-card",
+                    "search": true,
+                    "kind": "spend",
+                    "amount_from": 2500,
+                    "sort": "amount",
+                    "reversed": true,
+                    "statement_text": true,
+                    "nav": "replace"
+                  }
+                }
+              },
+              "sorted": "ascending"
+            },
+            {
+              "name": "kind",
+              "title": "Kind",
+              "role": "meta",
+              "priority": 5,
+              "align": "left",
+              "sort": {
+                "hint": "Sorts the list by kind, spends first.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {
+                    "from": "2024-06-06",
+                    "to": "2024-11-30",
+                    "account": "citi-card",
+                    "search": true,
+                    "kind": "spend",
+                    "amount_from": 2500,
+                    "sort": "kind",
+                    "statement_text": true,
+                    "nav": "replace"
+                  }
+                }
+              }
+            },
+            {
+              "name": "category",
+              "title": "Category",
+              "role": "subtitle",
+              "priority": 3,
+              "align": "left",
+              "sort": {
+                "hint": "Sorts the list by category, A to Z.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {
+                    "from": "2024-06-06",
+                    "to": "2024-11-30",
+                    "account": "citi-card",
+                    "search": true,
+                    "kind": "spend",
+                    "amount_from": 2500,
+                    "sort": "category",
+                    "statement_text": true,
+                    "nav": "replace"
+                  }
+                }
+              }
+            },
+            {
+              "name": "date",
+              "title": "Date",
+              "role": "status",
+              "priority": 4,
+              "align": "left",
+              "sort": {
+                "hint": "Sorts the list by date, newest first.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {
+                    "from": "2024-06-06",
+                    "to": "2024-11-30",
+                    "account": "citi-card",
+                    "search": true,
+                    "kind": "spend",
+                    "amount_from": 2500,
+                    "sort": "date",
+                    "statement_text": true,
+                    "nav": "replace"
+                  }
+                }
+              }
+            },
+            {
+              "name": "account",
+              "title": "Account",
+              "role": "meta",
+              "priority": 6,
+              "align": "left",
+              "sort": {
+                "hint": "Sorts the list by account, A to Z.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {
+                    "from": "2024-06-06",
+                    "to": "2024-11-30",
+                    "account": "citi-card",
+                    "search": true,
+                    "kind": "spend",
+                    "amount_from": 2500,
+                    "sort": "account",
+                    "statement_text": true,
+                    "nav": "replace"
+                  }
+                }
+              }
+            },
+            {
+              "name": "description",
+              "title": "Description",
+              "role": "meta",
+              "priority": 7,
+              "align": "left",
+              "elastic": true,
+              "sort": {
+                "hint": "Sorts the list by description, A to Z.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {
+                    "from": "2024-06-06",
+                    "to": "2024-11-30",
+                    "account": "citi-card",
+                    "search": true,
+                    "kind": "spend",
+                    "amount_from": 2500,
+                    "sort": "description",
+                    "statement_text": true,
+                    "nav": "replace"
+                  }
+                }
+              }
+            }
+          ],
+          "rows": [
+            {
+              "id": "tbt7htfy2lquveq6drewwhyno",
+              "kind": "data",
+              "cells": [
+                "ZERESOCA AL 7597858995 PU",
+                "-$908.52",
+                "Spend",
+                "Uncategorized",
+                "Oct 6",
+                "Citi Card",
+                "ZERESOCA AL 7597858995 PU null XXXXXXXXXXXX3860"
+              ],
+              "ref": {"txn": "tbt7htfy2lquveq6drewwhyno"}
+            },
+            {
+              "id": "teg4dn7wtokvzpm6ik7sywdbe",
+              "kind": "data",
+              "cells": [
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO",
+                "-$621.77",
+                "Spend",
+                "Uncategorized",
+                "Nov 20",
+                "Citi Card",
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+              ],
+              "ref": {"txn": "teg4dn7wtokvzpm6ik7sywdbe"}
+            },
+            {
+              "id": "thgb2iorwfbvumxmiacl2epqd",
+              "kind": "data",
+              "cells": [
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO",
+                "-$621.77",
+                "Spend",
+                "Uncategorized",
+                "Nov 6",
+                "Citi Card",
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+              ],
+              "ref": {"txn": "thgb2iorwfbvumxmiacl2epqd"}
+            },
+            {
+              "id": "te5auixlkqvpagycs3yuhgv3f",
+              "kind": "data",
+              "cells": [
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO",
+                "-$621.77",
+                "Spend",
+                "Uncategorized",
+                "Oct 23",
+                "Citi Card",
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+              ],
+              "ref": {"txn": "te5auixlkqvpagycs3yuhgv3f"}
+            },
+            {
+              "id": "t7s43d6d7bk7icj6hvde4btil",
+              "kind": "data",
+              "cells": [
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO",
+                "-$621.77",
+                "Spend",
+                "Uncategorized",
+                "Oct 9",
+                "Citi Card",
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+              ],
+              "ref": {"txn": "t7s43d6d7bk7icj6hvde4btil"}
+            },
+            {
+              "id": "tbczelaorweyxb725osd5tfxl",
+              "kind": "data",
+              "cells": [
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO",
+                "-$621.77",
+                "Spend",
+                "Uncategorized",
+                "Sep 11",
+                "Citi Card",
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+              ],
+              "ref": {"txn": "tbczelaorweyxb725osd5tfxl"}
+            },
+            {
+              "id": "tipsbjc7l3pkjabnzrii3cvw4",
+              "kind": "data",
+              "cells": [
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO",
+                "-$621.77",
+                "Spend",
+                "Uncategorized",
+                "Aug 28",
+                "Citi Card",
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+              ],
+              "ref": {"txn": "tipsbjc7l3pkjabnzrii3cvw4"}
+            },
+            {
+              "id": "t662lwqfymnpzd6aldm6lmzod",
+              "kind": "data",
+              "cells": [
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO",
+                "-$621.77",
+                "Spend",
+                "Housing",
+                "Aug 14",
+                "Citi Card",
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+              ],
+              "ref": {"txn": "t662lwqfymnpzd6aldm6lmzod"}
+            },
+            {
+              "id": "trauwwf6r7nm5tuagmigw36rh",
+              "kind": "data",
+              "cells": [
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO",
+                "-$621.77",
+                "Spend",
+                "Uncategorized",
+                "Jul 31",
+                "Citi Card",
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+              ],
+              "ref": {"txn": "trauwwf6r7nm5tuagmigw36rh"}
+            },
+            {
+              "id": "t5enrnuzi65dlytrn5vppwg7q",
+              "kind": "data",
+              "cells": [
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO",
+                "-$621.77",
+                "Spend",
+                "Uncategorized",
+                "Jul 17",
+                "Citi Card",
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+              ],
+              "ref": {"txn": "t5enrnuzi65dlytrn5vppwg7q"}
+            },
+            {
+              "id": "tphtl7h2of5j555wpc6znytza",
+              "kind": "data",
+              "cells": [
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO",
+                "-$621.77",
+                "Spend",
+                "Uncategorized",
+                "Jul 3",
+                "Citi Card",
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+              ],
+              "ref": {"txn": "tphtl7h2of5j555wpc6znytza"}
+            },
+            {
+              "id": "tkdz46loh5bzuthdkvn2cjlbp",
+              "kind": "data",
+              "cells": [
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO",
+                "-$621.77",
+                "Spend",
+                "Uncategorized",
+                "Jun 19",
+                "Citi Card",
+                "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+              ],
+              "ref": {"txn": "tkdz46loh5bzuthdkvn2cjlbp"}
+            },
+            {
+              "id": "tnuvu2nr6tl7ynhmcjpxsijba",
+              "kind": "data",
+              "cells": [
+                "ROZE & LIBO DIKOMO AGI CAZOKUBEJ PU",
+                "-$530.03",
+                "Spend",
+                "Uncategorized",
+                "Nov 5",
+                "Citi Card",
+                "ROZE & LIBO DIKOMO AGI CAZOKUBEJ PU null XXXXXXXXXXXX5237"
+              ],
+              "ref": {"txn": "tnuvu2nr6tl7ynhmcjpxsijba"}
+            },
+            {
+              "id": "t3y3yglr3ko7drcdeahteazbr",
+              "kind": "data",
+              "cells": [
+                "ROZE & LIBO DIKOMO AGI CAZOKUBEJ PU",
+                "-$530.03",
+                "Spend",
+                "Uncategorized",
+                "Jun 8",
+                "Citi Card",
+                "ROZE & LIBO DIKOMO AGI CAZOKUBEJ PU null XXXXXXXXXXXX5237"
+              ],
+              "ref": {"txn": "t3y3yglr3ko7drcdeahteazbr"}
+            },
+            {
+              "id": "tb7y3zpmbc45wrnnuassk7lfl",
+              "kind": "data",
+              "cells": [
+                "DOJABU, NIG 5287432052 MU",
+                "-$183.15",
+                "Spend",
+                "Uncategorized",
+                "Jun 12",
+                "Citi Card",
+                "DOJABU, NIG 5287432052 MU"
+              ],
+              "ref": {"txn": "tb7y3zpmbc45wrnnuassk7lfl"}
+            },
+            {
+              "id": "t2edprjd4l5pxhrherl64fxxs",
+              "kind": "data",
+              "cells": [
+                "GU UPIRUTO IBIMIKO KU",
+                "-$148.04",
+                "Spend",
+                "Uncategorized",
+                "Jul 29",
+                "Citi Card",
+                "GU UPIRUTO IBIMIKO KU null XXXXXXXXXXXX1950"
+              ],
+              "ref": {"txn": "t2edprjd4l5pxhrherl64fxxs"}
+            },
+            {
+              "id": "tperfnee64q26ftuxp4rogk6i",
+              "kind": "data",
+              "cells": [
+                "GAGEHIMELERU AGI CAZOKUBEJ PU ×2",
+                "-$98.36",
+                "Spend",
+                "Uncategorized",
+                "Sep 17",
+                "Citi Card",
+                "GAGEHIMELERU AGI CAZOKUBEJ PU null XXXXXXXXXXXX7723"
+              ],
+              "ref": {"txn": "tperfnee64q26ftuxp4rogk6i"}
+            },
+            {
+              "id": "tler7f2kbtxhb6yetag3dappa",
+              "kind": "data",
+              "cells": [
+                "GAGEHIMELERU AGI CAZOKUBEJ PU ×2",
+                "-$98.36",
+                "Spend",
+                "Uncategorized",
+                "Sep 10",
+                "Citi Card",
+                "GAGEHIMELERU AGI CAZOKUBEJ PU null XXXXXXXXXXXX7723"
+              ],
+              "ref": {"txn": "tler7f2kbtxhb6yetag3dappa"}
+            },
+            {
+              "id": "ttbnzgycedh3xuc4jdigdgr2y",
+              "kind": "data",
+              "cells": [
+                "GAGEHIMELERU AGI CAZOKUBEJ PU ×2",
+                "-$98.36",
+                "Spend",
+                "Uncategorized",
+                "Aug 20",
+                "Citi Card",
+                "GAGEHIMELERU AGI CAZOKUBEJ PU null XXXXXXXXXXXX7723"
+              ],
+              "ref": {"txn": "ttbnzgycedh3xuc4jdigdgr2y"}
+            },
+            {
+              "id": "tfxnsikghiacrgkhsisvx2cnb",
+              "kind": "data",
+              "cells": [
+                "GAGEHIMELERU AGI CAZOKUBEJ PU ×2",
+                "-$98.36",
+                "Spend",
+                "Uncategorized",
+                "Aug 13",
+                "Citi Card",
+                "GAGEHIMELERU AGI CAZOKUBEJ PU null XXXXXXXXXXXX7723"
+              ],
+              "ref": {"txn": "tfxnsikghiacrgkhsisvx2cnb"}
+            },
+            {
+              "id": "tntswn62oo53q6vp6vry3tew2",
+              "kind": "data",
+              "cells": [
+                "GAGEHIMELERU AGI CAZOKUBEJ PU ×2",
+                "-$98.36",
+                "Spend",
+                "Uncategorized",
+                "Jul 30",
+                "Citi Card",
+                "GAGEHIMELERU AGI CAZOKUBEJ PU null XXXXXXXXXXXX7723"
+              ],
+              "ref": {"txn": "tntswn62oo53q6vp6vry3tew2"}
+            },
+            {
+              "id": "teithw5u2l7j7ziq3mitpf7nu",
+              "kind": "data",
+              "cells": [
+                "GAGEHIMELERU AGI CAZOKUBEJ PU ×2",
+                "-$98.36",
+                "Spend",
+                "Uncategorized",
+                "Jul 16",
+                "Citi Card",
+                "GAGEHIMELERU AGI CAZOKUBEJ PU null XXXXXXXXXXXX7723"
+              ],
+              "ref": {"txn": "teithw5u2l7j7ziq3mitpf7nu"}
+            },
+            {
+              "id": "tqijkef6iulzxydoospv4nslq",
+              "kind": "data",
+              "cells": [
+                "GAGEHIMELERU AGI CAZOKUBEJ PU ×2",
+                "-$98.36",
+                "Spend",
+                "Uncategorized",
+                "Jun 18",
+                "Citi Card",
+                "GAGEHIMELERU AGI CAZOKUBEJ PU null XXXXXXXXXXXX7723"
+              ],
+              "ref": {"txn": "tqijkef6iulzxydoospv4nslq"}
+            },
+            {
+              "id": "tv2mpc6vxlehnm6e2nlypf6t4",
+              "kind": "data",
+              "cells": [
+                "GAGEHIMELERU AGI CAZOKUBEJ PU ×2",
+                "-$98.36",
+                "Spend",
+                "Uncategorized",
+                "Jun 11",
+                "Citi Card",
+                "GAGEHIMELERU AGI CAZOKUBEJ PU null XXXXXXXXXXXX7723"
+              ],
+              "ref": {"txn": "tv2mpc6vxlehnm6e2nlypf6t4"}
+            },
+            {
+              "id": "tcz5qdz7g7kc7role25chosdc",
+              "kind": "data",
+              "cells": [
+                "OZECI9*TEPI 3-458-331- AGI CAZOKUBEJ PU",
+                "-$93.06",
+                "Spend",
+                "Uncategorized",
+                "Sep 8",
+                "Citi Card",
+                "OZECI9*TEPI 3-458-331- AGI CAZOKUBEJ PU"
+              ],
+              "ref": {"txn": "tcz5qdz7g7kc7role25chosdc"}
+            },
+            {
+              "id": "tkp7cuflw74tk3scpv7naxwpo",
+              "kind": "data",
+              "cells": [
+                "VAPUBOJONUM TEVIGEN AGI ZUGIJ PU",
+                "-$88.85",
+                "Spend",
+                "Uncategorized",
+                "Jul 27",
+                "Citi Card",
+                "VAPUBOJONUM TEVIGEN AGI ZUGIJ PU"
+              ],
+              "ref": {"txn": "tkp7cuflw74tk3scpv7naxwpo"}
+            },
+            {
+              "id": "t7oqxcn5v3p7rki5moxw3hzfv",
+              "kind": "data",
+              "cells": [
+                "OVO*IDIBATO#317765374 KIPEP VE",
+                "-$83.56",
+                "Spend",
+                "Uncategorized",
+                "Jun 6",
+                "Citi Card",
+                "OVO*IDIBATO#317765374 KIPEP VE"
+              ],
+              "ref": {"txn": "t7oqxcn5v3p7rki5moxw3hzfv"}
+            },
+            {
+              "id": "tiiuudz4uqg2h7pllq3jmdovq",
+              "kind": "data",
+              "cells": [
+                "ZEBUMUS*SOHAFOTEP OKO UJOC ZUHI MU",
+                "-$82.05",
+                "Spend",
+                "Uncategorized",
+                "Nov 2",
+                "Citi Card",
+                "ZEBUMUS*SOHAFOTEP OKO UJOC ZUHI MU null XXXXXXXXXXXX7563"
+              ],
+              "ref": {"txn": "tiiuudz4uqg2h7pllq3jmdovq"}
+            },
+            {
+              "id": "tfpxzgagckv2ql7fveofxnrek",
+              "kind": "data",
+              "cells": [
+                "ZEBUMUS*SOHAFOTEP OKO UJOC ZUHI MU",
+                "-$82.05",
+                "Spend",
+                "Uncategorized",
+                "Oct 3",
+                "Citi Card",
+                "ZEBUMUS*SOHAFOTEP OKO UJOC ZUHI MU null XXXXXXXXXXXX7563"
+              ],
+              "ref": {"txn": "tfpxzgagckv2ql7fveofxnrek"}
+            },
+            {
+              "id": "tzq5sbet6vyxmv3emjk7u64fg",
+              "kind": "data",
+              "cells": [
+                "ZEBUMUS*SOHAFOTEP OKO UJOC ZUHI MU",
+                "-$82.05",
+                "Spend",
+                "Uncategorized",
+                "Sep 2",
+                "Citi Card",
+                "ZEBUMUS*SOHAFOTEP OKO UJOC ZUHI MU null XXXXXXXXXXXX7563"
+              ],
+              "ref": {"txn": "tzq5sbet6vyxmv3emjk7u64fg"}
+            },
+            {
+              "id": "tnknfuph4utrto4sb7owq2k2h",
+              "kind": "data",
+              "cells": [
+                "ZEBUMUS*SOHAFOTEP OKO UJOC ZUHI MU",
+                "-$82.05",
+                "Spend",
+                "Uncategorized",
+                "Aug 5",
+                "Citi Card",
+                "ZEBUMUS*SOHAFOTEP OKO UJOC ZUHI MU null XXXXXXXXXXXX7563"
+              ],
+              "ref": {"txn": "tnknfuph4utrto4sb7owq2k2h"}
+            },
+            {
+              "id": "tlneb2ywoaltzrt3vfkft6ls4",
+              "kind": "data",
+              "cells": [
+                "ZEBUMUS*SOHAFOTEP OKO UJOC ZUHI MU",
+                "-$82.05",
+                "Spend",
+                "Uncategorized",
+                "Jul 5",
+                "Citi Card",
+                "ZEBUMUS*SOHAFOTEP OKO UJOC ZUHI MU null XXXXXXXXXXXX7563"
+              ],
+              "ref": {"txn": "tlneb2ywoaltzrt3vfkft6ls4"}
+            },
+            {
+              "id": "tetpe4mimwflkkn6a2yxvgeex",
+              "kind": "data",
+              "cells": [
+                "FIVOP ARECA INAFEGEF - ZUVAN GEFURIH RO",
+                "-$80.89",
+                "Spend",
+                "Uncategorized",
+                "Oct 8",
+                "Citi Card",
+                "FIVOP ARECA INAFEGEF - ZUVAN GEFURIH RO"
+              ],
+              "ref": {"txn": "tetpe4mimwflkkn6a2yxvgeex"}
+            },
+            {
+              "id": "telgudqebdpfw3rfegxkuninj",
+              "kind": "data",
+              "cells": [
+                "MUDEZ Z1120317333864 ODOLURUP UK",
+                "-$71.39",
+                "Spend",
+                "Uncategorized",
+                "Sep 12",
+                "Citi Card",
+                "MUDEZ Z1120317333864 ODOLURUP UK null XXXXXXXXXXXX3033"
+              ],
+              "ref": {"txn": "telgudqebdpfw3rfegxkuninj"}
+            },
+            {
+              "id": "tv5etimw5nxoloobrjebdotw3",
+              "kind": "data",
+              "cells": [
+                "I-ATERA RO JOGOPOV RO",
+                "-$68.85",
+                "Spend",
+                "Uncategorized",
+                "Oct 3",
+                "Citi Card",
+                "I-ATERA RO JOGOPOV RO"
+              ],
+              "ref": {"txn": "tv5etimw5nxoloobrjebdotw3"}
+            },
+            {
+              "id": "tdq5balqe5opearv3csxomuj5",
+              "kind": "data",
+              "cells": [
+                "I-ATERA RO JOGOPOV RO",
+                "-$68.85",
+                "Spend",
+                "Uncategorized",
+                "Sep 15",
+                "Citi Card",
+                "I-ATERA RO JOGOPOV RO"
+              ],
+              "ref": {"txn": "tdq5balqe5opearv3csxomuj5"}
+            },
+            {
+              "id": "tnsizfo4bxlb3526rftq4f55k",
+              "kind": "data",
+              "cells": [
+                "VAPUBOJONUM AGI ZUGIJ PU",
+                "-$67.93",
+                "Spend",
+                "Uncategorized",
+                "Oct 30",
+                "Citi Card",
+                "VAPUBOJONUM AGI ZUGIJ PU"
+              ],
+              "ref": {"txn": "tnsizfo4bxlb3526rftq4f55k"}
+            },
+            {
+              "id": "t5eydwv7js3jpali6uhytz56e",
+              "kind": "data",
+              "cells": [
+                "VAPUBOJONUM TEVIGEN AGI ZUGIJ PU",
+                "-$61.31",
+                "Spend",
+                "Uncategorized",
+                "Jul 4",
+                "Citi Card",
+                "VAPUBOJONUM TEVIGEN AGI ZUGIJ PU"
+              ],
+              "ref": {"txn": "t5eydwv7js3jpali6uhytz56e"}
+            },
+            {
+              "id": "tnimwgn4n4r47cnvhyxvc2zv6",
+              "kind": "data",
+              "cells": [
+                "VAPUBOJONUM AGI ZUGIJ PU",
+                "-$60.65",
+                "Spend",
+                "Uncategorized",
+                "Sep 8",
+                "Citi Card",
+                "VAPUBOJONUM AGI ZUGIJ PU"
+              ],
+              "ref": {"txn": "tnimwgn4n4r47cnvhyxvc2zv6"}
+            },
+            {
+              "id": "tunbj7llaaufzu576trhngfuc",
+              "kind": "data",
+              "cells": [
+                "3JOZOSOJU HOPEFOJ ICI",
+                "-$58.94",
+                "Spend",
+                "Uncategorized",
+                "Jun 18",
+                "Citi Card",
+                "3JOZOSOJU HOPEFOJ ICI null XXXXXXXXXXXX4701"
+              ],
+              "ref": {"txn": "tunbj7llaaufzu576trhngfuc"}
+            },
+            {
+              "id": "tugx4dfon23vulumyrxqbmtym",
+              "kind": "data",
+              "cells": [
+                "VapuBojonum Tevigen Agi Zugij PU",
+                "-$58.38",
+                "Spend",
+                "Uncategorized",
+                "Jul 27",
+                "Citi Card",
+                "VapuBojonum Tevigen Agi Zugij PU null XXXXXXXXXXXX3640"
+              ],
+              "ref": {"txn": "tugx4dfon23vulumyrxqbmtym"}
+            },
+            {
+              "id": "tigpovp2d4tmewllob2iu4qdk",
+              "kind": "data",
+              "cells": [
+                "GAGEHIMELERU AGI CAZOKUBEJ PU ×1 of 2 ✎",
+                "-$49.18",
+                "Spend",
+                "Groceries",
+                "Aug 6",
+                "Citi Card",
+                "GAGEHIMELERU AGI CAZOKUBEJ PU null XXXXXXXXXXXX7723"
+              ],
+              "ref": {"txn": "tigpovp2d4tmewllob2iu4qdk"}
+            },
+            {
+              "id": "tfe7chki5gmz4fkwmhposr3la",
+              "kind": "data",
+              "cells": [
+                "GAGEHIMELERU AGI CAZOKUBEJ PU",
+                "-$49.18",
+                "Spend",
+                "Uncategorized",
+                "Jun 25",
+                "Citi Card",
+                "GAGEHIMELERU AGI CAZOKUBEJ PU null XXXXXXXXXXXX7723"
+              ],
+              "ref": {"txn": "tfe7chki5gmz4fkwmhposr3la"}
+            },
+            {
+              "id": "ty2crbsno34a5syvkwsvy66yt",
+              "kind": "data",
+              "cells": [
+                "GAGEHIMELERU AGI CAZOKUBEJ PU",
+                "-$49.18",
+                "Spend",
+                "Uncategorized",
+                "Jun 25",
+                "Citi Card",
+                "GAGEHIMELERU AGI CAZOKUBEJ PU"
+              ],
+              "ref": {"txn": "ty2crbsno34a5syvkwsvy66yt"}
+            },
+            {
+              "id": "tlrwm7qaikdzmgrylepejikd7",
+              "kind": "data",
+              "cells": [
+                "Ijofodi* Amavaponut Agi Cazokubej PU",
+                "-$48.58",
+                "Spend",
+                "Uncategorized",
+                "Oct 22",
+                "Citi Card",
+                "Ijofodi* Amavaponut Agi Cazokubej PU null XXXXXXXXXXXX3102"
+              ],
+              "ref": {"txn": "tlrwm7qaikdzmgrylepejikd7"}
+            },
+            {
+              "id": "tdgtvokptw5qyunhscmhtl2va",
+              "kind": "data",
+              "cells": [
+                "UBEMADARE HOBUJE ZAHUSO JODIKA VU",
+                "-$47.32",
+                "Spend",
+                "Uncategorized",
+                "Jul 27",
+                "Citi Card",
+                "UBEMADARE HOBUJE ZAHUSO JODIKA VU"
+              ],
+              "ref": {"txn": "tdgtvokptw5qyunhscmhtl2va"}
+            },
+            {
+              "id": "tvifgep63wsch4ivfnwhoygkh",
+              "kind": "data",
+              "cells": [
+                "VAPUBOJONUM AGI ZUGIJ PU",
+                "-$34.04",
+                "Spend",
+                "Uncategorized",
+                "Nov 10",
+                "Citi Card",
+                "VAPUBOJONUM AGI ZUGIJ PU"
+              ],
+              "ref": {"txn": "tvifgep63wsch4ivfnwhoygkh"}
+            },
+            {
+              "id": "toe3bjgyft6phcmwusaciiias",
+              "kind": "data",
+              "cells": [
+                "OBO-SOKE #2613 FANUZONARABO VI",
+                "-$30.85",
+                "Spend",
+                "Uncategorized",
+                "Jun 8",
+                "Citi Card",
+                "OBO-SOKE #2613 FANUZONARABO VI"
+              ],
+              "ref": {"txn": "toe3bjgyft6phcmwusaciiias"}
+            },
+            {
+              "id": "ttd376fd7tscsmh4ulgddwyzh",
+              "kind": "data",
+              "cells": [
+                "DAK* JIGULAM HOK FIGUJEH PU",
+                "-$27.16",
+                "Spend",
+                "Uncategorized",
+                "Sep 19",
+                "Citi Card",
+                "DAK* JIGULAM HOK FIGUJEH PU null XXXXXXXXXXXX1240"
+              ],
+              "ref": {"txn": "ttd376fd7tscsmh4ulgddwyzh"}
+            },
+            {
+              "kind": "total",
+              "cells": [
+                {"text": "Total", "style": "strong"},
+                {"text": "-$11,534.52", "style": "strong"},
+                "",
+                "",
+                "",
+                "",
+                ""
+              ]
+            }
+          ],
+          "select": "row",
+          "empty_text": "Nothing in Jun 6, 2024 – Nov 30, 2024 is what the search asks for."
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Open",
+          "hint": "Shows the transaction in full: its source, its history and what can be changed.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.transaction", "params": {}}
+        },
+        {
+          "id": "range",
+          "label": "Period",
+          "hint": "Chooses which month, year or dates this screen is about.",
+          "role": "normal",
+          "key": "p",
+          "scope": "screen",
+          "call": {
+            "method": "txn.range.form",
+            "params": {
+              "screen": {
+                "from": "2024-06-06",
+                "to": "2024-11-30",
+                "account": "citi-card",
+                "search": true,
+                "kind": "spend",
+                "amount_from": 2500,
+                "sort": "amount",
+                "statement_text": true
+              }
+            }
+          }
+        },
+        {
+          "id": "search",
+          "label": "Search",
+          "hint": "Finds transactions by text, account, category, kind, amount or date.",
+          "role": "normal",
+          "key": "/",
+          "scope": "screen",
+          "call": {
+            "method": "txn.search.form",
+            "params": {
+              "screen": {
+                "from": "2024-06-06",
+                "to": "2024-11-30",
+                "account": "citi-card",
+                "search": true,
+                "kind": "spend",
+                "amount_from": 2500,
+                "sort": "amount",
+                "statement_text": true,
+                "nav": "replace"
+              }
+            }
+          }
+        },
+        {
+          "id": "clear_search",
+          "label": "Clear search",
+          "hint": "Drops what was searched for and lists the whole period again.",
+          "role": "normal",
+          "key": "C",
+          "scope": "screen",
+          "call": {
+            "method": "screen.transactions",
+            "params": {
+              "from": "2024-06-06",
+              "to": "2024-11-30",
+              "sort": "amount",
+              "statement_text": true,
+              "nav": "replace"
+            }
+          }
+        },
+        {
+          "id": "categorize",
+          "label": "Categorize",
+          "hint": "Gives the transaction a category you choose, which then wins over the rules.",
+          "role": "normal",
+          "key": "c",
+          "scope": "row",
+          "call": {"method": "txn.categorize.form", "params": {}}
+        },
+        {
+          "id": "exclude",
+          "label": "Exclude",
+          "hint": "Leaves the transaction out of spending and budgets, for a reason you choose.",
+          "role": "normal",
+          "key": "x",
+          "scope": "row",
+          "call": {"method": "txn.exclude.form", "params": {}}
+        },
+        {
+          "id": "note",
+          "label": "Note",
+          "hint": "Writes a note of your own on the transaction, or clears the one it has.",
+          "role": "normal",
+          "key": "n",
+          "scope": "row",
+          "call": {"method": "txn.note.form", "params": {}}
+        },
+        {
+          "id": "spread",
+          "label": "Spread",
+          "hint": "Counts a purchase in equal monthly parts instead of all in the month it was bought.",
+          "role": "normal",
+          "key": "s",
+          "scope": "row",
+          "call": {"method": "txn.spread.form", "params": {}}
+        },
+        {
+          "id": "what_if",
+          "label": "What if",
+          "hint": "Marks the transaction to see totals as if it were not spent; again to unmark.",
+          "role": "normal",
+          "key": "w",
+          "scope": "row",
+          "call": {"method": "txn.whatif", "params": {}}
+        },
+        {
+          "id": "rule",
+          "label": "Rule from this",
+          "hint": "Starts a rule from this transaction's text; you see its effect before saving.",
+          "role": "normal",
+          "key": "+",
+          "scope": "row",
+          "call": {"method": "rule.form", "params": {}}
+        },
+        {
+          "id": "patterns",
+          "label": "Patterns",
+          "hint": "Groups uncategorized transactions by merchant, so one rule can settle each group.",
+          "role": "normal",
+          "key": "P",
+          "scope": "screen",
+          "call": {"method": "screen.patterns", "params": {}}
+        },
+        {
+          "id": "merchant_text",
+          "label": "Show merchant names",
+          "hint": "Lists each transaction by its merchant name instead of the text the bank wrote.",
+          "role": "normal",
+          "key": "v",
+          "scope": "screen",
+          "call": {
+            "method": "screen.transactions",
+            "params": {
+              "from": "2024-06-06",
+              "to": "2024-11-30",
+              "account": "citi-card",
+              "search": true,
+              "kind": "spend",
+              "amount_from": 2500,
+              "sort": "amount",
+              "nav": "replace"
+            }
+          }
+        },
+        {
+          "id": "sort",
+          "label": "Sort",
+          "hint": "Chooses the column the list is in the order of, and which way round.",
+          "role": "normal",
+          "key": "o",
+          "scope": "screen",
+          "call": {
+            "method": "txn.sort.form",
+            "params": {
+              "screen": {
+                "from": "2024-06-06",
+                "to": "2024-11-30",
+                "account": "citi-card",
+                "search": true,
+                "kind": "spend",
+                "amount_from": 2500,
+                "sort": "amount",
+                "statement_text": true
+              }
+            }
+          }
+        }
+      ],
+      "status": "49 transactions, by amount"
+    }
+  }
+}

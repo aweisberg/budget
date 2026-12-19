@@ -1,0 +1,128 @@
+== 390 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Budget"
+   p.subtitle "August 2022"
+  button.step.next type="button" data-do="action:3" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:5" title="Gives a category without a budget an amount to spend each month or year." "New budget"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:6" title="Sets what may be spent in a month in all; what budgets leave of it is discretionary." "Set total"
+  button.rest type="button" data-do="rest" "More"
+ main
+  section.stats
+   dl.tiles
+    div.tile title="What the categories' budgets allow in the period shown, added up."
+     dt "Budgeted"
+     dd "$0.00"
+    div.tile title="Spends less refunds in the categories that have a budget."
+     dt "Spent"
+     dd "$0.00"
+    div.tile title="What the budgets still allow: budgeted and rolled over, less what was spent."
+     dt "Left"
+     dd.s-muted "$0.00"
+    div.tile title="What was spent in the period shown without a category."
+     dt "Uncategorized"
+     dd.s-warn "$1,589.98"
+     dd.note "16 transactions"
+    div.tile title="Spends less refunds in the categories without a budget this month."
+     dt "Unbudgeted"
+     dd "$178.19"
+  section.text
+   p "August 2022 has no total. Choose Set total to say what may be spent in a month: what the budgets do not take of it is discretionary."
+  section.text
+   p.s-strong "No budget is set for August 2022."
+   p "Choose New budget, or Set budget on a category that has spending."
+  section.text
+   p.s-strong "Not budgeted"
+  section.list
+   div.records
+    div.record.data.opens data-row="c12"
+     div.first
+      span.title "Dining Out"
+      span.value "$69.35"
+     button.menu type="button" aria-label="Actions for Dining Out" data-do="menu:c12" "…"
+    div.record.data.opens data-row="c5"
+     div.first
+      span.title "Groceries"
+      span.value "$108.84"
+     button.menu type="button" aria-label="Actions for Groceries" data-do="menu:c5" "…"
+    div.record.data.opens data-row="uncategorized"
+     div.first
+      span.title.s-warn "Uncategorized"
+      span.value "$1,589.98"
+     button.menu type="button" aria-label="Actions for Uncategorized" data-do="menu:uncategorized" "…"
+ footer
+  p.status
+   span "No budgets"
+== 800 ==
+div.app
+ header
+  button.step.previous type="button" data-do="action:2" title="Goes to the period just before the one shown." aria-label="Earlier" "‹"
+  div.titles
+   h1 "Budget"
+   p.subtitle "August 2022"
+  button.step.next type="button" data-do="action:3" title="Goes to the period just after the one shown." aria-label="Later" "›"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:5" title="Gives a category without a budget an amount to spend each month or year." "New budget"
+  button type="button" data-do="action:1" title="Chooses which month, year or dates this screen is about." "Period"
+  button type="button" data-do="action:6" title="Sets what may be spent in a month in all; what budgets leave of it is discretionary." "Set total"
+  button type="button" data-do="action:7" title="Shows what the next twelve months leave to spend if the budgets hold." "Look ahead"
+  button type="button" data-do="action:8" title="Lists the purchases counted in monthly parts that still have months to come." "Spread purchases"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.stats
+   dl.tiles
+    div.tile title="What the categories' budgets allow in the period shown, added up."
+     dt "Budgeted"
+     dd "$0.00"
+    div.tile title="Spends less refunds in the categories that have a budget."
+     dt "Spent"
+     dd "$0.00"
+    div.tile title="What the budgets still allow: budgeted and rolled over, less what was spent."
+     dt "Left"
+     dd.s-muted "$0.00"
+    div.tile title="What was spent in the period shown without a category."
+     dt "Uncategorized"
+     dd.s-warn "$1,589.98"
+     dd.note "16 transactions"
+    div.tile title="Spends less refunds in the categories without a budget this month."
+     dt "Unbudgeted"
+     dd "$178.19"
+  section.text
+   p "August 2022 has no total. Choose Set total to say what may be spent in a month: what the budgets do not take of it is discretionary."
+  section.text
+   p.s-strong "No budget is set for August 2022."
+   p "Choose New budget, or Set budget on a category that has spending."
+  section.text
+   p.s-strong "Not budgeted"
+  section.list
+   table
+    thead
+     tr
+      th scope="col" "Category"
+      th.right scope="col" "Spent"
+      th.end
+    tbody
+     tr.data.opens data-row="c12"
+      td "Dining Out"
+      td.right "$69.35"
+      td.end
+       button.menu type="button" aria-label="Actions for Dining Out" data-do="menu:c12" "…"
+     tr.data.opens data-row="c5"
+      td "Groceries"
+      td.right "$108.84"
+      td.end
+       button.menu type="button" aria-label="Actions for Groceries" data-do="menu:c5" "…"
+     tr.data.opens data-row="uncategorized"
+      td.s-warn "Uncategorized"
+      td.right "$1,589.98"
+      td.end
+       button.menu type="button" aria-label="Actions for Uncategorized" data-do="menu:uncategorized" "…"
+ footer
+  p.status
+   span "No budgets"
+== 1280 ==
+as at 800

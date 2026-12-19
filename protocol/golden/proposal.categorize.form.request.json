@@ -1,0 +1,9 @@
+{
+  "jsonrpc": "2.0",
+  "id": 571,
+  "method": "proposal.categorize.form",
+  "params": {
+    "ref": {"question": 1, "txn": "towagh2ybdxvxe325yod46wkz"},
+    "client": {"protocol": 1, "kind": "tui", "size": "regular"}
+  }
+}

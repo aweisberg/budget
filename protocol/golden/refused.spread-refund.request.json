@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 431,
+  "method": "txn.spread.form",
+  "params": {"ref": {"txn": "ta5r624bujv2y4pnofbw2xhq3"}, "client": {"protocol": 1, "kind": "tui", "size": "regular"}}
+}

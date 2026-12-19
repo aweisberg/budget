@@ -1,0 +1,11 @@
+Description,,Summary Amt.
+Beginning balance as of 03/01/2026,,"4,210.55"
+Total credits,,"3,000.00"
+Total debits,,"-1,156.17"
+Ending balance as of 03/31/2026,,"6,054.38"
+
+Date,Description,Amount,Running Bal.
+03/01/2026,Beginning balance as of 03/01/2026,,"4,210.55"
+03/03/2026,"HEARTHSTONE MUTUAL DES:debitpmt ID:#771203388 INDN:Jordan Q Sample CO ID:F900112233 PPD","-306.17","3,904.38"
+03/09/2026,"Check 1041"x,"-850.00","3,054.38"
+03/15/2026,"NORTHWIND LABS DES:PAYROLL ID:604411 INDN:Jordan Q Sample CO ID:1900220033 PPD","3,000.00","6,054.38"

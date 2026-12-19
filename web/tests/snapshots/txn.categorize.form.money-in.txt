@@ -1,0 +1,17 @@
+== 390 ==
+div.layer
+ section.sheet.form role="dialog" aria-modal="true" aria-label="Categorize" tabindex="-1" data-key="0"
+  h2 "Categorize"
+  p.says.s-strong "Pinegate Mills · Mar 13, 2026 · $2,510.00"
+  div.field role="group" aria-label="Category"
+   span.label "Category"
+   button.picked type="button" aria-expanded="false" data-do="list:0" data-field="0"
+    "No decision (leave it money in)"
+    span.hint "left to itself it is money in: not counted"
+  div.buttons
+   button.primary type="button" data-do="submit" "Categorize"
+   button type="button" data-do="back" "Cancel"
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

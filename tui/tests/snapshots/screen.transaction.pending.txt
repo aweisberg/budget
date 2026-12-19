@@ -1,0 +1,29 @@
+golden: screen.transaction.pending.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Orchard  Mar 30, 2026 · Robinhood Card · -$6.49                                                                                             |
+|  This transaction has not posted yet, so it takes no decisions: a new one replaces it when it posts.                                       |
+|                                                                                                                                            |
+|  Merchant  Orchard                                                                                                                         |
+|  Amount    -$6.49                                                                                                                          |
+|  Kind      Spend                                                                                                                           |
+|  Date      Mar 30, 2026                                                                                                                    |
+|  Status    Pending                                                                                                                         |
+|  Count     1                                                                                                                               |
+|  Account   Robinhood Card                                                                                                                  |
+|                                                                                                                                            |
+|  Category                                                                                                                                  |
+|  Category    Uncategorized                                                                                                                 |
+|  Decided by  Nothing: no rule gives it a category                                                                                          |
+|                                                                                                                                            |
+|  Merchant                                                                                                                                  |
+|  Name from    The statement text, cleaned up                                                                                               |
+|  Description  Orchard                                                                                                                      |
+|                                                                                                                                            |
+|  History                                                                                                                                   |
+|  Change                                                                                When                  Cause   File                  |
+|> Added                                                                                 Nov 2, 2026, 9:00 AM  Import  robinhood-invented.csv|
+|enter Open import  w What if  ? help                                                                                                        |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

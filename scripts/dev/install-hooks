@@ -1,0 +1,30 @@
+#!/usr/bin/env bash
+# Copyright 2026 Ariel Weisberg
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
+# Installs the canary pre-commit hook into the git repo of the current directory.
+set -eu
+
+src="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)/pre-commit-canary"
+hooks=$(git rev-parse --git-path hooks)
+target="$hooks/pre-commit"
+
+if [ -e "$target" ] && ! grep -q 'budget canary pre-commit hook' "$target"; then
+    echo "install-hooks: $target exists and is not the canary hook; leaving it alone" >&2
+    exit 1
+fi
+mkdir -p "$hooks"
+cp "$src" "$target"
+chmod +x "$target"
+echo "install-hooks: canary hook installed at $target"

@@ -1,0 +1,29 @@
+golden: screen.imports.wide.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Imports                                                                                                                                     |
+|  File                                                          State          Account        Received               Rows  Format           |
+|> citi-invented.csv                                             Needs account  —              Nov 23, 2026, 9:00 AM     —  citi-card-csv    |
+|  apple-broken.csv                                              Failed         Apple Card     Nov 22, 2026, 9:00 AM     0  apple-card-csv   |
+|  notes.txt                                                     Unrecognized   —              Nov 21, 2026, 9:00 AM     —  —                |
+|  citi-card-csv-2-early.csv                                     Accepted       Citi Card      Nov 20, 2026, 9:00 AM   122  citi-card-csv    |
+|  apple-card-csv-1-late.csv                                     Accepted       Apple Card     Nov 17, 2026, 9:00 AM   261  apple-card-csv   |
+|  bofa-checking-csv-1-late.csv                                  Accepted       BofA Checking  Nov 16, 2026, 9:00 AM   136  bofa-checking-csv|
+|  apple-card-csv-1-early.csv                                    Accepted       Apple Card     Nov 3, 2026, 9:00 AM    261  apple-card-csv   |
+|  bofa-checking-csv-1-early.csv                                 Withdrawn      BofA Checking  Nov 2, 2026, 9:00 AM    137  bofa-checking-csv|
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|u Import files  enter Open  R Reparse  ? help                                                                                               |
+|8 files                                                                                                                                     |
++--------------------------------------------------------------------------------------------------------------------------------------------+

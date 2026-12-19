@@ -1,0 +1,35 @@
+{
+  "jsonrpc": "2.0",
+  "id": 578,
+  "result": {
+    "nav": "none",
+    "form": {
+      "title": "Sort",
+      "text": ["Rows that are equal in the column are newest first."],
+      "fields": [
+        {
+          "name": "column",
+          "label": "Sort by",
+          "type": "choice",
+          "value": "category",
+          "options": [
+            {"value": "merchant", "label": "Merchant", "hint": "A to Z"},
+            {"value": "amount", "label": "Amount", "hint": "largest charge first"},
+            {"value": "kind", "label": "Kind", "hint": "spends first"},
+            {"value": "category", "label": "Category", "hint": "A to Z"},
+            {"value": "date", "label": "Date", "hint": "newest first"},
+            {"value": "account", "label": "Account", "hint": "A to Z"},
+            {"value": "description", "label": "Description", "hint": "A to Z"}
+          ],
+          "required": true
+        },
+        {"name": "reversed", "label": "The other way round", "type": "toggle", "value": false, "required": false}
+      ],
+      "submit": {
+        "method": "txn.sort.form",
+        "params": {"screen": {"from": "2024-08-01", "to": "2024-08-31", "account": "citi-card", "sort": "category"}}
+      },
+      "submit_label": "Sort"
+    }
+  }
+}

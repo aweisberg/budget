@@ -1,0 +1,196 @@
+{
+  "jsonrpc": "2.0",
+  "id": 322,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.import", "params": {"ref": {"file": 1}}},
+      "title": "citi-mistyped.csv",
+      "subtitle": "Failed · Citi Card",
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {"label": "Rows", "hint": "Rows of transactions the file holds, posted, pending and voided.", "value": "8"},
+            {
+              "label": "Added",
+              "hint": "Charges the import brought that no earlier file had.",
+              "value": {"text": "—", "style": "muted"}
+            },
+            {
+              "label": "Already known",
+              "hint": "Charges in the import that an earlier file had brought before.",
+              "value": {"text": "—", "style": "muted"}
+            },
+            {
+              "label": "Pending replaced",
+              "hint": "Pending charges that went when the import brought them posted.",
+              "value": {"text": "—", "style": "muted"}
+            },
+            {
+              "label": "Superseded",
+              "hint": "Earlier charges that went: a newer file covers their dates without them.",
+              "value": {"text": "—", "style": "muted"}
+            }
+          ]
+        },
+        {
+          "type": "detail",
+          "groups": [
+            {
+              "items": [
+                {"label": "File", "value": "citi-mistyped.csv"},
+                {"label": "State", "value": {"text": "Failed", "style": "bad"}},
+                {"label": "Format", "value": "citi-card-csv, parser 1"},
+                {"label": "Account", "value": "Citi Card"},
+                {"label": "Dates", "value": {"text": "—", "style": "muted"}},
+                {"label": "Received", "value": "Nov 2, 2026, 9:00 AM"},
+                {"label": "Rows", "value": "0 posted, 0 pending, 0 void"},
+                {"label": "Archived as", "value": "archive/2026-11/9c9a1a902796adbd_citi-mistyped.csv"},
+                {"label": "SHA-256", "value": "9c9a1a902796adbd"}
+              ]
+            }
+          ]
+        },
+        {
+          "type": "detail",
+          "groups": [
+            {
+              "title": "citi.date (error, line 10): date is not a valid MM/DD/YYYY",
+              "items": [
+                {"label": "   7", "value": "Cleared,05/13/2025,\"INVENTED BAKERY\",6.00,"},
+                {
+                  "label": "   8",
+                  "value": "Cleared,05/12/2025,\"INVENTED HARDWARE AND GARDEN SUPPLY OF THE NORTH SHORE 0042\",118.40,"
+                },
+                {"label": "   9", "value": "Cleared,05/09/2025,\"INVENTED FUEL STOP\",41.00,"},
+                {
+                  "label": "> 10",
+                  "value": {"text": "Cleared,13/45/2025,\"INVENTED TEA ROOM\",9.25,", "style": "strong"}
+                },
+                {"label": "  11", "value": "Cleared,05/06/2025,\"INVENTED   CAFE\",4.75,"},
+                {"label": "  12", "value": "Cleared,05/05/2025,\"INVENTED GROCER\",64.20,"},
+                {"label": "  13", "value": "Cleared,05/03/2025,\"INVENTED DINER\",21.50,"}
+              ]
+            }
+          ]
+        },
+        {"type": "text", "lines": [{"text": "Checks", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {"name": "check", "title": "Check", "role": "title", "priority": 1, "align": "left"},
+            {"name": "result", "title": "Result", "role": "status", "priority": 2, "align": "left"},
+            {
+              "name": "message",
+              "title": "Message",
+              "role": "subtitle",
+              "priority": 3,
+              "align": "left",
+              "elastic": true
+            },
+            {"name": "line", "title": "Line", "role": "meta", "priority": 4, "align": "left"}
+          ],
+          "rows": [
+            {
+              "id": "citi.date",
+              "kind": "data",
+              "cells": ["citi.date", {"text": "Failed", "style": "bad"}, "date is not a valid MM/DD/YYYY", "Line 10"]
+            },
+            {
+              "id": "citi.csv",
+              "kind": "data",
+              "cells": [
+                "citi.csv",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "citi.header",
+              "kind": "data",
+              "cells": [
+                "citi.header",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "citi.field-count",
+              "kind": "data",
+              "cells": [
+                "citi.field-count",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "citi.amount",
+              "kind": "data",
+              "cells": [
+                "citi.amount",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "citi.text",
+              "kind": "data",
+              "cells": [
+                "citi.text",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "citi.one-amount",
+              "kind": "data",
+              "cells": [
+                "citi.one-amount",
+                {"text": "Passed", "style": "good"},
+                {"text": "—", "style": "muted"},
+                {"text": "—", "style": "muted"}
+              ]
+            }
+          ],
+          "select": "none",
+          "empty_text": "No checks ran: the file was not parsed."
+        },
+        {"type": "text", "lines": [{"text": "History", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {"name": "state", "title": "State", "role": "title", "priority": 1, "align": "left"},
+            {"name": "when", "title": "When", "role": "status", "priority": 2, "align": "left"},
+            {"name": "cause", "title": "Cause", "role": "subtitle", "priority": 3, "align": "left"},
+            {"name": "account", "title": "Account", "role": "meta", "priority": 4, "align": "left"}
+          ],
+          "rows": [
+            {
+              "id": "s1",
+              "kind": "data",
+              "cells": [
+                {"text": "Needs account", "style": "warn"},
+                "Nov 2, 2026, 9:00 AM",
+                "Import",
+                {"text": "—", "style": "muted"}
+              ]
+            },
+            {
+              "id": "s2",
+              "kind": "data",
+              "cells": [{"text": "Failed", "style": "bad"}, "Nov 2, 2026, 9:00 AM", "Account assigned", "Citi Card"]
+            }
+          ],
+          "select": "none"
+        }
+      ],
+      "actions": []
+    }
+  }
+}

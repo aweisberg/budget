@@ -1,0 +1,5 @@
+{
+  "jsonrpc": "2.0",
+  "id": 552,
+  "error": {"code": -32000, "message": "No suggestion is accepted, so there is nothing to apply."}
+}

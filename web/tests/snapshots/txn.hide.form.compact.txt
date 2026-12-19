@@ -1,0 +1,21 @@
+== 390 ==
+div.layer
+ section.sheet.form role="dialog" aria-modal="true" aria-label="Hide copies" tabindex="-1" data-key="0"
+  h2 "Hide copies"
+  p.says.s-strong "Gagehimeleru Market · Aug 6, 2024 · -$49.18 ×2"
+  p.says "Hidden copies leave every list and total. Nothing is deleted: they can be shown again here."
+  label.field
+   span.label
+    "Copies"
+    span.required "required"
+   select data-field="0" aria-required="true"
+    option value="0" "Hide none"
+    option value="1" selected="selected" "Hide 1 of 2"
+    option value="2" "Hide all 2"
+  div.buttons
+   button.primary type="button" data-do="submit" "Save"
+   button type="button" data-do="back" "Cancel"
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

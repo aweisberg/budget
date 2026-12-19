@@ -1,0 +1,34 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "What the suggestion changes"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:0" title="Switches this suggestion between accepted and not; only accepted ones are applied." "Accept or not"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-strong "Remove 2 rules"
+   p "Goes: Shopping, named “Edanoc”, when merchant contains “edanoc”"
+   p "Goes: Groceries, named “Ezageh Hunaza”, when merchant matches “^ezageh\\s+hunaza\\b”"
+   p "Neither has matched a transaction."
+  section.stats
+   dl.tiles
+    div.tile title="Transactions that would get another category or name."
+     dt "Transactions that change"
+     dd.s-muted "0"
+    div.tile title="Transactions that would move to another category, or to none."
+     dt "Category changes"
+     dd.s-muted "0"
+    div.tile title="Transactions whose merchant would be shown under another name."
+     dt "Name changes"
+     dd.s-muted "0"
+  section.text
+   p.s-muted "No transaction changes: the rules decide the same as before."
+ footer
+  p.status
+   span "Not accepted"
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

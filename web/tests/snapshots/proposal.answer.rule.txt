@@ -1,0 +1,98 @@
+== 390 ==
+div.layer
+ section.sheet.form role="dialog" aria-modal="true" aria-label="New rule" tabindex="-1" data-key="0"
+  h2 "New rule"
+  p.says.s-strong "From Okekefi*TY67X8ET1 · Nov 30, 2024 · -$4.36"
+  p.says "Every condition must match. Text is compared ignoring case, and a shorter text matches more."
+  p.says "A merchant name is optional: left empty, each transaction keeps the name it shows now."
+  p.says.s-muted "Nothing is saved until you have seen what the rule would change."
+  label.field
+   span.label "Condition 1"
+   select data-field="0"
+    option value="0" "(none)"
+    option value="1" selected="selected" "description — the statement's text"
+    option value="2" "merchant — the source's merchant text"
+    option value="3" "account — an account's id"
+  label.field
+   span.label "Operator 1"
+   select data-field="1"
+    option value="0" selected="selected" "contains"
+    option value="1" "equals"
+    option value="2" "starts with"
+    option value="3" "ends with"
+    option value="4" "matches — a regular expression"
+  label.field
+   span.label "Value 1"
+   input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" value="okekefi" data-field="2"
+  label.field
+   span.label "Condition 2"
+   select data-field="3"
+    option value="0" selected="selected" "(none)"
+    option value="1" "description — the statement's text"
+    option value="2" "merchant — the source's merchant text"
+    option value="3" "account — an account's id"
+  label.field
+   span.label "Operator 2"
+   select data-field="4"
+    option value="0" selected="selected" "contains"
+    option value="1" "equals"
+    option value="2" "starts with"
+    option value="3" "ends with"
+    option value="4" "matches — a regular expression"
+  label.field
+   span.label "Value 2"
+   input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" data-field="5"
+  label.field
+   span.label "Condition 3"
+   select data-field="6"
+    option value="0" selected="selected" "(none)"
+    option value="1" "description — the statement's text"
+    option value="2" "merchant — the source's merchant text"
+    option value="3" "account — an account's id"
+  label.field
+   span.label "Operator 3"
+   select data-field="7"
+    option value="0" selected="selected" "contains"
+    option value="1" "equals"
+    option value="2" "starts with"
+    option value="3" "ends with"
+    option value="4" "matches — a regular expression"
+  label.field
+   span.label "Value 3"
+   input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" data-field="8"
+  label.field
+   span.label "Condition 4"
+   select data-field="9"
+    option value="0" selected="selected" "(none)"
+    option value="1" "description — the statement's text"
+    option value="2" "merchant — the source's merchant text"
+    option value="3" "account — an account's id"
+  label.field
+   span.label "Operator 4"
+   select data-field="10"
+    option value="0" selected="selected" "contains"
+    option value="1" "equals"
+    option value="2" "starts with"
+    option value="3" "ends with"
+    option value="4" "matches — a regular expression"
+  label.field
+   span.label "Value 4"
+   input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" data-field="11"
+  div.field role="group" aria-label="Category"
+   span.label "Category"
+   button.picked type="button" aria-expanded="false" data-do="list:12" data-field="12"
+    "Housing"
+    span.hint "Living"
+  label.field
+   span.label "Merchant name"
+   input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" value="Okekefi" data-field="13"
+  label.field
+   span.label "Note"
+   input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" data-field="14"
+  div.buttons
+   button.primary type="button" data-do="submit" "Preview"
+   button type="button" data-do="back" "Cancel"
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

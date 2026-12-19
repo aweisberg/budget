@@ -1,0 +1,29 @@
+golden: screen.budget.not-counted.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Budget  August 2024                                                                                                                         |
+|  Budgeted $1,035.00   Spent $670.95   Left $3,350.10 ($2,986.05 rolled over)   Uncategorized $21,051.95 (19 transactions)                  |
+|  Unbudgeted $0.00                                                                                                                          |
+|                                                                                                                                            |
+|  August 2024 has no total. Choose Set total to say what may be spent in a month: what the budgets do not take of it is discretionary.      |
+|  Category                                                                          Budget  Rolled over  Available    Spent       Left  Used|
+|  Lifestyle                                                                         $20.00        $0.00     $20.00    $0.00     $20.00    0%|
+|> Film Club (archived)                                                              $20.00        $0.00     $20.00    $0.00     $20.00    0%|
+|  Living                                                                         $1,015.00    $2,986.05  $4,001.05  $670.95  $3,330.10   17%|
+|  Housing                                                                          $700.00        $0.00    $700.00  $621.77     $78.23   89%|
+|  Groceries                                                                        $300.00    $2,724.29  $3,024.29   $49.18  $2,975.11    2%|
+|  Subscriptions                                                                     $15.00      $261.76    $276.76    $0.00    $276.76    0%|
+|  Total                                                                          $1,035.00    $2,986.05  $4,021.05  $670.95  $3,350.10   17%|
+|                                                                                                                                            |
+|  Film Club is archived and still has a budget. Choose Set budget on its row to end it.                                                     |
+|                                                                                                                                            |
+|  Not budgeted                                                                                                                              |
+|  Category                                                                                                                             Spent|
+|  Uncategorized                                                                                                                   $21,051.95|
+|                                                                                                                                            |
+|  Category                                                                                                                        This month|
+|  Transfers (not counted)                                                                                                         $10,083.02|
+|enter Transactions  p Period  [ Earlier  ] Later  e Set budget  + New budget  t Set total  a Look ahead  S Spread purchases  ? help         |
+|4 budgets                                                                                                                                   |
++--------------------------------------------------------------------------------------------------------------------------------------------+

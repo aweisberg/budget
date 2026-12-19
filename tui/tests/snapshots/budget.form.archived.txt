@@ -1,0 +1,29 @@
+golden: budget.form.archived.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ Budget for Film Club                                         │                                      |
+|                                      │                                                              │                                      |
+|                                      │ Now $20.00 a month since March 2023. What is left goes back  │                                      |
+|                                      │ to discretionary each month.                                 │                                      |
+|                                      │ Nothing spent in Dec 2022, Jan 2023, Feb 2023.               │                                      |
+|                                      │ Film Club is archived: its budget can be ended, not changed. │                                      |
+|                                      │ The amount holds from From month on and replaces any change  │                                      |
+|                                      │ that started later. Earlier months keep the budget they had. │                                      |
+|                                      │ Until month is its last month; later ones stay as they were. │                                      |
+|                                      │ What is left is what a month does not spend of its budget,   │                                      |
+|                                      │ or overspends.                                               │                                      |
+|                                      │ End the budget: the category has none from the month given.  │                                      |
+|                                      │                                                              │                                      |
+|                                      │ > Amount              20.00   0.00                           │                                      |
+|                                      │   For each            Month                                  │                                      |
+|                                      │   From month          2023-03  YYYY-MM                       │                                      |
+|                                      │   Until month           YYYY-MM                              │                                      |
+|                                      │   Keeps what is left  No: each month it goes back to         │                                      |
+|                                      │                         discretionary                        │                                      |
+|                                      │   End the budget      yes  space changes                     │                                      |
+|                                      │                                                              │                                      |
+|? help                                │  Save   Enter submits, Esc cancels.                          │                                      |
+|                                      └──────────────────────────────────────────────────────────────┘                                      |
++--------------------------------------------------------------------------------------------------------------------------------------------+

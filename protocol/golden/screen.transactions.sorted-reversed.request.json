@@ -1,0 +1,13 @@
+{
+  "jsonrpc": "2.0",
+  "id": 580,
+  "method": "screen.transactions",
+  "params": {
+    "from": "2024-08-01",
+    "to": "2024-08-31",
+    "account": "citi-card",
+    "sort": "category",
+    "reversed": true,
+    "client": {"protocol": 1, "kind": "tui", "size": "regular"}
+  }
+}

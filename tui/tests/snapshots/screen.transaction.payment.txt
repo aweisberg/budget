@@ -1,0 +1,29 @@
+golden: screen.transaction.payment.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Citi autopay  Aug 13, 2024 · Citi Card · $328.45                                                                                            |
+|  Merchant  Citi autopay                                                                                                                    |
+|  Amount    $328.45                                                                                                                         |
+|  Kind      Card payment                                                                                                                    |
+|  Date      Aug 13, 2024                                                                                                                    |
+|  Status    Posted                                                                                                                          |
+|  Count     1                                                                                                                               |
+|  Account   Citi Card                                                                                                                       |
+|                                                                                                                                            |
+|  Category                                                                                                                                  |
+|  Category    Card payment                                                                                                                  |
+|  Pays        Citi Card                                                                                                                     |
+|  Other side  Noba Autopay · Aug 13, 2024 · BofA Checking                                                                                   |
+|  Decided by  The statement, which calls it a payment                                                                                       |
+|                                                                                                                                            |
+|  Merchant                                                                                                                                  |
+|  Name from    Rule 8                                                                                                                       |
+|  Description  AUTOPAY 549142659333872RAUTOPAY AUTO-PMT                                                                                     |
+|                                                                                                                                            |
+|  History                                                                                                                                   |
+|  Change                                                                  When                   Cause             File                     |
+|> Added                                                                   Nov 20, 2026, 9:00 AM  Account assigned  citi-card-csv-2-early.csv|
+|enter Open import  c Categorize  x Exclude  e Rename merchant  n Note  h Hide  s Spread  w What if  + Rule from this  ? help                |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

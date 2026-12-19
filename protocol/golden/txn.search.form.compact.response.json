@@ -1,0 +1,109 @@
+{
+  "jsonrpc": "2.0",
+  "id": 115,
+  "result": {
+    "nav": "none",
+    "form": {
+      "title": "Search transactions",
+      "text": [
+        "Amounts are without a sign. All dates is from the first transaction to the last, whatever the two dates say."
+      ],
+      "fields": [
+        {"name": "q", "label": "Text", "type": "text", "value": "market", "required": false},
+        {
+          "name": "account",
+          "label": "Account",
+          "type": "choice",
+          "value": "citi-card",
+          "options": [
+            {"value": "", "label": "All accounts"},
+            {"value": "bofa-checking", "label": "BofA Checking"},
+            {"value": "citi-card", "label": "Citi Card"},
+            {"value": "robinhood-card", "label": "Robinhood Card"},
+            {"value": "apple-card", "label": "Apple Card"},
+            {"value": "citi-card-2", "label": "Citi Card 2"}
+          ],
+          "required": false
+        },
+        {
+          "name": "category",
+          "label": "Category",
+          "type": "choice",
+          "value": "5",
+          "options": [
+            {"value": "", "label": "Any"},
+            {"value": "uncategorized", "label": "Uncategorized"},
+            {"value": "payments", "label": "Card payments"},
+            {"value": "money_in", "label": "Money in"},
+            {"value": "21", "label": "Reimbursed", "hint": "Excluded"},
+            {"value": "22", "label": "Points", "hint": "Excluded"},
+            {"value": "12", "label": "Dining Out", "hint": "Lifestyle"},
+            {"value": "13", "label": "Entertainment", "hint": "Lifestyle"},
+            {"value": "14", "label": "Travel", "hint": "Lifestyle"},
+            {"value": "15", "label": "Shopping", "hint": "Lifestyle"},
+            {"value": "16", "label": "Clothing", "hint": "Lifestyle"},
+            {"value": "17", "label": "Electronics and Software", "hint": "Lifestyle"},
+            {"value": "18", "label": "Gifts and Donations", "hint": "Lifestyle"},
+            {"value": "19", "label": "Miscellaneous", "hint": "Lifestyle"},
+            {"value": "1", "label": "Housing", "hint": "Living"},
+            {"value": "2", "label": "Property Taxes", "hint": "Living"},
+            {"value": "3", "label": "Insurance", "hint": "Living"},
+            {"value": "4", "label": "Utilities", "hint": "Living"},
+            {"value": "5", "label": "Groceries", "hint": "Living"},
+            {"value": "6", "label": "Health", "hint": "Living"},
+            {"value": "7", "label": "Home Care", "hint": "Living"},
+            {"value": "8", "label": "Home Services", "hint": "Living"},
+            {"value": "9", "label": "Car", "hint": "Living"},
+            {"value": "10", "label": "Subscriptions", "hint": "Living"},
+            {"value": "11", "label": "Taxes", "hint": "Living"},
+            {"value": "20", "label": "Account Transfers", "hint": "Transfers"}
+          ],
+          "required": false
+        },
+        {
+          "name": "kind",
+          "label": "Kind",
+          "type": "choice",
+          "value": "spend",
+          "options": [
+            {"value": "", "label": "Any"},
+            {"value": "spend", "label": "Spend"},
+            {"value": "refund", "label": "Refund"},
+            {"value": "card_payment", "label": "Card payment"},
+            {"value": "transfer", "label": "Transfer"},
+            {"value": "excluded", "label": "Excluded"},
+            {"value": "money_in", "label": "Money in"}
+          ],
+          "required": false
+        },
+        {"name": "amount_from", "label": "Amount from", "type": "money", "value": "10.00", "required": false},
+        {"name": "amount_to", "label": "Amount to", "type": "money", "value": "200.00", "required": false},
+        {"name": "from", "label": "From date", "type": "date", "value": "2024-08-01", "required": false},
+        {"name": "to", "label": "To date", "type": "date", "value": "2024-08-31", "required": false},
+        {"name": "all_dates", "label": "All dates", "type": "toggle", "value": false, "required": false},
+        {"name": "hidden", "label": "Show hidden", "type": "toggle", "value": true, "required": false}
+      ],
+      "submit": {
+        "method": "txn.search.form",
+        "params": {
+          "screen": {
+            "from": "2024-08-01",
+            "to": "2024-08-31",
+            "account": "citi-card",
+            "category": 5,
+            "hidden": true,
+            "q": "market",
+            "search": true,
+            "kind": "spend",
+            "amount_from": 1000,
+            "amount_to": 20000,
+            "sort": "amount",
+            "statement_text": true,
+            "nav": "replace"
+          }
+        }
+      },
+      "submit_label": "Search"
+    }
+  }
+}

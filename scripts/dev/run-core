@@ -1,0 +1,46 @@
+#!/usr/bin/env bash
+# Copyright 2026 Ariel Weisberg
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
+# Runs a core from the build tree for development (docs/design/09-build-deploy.md §5).
+# Usage: scripts/dev/run-core [--port <n>] [--home <folder>] [--claude] [--pki <folder> --client <name> [--lan]]
+#
+# Builds quietly, makes a temporary folder outside the repo with a home and throwaway certificates (a CA, a
+# server certificate for localhost, a client certificate dev-tui), starts the core on 127.0.0.1 on a free port
+# (or --port), waits until it answers, and prints its address, its folders and the commands that run the client
+# against it. It stays in the foreground with the core's log; Ctrl-C stops the core and removes the temporary
+# folder. --home keeps the data in a folder of yours, outside any git tree, which is not removed. A core.yaml
+# already in it is kept, apart from the port and the assistant entry, if it listens on 127.0.0.1; a home that
+# listens anywhere else is taken for a real core's and refused.
+#
+# --pki <folder> runs the core with the certificates of a PKI folder of yours, as scripts/pki made it, in place
+# of throwaway ones, and --client <name> names the client certificate of that folder that run-tui then uses.
+# Nothing in the folder is written, copied or removed. The core is called by localhost, which the server's
+# certificate has to carry. --lan, with --pki only, has the core listen on every address of this Mac in place
+# of 127.0.0.1, so that a phone on the home network opens the web client; it prints the addresses for Safari,
+# one for each other name of the server's certificate, and the port in them stays the same from run to run only
+# with --port. While such a core runs, the home's core.yaml says 0.0.0.0; run-core puts 127.0.0.1 back when the
+# core has stopped, so the same home runs with --lan and without. (If run-core is killed outright the entry
+# stays, and the next run says how to put it back.)
+#
+# --claude has the core ask Claude after an import by running the claude on the PATH, and
+# BUDGET_CLAUDE=<program> names another program, with or without the flag. core.yaml's assistant entry is
+# written for it, with the defaults spelled out (model opus, effort high, 600 seconds a run, 100 transactions
+# a job); without either the entry is taken out and nothing is ever asked.
+set -u
+
+root=$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd -P)
+. "$root/scripts/lib/python.sh"
+require_python || exit 2
+PYTHONDONTWRITEBYTECODE=1 exec "$PYTHON" "$root/scripts/lib/run_core.py" "$@"

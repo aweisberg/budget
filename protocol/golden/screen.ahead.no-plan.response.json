@@ -1,0 +1,31 @@
+{
+  "jsonrpc": "2.0",
+  "id": 377,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.ahead", "params": {}},
+      "title": "Looking ahead",
+      "subtitle": "from March 2026",
+      "blocks": [
+        {
+          "type": "text",
+          "lines": [
+            "No month has a total yet. Open Budget and choose Set total to say what may be spent in a month: what the budgets do not take of it is discretionary, and this screen shows what it comes to in the months ahead."
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "id": "budget",
+          "label": "Budget",
+          "hint": "Shows each category's budget for a month: what it may spend, has spent and has left.",
+          "role": "normal",
+          "key": "b",
+          "scope": "screen",
+          "call": {"method": "screen.budget", "params": {}}
+        }
+      ]
+    }
+  }
+}

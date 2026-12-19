@@ -1,0 +1,10 @@
+{
+  "jsonrpc": "2.0",
+  "id": 385,
+  "method": "txn.range.form",
+  "params": {
+    "screen": {"from": "2024-08-01", "to": "2024-08-31"},
+    "values": {"range": "custom", "from": "12 Aug", "to": "2024-08-18"},
+    "client": {"protocol": 1, "kind": "tui", "size": "regular"}
+  }
+}

@@ -1,0 +1,15 @@
+== 390 ==
+div.layer
+ section.sheet.form role="dialog" aria-modal="true" aria-label="Apply Claude's suggestions?" tabindex="-1" data-key="0"
+  h2 "Apply Claude's suggestions?"
+  p.says.s-strong "Writes 2 new rules, 1 rule changed, 2 transactions given a category."
+  p.says.s-warn "2 of these rules also change transactions Claude was not asked about. Opening a rule shows which."
+  p.says "Each is an ordinary edit: a rule can be changed or deleted afterwards, and a category set again."
+  p.says.s-muted "3 other lines are dropped: not accepted, or refused."
+  div.buttons
+   button.primary type="button" data-do="submit" "Apply"
+   button type="button" data-do="back" "Cancel"
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

@@ -1,0 +1,10 @@
+{
+  "jsonrpc": "2.0",
+  "id": 494,
+  "method": "proposal.answer",
+  "params": {
+    "ref": {"question": 1},
+    "values": {"category": "", "as": "once", "answer": " "},
+    "client": {"protocol": 1, "kind": "tui", "size": "regular"}
+  }
+}

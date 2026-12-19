@@ -1,0 +1,19 @@
+== 390 ==
+div.layer
+ section.sheet.form role="dialog" aria-modal="true" aria-label="Categorize" tabindex="-1" data-key="0"
+  h2 "Categorize"
+  p.says.s-strong "Thankyou Points Redeemed TY OR763066523 · Aug 24, 2024 · $485.85"
+  p.says "Rule 1 “Points redeemed” excludes this transaction as Points."
+  p.says "To count it, choose its category here: your decision wins over the rule."
+  div.field role="group" aria-label="Category"
+   span.label "Category"
+   button.picked type="button" aria-expanded="false" data-do="list:0" data-field="0"
+    "No decision (leave it to the rules)"
+    span.hint "the rules say Uncategorized, excluded as Points (Rule 1 “Points redeemed”)"
+  div.buttons
+   button.primary type="button" data-do="submit" "Categorize"
+   button type="button" data-do="back" "Cancel"
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

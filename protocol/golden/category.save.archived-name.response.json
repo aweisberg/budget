@@ -1,0 +1,42 @@
+{
+  "jsonrpc": "2.0",
+  "id": 248,
+  "result": {
+    "nav": "none",
+    "form": {
+      "title": "New category",
+      "text": [
+        "Expense: money spent. It counts as spending and against budgets.",
+        "Transfer: money moving between your own accounts, such as a card payment. Not counted.",
+        "Excluded: a reason for leaving a transaction out, such as Reimbursed. Not counted.",
+        {"text": "Groups in use: Excluded, Lifestyle, Living, Transfers.", "style": "muted"}
+      ],
+      "fields": [
+        {
+          "name": "name",
+          "label": "Name",
+          "type": "text",
+          "value": "Film Club",
+          "required": true,
+          "error": "There is already a category named “Film Club”, archived. Bring it back, or choose another name."
+        },
+        {"name": "group", "label": "Group", "type": "text", "value": "Lifestyle", "required": false},
+        {
+          "name": "kind",
+          "label": "Kind",
+          "type": "choice",
+          "value": "expense",
+          "options": [
+            {"value": "expense", "label": "Expense", "hint": "counted"},
+            {"value": "transfer", "label": "Transfer", "hint": "not counted"},
+            {"value": "excluded", "label": "Excluded", "hint": "not counted"}
+          ],
+          "required": true
+        },
+        {"name": "sort_order", "label": "Order in group", "type": "text", "value": "", "required": false}
+      ],
+      "submit": {"method": "category.save", "params": {}},
+      "submit_label": "Save"
+    }
+  }
+}

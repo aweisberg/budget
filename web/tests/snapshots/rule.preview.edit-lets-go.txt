@@ -1,0 +1,144 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Rule preview"
+   p.subtitle "Rule 7, as edited"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:1" title="Saves the rule, which makes the changes listed here." "Save rule"
+  button type="button" data-do="action:2" title="Changes the rule's conditions or what it sets; you see the effect before saving." "Edit"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.detail
+   dl
+    div.item
+     dt "When"
+     dd "merchant ends with “ AUTOPAY”"
+    div.item
+     dt "and"
+     dd "account equals “bofa-checking”"
+    div.item
+     dt "and"
+     dd "description contains “ID:4”"
+   h2 "Sets"
+   dl
+    div.item
+     dt "Category"
+     dd "Account Transfers"
+    div.item
+     dt "Merchant name"
+     dd.s-muted "Left as it is"
+  section.stats
+   dl.tiles
+    div.tile title="Transactions the rule's conditions fit, in all accounts and months."
+     dt "Matches"
+     dd "2"
+    div.tile title="Transactions that would move to another category, or to none."
+     dt "Category changes"
+     dd.s-muted "0"
+    div.tile title="Transactions whose merchant would be shown under another name."
+     dt "Name changes"
+     dd.s-muted "0"
+  section.text
+   p "1 of the matches is a card payment and stays one: no rule gives a payment a category."
+   p.s-warn "4 transactions that the rule decides now would no longer match, and change too."
+  section.text
+   p.s-strong "The transactions it matches"
+  section.list
+   div.records
+    div.record.data.opens data-row="tamrfptmx6v2sqtq3vleawsrx"
+     div.first
+      span.title "NOBA AUTOPAY"
+      span.value "-$65.77"
+     div.second
+      span.subtitle.s-muted "Account Transfers"
+      span.status "Jan 13, 2025"
+    div.record.data.opens data-row="tahdfoagv5tubi6oqww7xi5uz"
+     div.first
+      span.title "NOBA AUTOPAY"
+      span.value "-$291.12"
+     div.second
+      span.subtitle.s-muted "Card payment: Citi Card"
+      span.status "Oct 14, 2024"
+ footer
+  p.status
+   span "Not saved yet. Saving changes 4 transactions."
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "Rule preview"
+   p.subtitle "Rule 7, as edited"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:1" title="Saves the rule, which makes the changes listed here." "Save rule"
+  button type="button" data-do="action:2" title="Changes the rule's conditions or what it sets; you see the effect before saving." "Edit"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.detail
+   dl
+    div.item
+     dt "When"
+     dd "merchant ends with “ AUTOPAY”"
+    div.item
+     dt "and"
+     dd "account equals “bofa-checking”"
+    div.item
+     dt "and"
+     dd "description contains “ID:4”"
+   h2 "Sets"
+   dl
+    div.item
+     dt "Category"
+     dd "Account Transfers"
+    div.item
+     dt "Merchant name"
+     dd.s-muted "Left as it is"
+  section.stats
+   dl.tiles
+    div.tile title="Transactions the rule's conditions fit, in all accounts and months."
+     dt "Matches"
+     dd "2"
+    div.tile title="Transactions that would move to another category, or to none."
+     dt "Category changes"
+     dd.s-muted "0"
+    div.tile title="Transactions whose merchant would be shown under another name."
+     dt "Name changes"
+     dd.s-muted "0"
+  section.text
+   p "1 of the matches is a card payment and stays one: no rule gives a payment a category."
+   p.s-warn "4 transactions that the rule decides now would no longer match, and change too."
+  section.text
+   p.s-strong "The transactions it matches"
+  section.list
+   table.elastic-2
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Statement text"
+      th.right scope="col" "Amount"
+      th scope="col" "Category"
+      th.elastic scope="col"
+       span.cut "Merchant name"
+      th scope="col" "Date"
+    tbody
+     tr.data.opens data-row="tamrfptmx6v2sqtq3vleawsrx"
+      td.elastic title="NOBA AUTOPAY"
+       span.cut "NOBA AUTOPAY"
+      td.right "-$65.77"
+      td.s-muted "Account Transfers"
+      td.elastic.s-muted title="Noba Autopay"
+       span.cut "Noba Autopay"
+      td "Jan 13, 2025"
+     tr.data.opens data-row="tahdfoagv5tubi6oqww7xi5uz"
+      td.elastic title="NOBA AUTOPAY"
+       span.cut "NOBA AUTOPAY"
+      td.right "-$291.12"
+      td.s-muted "Card payment: Citi Card"
+      td.elastic.s-muted title="Noba Autopay"
+       span.cut "Noba Autopay"
+      td "Oct 14, 2024"
+ footer
+  p.status
+   span "Not saved yet. Saving changes 4 transactions."
+== 1280 ==
+as at 800

@@ -1,0 +1,25 @@
+== 390 ==
+div.layer
+ section.sheet.form role="dialog" aria-modal="true" aria-label="Answer Claude's question" tabindex="-1" data-key="0"
+  h2 "Answer Claude's question"
+  p.says.s-strong "Is this a membership, or a single visit?"
+  p.says "Nov 20, 2024  -$621.77  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+  p.says.s-muted "An answer in words waits until you ask again. It is sent to Claude as you write it, numbers included."
+  div.field role="group" aria-label="Category"
+   span.label "Category"
+   button.picked type="button" aria-expanded="false" data-do="list:0" data-field="0" "(none: answer in words)"
+  label.field
+   span.label "As"
+   select data-field="1"
+    option value="0" selected="selected" "This transaction, once — with a category"
+    option value="1" "A rule — with a category: the rule form, filled in from the transaction"
+  label.field
+   span.label "Answer"
+   input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" value="A gym, 2 visits a week." data-field="2"
+  div.buttons
+   button.primary type="button" data-do="submit" "Answer"
+   button type="button" data-do="back" "Cancel"
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

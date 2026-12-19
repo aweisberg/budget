@@ -1,0 +1,97 @@
+{
+  "jsonrpc": "2.0",
+  "id": 215,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {
+        "method": "rule.preview",
+        "params": {"values": {"field1": "merchant", "op1": "equals", "value1": "No Such Shop", "merchant": "Nowhere"}}
+      },
+      "title": "Rule preview",
+      "subtitle": "A new rule, tested first",
+      "blocks": [
+        {
+          "type": "detail",
+          "groups": [
+            {"items": [{"label": "When", "value": "merchant equals “No Such Shop”"}]},
+            {
+              "title": "Sets",
+              "items": [
+                {"label": "Category", "value": {"text": "Left as it is", "style": "muted"}},
+                {"label": "Merchant name", "value": "Nowhere"}
+              ]
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "label": "Matches",
+              "hint": "Transactions the rule's conditions fit, in all accounts and months.",
+              "value": {"text": "0", "style": "warn"}
+            },
+            {
+              "label": "Category changes",
+              "hint": "Transactions that would move to another category, or to none.",
+              "value": {"text": "0", "style": "muted"}
+            },
+            {
+              "label": "Name changes",
+              "hint": "Transactions whose merchant would be shown under another name.",
+              "value": {"text": "0", "style": "muted"}
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "lines": [
+            {"text": "It matches no transactions now. It can still be saved for those to come.", "style": "warn"}
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Open",
+          "hint": "Shows the transaction in full: its source, its history and what can be changed.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.transaction", "params": {}}
+        },
+        {
+          "id": "save",
+          "label": "Save rule",
+          "hint": "Saves the rule, which makes the changes listed here.",
+          "role": "primary",
+          "key": "y",
+          "scope": "screen",
+          "call": {
+            "method": "rule.save",
+            "params": {
+              "values": {"field1": "merchant", "op1": "equals", "value1": "No Such Shop", "merchant": "Nowhere"}
+            }
+          }
+        },
+        {
+          "id": "edit",
+          "label": "Edit",
+          "hint": "Changes the rule's conditions or what it sets; you see the effect before saving.",
+          "role": "normal",
+          "key": "e",
+          "scope": "screen",
+          "call": {
+            "method": "rule.form",
+            "params": {
+              "values": {"field1": "merchant", "op1": "equals", "value1": "No Such Shop", "merchant": "Nowhere"},
+              "nav": "replace"
+            }
+          }
+        }
+      ],
+      "status": "Not saved yet. Saving changes no transactions."
+    }
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "jsonrpc": "2.0",
+  "id": 505,
+  "error": {"code": -32000, "message": "No answer waits to be sent: answer a question in words first."}
+}

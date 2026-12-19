@@ -1,0 +1,18 @@
+== 390 ==
+div.layer
+ section.sheet.form role="dialog" aria-modal="true" aria-label="Spread" tabindex="-1" data-key="0"
+  h2 "Spread"
+  p.says.s-strong "Zebumus*Sohafotep Oko Ujoc Zuhi Mu · Aug 5, 2024 · -$82.05"
+  p.says "Counts it as equal parts, one a month from the month it was bought, in place of all of it on its date. Nothing else about it changes."
+  p.says "Leave it blank to count it whole again."
+  label.field.invalid
+   span.label "Months"
+   input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" value="1" data-field="0" aria-invalid="true"
+   span.error "A purchase is spread over 2 to 120 months."
+  div.buttons
+   button.primary type="button" data-do="submit" "Save"
+   button type="button" data-do="back" "Cancel"
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

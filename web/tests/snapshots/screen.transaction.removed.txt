@@ -1,0 +1,156 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Ukejo Iso."
+   p.subtitle "Jun 7, 2024 · BofA Checking · $5,015.50"
+ nav.actions aria-label="Actions"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-warn "This transaction was removed: no accepted file holds it any more."
+   p.s-muted "It takes no decisions while it is out of the ledger. Those made before apply again if it comes back."
+  section.detail
+   dl
+    div.item
+     dt "Merchant"
+     dd "Ukejo Iso."
+    div.item
+     dt "Amount"
+     dd.s-money_in "$5,015.50"
+    div.item
+     dt "Kind"
+     dd.s-money_in "Money in"
+    div.item
+     dt "Date"
+     dd "Jun 7, 2024"
+    div.item
+     dt "Status"
+     dd.s-bad "Removed"
+    div.item
+     dt "Count"
+     dd "1"
+    div.item
+     dt "Account"
+     dd "BofA Checking"
+   h2 "Merchant"
+   dl
+    div.item
+     dt "Statement text"
+     dd "UKEJO ISO."
+    div.item
+     dt "Description"
+     dd "UKEJO ISO. DES:UCOMUCI ID:145969 INDN:Ulesa B Lobefena CO ID:6079009704 PPD"
+  section.text
+   p.s-strong "History"
+  section.list
+   div.records
+    div.record.data.opens data-row="v1"
+     div.first
+      span.title "Added"
+     div.second
+      span.subtitle "Import"
+      span.status "Nov 2, 2026, 9:00 AM"
+    div.record.data.opens data-row="v2"
+     div.first
+      span.title.s-bad "Removed"
+     div.second
+      span.subtitle "Withdrawal"
+      span.status "Nov 25, 2026, 9:00 AM"
+  section.text
+   p.s-strong "Source rows"
+  section.list
+   div.records
+    div.record.data.opens data-row="s1"
+     div.first
+      span.title "bofa-checking-csv-1-early.csv"
+      span.value "Line 74"
+     div.second
+      span.status "Nov 2, 2026, 9:00 AM"
+ footer
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "Ukejo Iso."
+   p.subtitle "Jun 7, 2024 · BofA Checking · $5,015.50"
+ nav.actions aria-label="Actions"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-warn "This transaction was removed: no accepted file holds it any more."
+   p.s-muted "It takes no decisions while it is out of the ledger. Those made before apply again if it comes back."
+  section.detail
+   dl
+    div.item
+     dt "Merchant"
+     dd "Ukejo Iso."
+    div.item
+     dt "Amount"
+     dd.s-money_in "$5,015.50"
+    div.item
+     dt "Kind"
+     dd.s-money_in "Money in"
+    div.item
+     dt "Date"
+     dd "Jun 7, 2024"
+    div.item
+     dt "Status"
+     dd.s-bad "Removed"
+    div.item
+     dt "Count"
+     dd "1"
+    div.item
+     dt "Account"
+     dd "BofA Checking"
+   h2 "Merchant"
+   dl
+    div.item
+     dt "Statement text"
+     dd "UKEJO ISO."
+    div.item
+     dt "Description"
+     dd "UKEJO ISO. DES:UCOMUCI ID:145969 INDN:Ulesa B Lobefena CO ID:6079009704 PPD"
+  section.text
+   p.s-strong "History"
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th scope="col" "Change"
+      th scope="col" "When"
+      th scope="col" "Cause"
+      th.elastic scope="col"
+       span.cut "File"
+    tbody
+     tr.data.opens data-row="v1"
+      td "Added"
+      td "Nov 2, 2026, 9:00 AM"
+      td "Import"
+      td.elastic title="bofa-checking-csv-1-early.csv"
+       span.cut "bofa-checking-csv-1-early.csv"
+     tr.data.opens data-row="v2"
+      td.s-bad "Removed"
+      td "Nov 25, 2026, 9:00 AM"
+      td "Withdrawal"
+      td.elastic title="bofa-checking-csv-1-early.csv"
+       span.cut "bofa-checking-csv-1-early.csv"
+  section.text
+   p.s-strong "Source rows"
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "File"
+      th.right scope="col" "Line"
+      th scope="col" "Received"
+    tbody
+     tr.data.opens data-row="s1"
+      td.elastic title="bofa-checking-csv-1-early.csv"
+       span.cut "bofa-checking-csv-1-early.csv"
+      td.right "Line 74"
+      td "Nov 2, 2026, 9:00 AM"
+ footer
+== 1280 ==
+as at 800

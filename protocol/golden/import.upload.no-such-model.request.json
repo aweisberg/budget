@@ -1,0 +1,18 @@
+{
+  "jsonrpc": "2.0",
+  "id": 509,
+  "method": "import.upload",
+  "params": {
+    "values": {
+      "files": [
+        {
+          "name": "again.csv",
+          "data_b64": "VHJhbnNhY3Rpb24gRGF0ZSxDbGVhcmluZyBEYXRlLERlc2NyaXB0aW9uLE1lcmNoYW50LENhdGVnb3J5LFR5cGUsQW1vdW50IChVU0QpLFB1cmNoYXNlZCBCeQoxMy80NS8yMDI1LDA1LzAyLzIwMjUsIklOVkVOVEVEIFNIT1AiLCJJbnZlbnRlZCBTaG9wIiwiT3RoZXIiLCJQdXJjaGFzZSIsIjEyLjAwIiwiSW52ZW50ZWQgUGVyc29uIgo="
+        }
+      ],
+      "model": "another",
+      "effort": "most"
+    },
+    "client": {"protocol": 1, "kind": "tui", "size": "regular"}
+  }
+}

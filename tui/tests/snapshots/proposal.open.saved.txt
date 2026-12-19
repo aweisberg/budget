@@ -1,0 +1,29 @@
+golden: proposal.open.saved.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Rule 3                                                                                                                                      |
+|  When  description contains “SAFOJEKILES”                                                                                                  |
+|                                                                                                                                            |
+|  Sets                                                                                                                                      |
+|  Category       Left as it is                                                                                                              |
+|  Merchant name  Safojekiles                                                                                                                |
+|                                                                                                                                            |
+|  Now                                                                                                                                       |
+|  State     Enabled                                                                                                                         |
+|  Position  3 of 12                                                                                                                         |
+|  Names     12 transactions                                                                                                                 |
+|  Added     Nov 1, 2026, 7:00 AM                                                                                                            |
+|                                                                                                                                            |
+|  Transactions it decides now                                                                                                               |
+|  Merchant                                                       Amount  Category   Date          The rule gives  Account     Statement text|
+|> Safojekiles                                                   -$32.35  Groceries  Sep 22, 2023  Name            Apple Card  Safojekiles   |
+|  Safojekiles                                                   -$73.58  Groceries  Sep 21, 2023  Name            Apple Card  Safojekiles   |
+|  Safojekiles                                                   -$92.25  Groceries  Jul 28, 2023  Name            Apple Card  Safojekiles   |
+|  Safojekiles                                                   -$47.52  Groceries  Jul 20, 2023  Name            Apple Card  Safojekiles   |
+|  Safojekiles                                                   -$61.13  Groceries  Jul 7, 2023   Name            Apple Card  Safojekiles   |
+|  Safojekiles                                                   -$69.45  Groceries  Jun 24, 2023  Name            Apple Card  Safojekiles   |
+|  Safojekiles                                                   -$17.99  Groceries  Jun 18, 2023  Name            Apple Card  Safojekiles   |
+|enter Open  e Edit  o Enable or disable  ? help                                                                                             |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

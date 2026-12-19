@@ -1,0 +1,366 @@
+{
+  "jsonrpc": "2.0",
+  "id": 216,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {
+        "method": "rule.preview",
+        "params": {
+          "ref": {"rule": 1},
+          "values": {"field1": "merchant", "op1": "contains", "value1": "ukejo", "category": "12"}
+        }
+      },
+      "title": "Rule preview",
+      "subtitle": "Rule 11, as edited",
+      "blocks": [
+        {
+          "type": "detail",
+          "groups": [
+            {"items": [{"label": "When", "value": "merchant contains “ukejo”"}]},
+            {
+              "title": "Sets",
+              "items": [
+                {"label": "Category", "value": "Dining Out"},
+                {"label": "Merchant name", "value": {"text": "Left as it is", "style": "muted"}}
+              ]
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "label": "Matches",
+              "hint": "Transactions the rule's conditions fit, in all accounts and months.",
+              "value": "136"
+            },
+            {
+              "label": "Category changes",
+              "hint": "Transactions that would move to another category, or to none.",
+              "value": {"text": "0", "style": "muted"}
+            },
+            {
+              "label": "Name changes",
+              "hint": "Transactions whose merchant would be shown under another name.",
+              "value": {"text": "0", "style": "muted"}
+            }
+          ]
+        },
+        {"type": "text", "lines": ["25 of the matches keep what a rule tested before this one gives."]},
+        {"type": "text", "lines": [{"text": "The transactions it matches", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {
+              "name": "statement",
+              "title": "Statement text",
+              "role": "title",
+              "priority": 1,
+              "align": "left",
+              "elastic": true
+            },
+            {"name": "amount", "title": "Amount", "role": "value", "priority": 4, "align": "right"},
+            {"name": "category", "title": "Category", "role": "subtitle", "priority": 2, "align": "left"},
+            {"name": "name", "title": "Merchant name", "role": "meta", "priority": 5, "align": "left", "elastic": true},
+            {"name": "date", "title": "Date", "role": "status", "priority": 3, "align": "left"}
+          ],
+          "rows": [
+            {
+              "id": "tr4pem2z4eie62qsamhxeffrj",
+              "kind": "data",
+              "cells": [
+                "UKEJO ISO.",
+                {"text": "$4,777.40", "style": "good"},
+                {"text": "Account Transfers", "style": "muted"},
+                {"text": "Ukejo Payroll", "style": "muted"},
+                "Apr 25, 2025"
+              ],
+              "ref": {"txn": "tr4pem2z4eie62qsamhxeffrj"}
+            },
+            {
+              "id": "tuzazvp7oy2gmpmd2giuoecsj",
+              "kind": "data",
+              "cells": [
+                "UKEJO ISO.",
+                {"text": "$9,821.39", "style": "good"},
+                {"text": "Account Transfers", "style": "muted"},
+                {"text": "Ukejo Payroll", "style": "muted"},
+                "Apr 4, 2025"
+              ],
+              "ref": {"txn": "tuzazvp7oy2gmpmd2giuoecsj"}
+            },
+            {
+              "id": "tbwqwjr5aamxj23xve7onx3dg",
+              "kind": "data",
+              "cells": [
+                "UKEJO ISO.",
+                {"text": "$8,042.55", "style": "good"},
+                {"text": "Account Transfers", "style": "muted"},
+                {"text": "Ukejo Payroll", "style": "muted"},
+                "Mar 28, 2025"
+              ],
+              "ref": {"txn": "tbwqwjr5aamxj23xve7onx3dg"}
+            },
+            {
+              "id": "tbszk7zpxqfpoxcswds6ynmyt",
+              "kind": "data",
+              "cells": [
+                "UKEJO UM OROVUTA",
+                "-$2,382.45",
+                {"text": "Dining Out", "style": "muted"},
+                {"text": "Ukejo Um Orovuta", "style": "muted"},
+                "Mar 26, 2025"
+              ],
+              "ref": {"txn": "tbszk7zpxqfpoxcswds6ynmyt"}
+            },
+            {
+              "id": "tcshtawe2lw6suwuwbr34wjqh",
+              "kind": "data",
+              "cells": [
+                "UKEJO UM OROVUTA",
+                "-$193,160.56",
+                {"text": "Dining Out", "style": "muted"},
+                {"text": "Ukejo Um Orovuta", "style": "muted"},
+                "Mar 26, 2025"
+              ],
+              "ref": {"txn": "tcshtawe2lw6suwuwbr34wjqh"}
+            },
+            {
+              "id": "tljw3bdod7wnpbvoy7hrzeudb",
+              "kind": "data",
+              "cells": [
+                "UKEJO ISO.",
+                {"text": "$29,916.21", "style": "good"},
+                {"text": "Account Transfers", "style": "muted"},
+                {"text": "Ukejo Payroll", "style": "muted"},
+                "Mar 14, 2025"
+              ],
+              "ref": {"txn": "tljw3bdod7wnpbvoy7hrzeudb"}
+            },
+            {
+              "id": "tmvj4kgchm4daik7eb2zobgdq",
+              "kind": "data",
+              "cells": [
+                "UKEJO ISO.",
+                {"text": "$1,846.41", "style": "good"},
+                {"text": "Account Transfers", "style": "muted"},
+                {"text": "Ukejo Payroll", "style": "muted"},
+                "Feb 28, 2025"
+              ],
+              "ref": {"txn": "tmvj4kgchm4daik7eb2zobgdq"}
+            },
+            {
+              "id": "t3m757hjrsxld6jqlbsrl6p6j",
+              "kind": "data",
+              "cells": [
+                "UKEJO ISO.",
+                {"text": "$3,368.52", "style": "good"},
+                {"text": "Account Transfers", "style": "muted"},
+                {"text": "Ukejo Payroll", "style": "muted"},
+                "Feb 14, 2025"
+              ],
+              "ref": {"txn": "t3m757hjrsxld6jqlbsrl6p6j"}
+            },
+            {
+              "id": "tymvmehngjh46wmj7pzz25lm6",
+              "kind": "data",
+              "cells": [
+                "UKEJO ISO.",
+                {"text": "$3,368.52", "style": "good"},
+                {"text": "Account Transfers", "style": "muted"},
+                {"text": "Ukejo Payroll", "style": "muted"},
+                "Jan 31, 2025"
+              ],
+              "ref": {"txn": "tymvmehngjh46wmj7pzz25lm6"}
+            },
+            {
+              "id": "to2sms4awxbxtjspwalgsihnb",
+              "kind": "data",
+              "cells": [
+                "UKEJO ISO.",
+                {"text": "$1,846.41", "style": "good"},
+                {"text": "Account Transfers", "style": "muted"},
+                {"text": "Ukejo Payroll", "style": "muted"},
+                "Jan 17, 2025"
+              ],
+              "ref": {"txn": "to2sms4awxbxtjspwalgsihnb"}
+            },
+            {
+              "id": "tpu7b2f3ca2jntp7amms6vpk6",
+              "kind": "data",
+              "cells": [
+                "UKEJO ISO.",
+                {"text": "$1,740.33", "style": "good"},
+                {"text": "Account Transfers", "style": "muted"},
+                {"text": "Ukejo Payroll", "style": "muted"},
+                "Jan 3, 2025"
+              ],
+              "ref": {"txn": "tpu7b2f3ca2jntp7amms6vpk6"}
+            },
+            {
+              "id": "t2iilh5wroofsqilhwkt6s43r",
+              "kind": "data",
+              "cells": [
+                "UKEJO ISO.",
+                {"text": "$1,740.33", "style": "good"},
+                {"text": "Account Transfers", "style": "muted"},
+                {"text": "Ukejo Payroll", "style": "muted"},
+                "Dec 20, 2024"
+              ],
+              "ref": {"txn": "t2iilh5wroofsqilhwkt6s43r"}
+            },
+            {
+              "id": "t3b34cm2sfju3vlvhuhokdvji",
+              "kind": "data",
+              "cells": [
+                "UKEJO ISO.",
+                {"text": "$7,223.26", "style": "good"},
+                {"text": "Account Transfers", "style": "muted"},
+                {"text": "Ukejo Payroll", "style": "muted"},
+                "Dec 5, 2024"
+              ],
+              "ref": {"txn": "t3b34cm2sfju3vlvhuhokdvji"}
+            },
+            {
+              "id": "tlhinwymvrfnpccsfctjq33xi",
+              "kind": "data",
+              "cells": [
+                "UKEJO ISO.",
+                {"text": "$1,740.33", "style": "good"},
+                {"text": "Account Transfers", "style": "muted"},
+                {"text": "Ukejo Payroll", "style": "muted"},
+                "Nov 21, 2024"
+              ],
+              "ref": {"txn": "tlhinwymvrfnpccsfctjq33xi"}
+            },
+            {
+              "id": "tpf47v7botjnu3php2uqpivda",
+              "kind": "data",
+              "cells": [
+                "UKEJO ISO.",
+                {"text": "$7,223.26", "style": "good"},
+                {"text": "Account Transfers", "style": "muted"},
+                {"text": "Ukejo Payroll", "style": "muted"},
+                "Nov 8, 2024"
+              ],
+              "ref": {"txn": "tpf47v7botjnu3php2uqpivda"}
+            },
+            {
+              "id": "t5pp2zidzy5oehgyw3y6famp5",
+              "kind": "data",
+              "cells": [
+                "UKEJO ISO.",
+                {"text": "$1,740.33", "style": "good"},
+                {"text": "Account Transfers", "style": "muted"},
+                {"text": "Ukejo Payroll", "style": "muted"},
+                "Oct 25, 2024"
+              ],
+              "ref": {"txn": "t5pp2zidzy5oehgyw3y6famp5"}
+            },
+            {
+              "id": "thgylkaeoascy76coczwdleae",
+              "kind": "data",
+              "cells": [
+                "UKEJO ISO.",
+                {"text": "$6,347.14", "style": "good"},
+                {"text": "Account Transfers", "style": "muted"},
+                {"text": "Ukejo Payroll", "style": "muted"},
+                "Oct 11, 2024"
+              ],
+              "ref": {"txn": "thgylkaeoascy76coczwdleae"}
+            },
+            {
+              "id": "tejuye2zmogrrr7wxcd6rjrwu",
+              "kind": "data",
+              "cells": [
+                "UKEJO ISO.",
+                {"text": "$1,977.58", "style": "good"},
+                {"text": "Account Transfers", "style": "muted"},
+                {"text": "Ukejo Payroll", "style": "muted"},
+                "Sep 27, 2024"
+              ],
+              "ref": {"txn": "tejuye2zmogrrr7wxcd6rjrwu"}
+            },
+            {
+              "id": "t3rhrcstsolazbqblb35kvcqb",
+              "kind": "data",
+              "cells": [
+                "UKEJO ISO.",
+                {"text": "$1,977.58", "style": "good"},
+                {"text": "Account Transfers", "style": "muted"},
+                {"text": "Ukejo Payroll", "style": "muted"},
+                "Sep 13, 2024"
+              ],
+              "ref": {"txn": "t3rhrcstsolazbqblb35kvcqb"}
+            },
+            {
+              "id": "thj2snhpnivminjb3lkwxk2ix",
+              "kind": "data",
+              "cells": [
+                "UKEJO ISO.",
+                {"text": "$4,052.72", "style": "good"},
+                {"text": "Account Transfers", "style": "muted"},
+                {"text": "Ukejo Payroll", "style": "muted"},
+                "Aug 30, 2024"
+              ],
+              "ref": {"txn": "thj2snhpnivminjb3lkwxk2ix"}
+            }
+          ],
+          "select": "row",
+          "more": {
+            "method": "rule.preview.more",
+            "params": {
+              "ref": {"rule": 1},
+              "values": {"field1": "merchant", "op1": "contains", "value1": "ukejo", "category": "12"},
+              "after": 20
+            }
+          }
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Open",
+          "hint": "Shows the transaction in full: its source, its history and what can be changed.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.transaction", "params": {}}
+        },
+        {
+          "id": "save",
+          "label": "Save rule",
+          "hint": "Saves the rule, which makes the changes listed here.",
+          "role": "primary",
+          "key": "y",
+          "scope": "screen",
+          "call": {
+            "method": "rule.save",
+            "params": {
+              "ref": {"rule": 1},
+              "values": {"field1": "merchant", "op1": "contains", "value1": "ukejo", "category": "12"}
+            }
+          }
+        },
+        {
+          "id": "edit",
+          "label": "Edit",
+          "hint": "Changes the rule's conditions or what it sets; you see the effect before saving.",
+          "role": "normal",
+          "key": "e",
+          "scope": "screen",
+          "call": {
+            "method": "rule.form",
+            "params": {
+              "ref": {"rule": 1},
+              "values": {"field1": "merchant", "op1": "contains", "value1": "ukejo", "category": "12"},
+              "nav": "replace"
+            }
+          }
+        }
+      ],
+      "status": "Not saved yet. Saving changes no transactions."
+    }
+  }
+}

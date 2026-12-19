@@ -1,0 +1,334 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Gu Unolifif.jak Agi Cazokubej Pu"
+   p.subtitle "Aug 23, 2024 · Citi Card · -$99.43"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:1" title="Gives the transaction a category you choose, which then wins over the rules." "Categorize"
+  button type="button" data-do="action:2" title="Undoes your exclusion, so the transaction counts again as the rules decide." "Include again"
+  button type="button" data-do="action:3" title="Names the merchant yourself for this transaction; blank returns to the rules' name." "Rename merchant"
+  button.rest type="button" data-do="rest" "More"
+ main
+  section.detail
+   dl
+    div.item
+     dt "Merchant"
+     dd "Gu Unolifif.jak Agi Cazokubej Pu"
+    div.item
+     dt "Amount"
+     dd.s-excluded "-$99.43"
+    div.item
+     dt "Kind"
+     dd.s-excluded "Excluded: Reimbursed"
+    div.item
+     dt "Date"
+     dd "Aug 23, 2024"
+    div.item
+     dt "Status"
+     dd "Posted"
+    div.item
+     dt "Count"
+     dd "1"
+    div.item
+     dt "Account"
+     dd "Citi Card"
+    div.item
+     dt "Note"
+     dd "Dana paid half back"
+   h2 "Category"
+   dl
+    div.item
+     dt "Category"
+     dd "Groceries"
+    div.item
+     dt "Excluded"
+     dd "Yes: left out of spending and budgets. Reason: Reimbursed"
+    div.item
+     dt "Excluded by"
+     dd "Your decision"
+    div.item
+     dt "Decided by"
+     dd "Your decision"
+    div.item
+     dt "The rules say"
+     dd.s-muted "Uncategorized"
+   h2 "Merchant"
+   dl
+    div.item
+     dt "Name from"
+     dd "The statement text, cleaned up"
+    div.item
+     dt "Statement text"
+     dd "GU UNOLIFIF.JAK AGI CAZOKUBEJ PU"
+    div.item
+     dt "Description"
+     dd "GU UNOLIFIF.JAK AGI CAZOKUBEJ PU null XXXXXXXXXXXX9476"
+  section.text
+   p.s-strong "Decisions"
+  section.list
+   div.records
+    div.record.data
+     div.first
+      span.title "Category: Groceries; Excluded: Reimbursed; Note: Dana paid half back"
+     div.second
+      span.status "Nov 26, 2026, 10:06 AM"
+  section.text
+   p.s-strong "History"
+  section.list
+   div.records
+    div.record.data.opens data-row="v1"
+     div.first
+      span.title "Added"
+     div.second
+      span.subtitle "Account assigned"
+      span.status "Nov 20, 2026, 9:00 AM"
+  section.text
+   p.s-strong "Source rows"
+  section.list
+   div.records
+    div.record.data.opens data-row="s1"
+     div.first
+      span.title "citi-card-csv-2-early.csv"
+      span.value "Line 49"
+     div.second
+      span.status "Nov 20, 2026, 9:00 AM"
+ footer
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "Gu Unolifif.jak Agi Cazokubej Pu"
+   p.subtitle "Aug 23, 2024 · Citi Card · -$99.43"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:1" title="Gives the transaction a category you choose, which then wins over the rules." "Categorize"
+  button type="button" data-do="action:2" title="Undoes your exclusion, so the transaction counts again as the rules decide." "Include again"
+  button type="button" data-do="action:3" title="Names the merchant yourself for this transaction; blank returns to the rules' name." "Rename merchant"
+  button type="button" data-do="action:4" title="Writes a note of your own on the transaction, or clears the one it has." "Note"
+  button type="button" data-do="action:5" title="Takes the transaction out of every list and total; nothing is deleted." "Hide"
+  button type="button" data-do="action:6" title="Counts a purchase in equal monthly parts instead of all in the month it was bought." "Spread"
+  button.rest type="button" data-do="rest" "More"
+ main
+  section.detail
+   dl
+    div.item
+     dt "Merchant"
+     dd "Gu Unolifif.jak Agi Cazokubej Pu"
+    div.item
+     dt "Amount"
+     dd.s-excluded "-$99.43"
+    div.item
+     dt "Kind"
+     dd.s-excluded "Excluded: Reimbursed"
+    div.item
+     dt "Date"
+     dd "Aug 23, 2024"
+    div.item
+     dt "Status"
+     dd "Posted"
+    div.item
+     dt "Count"
+     dd "1"
+    div.item
+     dt "Account"
+     dd "Citi Card"
+    div.item
+     dt "Note"
+     dd "Dana paid half back"
+   h2 "Category"
+   dl
+    div.item
+     dt "Category"
+     dd "Groceries"
+    div.item
+     dt "Excluded"
+     dd "Yes: left out of spending and budgets. Reason: Reimbursed"
+    div.item
+     dt "Excluded by"
+     dd "Your decision"
+    div.item
+     dt "Decided by"
+     dd "Your decision"
+    div.item
+     dt "The rules say"
+     dd.s-muted "Uncategorized"
+   h2 "Merchant"
+   dl
+    div.item
+     dt "Name from"
+     dd "The statement text, cleaned up"
+    div.item
+     dt "Statement text"
+     dd "GU UNOLIFIF.JAK AGI CAZOKUBEJ PU"
+    div.item
+     dt "Description"
+     dd "GU UNOLIFIF.JAK AGI CAZOKUBEJ PU null XXXXXXXXXXXX9476"
+  section.text
+   p.s-strong "Decisions"
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Decision"
+      th scope="col" "When"
+    tbody
+     tr.data
+      td.elastic title="Category: Groceries; Excluded: Reimbursed; Note: Dana paid half back"
+       span.cut "Category: Groceries; Excluded: Reimbursed; Note: Dana paid half back"
+      td "Nov 26, 2026, 10:06 AM"
+  section.text
+   p.s-strong "History"
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th scope="col" "Change"
+      th scope="col" "When"
+      th scope="col" "Cause"
+      th.elastic scope="col"
+       span.cut "File"
+    tbody
+     tr.data.opens data-row="v1"
+      td "Added"
+      td "Nov 20, 2026, 9:00 AM"
+      td "Account assigned"
+      td.elastic title="citi-card-csv-2-early.csv"
+       span.cut "citi-card-csv-2-early.csv"
+  section.text
+   p.s-strong "Source rows"
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "File"
+      th.right scope="col" "Line"
+      th scope="col" "Received"
+    tbody
+     tr.data.opens data-row="s1"
+      td.elastic title="citi-card-csv-2-early.csv"
+       span.cut "citi-card-csv-2-early.csv"
+      td.right "Line 49"
+      td "Nov 20, 2026, 9:00 AM"
+ footer
+== 1280 ==
+div.app
+ header
+  div.titles
+   h1 "Gu Unolifif.jak Agi Cazokubej Pu"
+   p.subtitle "Aug 23, 2024 · Citi Card · -$99.43"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:1" title="Gives the transaction a category you choose, which then wins over the rules." "Categorize"
+  button type="button" data-do="action:2" title="Undoes your exclusion, so the transaction counts again as the rules decide." "Include again"
+  button type="button" data-do="action:3" title="Names the merchant yourself for this transaction; blank returns to the rules' name." "Rename merchant"
+  button type="button" data-do="action:4" title="Writes a note of your own on the transaction, or clears the one it has." "Note"
+  button type="button" data-do="action:5" title="Takes the transaction out of every list and total; nothing is deleted." "Hide"
+  button type="button" data-do="action:6" title="Counts a purchase in equal monthly parts instead of all in the month it was bought." "Spread"
+  button type="button" data-do="action:7" title="Marks the transaction to see totals as if it were not spent; again to unmark." "What if"
+  button type="button" data-do="action:8" title="Starts a rule from this transaction's text; you see its effect before saving." "Rule from this"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.detail
+   dl
+    div.item
+     dt "Merchant"
+     dd "Gu Unolifif.jak Agi Cazokubej Pu"
+    div.item
+     dt "Amount"
+     dd.s-excluded "-$99.43"
+    div.item
+     dt "Kind"
+     dd.s-excluded "Excluded: Reimbursed"
+    div.item
+     dt "Date"
+     dd "Aug 23, 2024"
+    div.item
+     dt "Status"
+     dd "Posted"
+    div.item
+     dt "Count"
+     dd "1"
+    div.item
+     dt "Account"
+     dd "Citi Card"
+    div.item
+     dt "Note"
+     dd "Dana paid half back"
+   h2 "Category"
+   dl
+    div.item
+     dt "Category"
+     dd "Groceries"
+    div.item
+     dt "Excluded"
+     dd "Yes: left out of spending and budgets. Reason: Reimbursed"
+    div.item
+     dt "Excluded by"
+     dd "Your decision"
+    div.item
+     dt "Decided by"
+     dd "Your decision"
+    div.item
+     dt "The rules say"
+     dd.s-muted "Uncategorized"
+   h2 "Merchant"
+   dl
+    div.item
+     dt "Name from"
+     dd "The statement text, cleaned up"
+    div.item
+     dt "Statement text"
+     dd "GU UNOLIFIF.JAK AGI CAZOKUBEJ PU"
+    div.item
+     dt "Description"
+     dd "GU UNOLIFIF.JAK AGI CAZOKUBEJ PU null XXXXXXXXXXXX9476"
+  section.text
+   p.s-strong "Decisions"
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Decision"
+      th scope="col" "When"
+    tbody
+     tr.data
+      td.elastic title="Category: Groceries; Excluded: Reimbursed; Note: Dana paid half back"
+       span.cut "Category: Groceries; Excluded: Reimbursed; Note: Dana paid half back"
+      td "Nov 26, 2026, 10:06 AM"
+  section.text
+   p.s-strong "History"
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th scope="col" "Change"
+      th scope="col" "When"
+      th scope="col" "Cause"
+      th.elastic scope="col"
+       span.cut "File"
+    tbody
+     tr.data.opens data-row="v1"
+      td "Added"
+      td "Nov 20, 2026, 9:00 AM"
+      td "Account assigned"
+      td.elastic title="citi-card-csv-2-early.csv"
+       span.cut "citi-card-csv-2-early.csv"
+  section.text
+   p.s-strong "Source rows"
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "File"
+      th.right scope="col" "Line"
+      th scope="col" "Received"
+    tbody
+     tr.data.opens data-row="s1"
+      td.elastic title="citi-card-csv-2-early.csv"
+       span.cut "citi-card-csv-2-early.csv"
+      td.right "Line 49"
+      td "Nov 20, 2026, 9:00 AM"
+ footer

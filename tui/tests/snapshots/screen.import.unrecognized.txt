@@ -1,0 +1,29 @@
+golden: screen.import.unrecognized.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|notes.txt  Unrecognized                                                                                                                     |
+|  Rows —   Added —   Already known —   Pending replaced —   Superseded —                                                                    |
+|                                                                                                                                            |
+|  File         notes.txt                                                                                                                    |
+|  State        Unrecognized                                                                                                                 |
+|  Format       Not recognized                                                                                                               |
+|  Account      —                                                                                                                            |
+|  Dates        —                                                                                                                            |
+|  Received     Nov 21, 2026, 9:00 AM                                                                                                        |
+|  Archived as  archive/2026-11/2d1ad84536e127de_notes.txt                                                                                   |
+|  SHA-256      2d1ad84536e127de                                                                                                             |
+|                                                                                                                                            |
+|  Checks                                                                                                                                    |
+|  No checks ran: the file was not parsed.                                                                                                   |
+|                                                                                                                                            |
+|  History                                                                                                                                   |
+|  State                                                                                               When                   Cause   Account|
+|  Unrecognized                                                                                        Nov 21, 2026, 9:00 AM  Import  —      |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|? help                                                                                                                                      |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

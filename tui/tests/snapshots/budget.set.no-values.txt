@@ -1,0 +1,29 @@
+golden: budget.set.no-values.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ Budget for Groceries                                         │                                      |
+|                                      │                                                              │                                      |
+|                                      │ Now $250.00 a month since January 2023. It keeps what is     │                                      |
+|                                      │ left for good.                                               │                                      |
+|                                      │ Spent in Dec 2022, Jan 2023, Feb 2023: $628.53, $231.23,     │                                      |
+|                                      │ $447.43.                                                     │                                      |
+|                                      │ The amount holds from From month on and replaces any change  │                                      |
+|                                      │ that started later. Earlier months keep the budget they had. │                                      |
+|                                      │ Until month is its last month; later ones stay as they were. │                                      |
+|                                      │ What is left is what a month does not spend of its budget,   │                                      |
+|                                      │ or overspends.                                               │                                      |
+|                                      │ End the budget: the category has none from the month given.  │                                      |
+|                                      │                                                              │                                      |
+|                                      │ > Amount              250.00   0.00                          │                                      |
+|                                      │   For each            Month                                  │                                      |
+|                                      │   From month          2023-03  YYYY-MM                       │                                      |
+|                                      │   Until month           YYYY-MM                              │                                      |
+|                                      │   Keeps what is left  For good                               │                                      |
+|                                      │   End the budget      no  space changes                      │                                      |
+|                                      │                                                              │                                      |
+|                                      │  Save   Enter submits, Esc cancels.                          │                                      |
+|? help                                └──────────────────────────────────────────────────────────────┘                                      |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

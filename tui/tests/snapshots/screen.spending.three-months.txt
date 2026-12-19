@@ -1,0 +1,29 @@
+golden: screen.spending.three-months.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Spending  February 2025 – April 2025                                                                                                        |
+|  Category                                                                                                  Budget        Spent         Left|
+|  Lifestyle                                                                                                         $195,543.01             |
+|> Dining Out                                                                                                        $195,543.01             |
+|  Film Club                                                                                                 $60.00        $0.00       $60.00|
+|  Living                                                                                                                  $0.00             |
+|  Housing                                                                                                $2,100.00        $0.00    $2,100.00|
+|  Groceries                                                                                                $900.00        $0.00      $900.00|
+|  Subscriptions                                                                                             $45.00        $0.00       $45.00|
+|  Uncategorized                                                                                                      $58,534.47             |
+|  Discretionary                                                                                        $716,895.00  $254,077.48  $462,817.52|
+|  Total                                                                                                $720,000.00  $254,077.48  $465,922.52|
+|                                                                                                                                            |
+|  Category                                                                                                          Budget       Spent  Left|
+|  Transfers (not counted)                                                                                                   $56,671.54      |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|enter Transactions  p Period  [ Earlier  ] Later  b Budget  ? help                                                                          |
+|A row opens its transactions of February 2025 – April 2025.                                                                                 |
++--------------------------------------------------------------------------------------------------------------------------------------------+

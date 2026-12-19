@@ -1,0 +1,47 @@
+== 390 ==
+div.layer
+ section.sheet.form role="dialog" aria-modal="true" aria-label="Budget for Film Club" tabindex="-1" data-key="0"
+  h2 "Budget for Film Club"
+  p.says "Now $20.00 a month since March 2023. What is left goes back to discretionary each month."
+  p.says.s-muted "Nothing spent in Dec 2022, Jan 2023, Feb 2023."
+  p.says.s-warn "Film Club is archived: its budget can be ended, not changed."
+  p.says "The amount holds from From month on and replaces any change that started later. Earlier months keep the budget they had."
+  p.says "Until month is its last month; later ones stay as they were."
+  p.says "What is left is what a month does not spend of its budget, or overspends."
+  p.says "End the budget: the category has none from the month given."
+  label.field
+   span.label "Amount"
+   input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" value="20.00" inputmode="decimal" data-field="0"
+  label.field
+   span.label
+    "For each"
+    span.required "required"
+   select data-field="1" aria-required="true"
+    option value="0" selected="selected" "Month"
+    option value="1" "Year — a twelfth of it each month"
+  label.field
+   span.label
+    "From month"
+    span.required "required"
+   input type="month" placeholder="YYYY-MM" value="2023-03" data-field="2" aria-required="true"
+  label.field
+   span.label "Until month"
+   input type="month" placeholder="YYYY-MM" data-field="3"
+  label.field
+   span.label
+    "Keeps what is left"
+    span.required "required"
+   select data-field="4" aria-required="true"
+    option value="0" selected="selected" "No: each month it goes back to discretionary"
+    option value="1" "Until the end of the year"
+    option value="2" "For good"
+  div.field role="group" aria-label="End the budget"
+   span.label "End the budget"
+   button.switch type="button" role="switch" aria-checked="true" aria-label="End the budget" data-do="toggle:5" data-field="5" "Yes"
+  div.buttons
+   button.primary type="button" data-do="submit" "Save"
+   button type="button" data-do="back" "Cancel"
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

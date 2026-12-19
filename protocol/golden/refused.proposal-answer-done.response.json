@@ -1,0 +1,5 @@
+{
+  "jsonrpc": "2.0",
+  "id": 502,
+  "error": {"code": -32000, "message": "Its transactions have a category now, so nothing is left to answer."}
+}

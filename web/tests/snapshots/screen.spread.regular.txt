@@ -1,0 +1,171 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Spread purchases"
+   p.subtitle "from May 2025"
+ nav.actions aria-label="Actions"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   div.records
+    div.record.data.opens data-row="tyv7kflzi5wwok6y4s34r4oz5"
+     div.first
+      span.title "Itudinico Muzu"
+      span.value "$231.92"
+     div.second
+      span.subtitle "Mar 2027"
+      span.status "22"
+     button.menu type="button" aria-label="Actions for Itudinico Muzu" data-do="menu:tyv7kflzi5wwok6y4s34r4oz5" "…"
+    div.record.data.opens data-row="t662lwqfymnpzd6aldm6lmzod"
+     div.first
+      span.title "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+      span.value "$51.81"
+     div.second
+      span.subtitle "Jul 2025"
+      span.status "2"
+     button.menu type="button" aria-label="Actions for Kuteb Rote Of Kigakuze Zuvan Hotoren Ro" data-do="menu:t662lwqfymnpzd6aldm6lmzod" "…"
+    div.record.data.opens data-row="tvlmlwrsk6kenzonxlpmgd5hi"
+     div.first
+      span.title "Abikec-Cutamupep"
+      span.value "$1,491.91"
+     div.second
+      span.subtitle "Jul 2025"
+      span.status "2"
+     button.menu type="button" aria-label="Actions for Abikec-Cutamupep" data-do="menu:tvlmlwrsk6kenzonxlpmgd5hi" "…"
+    div.foot
+     div.record.total
+      div.first
+       span.title.s-strong "Total"
+       span.value.s-strong "$1,775.64"
+ footer
+  p.status
+   span "3 purchases"
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "Spread purchases"
+   p.subtitle "from May 2025"
+ nav.actions aria-label="Actions"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Merchant"
+      th.right scope="col" "This month"
+      th.right scope="col" "Months left"
+      th.right scope="col" "Total"
+      th scope="col" "Last month"
+      th.end
+    tbody
+     tr.data.opens data-row="tyv7kflzi5wwok6y4s34r4oz5"
+      td.elastic title="Itudinico Muzu"
+       span.cut "Itudinico Muzu"
+      td.right "$231.92"
+      td.right "22"
+      td.right "$5,566.23"
+      td "Mar 2027"
+      td.end
+       button.menu type="button" aria-label="Actions for Itudinico Muzu" data-do="menu:tyv7kflzi5wwok6y4s34r4oz5" "…"
+     tr.data.opens data-row="t662lwqfymnpzd6aldm6lmzod"
+      td.elastic title="Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+       span.cut "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+      td.right "$51.81"
+      td.right "2"
+      td.right "$621.77"
+      td "Jul 2025"
+      td.end
+       button.menu type="button" aria-label="Actions for Kuteb Rote Of Kigakuze Zuvan Hotoren Ro" data-do="menu:t662lwqfymnpzd6aldm6lmzod" "…"
+     tr.data.opens data-row="tvlmlwrsk6kenzonxlpmgd5hi"
+      td.elastic title="Abikec-Cutamupep"
+       span.cut "Abikec-Cutamupep"
+      td.right "$1,491.91"
+      td.right "2"
+      td.right "$4,475.75"
+      td "Jul 2025"
+      td.end
+       button.menu type="button" aria-label="Actions for Abikec-Cutamupep" data-do="menu:tvlmlwrsk6kenzonxlpmgd5hi" "…"
+    tfoot
+     tr.total
+      td.elastic.s-strong "Total"
+      td.right.s-strong "$1,775.64"
+      td.right
+      td.right
+      td
+      td.end
+ footer
+  p.status
+   span "3 purchases"
+== 1280 ==
+div.app
+ header
+  div.titles
+   h1 "Spread purchases"
+   p.subtitle "from May 2025"
+ nav.actions aria-label="Actions"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Merchant"
+      th.right scope="col" "This month"
+      th.right scope="col" "Months left"
+      th.right scope="col" "Total"
+      th scope="col" "Last month"
+      th scope="col" "Category"
+      th scope="col" "Bought"
+      th.end
+    tbody
+     tr.data.opens data-row="tyv7kflzi5wwok6y4s34r4oz5"
+      td.elastic title="Itudinico Muzu"
+       span.cut "Itudinico Muzu"
+      td.right "$231.92"
+      td.right "22"
+      td.right "$5,566.23"
+      td "Mar 2027"
+      td.s-warn "Uncategorized"
+      td "Apr 28, 2025"
+      td.end
+       button.menu type="button" aria-label="Actions for Itudinico Muzu" data-do="menu:tyv7kflzi5wwok6y4s34r4oz5" "…"
+     tr.data.opens data-row="t662lwqfymnpzd6aldm6lmzod"
+      td.elastic title="Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+       span.cut "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro"
+      td.right "$51.81"
+      td.right "2"
+      td.right "$621.77"
+      td "Jul 2025"
+      td "Housing"
+      td "Aug 14, 2024"
+      td.end
+       button.menu type="button" aria-label="Actions for Kuteb Rote Of Kigakuze Zuvan Hotoren Ro" data-do="menu:t662lwqfymnpzd6aldm6lmzod" "…"
+     tr.data.opens data-row="tvlmlwrsk6kenzonxlpmgd5hi"
+      td.elastic title="Abikec-Cutamupep"
+       span.cut "Abikec-Cutamupep"
+      td.right "$1,491.91"
+      td.right "2"
+      td.right "$4,475.75"
+      td "Jul 2025"
+      td.s-warn "Uncategorized"
+      td "May 6, 2025"
+      td.end
+       button.menu type="button" aria-label="Actions for Abikec-Cutamupep" data-do="menu:tvlmlwrsk6kenzonxlpmgd5hi" "…"
+    tfoot
+     tr.total
+      td.elastic.s-strong "Total"
+      td.right.s-strong "$1,775.64"
+      td.right
+      td.right
+      td
+      td
+      td
+      td.end
+ footer
+  p.status
+   span "3 purchases"

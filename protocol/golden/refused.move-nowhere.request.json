@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 236,
+  "method": "rule.move",
+  "params": {"ref": {"rule": 4}, "to": "sideways", "client": {"protocol": 1, "kind": "tui", "size": "regular"}}
+}

@@ -1,0 +1,29 @@
+golden: rule.preview.many.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Rule preview  A new rule, tested first                                                                                                      |
+|  When  description ends with “USA”                                                                                                         |
+|                                                                                                                                            |
+|  Sets                                                                                                                                      |
+|  Category       Groceries                                                                                                                  |
+|  Merchant name  Left as it is                                                                                                              |
+|                                                                                                                                            |
+|  Matches 327   Category changes 242   Name changes 0                                                                                       |
+|                                                                                                                                            |
+|  The transactions it matches                                                                                                               |
+|  Statement text                                                     Amount  Category                   Merchant name           Date        |
+|> Ajibetojot Orihome                                                -$41.89  Uncategorized → Groceries  Ajibetojot Orihome      Nov 23, 2024|
+|  Ajibetojot Orihome                                                -$55.26  Uncategorized → Groceries  Ajibetojot Orihome      Aug 2, 2024 |
+|  Ijofodi* Amavaponut                                               -$50.90  Uncategorized → Groceries  Ijofodi* Amavaponut     Jun 8, 2024 |
+|  Eri*ukim Kubogubuje Fu                                            -$52.62  Uncategorized → Groceries  Eri*ukim Kubogubuje Fu  Apr 18, 2024|
+|  Ukejo Evadejab                                                     -$8.24  Dining Out → Groceries     Ukejo Evadejab          Mar 30, 2024|
+|  Fivop Ezihabe Ofahiseb                                            -$58.28  Uncategorized → Groceries  Fivop Ezihabe Ofahiseb  Mar 28, 2024|
+|  Faditim 3792                                                      -$81.52  Groceries                  Faditim 3792            Mar 27, 2024|
+|  Ukejo Evadejab                                                    -$18.42  Dining Out → Groceries     Ukejo Evadejab          Mar 25, 2024|
+|  Isig Umujivimop Ifucog                                             -$5.54  Uncategorized → Groceries  Isig Umujivimop Ifucog  Mar 23, 2024|
+|  Ukejo Evadejab                                                     -$4.39  Dining Out → Groceries     Ukejo Evadejab          Mar 19, 2024|
+|  Ukejo Evadejab                                                     -$8.24  Dining Out → Groceries     Ukejo Evadejab          Feb 29, 2024|
+|enter Open  y Save rule  e Edit  ? help                                                                                                     |
+|Not saved yet. Saving changes 242 transactions.                                                                                             |
++--------------------------------------------------------------------------------------------------------------------------------------------+

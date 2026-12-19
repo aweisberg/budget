@@ -1,0 +1,9 @@
+{
+  "jsonrpc": "2.0",
+  "id": 384,
+  "method": "txn.range.form",
+  "params": {
+    "screen": {"from": "2024-08-01", "to": "2024-08-31", "account": "citi-card"},
+    "client": {"protocol": 1, "kind": "tui", "size": "regular"}
+  }
+}

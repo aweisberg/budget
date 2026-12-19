@@ -1,0 +1,29 @@
+golden: review.open.wide.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|What the suggestion changes                                                                                                                 |
+|  Add 1 rule                                                                                                                                |
+|  Comes: Housing, named “Kuteb Rote”, when description contains “KUTEB ROTE”                                                                |
+|  Paid every two weeks, as rent is, and no rule names it.                                                                                   |
+|                                                                                                                                            |
+|  Transactions that change 11   Category changes 10   Name changes 11                                                                       |
+|                                                                                                                                            |
+|  The transactions that change                                                                                                              |
+|  Statement text                             Amount  Category                 Merchant name                                     Date        |
+|> KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO  -$621.77  Uncategorized → Housing  Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb…  Nov 20, 2024|
+|  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO  -$621.77  Uncategorized → Housing  Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb…  Nov 6, 2024 |
+|  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO  -$621.77  Uncategorized → Housing  Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb…  Oct 23, 2024|
+|  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO  -$621.77  Uncategorized → Housing  Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb…  Oct 9, 2024 |
+|  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO  -$621.77  Uncategorized → Housing  Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb…  Sep 11, 2024|
+|  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO  -$621.77  Uncategorized → Housing  Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb…  Aug 28, 2024|
+|  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO  -$621.77  Housing                  Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb…  Aug 14, 2024|
+|  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO  -$621.77  Uncategorized → Housing  Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb…  Jul 31, 2024|
+|  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO  -$621.77  Uncategorized → Housing  Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb…  Jul 17, 2024|
+|  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO  -$621.77  Uncategorized → Housing  Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb…  Jul 3, 2024 |
+|  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO  -$621.77  Uncategorized → Housing  Kuteb Rote Of Kigakuze Zuvan Hotoren Ro → Kuteb…  Jun 19, 2024|
+|                                                                                                                                            |
+|                                                                                                                                            |
+|enter Open  o Accept or not  ? help                                                                                                         |
+|Not accepted                                                                                                                                |
++--------------------------------------------------------------------------------------------------------------------------------------------+

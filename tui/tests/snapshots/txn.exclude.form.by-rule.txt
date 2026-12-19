@@ -1,0 +1,29 @@
+golden: txn.exclude.form.by-rule.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ Categorize                                                   │                                      |
+|                                      │                                                              │                                      |
+|                                      │ Thankyou Points Redeemed TY OR763066523 · Aug 24, 2024 ·     │                                      |
+|                                      │ $485.85                                                      │                                      |
+|                                      │ Rule 1 “Points redeemed” excludes this transaction as        │                                      |
+|                                      │ Points.                                                      │                                      |
+|                                      │ To count it, choose its category here: your decision wins    │                                      |
+|                                      │ over the rule.                                               │                                      |
+|                                      │                                                              │                                      |
+|                                      │ > Category     ← → changes, type narrows                     │                                      |
+|                                      │             Health  Living                                   │                                      |
+|                                      │             Home Care  Living                                │                                      |
+|                                      │             Home Services  Living                            │                                      |
+|                                      │             Car  Living                                      │                                      |
+|                                      │             Subscriptions  Living                            │                                      |
+|                                      │             Taxes  Living                                    │                                      |
+|                                      │             Account Transfers  Transfers                     │                                      |
+|                                      │             No decision (leave it to the rules)  the rules   │                                      |
+|                                      │               say Uncategorized, excluded as Points (Rule 1  │                                      |
+|                                      │               “Points redeemed”)                             │                                      |
+|                                      │                                                              │                                      |
+|? help                                │  Categorize   Enter submits, Esc cancels.                    │                                      |
+|                                      └──────────────────────────────────────────────────────────────┘                                      |
++--------------------------------------------------------------------------------------------------------------------------------------------+

@@ -1,0 +1,29 @@
+golden: screen.import.claude-busy.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|apple-card-csv-1-late.csv  Accepted · Apple Card                                                                                            |
+|  Rows 261   Added 130   Already known 131   Pending replaced 0   Superseded 0                                                              |
+|                                                                                                                                            |
+|  Claude was not asked about this import: it was busy with an earlier one.                                                                  |
+|                                                                                                                                            |
+|  File         apple-card-csv-1-late.csv                                                                                                    |
+|  State        Accepted                                                                                                                     |
+|  Format       apple-card-csv, parser 1                                                                                                     |
+|  Account      Apple Card                                                                                                                   |
+|  Dates        Nov 28, 2022 – Jan 3, 2025                                                                                                   |
+|  Received     Nov 17, 2026, 9:00 AM                                                                                                        |
+|  Rows         261 posted, 0 pending, 0 void                                                                                                |
+|  Archived as  archive/2026-11/8f4e4e55516373b1_apple-card-csv-1-late.csv                                                                   |
+|  SHA-256      8f4e4e55516373b1                                                                                                             |
+|                                                                                                                                            |
+|  Checks                                                                                                                                    |
+|  Check                                                                                                                Result  Message  Line|
+|  apple.csv                                                                                                            Passed  —        —   |
+|  apple.header                                                                                                         Passed  —        —   |
+|  apple.field-count                                                                                                    Passed  —        —   |
+|  apple.date                                                                                                           Passed  —        —   |
+|  apple.amount                                                                                                         Passed  —        —   |
+|w Withdraw  ? help                                                                                                                          |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

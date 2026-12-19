@@ -1,0 +1,29 @@
+golden: txn.search.form.wide.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ Search transactions                                          │                                      |
+|                                      │                                                              │                                      |
+|                                      │ Amounts are without a sign. All dates is from the first      │                                      |
+|                                      │ transaction to the last, whatever the two dates say.         │                                      |
+|                                      │                                                              │                                      |
+|                                      │ > Text         market                                        │                                      |
+|                                      │   Account      Citi Card                                     │                                      |
+|                                      │   Category     Groceries  Living                             │                                      |
+|                                      │   Kind         Spend                                         │                                      |
+|                                      │   Amount from  10.00  0.00                                   │                                      |
+|                                      │   Amount to    200.00  0.00                                  │                                      |
+|                                      │   From date    2024-08-01  YYYY-MM-DD                        │                                      |
+|                                      │   To date      2024-08-31  YYYY-MM-DD                        │                                      |
+|                                      │   All dates    no  space changes                             │                                      |
+|                                      │   Show hidden  yes  space changes                            │                                      |
+|                                      │                                                              │                                      |
+|                                      │  Search   Enter submits, Esc cancels.                        │                                      |
+|                                      └──────────────────────────────────────────────────────────────┘                                      |
+|                                                                                                                                            |
+|? help                                                                                                                                      |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

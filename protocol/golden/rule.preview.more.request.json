@@ -1,0 +1,10 @@
+{
+  "jsonrpc": "2.0",
+  "id": 338,
+  "method": "rule.preview.more",
+  "params": {
+    "values": {"field1": "description", "op1": "ends_with", "value1": "USA", "category": "5"},
+    "after": 20,
+    "client": {"protocol": 1, "kind": "tui", "size": "regular"}
+  }
+}

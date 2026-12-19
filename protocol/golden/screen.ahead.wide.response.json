@@ -1,0 +1,122 @@
+{
+  "jsonrpc": "2.0",
+  "id": 375,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.ahead", "params": {}},
+      "title": "Looking ahead",
+      "subtitle": "from May 2025",
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "label": "Discretionary left",
+              "hint": "What can still be spent outside the budgets before the month's total is reached.",
+              "value": "$920,027.09",
+              "note": "in May 2025"
+            },
+            {
+              "label": "Usually spent",
+              "hint": "The mean of what a month spent outside the budgets, over the months named.",
+              "value": "$68,279.71",
+              "note": "a month, the mean of Jan 2025 to Apr 2025"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "lines": [
+            "Adds is the month's total less its budgets. At most is what discretionary would have left by the end of the month if nothing more were spent from it and each budget were spent in full; a budget already overspent in May 2025 counts against it. Likely is what would be left if discretionary is spent as it usually is."
+          ]
+        },
+        {
+          "type": "list",
+          "fields": [
+            {"name": "month", "title": "Month", "role": "title", "priority": 1, "align": "left"},
+            {"name": "total", "title": "Total", "role": "meta", "priority": 5, "align": "right"},
+            {"name": "budgeted", "title": "Budgeted", "role": "meta", "priority": 6, "align": "right"},
+            {"name": "adds", "title": "Adds", "role": "subtitle", "priority": 4, "align": "right"},
+            {"name": "ahead", "title": "At most", "role": "status", "priority": 3, "align": "right"},
+            {"name": "likely", "title": "Likely", "role": "value", "priority": 2, "align": "right"}
+          ],
+          "rows": [
+            {
+              "id": "2025-06",
+              "kind": "data",
+              "cells": ["June 2025", "$240,000.00", "$1,035.00", "$238,965.00", "$1,158,992.09", "$1,090,712.38"]
+            },
+            {
+              "id": "2025-07",
+              "kind": "data",
+              "cells": ["July 2025", "$240,000.00", "$1,035.00", "$238,965.00", "$1,397,957.09", "$1,261,397.67"]
+            },
+            {
+              "id": "2025-08",
+              "kind": "data",
+              "cells": ["August 2025", "$240,000.00", "$1,035.00", "$238,965.00", "$1,636,922.09", "$1,432,082.96"]
+            },
+            {
+              "id": "2025-09",
+              "kind": "data",
+              "cells": ["September 2025", "$240,000.00", "$1,035.00", "$238,965.00", "$1,875,887.09", "$1,602,768.25"]
+            },
+            {
+              "id": "2025-10",
+              "kind": "data",
+              "cells": ["October 2025", "$240,000.00", "$1,035.00", "$238,965.00", "$2,114,852.09", "$1,773,453.54"]
+            },
+            {
+              "id": "2025-11",
+              "kind": "data",
+              "cells": ["November 2025", "$240,000.00", "$1,035.00", "$238,965.00", "$2,353,817.09", "$1,944,138.83"]
+            },
+            {
+              "id": "2025-12",
+              "kind": "data",
+              "cells": ["December 2025", "$240,000.00", "$1,035.00", "$238,965.00", "$2,592,782.09", "$2,114,824.12"]
+            },
+            {
+              "id": "2026-01",
+              "kind": "data",
+              "cells": ["January 2026", "$240,000.00", "$1,035.00", "$238,965.00", "$2,831,822.09", "$2,285,584.41"]
+            },
+            {
+              "id": "2026-02",
+              "kind": "data",
+              "cells": ["February 2026", "$240,000.00", "$1,035.00", "$238,965.00", "$3,070,787.09", "$2,456,269.70"]
+            },
+            {
+              "id": "2026-03",
+              "kind": "data",
+              "cells": ["March 2026", "$240,000.00", "$1,035.00", "$238,965.00", "$3,309,752.09", "$2,626,954.99"]
+            },
+            {
+              "id": "2026-04",
+              "kind": "data",
+              "cells": ["April 2026", "$240,000.00", "$1,035.00", "$238,965.00", "$3,548,717.09", "$2,797,640.28"]
+            },
+            {
+              "id": "2026-05",
+              "kind": "data",
+              "cells": ["May 2026", "$240,000.00", "$1,035.00", "$238,965.00", "$3,787,682.09", "$2,968,325.57"]
+            }
+          ],
+          "select": "none"
+        }
+      ],
+      "actions": [
+        {
+          "id": "budget",
+          "label": "Budget",
+          "hint": "Shows each category's budget for a month: what it may spend, has spent and has left.",
+          "role": "normal",
+          "key": "b",
+          "scope": "screen",
+          "call": {"method": "screen.budget", "params": {}}
+        }
+      ]
+    }
+  }
+}

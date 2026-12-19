@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 327,
+  "method": "screen.patterns",
+  "params": {"client": {"protocol": 1, "kind": "tui", "size": "regular"}}
+}

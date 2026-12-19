@@ -1,0 +1,29 @@
+golden: screen.transactions.by-amount.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Transactions  December 2024 · BofA Checking                                                                                                 |
+|  Merchant                                      ▲ Amount  Kind      Category           Date    Account        Description                   |
+|> Abikec-Cutamupep                            -$8,924.59  Spend     Uncategorized      Dec 4   BofA Checking  ABIKEC-CUTAMUPEP DES:ACH PMT …|
+|  Itudinico Muzu                              -$8,529.65  Spend     Uncategorized      Dec 26  BofA Checking  Itudinico Muzu DES:Payment ID…|
+|  Wire Type:Fona Liv Date:857922 Time:0358…   -$6,334.06  Spend     Uncategorized      Dec 2   BofA Checking  WIRE TYPE:FONA LIV DATE:85792…|
+|  Check                                         -$946.26  Spend     Uncategorized      Dec 13  BofA Checking  Check 733                     |
+|  Noba Autopay                                  -$547.17  Transfer  Account Transfers  Dec 13  BofA Checking  NOBA AUTOPAY DES:PAYMENT ID:5…|
+|  Cijon Ponacaniz                               -$443.42  Spend     Uncategorized      Dec 10  BofA Checking  CIJON PONACANIZ DES:dufuzeba …|
+|  Wire Transfer Fee                              -$68.85  Spend     Uncategorized      Dec 2   BofA Checking  Wire Transfer Fee             |
+|  Mirij86                                        -$51.66  Spend     Uncategorized      Dec 3   BofA Checking  MIRIJ86 DES:MIRIJ86 ID:686721…|
+|  Ukejo Payroll                                $1,740.33  Transfer  Account Transfers  Dec 20  BofA Checking  UKEJO ISO. DES:UCOMUCI ID:145…|
+|  Ukejo Payroll                                $7,223.26  Transfer  Account Transfers  Dec 5   BofA Checking  UKEJO ISO. DES:UCOMUCI ID:145…|
+|  Total                                      -$25,298.49                                                                                    |
+|  Transfers (not counted)                      $8,416.42                                                                                    |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|enter Open  p Period  [ Earlier  ] Later  / Search  c Categorize  x Exclude  n Note  s Spread  w What if  + Rule from this  ? help          |
+|10 transactions, by amount                                                                                                                  |
++--------------------------------------------------------------------------------------------------------------------------------------------+

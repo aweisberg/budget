@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": 307,
+  "method": "config.apply",
+  "params": {
+    "file": {
+      "name": "budget-config-wrong.yaml",
+      "data_b64": "dmVyc2lvbjogMgpjYXRlZ29yaWVzOgogIC0ge25hbWU6ICJHcm9jZXJpZXMiLCBncm91cDogIkxpdmluZyIsIGtpbmQ6ICJleHBlbnNlIiwgb3JkZXI6IDAsIGFyY2hpdmVkOiBmYWxzZX0KICAtIHtuYW1lOiAiZ3JvY2VyaWVzIiwgZ3JvdXA6ICJMaXZpbmciLCBraW5kOiAic3BlbmRpbmciLCBvcmRlcjogMSwgYXJjaGl2ZWQ6IGZhbHNlfQogIC0ge25hbWU6ICJBY2NvdW50IFRyYW5zZmVycyIsIGdyb3VwOiAiVHJhbnNmZXJzIiwga2luZDogInRyYW5zZmVyIiwgb3JkZXI6IDAsIGFyY2hpdmVkOiBmYWxzZX0KcnVsZXM6CiAgLSBjb25kaXRpb25zOgogICAgICAtIHtmaWVsZDogImRlc2NyaXB0aW9uIiwgb3A6ICJyZXNlbWJsZXMiLCB2YWx1ZTogIk1BUktFVCJ9CiAgICBjYXRlZ29yeTogIkRpbmluZyBPdXQiCiAgICBlbmFibGVkOiB0cnVlCiAgLSBjb25kaXRpb25zOiBbXQogICAgbWVyY2hhbnQ6ICJDb3JuZXIgTWFya2V0IgogICAgZW5hYmxlZDogeWVzCnBsYW46CiAgLSB7ZnJvbTogIjIwMjYtMDMiLCB0b3RhbDogIi0yNTAwLjAwIn0KYnVkZ2V0czoKICAtIHtjYXRlZ29yeTogIkdyb2NlcmllcyIsIHN0YXJ0OiAiTWFyY2giLCBhbW91bnQ6ICI0MCIsIGtlZXBzOiAibW9udGgifQogIC0ge2NhdGVnb3J5OiAiQWNjb3VudCBUcmFuc2ZlcnMiLCBzdGFydDogIjIwMjYtMDMiLCBhbW91bnQ6ICIxMDAuMDAiLCBrZWVwczogIm1vbnRoIn0KY29sb3VyOiBncmVlbgo="
+    },
+    "client": {"protocol": 1, "kind": "tui", "size": "regular"}
+  }
+}

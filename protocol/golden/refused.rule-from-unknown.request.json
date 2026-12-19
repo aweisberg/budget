@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 237,
+  "method": "rule.form",
+  "params": {"ref": {"txn": "tnosuchkey"}, "client": {"protocol": 1, "kind": "tui", "size": "regular"}}
+}

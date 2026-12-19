@@ -1,0 +1,85 @@
+{
+  "jsonrpc": "2.0",
+  "id": 335,
+  "result": {
+    "nav": "none",
+    "rows": {
+      "rows": [
+        {
+          "id": "ttbnzgycedh3xuc4jdigdgr2y",
+          "kind": "data",
+          "cells": [
+            "Gagehimeleru Agi Cazokubej Pu ×2",
+            "-$98.36",
+            "Spend",
+            "Uncategorized",
+            "Aug 20",
+            "Citi Card",
+            "GAGEHIMELERU AGI CAZOKUBEJ PU null XXXXXXXXXXXX7723"
+          ],
+          "ref": {"txn": "ttbnzgycedh3xuc4jdigdgr2y"}
+        },
+        {
+          "id": "tez24ci7dwewzijzvupgmvdwg",
+          "kind": "data",
+          "cells": [
+            "Zodute Books",
+            "-$22.83",
+            "Spend",
+            "Uncategorized",
+            "Aug 16",
+            "Citi Card",
+            "ZODUTE *VijUvahErelebo NURILESE TAMU PU"
+          ],
+          "ref": {"txn": "tez24ci7dwewzijzvupgmvdwg"}
+        },
+        {
+          "id": "t662lwqfymnpzd6aldm6lmzod",
+          "kind": "data",
+          "cells": [
+            "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro",
+            "-$621.77",
+            "Spend",
+            "Housing",
+            "Aug 14",
+            "Citi Card",
+            "KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO"
+          ],
+          "ref": {"txn": "t662lwqfymnpzd6aldm6lmzod"}
+        },
+        {
+          "id": "tvbkeph3j2yb3gqh3zd4nmaxq",
+          "kind": "data",
+          "cells": [
+            "Citi autopay",
+            {"text": "$328.45", "style": "payment"},
+            {"text": "Card payment", "style": "payment"},
+            "Card payment",
+            "Aug 13",
+            "Citi Card",
+            "AUTOPAY 549142659333872RAUTOPAY AUTO-PMT"
+          ],
+          "ref": {"txn": "tvbkeph3j2yb3gqh3zd4nmaxq"}
+        },
+        {
+          "id": "tfxnsikghiacrgkhsisvx2cnb",
+          "kind": "data",
+          "cells": [
+            "Gagehimeleru Agi Cazokubej Pu ×2",
+            "-$98.36",
+            "Spend",
+            "Uncategorized",
+            "Aug 13",
+            "Citi Card",
+            "GAGEHIMELERU AGI CAZOKUBEJ PU null XXXXXXXXXXXX7723"
+          ],
+          "ref": {"txn": "tfxnsikghiacrgkhsisvx2cnb"}
+        }
+      ],
+      "more": {
+        "method": "screen.transactions.more",
+        "params": {"from": "2024-08-01", "to": "2024-08-31", "account": "citi-card", "sort": "date", "after": 10}
+      }
+    }
+  }
+}

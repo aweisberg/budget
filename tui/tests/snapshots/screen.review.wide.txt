@@ -1,0 +1,29 @@
+golden: screen.review.wide.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Claude's review of the rules                                                                                                                |
+|  Claude read 12 rules against 628 transactions, all there are. Nothing changes until you accept a suggestion and apply. What a suggestion  |
+|  would change is counted over every transaction, not only those.                                                                           |
+|                                                                                                                                            |
+|  Suggestion              State                             Why                                               Category changes  Name changes|
+|> Merge 2 rules into one  Not accepted                      Both are transfers; one rule can say so.                         0            23|
+|  Replace 1 rule with 1   Not accepted, changes categories  Ukejo sells food to cook, not meals.                           111             0|
+|  Remove 2 rules          Not accepted                      Neither has matched a transaction.                               0             0|
+|  Add 1 rule              Not accepted, changes categories  Paid every two weeks, as rent is, and no rule n…                10            11|
+|  Remove 1 rule           No longer fits                    A rule it names is gone or was changed since Cl…                 —             —|
+|  Remove 1 rule           Refused                           There is no rule 99: the rules are numbered fro…                 —             —|
+|  Add 1 rule              Refused                           “Pets” is not a category that can be given.                      —             —|
+|                                                                                                                                            |
+|  Claude's notes                                                                                                                            |
+|  The long rule for groceries is right as it is.                                                                                            |
+|  I could not tell what Vapubojonum is.                                                                                                     |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|enter What it changes  o Accept or not  D Dismiss  ? help                                                                                   |
+|0 accepted of 7, 2 refused, 1 no longer fits                                                                                                |
++--------------------------------------------------------------------------------------------------------------------------------------------+

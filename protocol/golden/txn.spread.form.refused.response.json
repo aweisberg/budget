@@ -1,0 +1,27 @@
+{
+  "jsonrpc": "2.0",
+  "id": 417,
+  "result": {
+    "nav": "none",
+    "form": {
+      "title": "Spread",
+      "text": [
+        {"text": "Zebumus*Sohafotep Oko Ujoc Zuhi Mu · Aug 5, 2024 · -$82.05", "style": "strong"},
+        "Counts it as equal parts, one a month from the month it was bought, in place of all of it on its date. Nothing else about it changes.",
+        "Leave it blank to count it whole again."
+      ],
+      "fields": [
+        {
+          "name": "months",
+          "label": "Months",
+          "type": "text",
+          "value": "1",
+          "required": false,
+          "error": "A purchase is spread over 2 to 120 months."
+        }
+      ],
+      "submit": {"method": "txn.spread", "params": {"ref": {"txn": "tnknfuph4utrto4sb7owq2k2h"}}},
+      "submit_label": "Save"
+    }
+  }
+}

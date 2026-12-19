@@ -1,0 +1,29 @@
+golden: screen.transactions.checking.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Transactions  August 2024 · BofA Checking                                                                                                   |
+|  Merchant                                                             Amount  Kind          Category                  Date ▼  Account      |
+|> Ukejo Payroll                                                     $4,052.72  Transfer      Account Transfers         Aug 30  BofA Checking|
+|  Itudinico Muzu                                                   -$8,206.23  Spend         Uncategorized             Aug 26  BofA Checking|
+|  Bkofamerica Mobile 63/58 7486188263 Deposit *Mobile Ro              $598.63  Money in      Money in                  Aug 23  BofA Checking|
+|  Educecizeh Ro Vu                                                    -$91.23  Spend         Uncategorized             Aug 20  BofA Checking|
+|  Educecizeh Ro Vu                                                   -$581.74  Spend         Uncategorized             Aug 20  BofA Checking|
+|  Ukejo Payroll                                                     $1,977.58  Transfer      Account Transfers         Aug 16  BofA Checking|
+|  Noba Autopay                                                       -$328.45  Card payment  Card payment: Citi Card   Aug 13  BofA Checking|
+|  Educecizeh Ro Ti                                                   -$691.79  Spend         Uncategorized             Aug 12  BofA Checking|
+|  Cijon Ponacaniz                                                    -$443.42  Spend         Uncategorized             Aug 8   BofA Checking|
+|  Sehiderol Ujonah                                                    -$50.90  Card payment  Card payment: Apple Card  Aug 5   BofA Checking|
+|  Mirij86                                                            -$622.04  Spend         Uncategorized             Aug 5   BofA Checking|
+|  Mirij28                                                            -$479.29  Spend         Uncategorized             Aug 5   BofA Checking|
+|  Abikec-Cutamupep                                                 -$8,924.59  Spend         Uncategorized             Aug 5   BofA Checking|
+|  Ukejo Payroll                                                     $4,052.72  Transfer      Account Transfers         Aug 2   BofA Checking|
+|  Total                                                           -$20,419.68                                                               |
+|  Transfers (not counted)                                          $10,083.02                                                               |
+|  Money in (not counted)                                              $598.63                                                               |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|enter Open  p Period  [ Earlier  ] Later  / Search  c Categorize  x Exclude  n Note  s Spread  w What if  + Rule from this  ? help          |
+|14 transactions, newest first                                                                                                               |
++--------------------------------------------------------------------------------------------------------------------------------------------+

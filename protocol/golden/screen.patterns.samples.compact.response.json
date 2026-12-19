@@ -1,0 +1,549 @@
+{
+  "jsonrpc": "2.0",
+  "id": 331,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.patterns", "params": {}},
+      "title": "Patterns",
+      "blocks": [
+        {
+          "type": "text",
+          "lines": [
+            {
+              "text": "Uncategorized spending by merchant, over every account, the largest first. Open one to make its rule: say once what it is, and the list gets shorter.",
+              "style": "muted"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "fields": [
+            {"name": "pattern", "title": "Pattern", "role": "title", "priority": 1, "align": "left", "elastic": true},
+            {"name": "count", "title": "Count", "role": "value", "priority": 2, "align": "right"},
+            {"name": "total", "title": "Total", "role": "status", "priority": 3, "align": "right"},
+            {
+              "name": "accounts",
+              "title": "Accounts",
+              "role": "subtitle",
+              "priority": 4,
+              "align": "left",
+              "elastic": true
+            },
+            {"name": "first", "title": "First", "role": "meta", "priority": 5, "align": "left"},
+            {"name": "last", "title": "Last", "role": "meta", "priority": 6, "align": "left"}
+          ],
+          "rows": [
+            {
+              "id": "trk2jweublkkfvfc75em6re24",
+              "kind": "data",
+              "cells": ["itudinico", "14", "-$92,225.93", "BofA Checking", "Jun 25, 2024", "Apr 28, 2025"],
+              "ref": {"txn": "trk2jweublkkfvfc75em6re24"}
+            },
+            {
+              "id": "tswszcngq2wbx5iyaojnk7ulg",
+              "kind": "data",
+              "cells": ["abikec-cutamupep", "11", "-$89,272.81", "BofA Checking", "Jul 8, 2024", "May 6, 2025"],
+              "ref": {"txn": "tswszcngq2wbx5iyaojnk7ulg"}
+            },
+            {
+              "id": "t7qsnoathrosc3hprndjevlru",
+              "kind": "data",
+              "cells": ["ofabak", "1", "-$69,235.79", "BofA Checking", "Sep 23, 2024", "Sep 23, 2024"],
+              "ref": {"txn": "t7qsnoathrosc3hprndjevlru"}
+            },
+            {
+              "id": "tm7nlz4u7shy373xdzgwdhqj4",
+              "kind": "data",
+              "cells": ["lac", "1", "-$16,552.39", "BofA Checking", "Sep 17, 2024", "Sep 17, 2024"],
+              "ref": {"txn": "tm7nlz4u7shy373xdzgwdhqj4"}
+            },
+            {
+              "id": "tj3de57kkzckvvijdw5rpmzqb",
+              "kind": "data",
+              "cells": ["edogubuk", "1", "-$15,227.47", "BofA Checking", "Mar 19, 2025", "Mar 19, 2025"],
+              "ref": {"txn": "tj3de57kkzckvvijdw5rpmzqb"}
+            },
+            {
+              "id": "toum4qzc46zjisbu3nksb4scm",
+              "kind": "data",
+              "cells": ["abel", "2", "-$8,126.43", "Apple Card", "Jun 2, 2023", "Jun 26, 2023"],
+              "ref": {"txn": "toum4qzc46zjisbu3nksb4scm"}
+            },
+            {
+              "id": "tnimprdqst6fwwl3kdyfmtvqn",
+              "kind": "data",
+              "cells": ["check", "10", "-$7,507.54", "BofA Checking", "Sep 9, 2024", "Apr 21, 2025"],
+              "ref": {"txn": "tnimprdqst6fwwl3kdyfmtvqn"}
+            },
+            {
+              "id": "tqqi4sirwoizu3vislhvnv5qo",
+              "kind": "data",
+              "cells": ["etelid", "5", "-$7,333.87", "Apple Card", "Nov 19, 2022", "Dec 22, 2023"],
+              "ref": {"txn": "tqqi4sirwoizu3vislhvnv5qo"}
+            },
+            {
+              "id": "tvm5bkefpx6jxnln27dkhpv6n",
+              "kind": "data",
+              "cells": ["mirij28", "11", "-$6,495.78", "BofA Checking", "Jul 5, 2024", "Apr 30, 2025"],
+              "ref": {"txn": "tvm5bkefpx6jxnln27dkhpv6n"}
+            },
+            {
+              "id": "t7eoy446y5wnw3g33wk47bovk",
+              "kind": "data",
+              "cells": ["wire", "2", "-$6,402.91", "BofA Checking", "Dec 2, 2024", "Dec 2, 2024"],
+              "ref": {"txn": "t7eoy446y5wnw3g33wk47bovk"}
+            },
+            {
+              "id": "tkdz46loh5bzuthdkvn2cjlbp",
+              "kind": "data",
+              "cells": ["kuteb", "10", "-$6,217.70", "Citi Card", "Jun 19, 2024", "Nov 20, 2024"],
+              "ref": {"txn": "tkdz46loh5bzuthdkvn2cjlbp"}
+            },
+            {
+              "id": "th7c2mciv2zu2ekszf2pj7q2b",
+              "kind": "data",
+              "cells": ["azok", "1", "-$5,083.32", "BofA Checking", "Sep 18, 2024", "Sep 18, 2024"],
+              "ref": {"txn": "th7c2mciv2zu2ekszf2pj7q2b"}
+            },
+            {
+              "id": "tcx7alz2xcgbunakjjeosgjwg",
+              "kind": "data",
+              "cells": ["cijon", "11", "-$4,753.87", "BofA Checking", "Jun 11, 2024", "Apr 10, 2025"],
+              "ref": {"txn": "tcx7alz2xcgbunakjjeosgjwg"}
+            },
+            {
+              "id": "tczu2dbv5h4v643remvymroos",
+              "kind": "data",
+              "cells": ["fivop", "57", "-$2,798.41", "Citi Card, Apple Card", "Jun 8, 2022", "Oct 8, 2024"],
+              "ref": {"txn": "tczu2dbv5h4v643remvymroos"}
+            },
+            {
+              "id": "t2vegnw6q74lsmpdpchq5zdjj",
+              "kind": "data",
+              "cells": ["educecizeh", "8", "-$2,624.77", "BofA Checking", "Jul 30, 2024", "Apr 29, 2025"],
+              "ref": {"txn": "t2vegnw6q74lsmpdpchq5zdjj"}
+            },
+            {
+              "id": "tunpxzcvyltygxjfvgggvokgb",
+              "kind": "data",
+              "cells": ["mirij86", "11", "-$2,228.64", "BofA Checking", "Jul 5, 2024", "May 5, 2025"],
+              "ref": {"txn": "tunpxzcvyltygxjfvgggvokgb"}
+            },
+            {
+              "id": "thvta5c7evx7futp3se4j2ykb",
+              "kind": "data",
+              "cells": ["ife icir", "4", "-$1,915.17", "Apple Card", "Aug 22, 2022", "Feb 27, 2023"],
+              "ref": {"txn": "thvta5c7evx7futp3se4j2ykb"}
+            },
+            {
+              "id": "titz6vllp6aolsgllhrp75otz",
+              "kind": "data",
+              "cells": ["bkofamerica", "2", "-$1,661.76", "BofA Checking", "Jan 22, 2025", "Mar 31, 2025"],
+              "ref": {"txn": "titz6vllp6aolsgllhrp75otz"}
+            },
+            {
+              "id": "tkeji66mtwdzvp4w4ogi4h3lv",
+              "kind": "data",
+              "cells": ["idahizo", "3", "-$1,473.56", "Apple Card", "Feb 16, 2023", "May 3, 2023"],
+              "ref": {"txn": "tkeji66mtwdzvp4w4ogi4h3lv"}
+            },
+            {
+              "id": "tcqkkh43kptdyidm4rb22pktq",
+              "kind": "data",
+              "cells": ["papov", "6", "-$1,206.32", "Apple Card", "Jun 25, 2022", "Jul 2, 2022"],
+              "ref": {"txn": "tcqkkh43kptdyidm4rb22pktq"}
+            },
+            {
+              "id": "t3y3yglr3ko7drcdeahteazbr",
+              "kind": "data",
+              "cells": ["roze", "2", "-$1,060.06", "Citi Card", "Jun 8, 2024", "Nov 5, 2024"],
+              "ref": {"txn": "t3y3yglr3ko7drcdeahteazbr"}
+            },
+            {
+              "id": "t6w5myxio32fc3cktfrdytgq4",
+              "kind": "data",
+              "cells": ["ononikalo.jak", "3", "-$991.86", "Apple Card", "Jan 7, 2024", "Jan 7, 2024"],
+              "ref": {"txn": "t6w5myxio32fc3cktfrdytgq4"}
+            },
+            {
+              "id": "ttn23y5t5zk2azbagx2pakzf5",
+              "kind": "data",
+              "cells": ["odef", "1", "-$955.35", "Apple Card", "Jun 29, 2022", "Jun 29, 2022"],
+              "ref": {"txn": "ttn23y5t5zk2azbagx2pakzf5"}
+            },
+            {
+              "id": "tbt7htfy2lquveq6drewwhyno",
+              "kind": "data",
+              "cells": ["zeresoca", "1", "-$908.52", "Citi Card", "Oct 6, 2024", "Oct 6, 2024"],
+              "ref": {"txn": "tbt7htfy2lquveq6drewwhyno"}
+            },
+            {
+              "id": "tv2mpc6vxlehnm6e2nlypf6t4",
+              "kind": "data",
+              "cells": ["gagehimeleru", "10", "-$885.24", "Citi Card", "Jun 11, 2024", "Sep 17, 2024"],
+              "ref": {"txn": "tv2mpc6vxlehnm6e2nlypf6t4"}
+            },
+            {
+              "id": "tn34qnuxzgqykcp4b7up4x46e",
+              "kind": "data",
+              "cells": ["up* enovo", "1", "-$807.63", "Apple Card", "Dec 21, 2023", "Dec 21, 2023"],
+              "ref": {"txn": "tn34qnuxzgqykcp4b7up4x46e"}
+            },
+            {
+              "id": "t5obfpmdx6x2e3l2iosn5uprh",
+              "kind": "data",
+              "cells": ["zazisutip", "1", "-$787.84", "Apple Card", "Jul 28, 2022", "Jul 28, 2022"],
+              "ref": {"txn": "t5obfpmdx6x2e3l2iosn5uprh"}
+            },
+            {
+              "id": "ti4argcvf4iyw2v4eyikajou6",
+              "kind": "data",
+              "cells": ["kunoneforon", "1", "-$768.22", "Apple Card", "Jun 20, 2022", "Jun 20, 2022"],
+              "ref": {"txn": "ti4argcvf4iyw2v4eyikajou6"}
+            },
+            {
+              "id": "tcuxxxytnjomygz4aeinyviob",
+              "kind": "data",
+              "cells": ["urim", "12", "-$693.00", "Apple Card", "Aug 4, 2022", "Feb 19, 2024"],
+              "ref": {"txn": "tcuxxxytnjomygz4aeinyviob"}
+            },
+            {
+              "id": "t6ek57sbh5bvnphceu3fjxsx6",
+              "kind": "data",
+              "cells": ["abe ehos", "1", "-$687.16", "Apple Card", "Jan 7, 2024", "Jan 7, 2024"],
+              "ref": {"txn": "t6ek57sbh5bvnphceu3fjxsx6"}
+            },
+            {
+              "id": "tzmclj64gp2j7flqka2xqvcgd",
+              "kind": "data",
+              "cells": ["gu heceha", "2", "-$686.59", "Apple Card", "Jun 24, 2022", "Aug 1, 2022"],
+              "ref": {"txn": "tzmclj64gp2j7flqka2xqvcgd"}
+            },
+            {
+              "id": "t57bqix27jkxdlx5r3fy2hxui",
+              "kind": "data",
+              "cells": ["gimajamu", "1", "-$673.12", "Apple Card", "Oct 8, 2022", "Oct 8, 2022"],
+              "ref": {"txn": "t57bqix27jkxdlx5r3fy2hxui"}
+            },
+            {
+              "id": "tmlximb2dzebrrt5ujo7xiapv",
+              "kind": "data",
+              "cells": ["racicibonile", "3", "-$617.93", "BofA Checking", "Mar 26, 2025", "May 9, 2025"],
+              "ref": {"txn": "tmlximb2dzebrrt5ujo7xiapv"}
+            },
+            {
+              "id": "tkpnuegdl5vlfdkoqozko5hew",
+              "kind": "data",
+              "cells": ["fapeho", "4", "-$607.09", "Apple Card", "Oct 10, 2022", "Jun 1, 2023"],
+              "ref": {"txn": "tkpnuegdl5vlfdkoqozko5hew"}
+            },
+            {
+              "id": "t5eydwv7js3jpali6uhytz56e",
+              "kind": "data",
+              "cells": ["vapubojonum", "22", "-$537.50", "Citi Card", "Jul 4, 2024", "Nov 10, 2024"],
+              "ref": {"txn": "t5eydwv7js3jpali6uhytz56e"}
+            },
+            {
+              "id": "tk25fjv3ngz3skocob6yoojz7",
+              "kind": "data",
+              "cells": ["gu depanac", "2", "-$512.71", "Apple Card", "Jul 12, 2022", "Sep 13, 2023"],
+              "ref": {"txn": "tk25fjv3ngz3skocob6yoojz7"}
+            },
+            {
+              "id": "t6n5zlml6of7pje6trdr5bfwh",
+              "kind": "data",
+              "cells": ["tepi", "2", "-$444.60", "Apple Card", "Jun 20, 2022", "Mar 21, 2023"],
+              "ref": {"txn": "t6n5zlml6of7pje6trdr5bfwh"}
+            },
+            {
+              "id": "t3rdvx65n65xanwkhnqb3xgc5",
+              "kind": "data",
+              "cells": ["dalosuvehu", "1", "-$420.96", "Apple Card", "Dec 24, 2022", "Dec 24, 2022"],
+              "ref": {"txn": "t3rdvx65n65xanwkhnqb3xgc5"}
+            },
+            {
+              "id": "tlneb2ywoaltzrt3vfkft6ls4",
+              "kind": "data",
+              "cells": ["zebumus", "5", "-$410.25", "Citi Card", "Jul 5, 2024", "Nov 2, 2024"],
+              "ref": {"txn": "tlneb2ywoaltzrt3vfkft6ls4"}
+            },
+            {
+              "id": "tiqqmddom7w7ucxkk4jb46cbp",
+              "kind": "data",
+              "cells": ["rofudacaf", "7", "-$404.54", "Citi Card, Apple Card", "Aug 23, 2022", "Nov 4, 2024"],
+              "ref": {"txn": "tiqqmddom7w7ucxkk4jb46cbp"}
+            },
+            {
+              "id": "tpznldwzqkbnm3tvdmd7ue3vn",
+              "kind": "data",
+              "cells": ["uvogari", "1", "-$351.12", "Apple Card", "Jan 1, 2024", "Jan 1, 2024"],
+              "ref": {"txn": "tpznldwzqkbnm3tvdmd7ue3vn"}
+            },
+            {
+              "id": "tlidyooygxxthkxott6kvx3sy",
+              "kind": "data",
+              "cells": ["ajibetojot", "6", "-$276.23", "Apple Card", "Feb 5, 2024", "Nov 23, 2024"],
+              "ref": {"txn": "tlidyooygxxthkxott6kvx3sy"}
+            },
+            {
+              "id": "twk5idiaiw6zgxzfsgqfzzrrk",
+              "kind": "data",
+              "cells": ["ijofodi", "16", "-$236.38", "Citi Card, Apple Card", "Jun 8, 2022", "Nov 22, 2024"],
+              "ref": {"txn": "twk5idiaiw6zgxzfsgqfzzrrk"}
+            },
+            {
+              "id": "tuxsm3ygdbvqyvde5wb5ovkss",
+              "kind": "data",
+              "cells": ["dusobode", "3", "-$222.77", "BofA Checking", "Jul 29, 2024", "Apr 30, 2025"],
+              "ref": {"txn": "tuxsm3ygdbvqyvde5wb5ovkss"}
+            },
+            {
+              "id": "tttt7z5feim6lmgc62vtxtwcp",
+              "kind": "data",
+              "cells": ["ranidup.jak", "2", "-$221.94", "Apple Card", "Mar 12, 2023", "Jan 3, 2024"],
+              "ref": {"txn": "tttt7z5feim6lmgc62vtxtwcp"}
+            },
+            {
+              "id": "tfr3nfpd24srdlqppp4k57icw",
+              "kind": "data",
+              "cells": ["zonifolo", "3", "-$185.30", "Apple Card", "Oct 8, 2023", "Feb 5, 2024"],
+              "ref": {"txn": "tfr3nfpd24srdlqppp4k57icw"}
+            },
+            {
+              "id": "tb7y3zpmbc45wrnnuassk7lfl",
+              "kind": "data",
+              "cells": ["dojabu", "1", "-$183.15", "Citi Card", "Jun 12, 2024", "Jun 12, 2024"],
+              "ref": {"txn": "tb7y3zpmbc45wrnnuassk7lfl"}
+            },
+            {
+              "id": "t2edprjd4l5pxhrherl64fxxs",
+              "kind": "data",
+              "cells": ["gu upiruto", "1", "-$148.04", "Citi Card", "Jul 29, 2024", "Jul 29, 2024"],
+              "ref": {"txn": "t2edprjd4l5pxhrherl64fxxs"}
+            },
+            {
+              "id": "tdq5balqe5opearv3csxomuj5",
+              "kind": "data",
+              "cells": ["i-atera", "2", "-$137.70", "Citi Card", "Sep 15, 2024", "Oct 3, 2024"],
+              "ref": {"txn": "tdq5balqe5opearv3csxomuj5"}
+            },
+            {
+              "id": "txy7vbwqm532t4eg5ktzggbyg",
+              "kind": "data",
+              "cells": ["zodute", "6", "-$134.11", "Citi Card", "Jun 18, 2024", "Nov 16, 2024"],
+              "ref": {"txn": "txy7vbwqm532t4eg5ktzggbyg"}
+            },
+            {
+              "id": "t4skrqik5b77cjs35vf4ii24p",
+              "kind": "data",
+              "cells": ["dinaz", "9", "-$131.97", "Apple Card", "Jul 11, 2022", "Aug 20, 2022"],
+              "ref": {"txn": "t4skrqik5b77cjs35vf4ii24p"}
+            },
+            {
+              "id": "taovoubqy3p6t6puzmbmyvg5d",
+              "kind": "data",
+              "cells": ["erurafefoge.jak", "2", "-$115.16", "Apple Card", "Jul 28, 2023", "Nov 20, 2023"],
+              "ref": {"txn": "taovoubqy3p6t6puzmbmyvg5d"}
+            },
+            {
+              "id": "tyqevxuz7r5tzfgdu6wjdrybz",
+              "kind": "data",
+              "cells": ["eri*ukim", "2", "-$105.24", "Apple Card", "Dec 20, 2023", "Apr 18, 2024"],
+              "ref": {"txn": "tyqevxuz7r5tzfgdu6wjdrybz"}
+            },
+            {
+              "id": "tbavuameraw2nr2kwekxk5igb",
+              "kind": "data",
+              "cells": ["eteni", "1", "-$93.35", "Apple Card", "Oct 21, 2023", "Oct 21, 2023"],
+              "ref": {"txn": "tbavuameraw2nr2kwekxk5igb"}
+            },
+            {
+              "id": "tcz5qdz7g7kc7role25chosdc",
+              "kind": "data",
+              "cells": ["ozeci9", "1", "-$93.06", "Citi Card", "Sep 8, 2024", "Sep 8, 2024"],
+              "ref": {"txn": "tcz5qdz7g7kc7role25chosdc"}
+            },
+            {
+              "id": "t7oqxcn5v3p7rki5moxw3hzfv",
+              "kind": "data",
+              "cells": ["ovo*idibato#317765374", "1", "-$83.56", "Citi Card", "Jun 6, 2024", "Jun 6, 2024"],
+              "ref": {"txn": "t7oqxcn5v3p7rki5moxw3hzfv"}
+            },
+            {
+              "id": "tfovy2y6yrpayx3qhazmn4arg",
+              "kind": "data",
+              "cells": ["uhevob", "1", "-$83.01", "Apple Card", "May 18, 2023", "May 18, 2023"],
+              "ref": {"txn": "tfovy2y6yrpayx3qhazmn4arg"}
+            },
+            {
+              "id": "tl4v3lmwkpx4villm3qdtpaql",
+              "kind": "data",
+              "cells": ["daily", "10", "-$78.46", "Apple Card", "Jun 26, 2022", "Dec 23, 2023"],
+              "ref": {"txn": "tl4v3lmwkpx4villm3qdtpaql"}
+            },
+            {
+              "id": "telgudqebdpfw3rfegxkuninj",
+              "kind": "data",
+              "cells": ["mudez", "1", "-$71.39", "Citi Card", "Sep 12, 2024", "Sep 12, 2024"],
+              "ref": {"txn": "telgudqebdpfw3rfegxkuninj"}
+            },
+            {
+              "id": "tunbj7llaaufzu576trhngfuc",
+              "kind": "data",
+              "cells": ["3jozosoju", "1", "-$58.94", "Citi Card", "Jun 18, 2024", "Jun 18, 2024"],
+              "ref": {"txn": "tunbj7llaaufzu576trhngfuc"}
+            },
+            {
+              "id": "tjt7ndtlruylneaqghe5z7vbl",
+              "kind": "data",
+              "cells": ["gib emaja", "1", "-$50.03", "Apple Card", "Feb 9, 2023", "Feb 9, 2023"],
+              "ref": {"txn": "tjt7ndtlruylneaqghe5z7vbl"}
+            },
+            {
+              "id": "t64eizy5icu2viuohz5g76tvr",
+              "kind": "data",
+              "cells": ["gu tifepagom", "1", "-$49.00", "Apple Card", "Apr 28, 2023", "Apr 28, 2023"],
+              "ref": {"txn": "t64eizy5icu2viuohz5g76tvr"}
+            },
+            {
+              "id": "tqh2ebe4nzrriboeqyjut37r6",
+              "kind": "data",
+              "cells": ["gu ilabulib(asitoma", "1", "-$48.32", "Apple Card", "Sep 13, 2022", "Sep 13, 2022"],
+              "ref": {"txn": "tqh2ebe4nzrriboeqyjut37r6"}
+            },
+            {
+              "id": "tdgtvokptw5qyunhscmhtl2va",
+              "kind": "data",
+              "cells": ["ubemadare", "1", "-$47.32", "Citi Card", "Jul 27, 2024", "Jul 27, 2024"],
+              "ref": {"txn": "tdgtvokptw5qyunhscmhtl2va"}
+            },
+            {
+              "id": "t2tq5b4zrgi5slj4srgmpwhea",
+              "kind": "data",
+              "cells": ["up* dutiten", "1", "-$31.75", "Apple Card", "Dec 28, 2022", "Dec 28, 2022"],
+              "ref": {"txn": "t2tq5b4zrgi5slj4srgmpwhea"}
+            },
+            {
+              "id": "toe3bjgyft6phcmwusaciiias",
+              "kind": "data",
+              "cells": ["obo-soke", "1", "-$30.85", "Citi Card", "Jun 8, 2024", "Jun 8, 2024"],
+              "ref": {"txn": "toe3bjgyft6phcmwusaciiias"}
+            },
+            {
+              "id": "ttd376fd7tscsmh4ulgddwyzh",
+              "kind": "data",
+              "cells": ["dak* jigulam", "1", "-$27.16", "Citi Card", "Sep 19, 2024", "Sep 19, 2024"],
+              "ref": {"txn": "ttd376fd7tscsmh4ulgddwyzh"}
+            },
+            {
+              "id": "tbsex52hvdqtfurze2eh5wanj",
+              "kind": "data",
+              "cells": ["okekefi", "6", "-$26.16", "Citi Card", "Jul 2, 2024", "Nov 30, 2024"],
+              "ref": {"txn": "tbsex52hvdqtfurze2eh5wanj"}
+            },
+            {
+              "id": "tgz6rlgmx7vm3rxampr6wue7r",
+              "kind": "data",
+              "cells": ["hipi", "1", "-$20.81", "Citi Card", "Jun 9, 2024", "Jun 9, 2024"],
+              "ref": {"txn": "tgz6rlgmx7vm3rxampr6wue7r"}
+            },
+            {
+              "id": "thsy27pdt74elqxebexuk753i",
+              "kind": "data",
+              "cells": ["gu g49 ilar", "1", "-$20.59", "Apple Card", "Jun 10, 2023", "Jun 10, 2023"],
+              "ref": {"txn": "thsy27pdt74elqxebexuk753i"}
+            },
+            {
+              "id": "tjfsyqd7z6unft7p36cplrmqw",
+              "kind": "data",
+              "cells": ["nucugises", "1", "-$18.42", "Citi Card", "Sep 5, 2024", "Sep 5, 2024"],
+              "ref": {"txn": "tjfsyqd7z6unft7p36cplrmqw"}
+            },
+            {
+              "id": "trxdsudjnfmon5u2v7jdx3b34",
+              "kind": "data",
+              "cells": ["gu ijidezi.eku", "1", "-$12.64", "Apple Card", "May 1, 2023", "May 1, 2023"],
+              "ref": {"txn": "trxdsudjnfmon5u2v7jdx3b34"}
+            },
+            {
+              "id": "tnahswjkiiafh4mtttebolwdx",
+              "kind": "data",
+              "cells": ["vos vegaduru", "1", "-$10.26", "Apple Card", "Jul 23, 2023", "Jul 23, 2023"],
+              "ref": {"txn": "tnahswjkiiafh4mtttebolwdx"}
+            },
+            {
+              "id": "t7sh4tchjim6kevuo73nvgs5s",
+              "kind": "data",
+              "cells": ["elo*lode", "1", "-$7.18", "Apple Card", "Dec 24, 2022", "Dec 24, 2022"],
+              "ref": {"txn": "t7sh4tchjim6kevuo73nvgs5s"}
+            },
+            {
+              "id": "tzjgsgdptui6ebetqm4bubzst",
+              "kind": "data",
+              "cells": ["usodosabitunimilil", "2", "-$5.64", "Citi Card", "Jul 11, 2024", "Jul 27, 2024"],
+              "ref": {"txn": "tzjgsgdptui6ebetqm4bubzst"}
+            },
+            {
+              "id": "txsz7b4h3k5jbpydfrtgy5wub",
+              "kind": "data",
+              "cells": ["isig", "1", "-$5.54", "Apple Card", "Mar 23, 2024", "Mar 23, 2024"],
+              "ref": {"txn": "txsz7b4h3k5jbpydfrtgy5wub"}
+            },
+            {
+              "id": "ttsw5yfblfmi3bw4xwkqau7zu",
+              "kind": "data",
+              "cells": ["epiv", "4", "-$1.84", "BofA Checking", "Jul 30, 2024", "Apr 29, 2025"],
+              "ref": {"txn": "ttsw5yfblfmi3bw4xwkqau7zu"}
+            },
+            {
+              "id": "totszbpyhbvkmrl4lgvtafczi",
+              "kind": "data",
+              "cells": [
+                "amavaponut",
+                "1",
+                {"text": "$0.00", "style": "muted"},
+                "Citi Card",
+                "Jul 30, 2024",
+                "Jul 30, 2024"
+              ],
+              "ref": {"txn": "totszbpyhbvkmrl4lgvtafczi"}
+            },
+            {
+              "id": "tvxhdyjiv6chwufg6eolomssy",
+              "kind": "data",
+              "cells": ["azofok", "1", "$2.35", "Citi Card", "Oct 3, 2024", "Oct 3, 2024"],
+              "ref": {"txn": "tvxhdyjiv6chwufg6eolomssy"}
+            },
+            {
+              "id": "tz6ixakmphuhuvaksp7x3bd66",
+              "kind": "data",
+              "cells": ["ridebonavu", "2", "$15.65", "Citi Card", "Jun 9, 2024", "Jun 10, 2024"],
+              "ref": {"txn": "tz6ixakmphuhuvaksp7x3bd66"}
+            },
+            {
+              "id": "tl2enznftsor4hpb2rnqiw4dd",
+              "kind": "data",
+              "cells": ["rofudacaf.jak", "1", "$24.21", "Apple Card", "Nov 26, 2022", "Nov 26, 2022"],
+              "ref": {"txn": "tl2enznftsor4hpb2rnqiw4dd"}
+            }
+          ],
+          "select": "row",
+          "empty_text": "No uncategorized transactions: nothing is left to find."
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Make a rule",
+          "hint": "Starts a rule for this pattern's transactions; you see its effect before saving.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "rule.form", "params": {}}
+        }
+      ],
+      "status": "354 uncategorized transactions, 81 patterns"
+    }
+  }
+}

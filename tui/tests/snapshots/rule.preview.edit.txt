@@ -1,0 +1,29 @@
+golden: rule.preview.edit.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Rule preview  Rule 11, as edited                                                                                                            |
+|  When  merchant contains “ukejo”                                                                                                           |
+|                                                                                                                                            |
+|  Sets                                                                                                                                      |
+|  Category       Dining Out                                                                                                                 |
+|  Merchant name  Left as it is                                                                                                              |
+|                                                                                                                                            |
+|  Matches 136   Category changes 0   Name changes 0                                                                                         |
+|                                                                                                                                            |
+|  25 of the matches keep what a rule tested before this one gives.                                                                          |
+|                                                                                                                                            |
+|  The transactions it matches                                                                                                               |
+|  Statement text                                                                   Amount  Category           Merchant name     Date        |
+|> UKEJO ISO.                                                                    $4,777.40  Account Transfers  Ukejo Payroll     Apr 25, 2025|
+|  UKEJO ISO.                                                                    $9,821.39  Account Transfers  Ukejo Payroll     Apr 4, 2025 |
+|  UKEJO ISO.                                                                    $8,042.55  Account Transfers  Ukejo Payroll     Mar 28, 2025|
+|  UKEJO UM OROVUTA                                                             -$2,382.45  Dining Out         Ukejo Um Orovuta  Mar 26, 2025|
+|  UKEJO UM OROVUTA                                                           -$193,160.56  Dining Out         Ukejo Um Orovuta  Mar 26, 2025|
+|  UKEJO ISO.                                                                   $29,916.21  Account Transfers  Ukejo Payroll     Mar 14, 2025|
+|  UKEJO ISO.                                                                    $1,846.41  Account Transfers  Ukejo Payroll     Feb 28, 2025|
+|  UKEJO ISO.                                                                    $3,368.52  Account Transfers  Ukejo Payroll     Feb 14, 2025|
+|  UKEJO ISO.                                                                    $3,368.52  Account Transfers  Ukejo Payroll     Jan 31, 2025|
+|enter Open  y Save rule  e Edit  ? help                                                                                                     |
+|Not saved yet. Saving changes no transactions.                                                                                              |
++--------------------------------------------------------------------------------------------------------------------------------------------+

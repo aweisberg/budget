@@ -1,0 +1,105 @@
+{
+  "jsonrpc": "2.0",
+  "id": 420,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.spread", "params": {}},
+      "title": "Spread purchases",
+      "subtitle": "from May 2025",
+      "blocks": [
+        {
+          "type": "list",
+          "fields": [
+            {"name": "merchant", "title": "Merchant", "role": "title", "priority": 1, "align": "left", "elastic": true},
+            {"name": "month", "title": "This month", "role": "value", "priority": 2, "align": "right"},
+            {"name": "left", "title": "Months left", "role": "status", "priority": 3, "align": "right"},
+            {"name": "total", "title": "Total", "role": "meta", "priority": 4, "align": "right"},
+            {"name": "last", "title": "Last month", "role": "subtitle", "priority": 5, "align": "left"},
+            {"name": "category", "title": "Category", "role": "meta", "priority": 6, "align": "left"},
+            {"name": "bought", "title": "Bought", "role": "meta", "priority": 7, "align": "left"}
+          ],
+          "rows": [
+            {
+              "id": "tyv7kflzi5wwok6y4s34r4oz5",
+              "kind": "data",
+              "cells": [
+                "Itudinico Muzu",
+                "$231.92",
+                "22",
+                "$5,566.23",
+                "Mar 2027",
+                {"text": "Uncategorized", "style": "warn"},
+                "Apr 28, 2025"
+              ],
+              "ref": {"txn": "tyv7kflzi5wwok6y4s34r4oz5"}
+            },
+            {
+              "id": "t662lwqfymnpzd6aldm6lmzod",
+              "kind": "data",
+              "cells": [
+                "Kuteb Rote Of Kigakuze Zuvan Hotoren Ro",
+                "$51.81",
+                "2",
+                "$621.77",
+                "Jul 2025",
+                "Housing",
+                "Aug 14, 2024"
+              ],
+              "ref": {"txn": "t662lwqfymnpzd6aldm6lmzod"}
+            },
+            {
+              "id": "tvlmlwrsk6kenzonxlpmgd5hi",
+              "kind": "data",
+              "cells": [
+                "Abikec-Cutamupep",
+                "$1,491.91",
+                "2",
+                "$4,475.75",
+                "Jul 2025",
+                {"text": "Uncategorized", "style": "warn"},
+                "May 6, 2025"
+              ],
+              "ref": {"txn": "tvlmlwrsk6kenzonxlpmgd5hi"}
+            },
+            {
+              "kind": "total",
+              "cells": [
+                {"text": "Total", "style": "strong"},
+                {"text": "$1,775.64", "style": "strong"},
+                "",
+                "",
+                "",
+                "",
+                ""
+              ]
+            }
+          ],
+          "select": "row",
+          "empty_text": "No purchase has a part in May 2025 or after it. To spread one over months, open it or select it in a list of transactions and choose Spread."
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Open",
+          "hint": "Shows the transaction in full: its source, its history and what can be changed.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.transaction", "params": {}}
+        },
+        {
+          "id": "spread",
+          "label": "Spread",
+          "hint": "Counts a purchase in equal monthly parts instead of all in the month it was bought.",
+          "role": "normal",
+          "key": "s",
+          "scope": "row",
+          "call": {"method": "txn.spread.form", "params": {}}
+        }
+      ],
+      "status": "3 purchases"
+    }
+  }
+}

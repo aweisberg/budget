@@ -1,0 +1,29 @@
+golden: txn.spread.form.refused.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ Spread                                                       │                                      |
+|                                      │                                                              │                                      |
+|                                      │ Zebumus*Sohafotep Oko Ujoc Zuhi Mu · Aug 5, 2024 · -$82.05   │                                      |
+|                                      │ Counts it as equal parts, one a month from the month it was  │                                      |
+|                                      │ bought, in place of all of it on its date. Nothing else      │                                      |
+|                                      │ about it changes.                                            │                                      |
+|                                      │ Leave it blank to count it whole again.                      │                                      |
+|                                      │                                                              │                                      |
+|                                      │ > Months  1                                                  │                                      |
+|                                      │           A purchase is spread over 2 to 120 months.         │                                      |
+|                                      │                                                              │                                      |
+|                                      │  Save   Enter submits, Esc cancels.                          │                                      |
+|                                      └──────────────────────────────────────────────────────────────┘                                      |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|? help                                                                                                                                      |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

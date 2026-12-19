@@ -1,0 +1,67 @@
+{
+  "jsonrpc": "2.0",
+  "id": 492,
+  "result": {
+    "nav": "none",
+    "form": {
+      "title": "Answer Claude's question",
+      "text": [
+        {"text": "Is this a membership, or a single visit?", "style": "strong"},
+        "Nov 20, 2024  -$621.77  KUTEB ROTE OF KIGAKUZE ZUVAN HOTOREN RO",
+        {
+          "text": "An answer in words waits until you ask again. It is sent to Claude as you write it, numbers included.",
+          "style": "muted"
+        }
+      ],
+      "fields": [
+        {
+          "name": "category",
+          "label": "Category",
+          "type": "choice",
+          "value": "",
+          "options": [
+            {"value": "", "label": "(none: answer in words)"},
+            {"value": "12", "label": "Dining Out", "hint": "Lifestyle"},
+            {"value": "13", "label": "Entertainment", "hint": "Lifestyle"},
+            {"value": "14", "label": "Travel", "hint": "Lifestyle"},
+            {"value": "15", "label": "Shopping", "hint": "Lifestyle"},
+            {"value": "17", "label": "Electronics and Software", "hint": "Lifestyle"},
+            {"value": "18", "label": "Gifts and Donations", "hint": "Lifestyle"},
+            {"value": "19", "label": "Miscellaneous", "hint": "Lifestyle"},
+            {"value": "1", "label": "Housing", "hint": "Living"},
+            {"value": "2", "label": "Property Taxes", "hint": "Living"},
+            {"value": "3", "label": "Insurance", "hint": "Living"},
+            {"value": "4", "label": "Utilities", "hint": "Living"},
+            {"value": "5", "label": "Groceries", "hint": "Living"},
+            {"value": "6", "label": "Health", "hint": "Living"},
+            {"value": "7", "label": "Home Care", "hint": "Living"},
+            {"value": "8", "label": "Home Services", "hint": "Living"},
+            {"value": "9", "label": "Car", "hint": "Living"},
+            {"value": "10", "label": "Subscriptions", "hint": "Living"},
+            {"value": "11", "label": "Taxes", "hint": "Living"},
+            {"value": "20", "label": "Account Transfers", "hint": "Transfers"}
+          ],
+          "required": false
+        },
+        {
+          "name": "as",
+          "label": "As",
+          "type": "choice",
+          "value": "once",
+          "options": [
+            {"value": "once", "label": "This transaction, once", "hint": "with a category"},
+            {
+              "value": "rule",
+              "label": "A rule",
+              "hint": "with a category: the rule form, filled in from the transaction"
+            }
+          ],
+          "required": false
+        },
+        {"name": "answer", "label": "Answer", "type": "text", "value": "A gym, 2 visits a week.", "required": false}
+      ],
+      "submit": {"method": "proposal.answer", "params": {"ref": {"question": 2}}},
+      "submit_label": "Answer"
+    }
+  }
+}

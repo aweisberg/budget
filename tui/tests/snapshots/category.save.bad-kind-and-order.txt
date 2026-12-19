@@ -1,0 +1,29 @@
+golden: category.save.bad-kind-and-order.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ Edit category                                                │                                      |
+|                                      │                                                              │                                      |
+|                                      │ Expense: money spent. It counts as spending and against      │                                      |
+|                                      │ budgets.                                                     │                                      |
+|                                      │ Transfer: money moving between your own accounts, such as a  │                                      |
+|                                      │ card payment. Not counted.                                   │                                      |
+|                                      │ Excluded: a reason for leaving a transaction out, such as    │                                      |
+|                                      │ Reimbursed. Not counted.                                     │                                      |
+|                                      │ Changing the kind changes what counts as spending, for every │                                      |
+|                                      │ transaction in the category.                                 │                                      |
+|                                      │ Groups in use: Excluded, Lifestyle, Living, Transfers.       │                                      |
+|                                      │                                                              │                                      |
+|                                      │   Name            Groceries                                  │                                      |
+|                                      │   Group           Living                                     │                                      |
+|                                      │ > Kind               ← → changes, type narrows               │                                      |
+|                                      │                   Expense  counted                           │                                      |
+|                                      │                   Transfer  not counted                      │                                      |
+|                                      │                   Excluded  not counted                      │                                      |
+|                                      │                   Choose one of the three kinds.             │                                      |
+|                                      │   Order in group  first                                      │                                      |
+|                                      │                   Type a whole number, or leave it blank to  │                                      |
+|? help                                │                   put the category last in its group.        │                                      |
+|                                      └──────────────────────────────────────────────────────────────┘                                      |
++--------------------------------------------------------------------------------------------------------------------------------------------+

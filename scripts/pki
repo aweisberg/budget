@@ -1,0 +1,43 @@
+#!/usr/bin/env bash
+# Copyright 2026 Ariel Weisberg
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
+# The certificate tool of 06 §1. Builds the pki module quietly, unless what it built last is newer than the
+# module's sources, then runs it with the arguments given.
+# Usage: scripts/pki [--dir <folder>] init | issue-server | issue-client <name> | show
+# The folder is --dir, else $BUDGET_PKI_DIR, else ~/budget-secrets/pki. It must be outside any git tree.
+set -u
+
+root=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd -P)
+
+. "$root/scripts/lib/java.sh"
+require_java pki || exit 2
+
+# The classpath of the last build, written when it ended: what the classes beside it need to run.
+built="$root/pki/target/run-classpath"
+if [ ! -s "$built" ] || [ ! -d "$root/pki/target/classes" ] ||
+        [ -n "$(find "$root/pom.xml" "$root/pki/pom.xml" "$root/pki/src/main" -newer "$built" -print -quit)" ]; then
+    log=$(mktemp "${TMPDIR:-/tmp}/budget-pki.XXXXXX")
+    cp_file=$(mktemp "${TMPDIR:-/tmp}/budget-pki-cp.XXXXXX")
+    trap 'rm -f "$log" "$cp_file"' EXIT
+    if ! "$root/mvnw" -q -B -f "$root/pom.xml" -pl pki compile dependency:build-classpath \
+            -Dmdep.includeScope=runtime -Dmdep.outputFile="$cp_file" >"$log" 2>&1; then
+        echo "pki: build failed" >&2
+        maven_errors "$log" >&2
+        exit 2
+    fi
+    mv "$cp_file" "$built"
+fi
+
+"$JAVA_HOME/bin/java" -cp "$root/pki/target/classes:$(cat "$built")" budget.pki.Main "$@"

@@ -1,0 +1,92 @@
+{
+  "jsonrpc": "2.0",
+  "id": 353,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.spending", "params": {"by": "year", "years": 1, "year": 2022}},
+      "title": "Spending",
+      "subtitle": "2022",
+      "blocks": [
+        {
+          "type": "list",
+          "fields": [
+            {"name": "category", "title": "Category", "role": "title", "priority": 1, "align": "left"},
+            {"name": "y2022", "title": "2022 Jun–Dec", "role": "value", "priority": 2, "align": "right"},
+            {"name": "total", "title": "Total", "role": "meta", "priority": 3, "align": "right"},
+            {"name": "per_month", "title": "Per month", "role": "meta", "priority": 4, "align": "right"}
+          ],
+          "rows": [
+            {"kind": "group", "cells": ["Lifestyle", "$17,404.99", "$17,404.99", "$2,486.43"]},
+            {
+              "id": "c12",
+              "kind": "data",
+              "cells": ["Dining Out", "$17,404.99", "$17,404.99", "$2,486.43"],
+              "ref": {"category": 12, "from": "2022-01-01", "to": "2022-12-31"}
+            },
+            {"kind": "group", "cells": ["Living", "$1,703.46", "$1,703.46", "$243.35"]},
+            {
+              "id": "c5",
+              "kind": "data",
+              "cells": ["Groceries", "$1,699.07", "$1,699.07", "$242.72"],
+              "ref": {"category": 5, "from": "2022-01-01", "to": "2022-12-31"}
+            },
+            {
+              "id": "c10",
+              "kind": "data",
+              "cells": ["Subscriptions", "$4.39", "$4.39", "$0.63"],
+              "ref": {"category": 10, "from": "2022-01-01", "to": "2022-12-31"}
+            },
+            {
+              "id": "uncategorized",
+              "kind": "data",
+              "cells": [{"text": "Uncategorized", "style": "warn"}, "$9,610.11", "$9,610.11", "$1,372.87"],
+              "ref": {"uncategorized": true, "from": "2022-01-01", "to": "2022-12-31"}
+            },
+            {"kind": "total", "cells": ["Total", "$28,718.56", "$28,718.56", "$4,102.65"]}
+          ],
+          "select": "row"
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Transactions",
+          "hint": "Lists the transactions that make up this row's figures.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.transactions", "params": {}}
+        },
+        {
+          "id": "range",
+          "label": "Period",
+          "hint": "Chooses which month, year or dates this screen is about.",
+          "role": "normal",
+          "key": "p",
+          "scope": "screen",
+          "call": {"method": "spending.range.form", "params": {"from": "2022-01-01", "to": "2022-12-31"}}
+        },
+        {
+          "id": "next",
+          "label": "Later",
+          "hint": "Goes to the period just after the one shown.",
+          "role": "next",
+          "key": "]",
+          "scope": "screen",
+          "call": {"method": "screen.spending", "params": {"by": "year", "years": 1, "year": 2023, "nav": "replace"}}
+        },
+        {
+          "id": "by_month",
+          "label": "By month",
+          "hint": "Narrows the period from this year to its latest month.",
+          "role": "normal",
+          "key": "y",
+          "scope": "screen",
+          "call": {"method": "screen.spending", "params": {"month": "2022-12", "nav": "replace"}}
+        }
+      ],
+      "status": "A row opens its transactions of 2022."
+    }
+  }
+}

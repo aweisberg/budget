@@ -1,0 +1,166 @@
+{
+  "jsonrpc": "2.0",
+  "id": 224,
+  "result": {
+    "nav": "none",
+    "form": {
+      "title": "New rule",
+      "text": [
+        "Every condition must match. Text is compared ignoring case, and a shorter text matches more.",
+        "A merchant name is optional: left empty, each transaction keeps the name it shows now.",
+        {"text": "Nothing is saved until you have seen what the rule would change.", "style": "muted"}
+      ],
+      "fields": [
+        {
+          "name": "field1",
+          "label": "Condition 1",
+          "type": "choice",
+          "value": "description",
+          "options": [
+            {"value": "", "label": "(none)"},
+            {"value": "description", "label": "description", "hint": "the statement's text"},
+            {"value": "merchant", "label": "merchant", "hint": "the source's merchant text"},
+            {"value": "account", "label": "account", "hint": "an account's id"}
+          ],
+          "required": false
+        },
+        {
+          "name": "op1",
+          "label": "Operator 1",
+          "type": "choice",
+          "value": "contains",
+          "options": [
+            {"value": "contains", "label": "contains"},
+            {"value": "equals", "label": "equals"},
+            {"value": "starts_with", "label": "starts with"},
+            {"value": "ends_with", "label": "ends with"},
+            {"value": "regex", "label": "matches", "hint": "a regular expression"}
+          ],
+          "required": false
+        },
+        {"name": "value1", "label": "Value 1", "type": "text", "value": "GAGEHIMELERU", "required": false},
+        {
+          "name": "field2",
+          "label": "Condition 2",
+          "type": "choice",
+          "value": "",
+          "options": [
+            {"value": "", "label": "(none)"},
+            {"value": "description", "label": "description", "hint": "the statement's text"},
+            {"value": "merchant", "label": "merchant", "hint": "the source's merchant text"},
+            {"value": "account", "label": "account", "hint": "an account's id"}
+          ],
+          "required": false
+        },
+        {
+          "name": "op2",
+          "label": "Operator 2",
+          "type": "choice",
+          "value": "contains",
+          "options": [
+            {"value": "contains", "label": "contains"},
+            {"value": "equals", "label": "equals"},
+            {"value": "starts_with", "label": "starts with"},
+            {"value": "ends_with", "label": "ends with"},
+            {"value": "regex", "label": "matches", "hint": "a regular expression"}
+          ],
+          "required": false
+        },
+        {"name": "value2", "label": "Value 2", "type": "text", "value": "", "required": false},
+        {
+          "name": "field3",
+          "label": "Condition 3",
+          "type": "choice",
+          "value": "",
+          "options": [
+            {"value": "", "label": "(none)"},
+            {"value": "description", "label": "description", "hint": "the statement's text"},
+            {"value": "merchant", "label": "merchant", "hint": "the source's merchant text"},
+            {"value": "account", "label": "account", "hint": "an account's id"}
+          ],
+          "required": false
+        },
+        {
+          "name": "op3",
+          "label": "Operator 3",
+          "type": "choice",
+          "value": "contains",
+          "options": [
+            {"value": "contains", "label": "contains"},
+            {"value": "equals", "label": "equals"},
+            {"value": "starts_with", "label": "starts with"},
+            {"value": "ends_with", "label": "ends with"},
+            {"value": "regex", "label": "matches", "hint": "a regular expression"}
+          ],
+          "required": false
+        },
+        {"name": "value3", "label": "Value 3", "type": "text", "value": "", "required": false},
+        {
+          "name": "field4",
+          "label": "Condition 4",
+          "type": "choice",
+          "value": "",
+          "options": [
+            {"value": "", "label": "(none)"},
+            {"value": "description", "label": "description", "hint": "the statement's text"},
+            {"value": "merchant", "label": "merchant", "hint": "the source's merchant text"},
+            {"value": "account", "label": "account", "hint": "an account's id"}
+          ],
+          "required": false
+        },
+        {
+          "name": "op4",
+          "label": "Operator 4",
+          "type": "choice",
+          "value": "contains",
+          "options": [
+            {"value": "contains", "label": "contains"},
+            {"value": "equals", "label": "equals"},
+            {"value": "starts_with", "label": "starts with"},
+            {"value": "ends_with", "label": "ends with"},
+            {"value": "regex", "label": "matches", "hint": "a regular expression"}
+          ],
+          "required": false
+        },
+        {"name": "value4", "label": "Value 4", "type": "text", "value": "", "required": false},
+        {
+          "name": "category",
+          "label": "Category",
+          "type": "choice",
+          "value": "99",
+          "options": [
+            {"value": "", "label": "(leave the category as it is)"},
+            {"value": "21", "label": "Reimbursed", "hint": "Excluded"},
+            {"value": "22", "label": "Points", "hint": "Excluded"},
+            {"value": "12", "label": "Dining Out", "hint": "Lifestyle"},
+            {"value": "13", "label": "Entertainment", "hint": "Lifestyle"},
+            {"value": "14", "label": "Travel", "hint": "Lifestyle"},
+            {"value": "15", "label": "Shopping", "hint": "Lifestyle"},
+            {"value": "16", "label": "Clothing", "hint": "Lifestyle"},
+            {"value": "17", "label": "Electronics and Software", "hint": "Lifestyle"},
+            {"value": "18", "label": "Gifts and Donations", "hint": "Lifestyle"},
+            {"value": "19", "label": "Miscellaneous", "hint": "Lifestyle"},
+            {"value": "1", "label": "Housing", "hint": "Living"},
+            {"value": "2", "label": "Property Taxes", "hint": "Living"},
+            {"value": "3", "label": "Insurance", "hint": "Living"},
+            {"value": "4", "label": "Utilities", "hint": "Living"},
+            {"value": "5", "label": "Groceries", "hint": "Living"},
+            {"value": "6", "label": "Health", "hint": "Living"},
+            {"value": "7", "label": "Home Care", "hint": "Living"},
+            {"value": "8", "label": "Home Services", "hint": "Living"},
+            {"value": "9", "label": "Car", "hint": "Living"},
+            {"value": "10", "label": "Subscriptions", "hint": "Living"},
+            {"value": "11", "label": "Taxes", "hint": "Living"},
+            {"value": "20", "label": "Account Transfers", "hint": "Transfers"}
+          ],
+          "required": false,
+          "error": "There is no category 99."
+        },
+        {"name": "merchant", "label": "Merchant name", "type": "text", "value": "", "required": false},
+        {"name": "note", "label": "Note", "type": "text", "value": "", "required": false}
+      ],
+      "submit": {"method": "rule.preview", "params": {}},
+      "submit_label": "Preview"
+    }
+  }
+}

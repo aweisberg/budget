@@ -1,0 +1,12 @@
+== 390 ==
+div.layer
+ section.sheet.form.destructive role="dialog" aria-modal="true" aria-label="Dismiss Claude's suggestions?" tabindex="-1" data-key="0"
+  h2 "Dismiss Claude's suggestions?"
+  p.says "Nothing of them is written, and they are gone. An import that leaves transactions without a category asks again."
+  div.buttons
+   button.primary.destructive type="button" data-do="submit" "Dismiss"
+   button type="button" data-do="back" "Cancel"
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

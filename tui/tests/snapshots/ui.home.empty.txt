@@ -1,0 +1,29 @@
+golden: ui.home.empty.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Budget                                                                                                                                      |
+|  Nothing is imported yet.                                                                                                                  |
+|  Choose Import files and pick your bank exports, or run budget import with the files.                                                      |
+|                                                                                                                                            |
+|  Account                                                                                  Transactions  Dates            Last import  Files|
+|> BofA Checking                                                                                       0  No transactions  —                 |
+|  Citi Card                                                                                           0  No transactions  —                 |
+|  Robinhood Card                                                                                      0  No transactions  —                 |
+|  Apple Card                                                                                          0  No transactions  —                 |
+|  Citi Card 2                                                                                         0  No transactions  —                 |
+|                                                                                                                                            |
+|  Transactions 0   Uncategorized 0   Files 0   Files needing attention 0                                                                    |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|u Import files  b Budget  t All transactions  s Spending  z Uncategorized  enter Open  a Look ahead  S Spread purchases  i Imports  ? help  |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

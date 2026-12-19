@@ -1,0 +1,35 @@
+== 390 ==
+div.layer
+ section.sheet.form role="dialog" aria-modal="true" aria-label="New category" tabindex="-1" data-key="0"
+  h2 "New category"
+  p.says "Expense: money spent. It counts as spending and against budgets."
+  p.says "Transfer: money moving between your own accounts, such as a card payment. Not counted."
+  p.says "Excluded: a reason for leaving a transaction out, such as Reimbursed. Not counted."
+  p.says.s-muted "Groups in use: Excluded, Lifestyle, Living, Transfers."
+  label.field.invalid
+   span.label
+    "Name"
+    span.required "required"
+   input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" value="dining out" data-field="0" aria-invalid="true" aria-required="true"
+   span.error "There is already a category named “Dining Out”."
+  label.field
+   span.label "Group"
+   input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" value="Lifestyle" data-field="1"
+  label.field
+   span.label
+    "Kind"
+    span.required "required"
+   select data-field="2" aria-required="true"
+    option value="0" selected="selected" "Expense — counted"
+    option value="1" "Transfer — not counted"
+    option value="2" "Excluded — not counted"
+  label.field
+   span.label "Order in group"
+   input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" data-field="3"
+  div.buttons
+   button.primary type="button" data-do="submit" "Save"
+   button type="button" data-do="back" "Cancel"
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

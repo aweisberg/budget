@@ -1,0 +1,5 @@
+{
+  "jsonrpc": "2.0",
+  "id": 287,
+  "error": {"code": -32000, "message": "Account Transfers is not an expense category, so it takes no budget."}
+}

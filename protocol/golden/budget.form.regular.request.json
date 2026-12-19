@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 272,
+  "method": "budget.form",
+  "params": {"month": "2023-03", "ref": {"category": 5}, "client": {"protocol": 1, "kind": "tui", "size": "regular"}}
+}

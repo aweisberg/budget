@@ -1,0 +1,20 @@
+{
+  "jsonrpc": "2.0",
+  "id": 232,
+  "result": {
+    "nav": "none",
+    "form": {
+      "title": "Delete rule 12?",
+      "text": [
+        {"text": "description contains “zuv”", "style": "strong"},
+        "Sets: Housing",
+        "Now it decides the category of no transactions.",
+        {"text": "A deleted rule is gone. Disabling it stops it just the same and can be undone.", "style": "muted"}
+      ],
+      "fields": [],
+      "submit": {"method": "rule.delete", "params": {"ref": {"rule": 12}}},
+      "submit_label": "Delete",
+      "destructive": true
+    }
+  }
+}

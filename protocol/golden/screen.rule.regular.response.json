@@ -1,0 +1,164 @@
+{
+  "jsonrpc": "2.0",
+  "id": 197,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.rule", "params": {"ref": {"rule": 4}}},
+      "title": "Rule 8",
+      "blocks": [
+        {
+          "type": "detail",
+          "groups": [
+            {
+              "items": [
+                {"label": "When", "value": "description starts with “AUTOPAY ”"},
+                {"label": "and", "value": "account equals “citi-card”"}
+              ]
+            },
+            {
+              "title": "Sets",
+              "items": [
+                {"label": "Category", "value": "Account Transfers"},
+                {"label": "Merchant name", "value": "Citi autopay"}
+              ]
+            },
+            {
+              "title": "Now",
+              "items": [
+                {"label": "State", "value": "Enabled"},
+                {"label": "Position", "value": "8 of 12"},
+                {"label": "Decides", "value": "No transactions"},
+                {"label": "Names", "value": "5 transactions"},
+                {"label": "Added", "value": "Nov 1, 2026, 7:00 AM"}
+              ]
+            }
+          ]
+        },
+        {"type": "text", "lines": [{"text": "Transactions it decides now", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {"name": "merchant", "title": "Merchant", "role": "title", "priority": 1, "align": "left", "elastic": true},
+            {"name": "amount", "title": "Amount", "role": "value", "priority": 2, "align": "right"},
+            {"name": "category", "title": "Category", "role": "subtitle", "priority": 3, "align": "left"},
+            {"name": "date", "title": "Date", "role": "status", "priority": 4, "align": "left"},
+            {"name": "gives", "title": "The rule gives", "role": "meta", "priority": 5, "align": "left"},
+            {"name": "account", "title": "Account", "role": "meta", "priority": 6, "align": "left"},
+            {
+              "name": "statement",
+              "title": "Statement text",
+              "role": "meta",
+              "priority": 7,
+              "align": "left",
+              "elastic": true
+            }
+          ],
+          "rows": [
+            {
+              "id": "txzfs4csvgh7at2l23iyikopr",
+              "kind": "data",
+              "cells": [
+                "Citi autopay",
+                {"text": "$306.40", "style": "good"},
+                {"text": "Card payment", "style": "muted"},
+                "Nov 13, 2024",
+                "Name",
+                "Citi Card",
+                "AUTOPAY 549142659333872RAUTOPAY AUTO-PMT"
+              ],
+              "ref": {"txn": "txzfs4csvgh7at2l23iyikopr"}
+            },
+            {
+              "id": "tjcchrymhoikrchz65s5s4z5a",
+              "kind": "data",
+              "cells": [
+                "Citi autopay",
+                {"text": "$291.12", "style": "good"},
+                {"text": "Card payment", "style": "muted"},
+                "Oct 13, 2024",
+                "Name",
+                "Citi Card",
+                "AUTOPAY 549142659333872RAUTOPAY AUTO-PMT"
+              ],
+              "ref": {"txn": "tjcchrymhoikrchz65s5s4z5a"}
+            },
+            {
+              "id": "tvbkeph3j2yb3gqh3zd4nmaxq",
+              "kind": "data",
+              "cells": [
+                "Citi autopay",
+                {"text": "$328.45", "style": "good"},
+                {"text": "Card payment", "style": "muted"},
+                "Aug 13, 2024",
+                "Name",
+                "Citi Card",
+                "AUTOPAY 549142659333872RAUTOPAY AUTO-PMT"
+              ],
+              "ref": {"txn": "tvbkeph3j2yb3gqh3zd4nmaxq"}
+            },
+            {
+              "id": "tlpljifbu5j4bxxujgsurddpn",
+              "kind": "data",
+              "cells": [
+                "Citi autopay",
+                {"text": "$9,409.46", "style": "good"},
+                {"text": "Card payment", "style": "muted"},
+                "Jul 16, 2024",
+                "Name",
+                "Citi Card",
+                "AUTOPAY 549142659333872RAUTOPAY AUTO-PMT"
+              ],
+              "ref": {"txn": "tlpljifbu5j4bxxujgsurddpn"}
+            },
+            {
+              "id": "tpvt2czrnqw4n2pbwz5p5hfas",
+              "kind": "data",
+              "cells": [
+                "Citi autopay",
+                {"text": "$400.47", "style": "good"},
+                {"text": "Card payment", "style": "muted"},
+                "Jun 15, 2024",
+                "Name",
+                "Citi Card",
+                "AUTOPAY 549142659333872RAUTOPAY AUTO-PMT"
+              ],
+              "ref": {"txn": "tpvt2czrnqw4n2pbwz5p5hfas"}
+            }
+          ],
+          "select": "row",
+          "empty_text": "No transaction, as things stand."
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Open",
+          "hint": "Shows the transaction in full: its source, its history and what can be changed.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.transaction", "params": {}}
+        },
+        {
+          "id": "edit",
+          "label": "Edit",
+          "hint": "Changes the rule's conditions or what it sets; you see the effect before saving.",
+          "role": "normal",
+          "key": "e",
+          "scope": "screen",
+          "call": {"method": "rule.form", "params": {"ref": {"rule": 4}}}
+        },
+        {
+          "id": "toggle",
+          "label": "Enable or disable",
+          "hint": "Switches the rule off without deleting it, or on again.",
+          "role": "normal",
+          "key": "o",
+          "scope": "screen",
+          "call": {"method": "rule.toggle", "params": {"ref": {"rule": 4}}}
+        }
+      ]
+    }
+  }
+}

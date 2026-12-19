@@ -1,0 +1,44 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Rule preview"
+   p.subtitle "A new rule, tested first"
+ nav.actions aria-label="Actions"
+  button.primary type="button" data-do="action:1" title="Saves the rule, which makes the changes listed here." "Save rule"
+  button type="button" data-do="action:2" title="Changes the rule's conditions or what it sets; you see the effect before saving." "Edit"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.detail
+   dl
+    div.item
+     dt "When"
+     dd "merchant equals “No Such Shop”"
+   h2 "Sets"
+   dl
+    div.item
+     dt "Category"
+     dd.s-muted "Left as it is"
+    div.item
+     dt "Merchant name"
+     dd "Nowhere"
+  section.stats
+   dl.tiles
+    div.tile title="Transactions the rule's conditions fit, in all accounts and months."
+     dt "Matches"
+     dd.s-warn "0"
+    div.tile title="Transactions that would move to another category, or to none."
+     dt "Category changes"
+     dd.s-muted "0"
+    div.tile title="Transactions whose merchant would be shown under another name."
+     dt "Name changes"
+     dd.s-muted "0"
+  section.text
+   p.s-warn "It matches no transactions now. It can still be saved for those to come."
+ footer
+  p.status
+   span "Not saved yet. Saving changes no transactions."
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

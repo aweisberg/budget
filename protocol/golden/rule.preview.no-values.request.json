@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 227,
+  "method": "rule.preview",
+  "params": {"ref": {"txn": "tigpovp2d4tmewllob2iu4qdk"}, "client": {"protocol": 1, "kind": "tui", "size": "regular"}}
+}

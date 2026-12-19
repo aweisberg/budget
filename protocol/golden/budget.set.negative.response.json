@@ -1,0 +1,56 @@
+{
+  "jsonrpc": "2.0",
+  "id": 279,
+  "result": {
+    "nav": "none",
+    "form": {
+      "title": "Budget for Groceries",
+      "text": [
+        "Now $250.00 a month since January 2023. It keeps what is left for good.",
+        {"text": "Spent in Dec 2022, Jan 2023, Feb 2023: $628.53, $231.23, $447.43.", "style": "muted"},
+        "The amount holds from From month on and replaces any change that started later. Earlier months keep the budget they had.",
+        "Until month is its last month; later ones stay as they were.",
+        "What is left is what a month does not spend of its budget, or overspends.",
+        "End the budget: the category has none from the month given."
+      ],
+      "fields": [
+        {
+          "name": "amount",
+          "label": "Amount",
+          "type": "money",
+          "value": "-5.00",
+          "required": false,
+          "error": "A budget cannot be less than zero."
+        },
+        {
+          "name": "per",
+          "label": "For each",
+          "type": "choice",
+          "value": "month",
+          "options": [
+            {"value": "month", "label": "Month"},
+            {"value": "year", "label": "Year", "hint": "a twelfth of it each month"}
+          ],
+          "required": true
+        },
+        {"name": "month", "label": "From month", "type": "month", "value": "2023-03", "required": true},
+        {"name": "until", "label": "Until month", "type": "month", "value": "", "required": false},
+        {
+          "name": "keeps",
+          "label": "Keeps what is left",
+          "type": "choice",
+          "value": "always",
+          "options": [
+            {"value": "month", "label": "No: each month it goes back to discretionary"},
+            {"value": "year", "label": "Until the end of the year"},
+            {"value": "always", "label": "For good"}
+          ],
+          "required": true
+        },
+        {"name": "end", "label": "End the budget", "type": "toggle", "value": false, "required": false}
+      ],
+      "submit": {"method": "budget.set", "params": {"month": "2023-03", "ref": {"category": 5}}},
+      "submit_label": "Save"
+    }
+  }
+}

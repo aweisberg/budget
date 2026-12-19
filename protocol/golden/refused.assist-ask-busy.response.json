@@ -1,0 +1,5 @@
+{
+  "jsonrpc": "2.0",
+  "id": 568,
+  "error": {"code": -32000, "message": "Claude is being asked already. Wait for its answer, or stop it."}
+}

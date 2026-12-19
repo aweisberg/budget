@@ -1,0 +1,29 @@
+golden: screen.proposal.wide.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Suggested by Claude                                                                                                                         |
+|  Of the 97 transactions Claude was asked about, the suggested rules would decide 20, 3 are categorised once and 74 have no suggestion.     |
+|  Those 74 stay without a category; the patterns screen can ask about them again.                                                           |
+|  Nothing is written until you apply; a line you do not accept is dropped then.                                                             |
+|                                                                                                                                            |
+|  Rules                                                                                                                                     |
+|  Sets                          State     When                                           As                   Of those asked  Others        |
+|> Housing, named “Kuteb Rote”   Accepted  description contains “KUTEB ROTE”              New, tested last                 10  1 would change|
+|  Groceries                     Accepted  description contains “GAGEHIMELERU”            New, before rule 11              10  —             |
+|  Subscriptions                 Accepted  description contains “RICA SUNAGASEV MONTHLY”  In place of rule 2                0  2 would change|
+|  named “Safojekiles”           Saved     description contains “SAFOJEKILES”             In place of rule 3                —  —             |
+|  Car                           Refused   description starts with “Okekefi*#”            —                                 —  —             |
+|  Pets                          Refused   description contains “ZODUTE”                  —                                 —  —             |
+|                                                                                                                                            |
+|  Categorised once                                                                                                                          |
+|  Transaction                          State           Category     Amount  Date         Account    Why                                     |
+|  ROZE & LIBO DIKOMO AGI CAZOKUBEJ PU  Accepted        Shopping   -$530.03  Nov 5, 2024  Citi Card  A single large purchase.                |
+|  I-ATERA RO JOGOPOV RO                Accepted        Travel      -$68.85  Oct 3, 2024  Citi Card  A fare, by its amount.                  |
+|  ZERESOCA AL 7597858995 PU            Has a category  Home Care  -$908.52  Oct 6, 2024  Citi Card  A repair.                               |
+|  —                                    Refused         Travel            —  —            —          There is no transaction 999: those aske…|
+|                                                                                                                                            |
+|  Claude's notes                                                                                                                            |
+|enter Open  o Accept or not  y Apply  c Categorize  D Dismiss  ? help                                                                       |
+|5 to apply, 1 saved, 1 has a category, 3 refused                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

@@ -1,0 +1,148 @@
+{
+  "jsonrpc": "2.0",
+  "id": 260,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.accounts", "params": {}},
+      "title": "Accounts",
+      "blocks": [
+        {
+          "type": "list",
+          "fields": [
+            {"name": "account", "title": "Account", "role": "title", "priority": 1, "align": "left"},
+            {"name": "type", "title": "Type", "role": "meta", "priority": 5, "align": "left"},
+            {"name": "transactions", "title": "Transactions", "role": "value", "priority": 2, "align": "right"},
+            {"name": "imported", "title": "Imported", "role": "status", "priority": 4, "align": "left"},
+            {"name": "attention", "title": "Files", "role": "subtitle", "priority": 3, "align": "left"},
+            {"name": "dates", "title": "Dates", "role": "meta", "priority": 6, "align": "left"},
+            {"name": "last_import", "title": "Last import", "role": "meta", "priority": 7, "align": "left"},
+            {"name": "format", "title": "Format", "role": "meta", "priority": 8, "align": "left"}
+          ],
+          "rows": [
+            {
+              "id": "bofa-checking",
+              "kind": "data",
+              "cells": [
+                "BofA Checking",
+                "Checking",
+                "136",
+                "17 days ago",
+                "",
+                "Jun 11, 2024 – May 9, 2025",
+                "Nov 16, 2026, 9:00 AM",
+                "bofa-checking-csv"
+              ],
+              "ref": {"account": "bofa-checking"}
+            },
+            {
+              "id": "citi-card",
+              "kind": "data",
+              "cells": [
+                "Citi Card",
+                "Credit card",
+                "106",
+                "13 days ago",
+                "",
+                "Jun 6, 2024 – Nov 30, 2024",
+                "Nov 20, 2026, 9:00 AM",
+                "citi-card-csv"
+              ],
+              "ref": {"account": "citi-card"}
+            },
+            {
+              "id": "robinhood-card",
+              "kind": "data",
+              "cells": [
+                "Robinhood Card",
+                "Credit card",
+                "0",
+                {"text": "Never", "style": "muted"},
+                "",
+                {"text": "No transactions", "style": "muted"},
+                {"text": "—", "style": "muted"},
+                "robinhood-card-csv"
+              ],
+              "ref": {"account": "robinhood-card"}
+            },
+            {
+              "id": "apple-card",
+              "kind": "data",
+              "cells": [
+                "Apple Card",
+                "Credit card",
+                "386",
+                "16 days ago",
+                {"text": "1 file needs attention", "style": "warn"},
+                "Jun 7, 2022 – Jan 3, 2025",
+                "Nov 17, 2026, 9:00 AM",
+                "apple-card-csv"
+              ],
+              "ref": {"account": "apple-card"}
+            },
+            {
+              "id": "citi-card-2",
+              "kind": "data",
+              "cells": [
+                "Citi Card 2",
+                "Credit card",
+                "0",
+                {"text": "Never", "style": "muted"},
+                "",
+                {"text": "No transactions", "style": "muted"},
+                {"text": "—", "style": "muted"},
+                "citi-card-csv"
+              ],
+              "ref": {"account": "citi-card-2"}
+            },
+            {
+              "id": "old-savings",
+              "kind": "data",
+              "cells": [
+                {"text": "Old Savings (inactive)", "style": "muted"},
+                {"text": "Savings", "style": "muted"},
+                {"text": "0", "style": "muted"},
+                {"text": "Never", "style": "muted"},
+                "",
+                {"text": "No transactions", "style": "muted"},
+                {"text": "—", "style": "muted"},
+                {"text": "bofa-checking-csv", "style": "muted"}
+              ],
+              "ref": {"account": "old-savings"}
+            }
+          ],
+          "select": "row",
+          "empty_text": "No accounts are configured."
+        },
+        {
+          "type": "text",
+          "lines": [
+            {"text": "2 files need attention and belong to no account. Imports lists them.", "style": "warn"},
+            {"text": "Accounts are set in core.yaml on the machine that runs the core.", "style": "muted"}
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Transactions",
+          "hint": "Lists the transactions that make up this row's figures.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.transactions", "params": {}}
+        },
+        {
+          "id": "imports",
+          "label": "Imports",
+          "hint": "Lists every file that was imported, and what was read from each.",
+          "role": "normal",
+          "key": "i",
+          "scope": "screen",
+          "call": {"method": "screen.imports", "params": {}}
+        }
+      ],
+      "status": "6 accounts, 1 inactive"
+    }
+  }
+}

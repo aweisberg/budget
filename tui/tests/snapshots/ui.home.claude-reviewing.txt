@@ -1,0 +1,29 @@
+golden: ui.home.claude-reviewing.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Budget  May 2025                                                                                                                            |
+|  Claude (opus, high) is reviewing 12 rules against 628 transactions.                                                                       |
+|                                                                                                                                            |
+|  Discretionary left $920,027.09 (of $924,586.18)   Budgeted $1,035.00   Spent $0.00   Left $2,295.00                                       |
+|  Uncategorized $4,559.09 (3 transactions)                                                                                                  |
+|                                                                                                                                            |
+|  Discretionary by the end of August 2025: at most $1,636,922.09, likely $1,432,082.96.                                                     |
+|  To give the uncategorized a category, open Uncategorized or Patterns.                                                                     |
+|                                                                                                                                            |
+|  Budgets, the most overspent first                                                                                                         |
+|  Category                                                                                                         Spent   Budget       Left|
+|> Film Club                                                                                                        $0.00   $20.00     $20.00|
+|  Subscriptions                                                                                                    $0.00   $15.00     $75.00|
+|  Housing                                                                                                          $0.00  $700.00    $700.00|
+|  Groceries                                                                                                        $0.00  $300.00  $1,500.00|
+|                                                                                                                                            |
+|  Accounts                                                                                                                                  |
+|  Account                                            Transactions  Dates                       Last import            Files                 |
+|  BofA Checking                                               136  Jun 11, 2024 – May 9, 2025  Nov 16, 2026, 9:00 AM                        |
+|  Citi Card                                                   106  Jun 6, 2024 – Nov 30, 2024  Nov 20, 2026, 9:00 AM                        |
+|  Robinhood Card                                                0  No transactions             —                                            |
+|  Apple Card                                                  386  Jun 7, 2022 – Jan 3, 2025   Nov 17, 2026, 9:00 AM  1 file needs attention|
+|X Stop Claude  u Import files  b Budget  t All transactions  p Period  [ Earlier  s Spending  z Uncategorized  / Search  enter Open  ? help |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

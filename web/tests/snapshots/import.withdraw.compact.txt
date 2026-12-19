@@ -1,0 +1,13 @@
+== 390 ==
+div.layer
+ section.sheet.form.destructive role="dialog" aria-modal="true" aria-label="Withdraw apple-card-csv-1-late.csv?" tabindex="-1" data-key="0"
+  h2 "Withdraw apple-card-csv-1-late.csv?"
+  p.says "127 transactions rest only on this file and will be removed."
+  p.says "The file stays archived. Importing it again brings it back."
+  div.buttons
+   button.primary.destructive type="button" data-do="submit" "Withdraw"
+   button type="button" data-do="back" "Cancel"
+== 800 ==
+as at 390
+== 1280 ==
+as at 800

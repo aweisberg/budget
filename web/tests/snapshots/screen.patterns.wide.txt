@@ -1,0 +1,234 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Patterns"
+ nav.actions aria-label="Actions"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-muted "Uncategorized spending by merchant, over every account, the largest first. Open one to make its rule: say once what it is, and the list gets shorter."
+  section.list
+   div.records
+    div.record.data.opens data-row="twkrxce2kpglw7rc6utcmtg5u"
+     div.first
+      span.title "harbor"
+      span.value "3"
+     div.second
+      span.subtitle "BofA Checking"
+      span.status "-$2,400.00"
+    div.record.data.opens data-row="t6iiwbxgghtocihil4haxicjo"
+     div.first
+      span.title "fernway"
+      span.value "1"
+     div.second
+      span.subtitle "BofA Checking"
+      span.status "-$1,000.00"
+    div.record.data.opens data-row="tu74wz2aiwjbb3ifjc6kaciwu"
+     div.first
+      span.title "irs treas"
+      span.value "1"
+     div.second
+      span.subtitle "BofA Checking"
+      span.status "-$312.00"
+    div.record.data.opens data-row="tvan664ldoamdlwkzcfvpgdlo"
+     div.first
+      span.title "invented"
+      span.value "4"
+     div.second
+      span.subtitle "Citi Card, Citi Card 2"
+      span.status "-$108.45"
+    div.record.data.opens data-row="tdezpkxt6dxbxeikxe4qx64wr"
+     div.first
+      span.title "check"
+      span.value "2"
+     div.second
+      span.subtitle "BofA Checking"
+      span.status "-$75.00"
+    div.record.data.opens data-row="tn3xrwkfswb2eq24rvophsmvm"
+     div.first
+      span.title "wire"
+      span.value "1"
+     div.second
+      span.subtitle "BofA Checking"
+      span.status "-$30.00"
+    div.record.data.opens data-row="trbtwc5pkiy4nnhmaf65d4pcu"
+     div.first
+      span.title "willow"
+      span.value "4"
+     div.second
+      span.subtitle "Citi Card 2"
+      span.status "-$21.60"
+ footer
+  p.status
+   span "16 uncategorized transactions, 7 patterns"
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "Patterns"
+ nav.actions aria-label="Actions"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-muted "Uncategorized spending by merchant, over every account, the largest first. Open one to make its rule: say once what it is, and the list gets shorter."
+  section.list
+   table.elastic-2
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Pattern"
+      th.right scope="col" "Count"
+      th.right scope="col" "Total"
+      th.elastic scope="col"
+       span.cut "Accounts"
+      th scope="col" "First"
+    tbody
+     tr.data.opens data-row="twkrxce2kpglw7rc6utcmtg5u"
+      td.elastic title="harbor"
+       span.cut "harbor"
+      td.right "3"
+      td.right "-$2,400.00"
+      td.elastic title="BofA Checking"
+       span.cut "BofA Checking"
+      td "Jan 5, 2026"
+     tr.data.opens data-row="t6iiwbxgghtocihil4haxicjo"
+      td.elastic title="fernway"
+       span.cut "fernway"
+      td.right "1"
+      td.right "-$1,000.00"
+      td.elastic title="BofA Checking"
+       span.cut "BofA Checking"
+      td "Feb 17, 2026"
+     tr.data.opens data-row="tu74wz2aiwjbb3ifjc6kaciwu"
+      td.elastic title="irs treas"
+       span.cut "irs treas"
+      td.right "1"
+      td.right "-$312.00"
+      td.elastic title="BofA Checking"
+       span.cut "BofA Checking"
+      td "Apr 15, 2026"
+     tr.data.opens data-row="tvan664ldoamdlwkzcfvpgdlo"
+      td.elastic title="invented"
+       span.cut "invented"
+      td.right "4"
+      td.right "-$108.45"
+      td.elastic title="Citi Card, Citi Card 2"
+       span.cut "Citi Card, Citi Card 2"
+      td "May 3, 2025"
+     tr.data.opens data-row="tdezpkxt6dxbxeikxe4qx64wr"
+      td.elastic title="check"
+       span.cut "check"
+      td.right "2"
+      td.right "-$75.00"
+      td.elastic title="BofA Checking"
+       span.cut "BofA Checking"
+      td "Jan 20, 2026"
+     tr.data.opens data-row="tn3xrwkfswb2eq24rvophsmvm"
+      td.elastic title="wire"
+       span.cut "wire"
+      td.right "1"
+      td.right "-$30.00"
+      td.elastic title="BofA Checking"
+       span.cut "BofA Checking"
+      td "Apr 20, 2026"
+     tr.data.opens data-row="trbtwc5pkiy4nnhmaf65d4pcu"
+      td.elastic title="willow"
+       span.cut "willow"
+      td.right "4"
+      td.right "-$21.60"
+      td.elastic title="Citi Card 2"
+       span.cut "Citi Card 2"
+      td "Jun 2, 2025"
+ footer
+  p.status
+   span "16 uncategorized transactions, 7 patterns"
+== 1280 ==
+div.app
+ header
+  div.titles
+   h1 "Patterns"
+ nav.actions aria-label="Actions"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.text
+   p.s-muted "Uncategorized spending by merchant, over every account, the largest first. Open one to make its rule: say once what it is, and the list gets shorter."
+  section.list
+   table.elastic-2
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Pattern"
+      th.right scope="col" "Count"
+      th.right scope="col" "Total"
+      th.elastic scope="col"
+       span.cut "Accounts"
+      th scope="col" "First"
+      th scope="col" "Last"
+    tbody
+     tr.data.opens data-row="twkrxce2kpglw7rc6utcmtg5u"
+      td.elastic title="harbor"
+       span.cut "harbor"
+      td.right "3"
+      td.right "-$2,400.00"
+      td.elastic title="BofA Checking"
+       span.cut "BofA Checking"
+      td "Jan 5, 2026"
+      td "Mar 5, 2026"
+     tr.data.opens data-row="t6iiwbxgghtocihil4haxicjo"
+      td.elastic title="fernway"
+       span.cut "fernway"
+      td.right "1"
+      td.right "-$1,000.00"
+      td.elastic title="BofA Checking"
+       span.cut "BofA Checking"
+      td "Feb 17, 2026"
+      td "Feb 17, 2026"
+     tr.data.opens data-row="tu74wz2aiwjbb3ifjc6kaciwu"
+      td.elastic title="irs treas"
+       span.cut "irs treas"
+      td.right "1"
+      td.right "-$312.00"
+      td.elastic title="BofA Checking"
+       span.cut "BofA Checking"
+      td "Apr 15, 2026"
+      td "Apr 15, 2026"
+     tr.data.opens data-row="tvan664ldoamdlwkzcfvpgdlo"
+      td.elastic title="invented"
+       span.cut "invented"
+      td.right "4"
+      td.right "-$108.45"
+      td.elastic title="Citi Card, Citi Card 2"
+       span.cut "Citi Card, Citi Card 2"
+      td "May 3, 2025"
+      td "Jun 4, 2025"
+     tr.data.opens data-row="tdezpkxt6dxbxeikxe4qx64wr"
+      td.elastic title="check"
+       span.cut "check"
+      td.right "2"
+      td.right "-$75.00"
+      td.elastic title="BofA Checking"
+       span.cut "BofA Checking"
+      td "Jan 20, 2026"
+      td "Mar 16, 2026"
+     tr.data.opens data-row="tn3xrwkfswb2eq24rvophsmvm"
+      td.elastic title="wire"
+       span.cut "wire"
+      td.right "1"
+      td.right "-$30.00"
+      td.elastic title="BofA Checking"
+       span.cut "BofA Checking"
+      td "Apr 20, 2026"
+      td "Apr 20, 2026"
+     tr.data.opens data-row="trbtwc5pkiy4nnhmaf65d4pcu"
+      td.elastic title="willow"
+       span.cut "willow"
+      td.right "4"
+      td.right "-$21.60"
+      td.elastic title="Citi Card 2"
+       span.cut "Citi Card 2"
+      td "Jun 2, 2025"
+      td "Jun 10, 2025"
+ footer
+  p.status
+   span "16 uncategorized transactions, 7 patterns"

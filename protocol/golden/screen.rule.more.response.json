@@ -1,0 +1,82 @@
+{
+  "jsonrpc": "2.0",
+  "id": 337,
+  "result": {
+    "nav": "none",
+    "rows": {
+      "rows": [
+        {
+          "id": "tbaqyuenlua43dveavntspnp6",
+          "kind": "data",
+          "cells": [
+            "Ukejo Evadejab",
+            "-$8.24",
+            "Dining Out",
+            "Feb 29, 2024",
+            "Category",
+            "Apple Card",
+            "Ukejo Evadejab"
+          ],
+          "ref": {"txn": "tbaqyuenlua43dveavntspnp6"}
+        },
+        {
+          "id": "tvp7eapmybcvpug2utms4jfas",
+          "kind": "data",
+          "cells": [
+            "Ukejo Evadejab",
+            "-$4.39",
+            "Dining Out",
+            "Feb 18, 2024",
+            "Category",
+            "Apple Card",
+            "Ukejo Evadejab"
+          ],
+          "ref": {"txn": "tvp7eapmybcvpug2utms4jfas"}
+        },
+        {
+          "id": "tan53vvqbzfpsdowq2q5wk7em",
+          "kind": "data",
+          "cells": [
+            "Ukejo Evadejab",
+            "-$6.67",
+            "Dining Out",
+            "Feb 8, 2024",
+            "Category",
+            "Apple Card",
+            "Ukejo Evadejab"
+          ],
+          "ref": {"txn": "tan53vvqbzfpsdowq2q5wk7em"}
+        },
+        {
+          "id": "thbdbx7j2mracvlr7dkn723y2",
+          "kind": "data",
+          "cells": [
+            "Ukejo Evadejab",
+            "-$75.34",
+            "Dining Out",
+            "Jan 29, 2024",
+            "Category",
+            "Apple Card",
+            "Ukejo Evadejab"
+          ],
+          "ref": {"txn": "thbdbx7j2mracvlr7dkn723y2"}
+        },
+        {
+          "id": "tfsq6hfimgwzetdgy6ki774gs",
+          "kind": "data",
+          "cells": [
+            "Ukejo Evadejab",
+            "-$4.39",
+            "Dining Out",
+            "Jan 18, 2024",
+            "Category",
+            "Apple Card",
+            "Ukejo Evadejab"
+          ],
+          "ref": {"txn": "tfsq6hfimgwzetdgy6ki774gs"}
+        }
+      ],
+      "more": {"method": "screen.rule.more", "params": {"ref": {"rule": 1}, "after": 10}}
+    }
+  }
+}

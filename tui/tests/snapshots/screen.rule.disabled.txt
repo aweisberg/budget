@@ -1,0 +1,29 @@
+golden: screen.rule.disabled.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Rule 12 “Too broad”                                                                                                                         |
+|  When  description contains “zuv”                                                                                                          |
+|                                                                                                                                            |
+|  Sets                                                                                                                                      |
+|  Category       Housing                                                                                                                    |
+|  Merchant name  Left as it is                                                                                                              |
+|  Note           Too broad                                                                                                                  |
+|                                                                                                                                            |
+|  Now                                                                                                                                       |
+|  State     Disabled: it is not tested                                                                                                      |
+|  Position  12 of 12                                                                                                                        |
+|  Decides   No transactions                                                                                                                 |
+|  Added     Nov 1, 2026, 7:00 AM                                                                                                            |
+|                                                                                                                                            |
+|  Transactions it decides now                                                                                                               |
+|  None: the rule is disabled.                                                                                                               |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|enter Open  e Edit  o Enable or disable  ? help                                                                                             |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

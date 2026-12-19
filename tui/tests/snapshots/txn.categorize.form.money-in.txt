@@ -1,0 +1,29 @@
+golden: txn.categorize.form.money-in.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ Categorize                                                   │                                      |
+|                                      │                                                              │                                      |
+|                                      │ Pinegate Mills · Mar 13, 2026 · $2,510.00                    │                                      |
+|                                      │                                                              │                                      |
+|                                      │ > Category     ← → changes, type narrows                     │                                      |
+|                                      │             Miscellaneous  Lifestyle                         │                                      |
+|                                      │             Housing  Living                                  │                                      |
+|                                      │             Property Taxes  Living                           │                                      |
+|                                      │             Insurance  Living                                │                                      |
+|                                      │             Utilities  Living                                │                                      |
+|                                      │             Groceries  Living                                │                                      |
+|                                      │             Health  Living                                   │                                      |
+|                                      │             Home Care  Living                                │                                      |
+|                                      │             Home Services  Living                            │                                      |
+|                                      │             Car  Living                                      │                                      |
+|                                      │             Subscriptions  Living                            │                                      |
+|                                      │             Taxes  Living                                    │                                      |
+|                                      │             Account Transfers  Transfers                     │                                      |
+|                                      │             No decision (leave it money in)  left to itself  │                                      |
+|                                      │               it is money in: not counted                    │                                      |
+|                                      │                                                              │                                      |
+|? help                                │  Categorize   Enter submits, Esc cancels.                    │                                      |
+|                                      └──────────────────────────────────────────────────────────────┘                                      |
++--------------------------------------------------------------------------------------------------------------------------------------------+

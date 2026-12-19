@@ -1,0 +1,5 @@
+{
+  "jsonrpc": "2.0",
+  "id": 564,
+  "result": {"nav": "reload", "message": {"level": "info", "text": "Claude is asked about 100 transactions."}}
+}

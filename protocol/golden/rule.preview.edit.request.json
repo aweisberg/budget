@@ -1,0 +1,26 @@
+{
+  "jsonrpc": "2.0",
+  "id": 216,
+  "method": "rule.preview",
+  "params": {
+    "ref": {"rule": 1},
+    "values": {
+      "field1": "merchant",
+      "op1": "contains",
+      "value1": "ukejo",
+      "field2": "",
+      "op2": "contains",
+      "value2": "",
+      "field3": "",
+      "op3": "contains",
+      "value3": "",
+      "field4": "",
+      "op4": "contains",
+      "value4": "",
+      "category": "12",
+      "merchant": "",
+      "note": ""
+    },
+    "client": {"protocol": 1, "kind": "tui", "size": "regular"}
+  }
+}

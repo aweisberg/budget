@@ -1,0 +1,19 @@
+{
+  "jsonrpc": "2.0",
+  "id": 302,
+  "result": {
+    "nav": "none",
+    "form": {
+      "title": "Apply a file",
+      "text": [
+        "Choose a file that Export wrote, as it is or edited by hand.",
+        "Nothing changes yet: you are shown what the file would change first."
+      ],
+      "fields": [
+        {"name": "file", "label": "File", "type": "file", "required": true, "error": "Choose a file to apply."}
+      ],
+      "submit": {"method": "config.apply", "params": {}},
+      "submit_label": "Show the changes"
+    }
+  }
+}

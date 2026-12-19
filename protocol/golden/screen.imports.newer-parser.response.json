@@ -1,0 +1,94 @@
+{
+  "jsonrpc": "2.0",
+  "id": 315,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.imports", "params": {}},
+      "title": "Imports",
+      "blocks": [
+        {
+          "type": "text",
+          "lines": [
+            {
+              "text": "This version reads citi-card-csv with a newer parser (version 2) than 1 file was read with.",
+              "style": "warn"
+            },
+            "Reparse shows what reading the files again would change."
+          ]
+        },
+        {
+          "type": "list",
+          "fields": [
+            {"name": "file", "title": "File", "role": "title", "priority": 1, "align": "left", "elastic": true},
+            {"name": "state", "title": "State", "role": "status", "priority": 2, "align": "left"},
+            {"name": "account", "title": "Account", "role": "subtitle", "priority": 3, "align": "left"},
+            {"name": "received", "title": "Received", "role": "meta", "priority": 4, "align": "left"},
+            {"name": "rows", "title": "Rows", "role": "meta", "priority": 5, "align": "right"},
+            {"name": "format", "title": "Format", "role": "meta", "priority": 6, "align": "left"}
+          ],
+          "rows": [
+            {
+              "id": "f2",
+              "kind": "data",
+              "cells": [
+                "robinhood-invented.csv",
+                {"text": "Accepted", "style": "good"},
+                "Robinhood Card",
+                "Nov 3, 2026, 9:00 AM",
+                "9",
+                "robinhood-card-csv"
+              ],
+              "ref": {"file": 2}
+            },
+            {
+              "id": "f1",
+              "kind": "data",
+              "cells": [
+                "citi-invented.csv",
+                {"text": "Accepted", "style": "good"},
+                "Citi Card",
+                "Nov 2, 2026, 9:00 AM",
+                "3",
+                "citi-card-csv"
+              ],
+              "ref": {"file": 1}
+            }
+          ],
+          "select": "row",
+          "empty_text": "No files are imported yet."
+        }
+      ],
+      "actions": [
+        {
+          "id": "import",
+          "label": "Import files",
+          "hint": "Reads bank exports you choose and adds their transactions.",
+          "role": "primary",
+          "key": "u",
+          "scope": "screen",
+          "call": {"method": "import.form", "params": {}}
+        },
+        {
+          "id": "open",
+          "label": "Open",
+          "hint": "Shows the imported file: what was read from it, its checks and its state.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.import", "params": {}}
+        },
+        {
+          "id": "reparse",
+          "label": "Reparse",
+          "hint": "Reads every imported file again with today's parsers; shows what changes first.",
+          "role": "normal",
+          "key": "R",
+          "scope": "screen",
+          "call": {"method": "import.reparse", "params": {}}
+        }
+      ],
+      "status": "2 files"
+    }
+  }
+}

@@ -1,0 +1,435 @@
+== 390 ==
+div.app
+ header
+  div.titles
+   h1 "Rule 3"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Changes the rule's conditions or what it sets; you see the effect before saving." "Edit"
+  button type="button" data-do="action:2" title="Switches the rule off without deleting it, or on again." "Enable or disable"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.detail
+   dl
+    div.item
+     dt "When"
+     dd "description contains “SAFOJEKILES”"
+   h2 "Sets"
+   dl
+    div.item
+     dt "Category"
+     dd.s-muted "Left as it is"
+    div.item
+     dt "Merchant name"
+     dd "Safojekiles"
+   h2 "Now"
+   dl
+    div.item
+     dt "State"
+     dd "Enabled"
+    div.item
+     dt "Position"
+     dd "3 of 12"
+    div.item
+     dt "Names"
+     dd "12 transactions"
+    div.item
+     dt "Added"
+     dd "Nov 1, 2026, 7:00 AM"
+  section.text
+   p.s-strong "Transactions it decides now"
+  section.list
+   div.records
+    div.record.data.opens data-row="turvtpovcfjpz2d55wqogdkvr"
+     div.first
+      span.title "Safojekiles"
+      span.value "-$32.35"
+     div.second
+      span.subtitle "Groceries"
+      span.status "Sep 22, 2023"
+    div.record.data.opens data-row="t2lkpgmkctzzjmv47bsqplt7t"
+     div.first
+      span.title "Safojekiles"
+      span.value "-$73.58"
+     div.second
+      span.subtitle "Groceries"
+      span.status "Sep 21, 2023"
+    div.record.data.opens data-row="tsqdtbisu4o6ngab4rw6t4qdw"
+     div.first
+      span.title "Safojekiles"
+      span.value "-$92.25"
+     div.second
+      span.subtitle "Groceries"
+      span.status "Jul 28, 2023"
+    div.record.data.opens data-row="tk5ymu66xeqacvhelgu6qdwou"
+     div.first
+      span.title "Safojekiles"
+      span.value "-$47.52"
+     div.second
+      span.subtitle "Groceries"
+      span.status "Jul 20, 2023"
+    div.record.data.opens data-row="tikpcgd5kegsunojvxbzmbn4s"
+     div.first
+      span.title "Safojekiles"
+      span.value "-$61.13"
+     div.second
+      span.subtitle "Groceries"
+      span.status "Jul 7, 2023"
+    div.record.data.opens data-row="triedyd57i4ks7rnrmuzpueqo"
+     div.first
+      span.title "Safojekiles"
+      span.value "-$69.45"
+     div.second
+      span.subtitle "Groceries"
+      span.status "Jun 24, 2023"
+    div.record.data.opens data-row="t2miacus2xfhpm377uoz2jjfz"
+     div.first
+      span.title "Safojekiles"
+      span.value "-$17.99"
+     div.second
+      span.subtitle "Groceries"
+      span.status "Jun 18, 2023"
+    div.record.data.opens data-row="tjs6a54kmqls4z4ohj7zqcxlx"
+     div.first
+      span.title "Safojekiles"
+      span.value "-$84.36"
+     div.second
+      span.subtitle "Groceries"
+      span.status "Jun 10, 2023"
+    div.record.data.opens data-row="t4v4lfatbnn3uuyfjjk3ioift"
+     div.first
+      span.title "Safojekiles"
+      span.value "-$18.66"
+     div.second
+      span.subtitle "Groceries"
+      span.status "May 21, 2023"
+    div.record.data.opens data-row="tdo57qqz6fxztru6ida2gbu4a"
+     div.first
+      span.title "Safojekiles"
+      span.value "-$98.07"
+     div.second
+      span.subtitle "Groceries"
+      span.status "Apr 8, 2023"
+    div.record.data.opens data-row="t4bt7zfddwwwz7ypoegbta36e"
+     div.first
+      span.title "Safojekiles"
+      span.value "-$21.30"
+     div.second
+      span.subtitle "Groceries"
+      span.status "Mar 16, 2023"
+    div.record.data.opens data-row="tbvci2bnxlakuxgsnqqitsxem"
+     div.first
+      span.title "Safojekiles"
+      span.value "-$25.34"
+     div.second
+      span.subtitle "Groceries"
+      span.status "Mar 5, 2023"
+ footer
+== 800 ==
+div.app
+ header
+  div.titles
+   h1 "Rule 3"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Changes the rule's conditions or what it sets; you see the effect before saving." "Edit"
+  button type="button" data-do="action:2" title="Switches the rule off without deleting it, or on again." "Enable or disable"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.detail
+   dl
+    div.item
+     dt "When"
+     dd "description contains “SAFOJEKILES”"
+   h2 "Sets"
+   dl
+    div.item
+     dt "Category"
+     dd.s-muted "Left as it is"
+    div.item
+     dt "Merchant name"
+     dd "Safojekiles"
+   h2 "Now"
+   dl
+    div.item
+     dt "State"
+     dd "Enabled"
+    div.item
+     dt "Position"
+     dd "3 of 12"
+    div.item
+     dt "Names"
+     dd "12 transactions"
+    div.item
+     dt "Added"
+     dd "Nov 1, 2026, 7:00 AM"
+  section.text
+   p.s-strong "Transactions it decides now"
+  section.list
+   table.elastic-1
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Merchant"
+      th.right scope="col" "Amount"
+      th scope="col" "Category"
+      th scope="col" "Date"
+      th scope="col" "The rule gives"
+    tbody
+     tr.data.opens data-row="turvtpovcfjpz2d55wqogdkvr"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+      td.right "-$32.35"
+      td "Groceries"
+      td "Sep 22, 2023"
+      td "Name"
+     tr.data.opens data-row="t2lkpgmkctzzjmv47bsqplt7t"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+      td.right "-$73.58"
+      td "Groceries"
+      td "Sep 21, 2023"
+      td "Name"
+     tr.data.opens data-row="tsqdtbisu4o6ngab4rw6t4qdw"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+      td.right "-$92.25"
+      td "Groceries"
+      td "Jul 28, 2023"
+      td "Name"
+     tr.data.opens data-row="tk5ymu66xeqacvhelgu6qdwou"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+      td.right "-$47.52"
+      td "Groceries"
+      td "Jul 20, 2023"
+      td "Name"
+     tr.data.opens data-row="tikpcgd5kegsunojvxbzmbn4s"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+      td.right "-$61.13"
+      td "Groceries"
+      td "Jul 7, 2023"
+      td "Name"
+     tr.data.opens data-row="triedyd57i4ks7rnrmuzpueqo"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+      td.right "-$69.45"
+      td "Groceries"
+      td "Jun 24, 2023"
+      td "Name"
+     tr.data.opens data-row="t2miacus2xfhpm377uoz2jjfz"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+      td.right "-$17.99"
+      td "Groceries"
+      td "Jun 18, 2023"
+      td "Name"
+     tr.data.opens data-row="tjs6a54kmqls4z4ohj7zqcxlx"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+      td.right "-$84.36"
+      td "Groceries"
+      td "Jun 10, 2023"
+      td "Name"
+     tr.data.opens data-row="t4v4lfatbnn3uuyfjjk3ioift"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+      td.right "-$18.66"
+      td "Groceries"
+      td "May 21, 2023"
+      td "Name"
+     tr.data.opens data-row="tdo57qqz6fxztru6ida2gbu4a"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+      td.right "-$98.07"
+      td "Groceries"
+      td "Apr 8, 2023"
+      td "Name"
+     tr.data.opens data-row="t4bt7zfddwwwz7ypoegbta36e"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+      td.right "-$21.30"
+      td "Groceries"
+      td "Mar 16, 2023"
+      td "Name"
+     tr.data.opens data-row="tbvci2bnxlakuxgsnqqitsxem"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+      td.right "-$25.34"
+      td "Groceries"
+      td "Mar 5, 2023"
+      td "Name"
+ footer
+== 1280 ==
+div.app
+ header
+  div.titles
+   h1 "Rule 3"
+ nav.actions aria-label="Actions"
+  button type="button" data-do="action:1" title="Changes the rule's conditions or what it sets; you see the effect before saving." "Edit"
+  button type="button" data-do="action:2" title="Switches the rule off without deleting it, or on again." "Enable or disable"
+  button.help type="button" data-do="help" "Help"
+ main
+  section.detail
+   dl
+    div.item
+     dt "When"
+     dd "description contains “SAFOJEKILES”"
+   h2 "Sets"
+   dl
+    div.item
+     dt "Category"
+     dd.s-muted "Left as it is"
+    div.item
+     dt "Merchant name"
+     dd "Safojekiles"
+   h2 "Now"
+   dl
+    div.item
+     dt "State"
+     dd "Enabled"
+    div.item
+     dt "Position"
+     dd "3 of 12"
+    div.item
+     dt "Names"
+     dd "12 transactions"
+    div.item
+     dt "Added"
+     dd "Nov 1, 2026, 7:00 AM"
+  section.text
+   p.s-strong "Transactions it decides now"
+  section.list
+   table.elastic-2
+    thead
+     tr
+      th.elastic scope="col"
+       span.cut "Merchant"
+      th.right scope="col" "Amount"
+      th scope="col" "Category"
+      th scope="col" "Date"
+      th scope="col" "The rule gives"
+      th scope="col" "Account"
+      th.elastic scope="col"
+       span.cut "Statement text"
+    tbody
+     tr.data.opens data-row="turvtpovcfjpz2d55wqogdkvr"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+      td.right "-$32.35"
+      td "Groceries"
+      td "Sep 22, 2023"
+      td "Name"
+      td "Apple Card"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+     tr.data.opens data-row="t2lkpgmkctzzjmv47bsqplt7t"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+      td.right "-$73.58"
+      td "Groceries"
+      td "Sep 21, 2023"
+      td "Name"
+      td "Apple Card"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+     tr.data.opens data-row="tsqdtbisu4o6ngab4rw6t4qdw"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+      td.right "-$92.25"
+      td "Groceries"
+      td "Jul 28, 2023"
+      td "Name"
+      td "Apple Card"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+     tr.data.opens data-row="tk5ymu66xeqacvhelgu6qdwou"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+      td.right "-$47.52"
+      td "Groceries"
+      td "Jul 20, 2023"
+      td "Name"
+      td "Apple Card"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+     tr.data.opens data-row="tikpcgd5kegsunojvxbzmbn4s"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+      td.right "-$61.13"
+      td "Groceries"
+      td "Jul 7, 2023"
+      td "Name"
+      td "Apple Card"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+     tr.data.opens data-row="triedyd57i4ks7rnrmuzpueqo"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+      td.right "-$69.45"
+      td "Groceries"
+      td "Jun 24, 2023"
+      td "Name"
+      td "Apple Card"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+     tr.data.opens data-row="t2miacus2xfhpm377uoz2jjfz"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+      td.right "-$17.99"
+      td "Groceries"
+      td "Jun 18, 2023"
+      td "Name"
+      td "Apple Card"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+     tr.data.opens data-row="tjs6a54kmqls4z4ohj7zqcxlx"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+      td.right "-$84.36"
+      td "Groceries"
+      td "Jun 10, 2023"
+      td "Name"
+      td "Apple Card"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+     tr.data.opens data-row="t4v4lfatbnn3uuyfjjk3ioift"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+      td.right "-$18.66"
+      td "Groceries"
+      td "May 21, 2023"
+      td "Name"
+      td "Apple Card"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+     tr.data.opens data-row="tdo57qqz6fxztru6ida2gbu4a"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+      td.right "-$98.07"
+      td "Groceries"
+      td "Apr 8, 2023"
+      td "Name"
+      td "Apple Card"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+     tr.data.opens data-row="t4bt7zfddwwwz7ypoegbta36e"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+      td.right "-$21.30"
+      td "Groceries"
+      td "Mar 16, 2023"
+      td "Name"
+      td "Apple Card"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+     tr.data.opens data-row="tbvci2bnxlakuxgsnqqitsxem"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+      td.right "-$25.34"
+      td "Groceries"
+      td "Mar 5, 2023"
+      td "Name"
+      td "Apple Card"
+      td.elastic title="Safojekiles"
+       span.cut "Safojekiles"
+ footer

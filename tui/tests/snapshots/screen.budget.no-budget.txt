@@ -1,0 +1,29 @@
+golden: screen.budget.no-budget.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|Budget  August 2022                                                                                                                         |
+|  Budgeted $0.00   Spent $0.00   Left $0.00   Uncategorized $1,589.98 (16 transactions)   Unbudgeted $178.19                                |
+|                                                                                                                                            |
+|  August 2022 has no total. Choose Set total to say what may be spent in a month: what the budgets do not take of it is discretionary.      |
+|                                                                                                                                            |
+|  No budget is set for August 2022.                                                                                                         |
+|  Choose New budget, or Set budget on a category that has spending.                                                                         |
+|                                                                                                                                            |
+|  Not budgeted                                                                                                                              |
+|  Category                                                                                                                             Spent|
+|> Dining Out                                                                                                                          $69.35|
+|  Groceries                                                                                                                          $108.84|
+|  Uncategorized                                                                                                                    $1,589.98|
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                                                                                                                            |
+|enter Transactions  p Period  [ Earlier  ] Later  e Set budget  + New budget  t Set total  a Look ahead  S Spread purchases  ? help         |
+|No budgets                                                                                                                                  |
++--------------------------------------------------------------------------------------------------------------------------------------------+

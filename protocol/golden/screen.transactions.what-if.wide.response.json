@@ -1,0 +1,690 @@
+{
+  "jsonrpc": "2.0",
+  "id": 388,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.transactions", "params": {"from": "2023-03-01", "to": "2023-03-31", "sort": "date"}},
+      "title": "Transactions",
+      "subtitle": "March 2023",
+      "blocks": [
+        {
+          "type": "list",
+          "fields": [
+            {
+              "name": "merchant",
+              "title": "Merchant",
+              "role": "title",
+              "priority": 1,
+              "align": "left",
+              "elastic": true,
+              "sort": {
+                "hint": "Sorts the list by merchant, A to Z.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {"from": "2023-03-01", "to": "2023-03-31", "sort": "merchant", "nav": "replace"}
+                }
+              }
+            },
+            {
+              "name": "amount",
+              "title": "Amount",
+              "role": "value",
+              "priority": 2,
+              "align": "right",
+              "sort": {
+                "hint": "Sorts the list by amount, largest charge first.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {"from": "2023-03-01", "to": "2023-03-31", "sort": "amount", "nav": "replace"}
+                }
+              }
+            },
+            {
+              "name": "kind",
+              "title": "Kind",
+              "role": "meta",
+              "priority": 5,
+              "align": "left",
+              "sort": {
+                "hint": "Sorts the list by kind, spends first.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {"from": "2023-03-01", "to": "2023-03-31", "sort": "kind", "nav": "replace"}
+                }
+              }
+            },
+            {
+              "name": "category",
+              "title": "Category",
+              "role": "subtitle",
+              "priority": 3,
+              "align": "left",
+              "sort": {
+                "hint": "Sorts the list by category, A to Z.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {"from": "2023-03-01", "to": "2023-03-31", "sort": "category", "nav": "replace"}
+                }
+              }
+            },
+            {
+              "name": "date",
+              "title": "Date",
+              "role": "status",
+              "priority": 4,
+              "align": "left",
+              "sort": {
+                "hint": "Sorts the list by date, oldest first.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {
+                    "from": "2023-03-01",
+                    "to": "2023-03-31",
+                    "sort": "date",
+                    "reversed": true,
+                    "nav": "replace"
+                  }
+                }
+              },
+              "sorted": "descending"
+            },
+            {
+              "name": "account",
+              "title": "Account",
+              "role": "meta",
+              "priority": 6,
+              "align": "left",
+              "sort": {
+                "hint": "Sorts the list by account, A to Z.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {"from": "2023-03-01", "to": "2023-03-31", "sort": "account", "nav": "replace"}
+                }
+              }
+            },
+            {
+              "name": "description",
+              "title": "Description",
+              "role": "meta",
+              "priority": 7,
+              "align": "left",
+              "elastic": true,
+              "sort": {
+                "hint": "Sorts the list by description, A to Z.",
+                "call": {
+                  "method": "screen.transactions",
+                  "params": {"from": "2023-03-01", "to": "2023-03-31", "sort": "description", "nav": "replace"}
+                }
+              }
+            }
+          ],
+          "rows": [
+            {
+              "id": "tfi5pwf54xsglwajjqg24xbk7",
+              "kind": "data",
+              "cells": [
+                "Fivop",
+                "-$93.32",
+                "Spend",
+                "Uncategorized",
+                "Mar 31",
+                "Apple Card",
+                "FIVOP EZIHABE OFAHISEB3 TURITIVU INUH ZUVAN GEFURIH11877 RO USA"
+              ],
+              "ref": {"txn": "tfi5pwf54xsglwajjqg24xbk7"}
+            },
+            {
+              "id": "t7skjqcg5l7il47eg65s5u7x5",
+              "kind": "data",
+              "cells": [
+                "Ugudejof Kizilu",
+                "-$24.88",
+                "Spend",
+                "Groceries",
+                "Mar 31",
+                "Apple Card",
+                "UGUDEJOF KIZILU 158 OKULEBU ITU AMI9815 UGUDEJOF.JAK 79896 PU USA"
+              ],
+              "ref": {"txn": "t7skjqcg5l7il47eg65s5u7x5"}
+            },
+            {
+              "id": "t6htvc3ihrcgrf6tlslfk334b",
+              "kind": "data",
+              "cells": [
+                "Ukejo",
+                "-$50.38",
+                "Spend",
+                "Dining Out",
+                "Mar 31",
+                "Apple Card",
+                "UKEJO.JAK/ABAG JIF UKEJO RICA GUN 020-618-1678 90980 PU USA"
+              ],
+              "ref": {"txn": "t6htvc3ihrcgrf6tlslfk334b"}
+            },
+            {
+              "id": "tatmke3nqlayno32jpmxy2vio",
+              "kind": "data",
+              "cells": [
+                "Fivop Vemele Podet Tit",
+                "-$84.45",
+                "Spend",
+                "Uncategorized",
+                "Mar 26",
+                "Apple Card",
+                "FIVOP VEMELE PODET TIT15 GUVUHA CI ZUVAN GUSUK 42048 DI USA"
+              ],
+              "ref": {"txn": "tatmke3nqlayno32jpmxy2vio"}
+            },
+            {
+              "id": "tzn4ctkt43lr7oiz3ygsrj5oy",
+              "kind": "data",
+              "cells": [
+                "VoCitine'r ⊘",
+                {"text": "-$88.18", "style": "accent"},
+                {"text": "Spend, what if", "style": "accent"},
+                "Groceries",
+                "Mar 24",
+                "Apple Card",
+                "HOSIPAFOB 25647 IGOJ OZIR B-82 KAJOM RORA 5K TUVUGIZE 43 UGAJAVAB 15400 RO USA"
+              ],
+              "ref": {"txn": "tzn4ctkt43lr7oiz3ygsrj5oy"}
+            },
+            {
+              "id": "tgcjnaygiu5djekx26k5qqiid",
+              "kind": "data",
+              "cells": [
+                "Etezud'",
+                "-$8.32",
+                "Spend",
+                "Groceries",
+                "Mar 24",
+                "Apple Card",
+                "ETEZUD #716302 8 VEMELE PODET RUKI DO NOPEHA 03672 DI USA"
+              ],
+              "ref": {"txn": "tgcjnaygiu5djekx26k5qqiid"}
+            },
+            {
+              "id": "txlcqfihthjks5h4rycexp2t7",
+              "kind": "data",
+              "cells": [
+                "Fivop",
+                "-$56.90",
+                "Spend",
+                "Uncategorized",
+                "Mar 22",
+                "Apple Card",
+                "FIVOP EZIHABE OFAHISEB3 TURITIVU INUH ZUVAN GEFURIH11877 RO USA"
+              ],
+              "ref": {"txn": "txlcqfihthjks5h4rycexp2t7"}
+            },
+            {
+              "id": "tnli2qfico3xdzs3pnervj2wy",
+              "kind": "data",
+              "cells": [
+                "Tepi",
+                "-$406.24",
+                "Spend",
+                "Uncategorized",
+                "Mar 21",
+                "Apple Card",
+                "TEPI 885 AHEFU OJ, EJUKE 693 ARAPUVOLEN 61957 OP USA"
+              ],
+              "ref": {"txn": "tnli2qfico3xdzs3pnervj2wy"}
+            },
+            {
+              "id": "tbzkvmrfu37x3vx6p2hpwyw7v",
+              "kind": "data",
+              "cells": [
+                "Ugudejof Ugehigu Loveg",
+                "-$24.88",
+                "Spend",
+                "Groceries",
+                "Mar 20",
+                "Apple Card",
+                "UGUDEJOF KIZILU 158 OKULEBU ITU AMI9815 UGUDEJOF.JAK 79896 PU USA"
+              ],
+              "ref": {"txn": "tbzkvmrfu37x3vx6p2hpwyw7v"}
+            },
+            {
+              "id": "t5du6wqpv2tultq4xno7wjhaa",
+              "kind": "data",
+              "cells": [
+                "Ukejo Evadejab",
+                "-$4.39",
+                "Spend",
+                "Dining Out",
+                "Mar 20",
+                "Apple Card",
+                "UKEJO.JAK/ABAG JIF UKEJO RICA GUN 020-618-1678 90980 PU USA"
+              ],
+              "ref": {"txn": "t5du6wqpv2tultq4xno7wjhaa"}
+            },
+            {
+              "id": "t6skz3ayezjazaudixe2hw6bu",
+              "kind": "data",
+              "cells": [
+                "Ukejo Evadejab",
+                "-$80.78",
+                "Spend",
+                "Dining Out",
+                "Mar 19",
+                "Apple Card",
+                "UKEJO.JAK/ABAG JIF UKEJO RICA GUN 020-618-1678 90980 PU USA"
+              ],
+              "ref": {"txn": "t6skz3ayezjazaudixe2hw6bu"}
+            },
+            {
+              "id": "tnu7e65swxsyqk4imyqcwzy5u",
+              "kind": "data",
+              "cells": [
+                "VoCitine'r",
+                "-$5.56",
+                "Spend",
+                "Groceries",
+                "Mar 18",
+                "Apple Card",
+                "HOSIPAFOB 1461 31 LECI CI REMUDAH 28300 DI USA"
+              ],
+              "ref": {"txn": "tnu7e65swxsyqk4imyqcwzy5u"}
+            },
+            {
+              "id": "thbbzkatynq2lpt3khf46kaah",
+              "kind": "data",
+              "cells": [
+                "Fivop Ezihabe Ofahiseb",
+                "-$16.79",
+                "Spend",
+                "Uncategorized",
+                "Mar 18",
+                "Apple Card",
+                "FIVOP EZIHABE OFAHISEB3 TURITIVU INUH ZUVAN GEFURIH11877 RO USA"
+              ],
+              "ref": {"txn": "thbbzkatynq2lpt3khf46kaah"}
+            },
+            {
+              "id": "t4bt7zfddwwwz7ypoegbta36e",
+              "kind": "data",
+              "cells": [
+                "Safojekiles",
+                "-$21.30",
+                "Spend",
+                "Groceries",
+                "Mar 16",
+                "Apple Card",
+                "SAFOJEKILES 408 TOKECANED INUH EDUCECIZEH 36289 RO USA"
+              ],
+              "ref": {"txn": "t4bt7zfddwwwz7ypoegbta36e"}
+            },
+            {
+              "id": "txv7kmpouzwwalerctcuj2zcl",
+              "kind": "data",
+              "cells": [
+                "Urim",
+                "-$87.48",
+                "Spend",
+                "Uncategorized",
+                "Mar 15",
+                "Apple Card",
+                "URIM *ZORI 518 BUHEZIP CI 6001749477 93071 PU USA"
+              ],
+              "ref": {"txn": "txv7kmpouzwwalerctcuj2zcl"}
+            },
+            {
+              "id": "tttt7z5feim6lmgc62vtxtwcp",
+              "kind": "data",
+              "cells": [
+                "Ivar Use",
+                "-$42.13",
+                "Spend",
+                "Uncategorized",
+                "Mar 12",
+                "Apple Card",
+                "RANIDUP.JAK 1820 DAMI VER R ATIRAZUHI 99181 AB USA"
+              ],
+              "ref": {"txn": "tttt7z5feim6lmgc62vtxtwcp"}
+            },
+            {
+              "id": "t2gw4vqvcz37fjve6nyf2b6kk",
+              "kind": "data",
+              "cells": [
+                "Urim",
+                "-$74.36",
+                "Spend",
+                "Uncategorized",
+                "Mar 12",
+                "Apple Card",
+                "URIM *ZORI 518 BUHEZIP CI 6001749477 93071 PU USA"
+              ],
+              "ref": {"txn": "t2gw4vqvcz37fjve6nyf2b6kk"}
+            },
+            {
+              "id": "t7fbaxpdoackt4o72yfule6uu",
+              "kind": "data",
+              "cells": [
+                "Etezud' ⊘",
+                {"text": "-$90.00", "style": "accent"},
+                {"text": "Spend, what if", "style": "accent"},
+                "Groceries",
+                "Mar 12",
+                "Apple Card",
+                "ETEZUD #148501 S38 317 KERUZUVU E SUPUNEB O I IRITEC 83480 RO USA"
+              ],
+              "ref": {"txn": "t7fbaxpdoackt4o72yfule6uu"}
+            },
+            {
+              "id": "twytzfk2qw4pgcwnf5ngfhsxs",
+              "kind": "data",
+              "cells": [
+                "Ukejo Evadejab",
+                "-$8.24",
+                "Spend",
+                "Dining Out",
+                "Mar 11",
+                "Apple Card",
+                "UKEJO.JAK/ABAG JIF UKEJO RICA GUN 020-618-1678 90980 PU USA"
+              ],
+              "ref": {"txn": "twytzfk2qw4pgcwnf5ngfhsxs"}
+            },
+            {
+              "id": "tm7vnswux7suu2qtpqzoggv3a",
+              "kind": "data",
+              "cells": [
+                "Fivop",
+                "-$66.65",
+                "Spend",
+                "Uncategorized",
+                "Mar 8",
+                "Apple Card",
+                "FIVOP EZIHABE OFAHISEB3 TURITIVU INUH ZUVAN GEFURIH11877 RO USA"
+              ],
+              "ref": {"txn": "tm7vnswux7suu2qtpqzoggv3a"}
+            },
+            {
+              "id": "tfcnmm4rao4kmsrvbtgwrtnql",
+              "kind": "data",
+              "cells": [
+                "Idahizo",
+                "-$779.38",
+                "Spend",
+                "Uncategorized",
+                "Mar 7",
+                "Apple Card",
+                "IDAHIZO ISUH/MA 58 TIT E129/T VOPE GUF KIDAMUFAS OVOF VOPE GUF VIFIJO"
+              ],
+              "ref": {"txn": "tfcnmm4rao4kmsrvbtgwrtnql"}
+            },
+            {
+              "id": "tiqnekrygwp5tnix726jtrvjb",
+              "kind": "data",
+              "cells": [
+                "Ach Deposit Internet Transfer From Account Ending In 3414",
+                {"text": "$860.07", "style": "payment"},
+                {"text": "Card payment", "style": "payment"},
+                "Card payment",
+                "Mar 6",
+                "Apple Card",
+                "ACH DEPOSIT INTERNET TRANSFER FROM ACCOUNT ENDING IN 3414"
+              ],
+              "ref": {"txn": "tiqnekrygwp5tnix726jtrvjb"}
+            },
+            {
+              "id": "tbvci2bnxlakuxgsnqqitsxem",
+              "kind": "data",
+              "cells": [
+                "Safojekiles",
+                "-$25.34",
+                "Spend",
+                "Groceries",
+                "Mar 5",
+                "Apple Card",
+                "SAFOJEKILES 408 TOKECANED INUH EDUCECIZEH 36289 RO USA"
+              ],
+              "ref": {"txn": "tbvci2bnxlakuxgsnqqitsxem"}
+            },
+            {
+              "id": "tiqifqkkf44sk2kxeh2vrwktr",
+              "kind": "data",
+              "cells": [
+                "Ugudejof Kizilu",
+                "-$80.26",
+                "Spend",
+                "Groceries",
+                "Mar 1",
+                "Apple Card",
+                "UGUDEJOF KIZILU 158 OKULEBU ITU AMI9815 UGUDEJOF.JAK 79896 PU USA"
+              ],
+              "ref": {"txn": "tiqifqkkf44sk2kxeh2vrwktr"}
+            },
+            {
+              "id": "t5abqrhataaoi2bq6ivfmjhrd",
+              "kind": "data",
+              "cells": [
+                "Ukejo ⊘",
+                {"text": "-$86.79", "style": "accent"},
+                {"text": "Spend, what if", "style": "accent"},
+                "Dining Out",
+                "Mar 1",
+                "Apple Card",
+                "UKEJO.JAK/ABAG JIF UKEJO RICA GUN 020-618-1678 90980 PU USA"
+              ],
+              "ref": {"txn": "t5abqrhataaoi2bq6ivfmjhrd"}
+            },
+            {
+              "kind": "total",
+              "cells": [
+                {"text": "Total", "style": "strong"},
+                {"text": "-$2,307.00", "style": "strong"},
+                "",
+                "",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "kind": "total",
+              "cells": [
+                {"text": "Card payments (not counted)", "style": "payment"},
+                {"text": "$860.07", "style": "payment"},
+                "",
+                "",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "kind": "total",
+              "cells": [
+                {"text": "Without 3 what-ifs (-$264.97)", "style": "accent"},
+                {"text": "-$2,042.03", "style": "accent"},
+                "",
+                "",
+                "",
+                "",
+                ""
+              ]
+            }
+          ],
+          "select": "row",
+          "empty_text": "No transactions in March 2023."
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Open",
+          "hint": "Shows the transaction in full: its source, its history and what can be changed.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.transaction", "params": {}}
+        },
+        {
+          "id": "range",
+          "label": "Period",
+          "hint": "Chooses which month, year or dates this screen is about.",
+          "role": "normal",
+          "key": "p",
+          "scope": "screen",
+          "call": {
+            "method": "txn.range.form",
+            "params": {"screen": {"from": "2023-03-01", "to": "2023-03-31", "sort": "date"}}
+          }
+        },
+        {
+          "id": "previous",
+          "label": "Earlier",
+          "hint": "Goes to the period just before the one shown.",
+          "role": "previous",
+          "key": "[",
+          "scope": "screen",
+          "call": {
+            "method": "screen.transactions",
+            "params": {"from": "2023-02-01", "to": "2023-02-28", "sort": "date", "nav": "replace"}
+          }
+        },
+        {
+          "id": "next",
+          "label": "Later",
+          "hint": "Goes to the period just after the one shown.",
+          "role": "next",
+          "key": "]",
+          "scope": "screen",
+          "call": {
+            "method": "screen.transactions",
+            "params": {"from": "2023-04-01", "to": "2023-04-30", "sort": "date", "nav": "replace"}
+          }
+        },
+        {
+          "id": "search",
+          "label": "Search",
+          "hint": "Finds transactions by text, account, category, kind, amount or date.",
+          "role": "normal",
+          "key": "/",
+          "scope": "screen",
+          "call": {
+            "method": "txn.search.form",
+            "params": {"screen": {"from": "2023-03-01", "to": "2023-03-31", "sort": "date", "nav": "replace"}}
+          }
+        },
+        {
+          "id": "categorize",
+          "label": "Categorize",
+          "hint": "Gives the transaction a category you choose, which then wins over the rules.",
+          "role": "normal",
+          "key": "c",
+          "scope": "row",
+          "call": {"method": "txn.categorize.form", "params": {}}
+        },
+        {
+          "id": "exclude",
+          "label": "Exclude",
+          "hint": "Leaves the transaction out of spending and budgets, for a reason you choose.",
+          "role": "normal",
+          "key": "x",
+          "scope": "row",
+          "call": {"method": "txn.exclude.form", "params": {}}
+        },
+        {
+          "id": "note",
+          "label": "Note",
+          "hint": "Writes a note of your own on the transaction, or clears the one it has.",
+          "role": "normal",
+          "key": "n",
+          "scope": "row",
+          "call": {"method": "txn.note.form", "params": {}}
+        },
+        {
+          "id": "spread",
+          "label": "Spread",
+          "hint": "Counts a purchase in equal monthly parts instead of all in the month it was bought.",
+          "role": "normal",
+          "key": "s",
+          "scope": "row",
+          "call": {"method": "txn.spread.form", "params": {}}
+        },
+        {
+          "id": "what_if",
+          "label": "What if",
+          "hint": "Marks the transaction to see totals as if it were not spent; again to unmark.",
+          "role": "normal",
+          "key": "w",
+          "scope": "row",
+          "call": {"method": "txn.whatif", "params": {}}
+        },
+        {
+          "id": "clear_what_ifs",
+          "label": "Clear what-ifs",
+          "hint": "Unmarks every what-if of the period shown; no transaction is changed.",
+          "role": "normal",
+          "key": "W",
+          "scope": "screen",
+          "call": {"method": "txn.whatif.clear", "params": {"from": "2023-03-01", "to": "2023-03-31"}}
+        },
+        {
+          "id": "rule",
+          "label": "Rule from this",
+          "hint": "Starts a rule from this transaction's text; you see its effect before saving.",
+          "role": "normal",
+          "key": "+",
+          "scope": "row",
+          "call": {"method": "rule.form", "params": {}}
+        },
+        {
+          "id": "patterns",
+          "label": "Patterns",
+          "hint": "Groups uncategorized transactions by merchant, so one rule can settle each group.",
+          "role": "normal",
+          "key": "P",
+          "scope": "screen",
+          "call": {"method": "screen.patterns", "params": {}}
+        },
+        {
+          "id": "by_year",
+          "label": "By year",
+          "hint": "Widens the period from this month to the whole year it is in.",
+          "role": "normal",
+          "key": "y",
+          "scope": "screen",
+          "call": {
+            "method": "screen.transactions",
+            "params": {"from": "2023-01-01", "to": "2023-12-31", "sort": "date", "nav": "replace"}
+          }
+        },
+        {
+          "id": "merchant_text",
+          "label": "Show statement text",
+          "hint": "Lists each transaction by the text the bank wrote instead of its merchant name.",
+          "role": "normal",
+          "key": "v",
+          "scope": "screen",
+          "call": {
+            "method": "screen.transactions",
+            "params": {
+              "from": "2023-03-01",
+              "to": "2023-03-31",
+              "sort": "date",
+              "statement_text": true,
+              "nav": "replace"
+            }
+          }
+        },
+        {
+          "id": "sort",
+          "label": "Sort",
+          "hint": "Chooses the column the list is in the order of, and which way round.",
+          "role": "normal",
+          "key": "o",
+          "scope": "screen",
+          "call": {
+            "method": "txn.sort.form",
+            "params": {"screen": {"from": "2023-03-01", "to": "2023-03-31", "sort": "date"}}
+          }
+        }
+      ],
+      "status": "25 transactions, newest first"
+    }
+  }
+}

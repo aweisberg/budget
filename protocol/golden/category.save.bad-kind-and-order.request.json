@@ -1,0 +1,10 @@
+{
+  "jsonrpc": "2.0",
+  "id": 250,
+  "method": "category.save",
+  "params": {
+    "ref": {"category": 5},
+    "values": {"name": "Groceries", "group": "Living", "kind": "saving", "sort_order": "first"},
+    "client": {"protocol": 1, "kind": "tui", "size": "regular"}
+  }
+}

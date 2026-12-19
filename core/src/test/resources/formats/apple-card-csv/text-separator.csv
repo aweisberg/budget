@@ -1,0 +1,5 @@
+Transaction Date,Clearing Date,Description,Merchant,Category,Type,Amount (USD),Purchased By
+03/31/2026,03/31/2026,"ACH DEPOSIT INTERNET TRANSFER FROM ACCOUNT ENDING IN 0000","Ach Deposit Internet Transfer From Account Ending In 0000","Payment","Payment","-52.75","Jordan Sample"
+03/20/2026,03/21/2026,"LANTERNPARKING 12 ELM ST BRAMBLETON 43001 OH USA","Lantern Parking","Other","Purchase","52.75","Jordan Sample"
+03/09/2026,03/09/2026,"DAILY CASH ADJUSTMENT","Daily Cash Adjustment","Debit","Debit","0.84","Jordan Sample"
+03/02/2026,03/04/2026,"PINEGATE, INC. 9 MILL LN LARKSPUR 94939 CA USA","Pinegate, Inc.","Shopping","Credit","-120.00","Jordan Sample"

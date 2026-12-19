@@ -1,0 +1,29 @@
+golden: import.form.claude.wide.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                                                                                                                            |
+|                                                                                                                                            |
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ Import files                                                 │                                      |
+|                                      │                                                              │                                      |
+|                                      │ One or more bank exports. Each file's format decides its     │                                      |
+|                                      │ account.                                                     │                                      |
+|                                      │ Claude is asked about what the import leaves without a       │                                      |
+|                                      │ category, with what is chosen here. Where that is more       │                                      |
+|                                      │ transactions than the most, it is asked about the newest.    │                                      |
+|                                      │                                                              │                                      |
+|                                      │ > Files                    Tab completes                     │                                      |
+|                                      │                         Paths with spaces between them, a    │                                      |
+|                                      │                         folder, or a pattern such as         │                                      |
+|                                      │                         ~/Downloads/*.csv.                   │                                      |
+|                                      │   Model                 opus                                 │                                      |
+|                                      │   Effort                high                                 │                                      |
+|                                      │   Time limit (seconds)  600                                  │                                      |
+|                                      │   Transactions at most  100                                  │                                      |
+|                                      │                                                              │                                      |
+|                                      │  Import   Enter submits, Esc cancels.                        │                                      |
+|                                      └──────────────────────────────────────────────────────────────┘                                      |
+|? help                                                                                                                                      |
+|                                                                                                                                            |
++--------------------------------------------------------------------------------------------------------------------------------------------+

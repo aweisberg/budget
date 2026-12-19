@@ -1,0 +1,29 @@
+golden: budget.set.archived-chosen.response.json
+
+140 x 24
++--------------------------------------------------------------------------------------------------------------------------------------------+
+|                                      ┌──────────────────────────────────────────────────────────────┐                                      |
+|                                      │ New budget                                                   │                                      |
+|                                      │                                                              │                                      |
+|                                      │ For an expense category that has no budget in March 2023.    │                                      |
+|                                      │ Beside each category: what it spent in Dec 2022, Jan 2023,   │                                      |
+|                                      │ Feb 2023.                                                    │                                      |
+|                                      │ The amount holds from From month on and replaces any change  │                                      |
+|                                      │ that started later. Earlier months keep the budget they had. │                                      |
+|                                      │ Until month is its last month; later ones stay as they were. │                                      |
+|                                      │ What is left is what a month does not spend of its budget,   │                                      |
+|                                      │ or overspends.                                               │                                      |
+|                                      │                                                              │                                      |
+|                                      │ > Category               ← → changes, type narrows           │                                      |
+|                                      │                       Entertainment  nothing spent           │                                      |
+|                                      │                       Travel  nothing spent                  │                                      |
+|                                      │                       Shopping  nothing spent                │                                      |
+|                                      │                       Clothing  nothing spent                │                                      |
+|                                      │                       Electronics and Software  nothing      │                                      |
+|                                      │                         spent                                │                                      |
+|                                      │                       “Film Club” is archived and takes no   │                                      |
+|                                      │                       new budget.                            │                                      |
+|                                      │   Amount              100.00  0.00                           │                                      |
+|? help                                │   For each            Month                                  │                                      |
+|                                      └──────────────────────────────────────────────────────────────┘                                      |
++--------------------------------------------------------------------------------------------------------------------------------------------+

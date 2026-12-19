@@ -1,0 +1,6 @@
+{
+  "jsonrpc": "2.0",
+  "id": 480,
+  "method": "assist.poll",
+  "params": {"client": {"protocol": 1, "kind": "tui", "size": "regular"}}
+}

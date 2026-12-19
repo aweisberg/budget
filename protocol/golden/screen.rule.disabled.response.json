@@ -1,0 +1,88 @@
+{
+  "jsonrpc": "2.0",
+  "id": 208,
+  "result": {
+    "nav": "push",
+    "screen": {
+      "source": {"method": "screen.rule", "params": {"ref": {"rule": 12}}},
+      "title": "Rule 12 “Too broad”",
+      "blocks": [
+        {
+          "type": "detail",
+          "groups": [
+            {"items": [{"label": "When", "value": "description contains “zuv”"}]},
+            {
+              "title": "Sets",
+              "items": [
+                {"label": "Category", "value": "Housing"},
+                {"label": "Merchant name", "value": {"text": "Left as it is", "style": "muted"}},
+                {"label": "Note", "value": "Too broad"}
+              ]
+            },
+            {
+              "title": "Now",
+              "items": [
+                {"label": "State", "value": {"text": "Disabled: it is not tested", "style": "warn"}},
+                {"label": "Position", "value": "12 of 12"},
+                {"label": "Decides", "value": "No transactions"},
+                {"label": "Added", "value": "Nov 1, 2026, 7:00 AM"}
+              ]
+            }
+          ]
+        },
+        {"type": "text", "lines": [{"text": "Transactions it decides now", "style": "strong"}]},
+        {
+          "type": "list",
+          "fields": [
+            {"name": "merchant", "title": "Merchant", "role": "title", "priority": 1, "align": "left", "elastic": true},
+            {"name": "amount", "title": "Amount", "role": "value", "priority": 2, "align": "right"},
+            {"name": "category", "title": "Category", "role": "subtitle", "priority": 3, "align": "left"},
+            {"name": "date", "title": "Date", "role": "status", "priority": 4, "align": "left"},
+            {"name": "gives", "title": "The rule gives", "role": "meta", "priority": 5, "align": "left"},
+            {"name": "account", "title": "Account", "role": "meta", "priority": 6, "align": "left"},
+            {
+              "name": "statement",
+              "title": "Statement text",
+              "role": "meta",
+              "priority": 7,
+              "align": "left",
+              "elastic": true
+            }
+          ],
+          "rows": [],
+          "select": "row",
+          "empty_text": "None: the rule is disabled."
+        }
+      ],
+      "actions": [
+        {
+          "id": "open",
+          "label": "Open",
+          "hint": "Shows the transaction in full: its source, its history and what can be changed.",
+          "role": "normal",
+          "key": "enter",
+          "scope": "row",
+          "call": {"method": "screen.transaction", "params": {}}
+        },
+        {
+          "id": "edit",
+          "label": "Edit",
+          "hint": "Changes the rule's conditions or what it sets; you see the effect before saving.",
+          "role": "normal",
+          "key": "e",
+          "scope": "screen",
+          "call": {"method": "rule.form", "params": {"ref": {"rule": 12}}}
+        },
+        {
+          "id": "toggle",
+          "label": "Enable or disable",
+          "hint": "Switches the rule off without deleting it, or on again.",
+          "role": "normal",
+          "key": "o",
+          "scope": "screen",
+          "call": {"method": "rule.toggle", "params": {"ref": {"rule": 12}}}
+        }
+      ]
+    }
+  }
+}
